@@ -1,0 +1,16 @@
+{
+  "vote_events": "1900-01-01T00:00:00",
+  "events": "1900-01-01T00:00:00",
+  "actions": "2026-11-28T08:27:27",
+  "action_log_files_created": {
+    "2026-11-28": 21
+  },
+  "implausible_date_fallbacks": {
+    "actions": {
+      "2026-11-28": 21
+    }
+  },
+  "new_bills_seen": {
+    "2026-11-28": 10
+  }
+}
