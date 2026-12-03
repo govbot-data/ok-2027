@@ -85,6 +85,7 @@
     "division_id": "ocd-division/country:us/state:ok"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T04:35:35Z"
+    "logs_latest_update": "2026-12-03T04:35:35Z",
+    "text_extraction_latest_update": "2026-12-03T04:36:11.187759Z"
   }
 }
