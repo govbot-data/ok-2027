@@ -33,5 +33,7 @@
     "classification": "state",
     "division_id": "ocd-division/country:us/state:ok"
   },
-  "_processing": {}
+  "_processing": {
+    "text_extraction_latest_update": "2026-12-05T14:00:51.362229Z"
+  }
 }
