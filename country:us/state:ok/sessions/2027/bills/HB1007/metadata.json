@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "HB1007",
-  "title": "AW Testing member submission",
+  "title": "Abortion-inducing drugs; Protecting Moms and Babies Act; terms; exclusions; manufacture or distribute; mail, transport, deliver, prescribe, or provide; exception; qui tam actions; enforcement of prohibitions; defenses; statute of limitation; remedies; personal jurisdiction and applicability of state law; jurisdiction of appeals; protections from counteractions; severability clause; effective date.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -14,10 +14,61 @@
       "identifier": "ocd-bill-ok-2027-hb1007"
     }
   ],
-  "actions": [],
-  "sponsorships": [],
+  "actions": [
+    {
+      "description": "First Reading",
+      "date": "2027-02-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:00:12Z"
+      }
+    },
+    {
+      "description": "Authored by Representative Olsen",
+      "date": "2027-02-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Olsen",
+          "entity_type": "person",
+          "person_id": "~{\"name\": \"Olsen\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:00:12Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Olsen",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Olsen\"}",
+      "organization_id": null
+    }
+  ],
   "related_bills": [],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://www.oklegislature.gov/cf_pdf/2027-28 INT/hB/HB1007 INT.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -34,6 +85,7 @@
     "division_id": "ocd-division/country:us/state:ok"
   },
   "_processing": {
-    "text_extraction_latest_update": "2026-12-04T20:37:17.504982Z"
+    "text_extraction_latest_update": "2026-12-04T20:37:17.504982Z",
+    "logs_latest_update": "2026-12-05T14:00:12Z"
   }
 }
