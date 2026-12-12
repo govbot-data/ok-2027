@@ -1,0 +1,520 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 7 By: Mann
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to schools; amending 70 O.S. 2021,
+7
+Section 3-126, which relates to educational
+8
+improvement plans; establishing qualification
+8
+requirements for certain district-wide exemption;
+9
+requiring an educational improvement plan to be
+9
+submitted with certain information; allowing the
+10
+State Board of Education to deny certain exemption
+10
+request for certain reasons; establishing maximum
+11
+time period for certain exemption; requiring a school
+11
+district granted certain exemption to electronically
+12
+submit certain report; providing for contents of
+12
+report; requiring a school district granted certain
+13
+exemption to provide certain notification and post
+13
+certain information on its website; requiring a
+14
+school district to make certain educational
+14
+improvement plan and report available on its website;
+15
+providing for promulgation of rules; updating
+15
+statutory language; providing an effective date; and
+16
+declaring an emergency.
+16
+17
+17
+18
+18
+19
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+19
+20
+SECTION 1. AMENDATORY 70 O.S. 2021, Section 3-126, is
+20
+21
+amended to read as follows:
+21
+22
+Section 3-126. A. A school district may develop an educational
+22
+23
+improvement plan which includes exemption from the educational-
+23
+24
+related statutory requirements set forth in subsection C of this
+24
+Req. No. 19 Page 1
+
+1
+section and State Board of Education rules for the school district,
+1
+2
+a school site, or any program, grade level, consortium of schools or
+2
+3
+school districts, or other group within the school district. The
+3
+4
+board of education of the school district shall, through adoption of
+4
+5
+a resolution, approve the plan prior to application being made to
+5
+6
+the State Board of Education.
+6
+7
+B. Each educational improvement plan approved by the State
+7
+8
+Board of Education shall include the following components:
+8
+9
+1. A description of the educational benefits to be derived;
+9
+10
+2. A definition of the standards of the plan;
+10
+11
+3. Development of definitive work products, such as site
+11
+12
+improvement plans and progress reports;
+12
+13
+4. Demonstration of collaboration by teachers, administrators,
+13
+14
+higher education representatives, students, parents/families
+14
+15
+parents, families, and the community;
+15
+16
+5. Development and the use of an assessment mechanism to
+16
+17
+determine progress in meeting the goals and objectives of the plan;
+17
+18
+6. Development of an in-service training plan to be provided to
+18
+19
+personnel at the site who will participate in the project;
+19
+20
+7. Report A report on the results of the plan to the State
+20
+21
+Board of Education and the provision of appropriate technical
+21
+22
+assistance to other school districts and the State Department of
+22
+23
+Education, as required; and
+23
+24
+24
+Req. No. 19 Page 2
+
+1
+8. Explanation of how the plan will affect other schools,
+1
+2
+programs, or sites in the district.
+2
+3
+C. Each educational improvement plan shall include a list of
+3
+4
+the specific educational-related statutory requirements and State
+4
+5
+Board of Education rules the school district is requesting an
+5
+6
+exemption from and why each exemption is necessary to the success of
+6
+7
+the plan. The school district shall not be granted an exemption
+7
+8
+from federal educational-related requirements. A school district
+8
+9
+may request an exemption from any statutory requirement or State
+9
+10
+Board of Education rule not related to bilingual and special
+10
+11
+education programs, health and safety provisions, school finance,
+11
+12
+State Aid, pupil formula weights, teacher salary and teacher
+12
+13
+retirement, the Oklahoma School Testing Program, the Oklahoma
+13
+14
+Educational Indicators Program, and the teacher preparation,
+14
+15
+examination, certification, residency, and professional development
+15
+16
+system. The State Board of Education may grant district-wide
+16
+17
+exemptions from certification requirements for Library Media
+17
+18
+Specialists to districts experiencing a shortage in this area,
+18
+19
+subject to the requirements of subsection D of this section. The
+19
+20
+State Board of Education may grant an exemption from certification
+20
+21
+requirements for superintendents to any district with an unweighted
+21
+22
+average daily membership over twenty-five thousand (25,000).
+22
+23
+D. In order to qualify for a district-wide exemption from
+23
+24
+certification requirements for Library Media Specialists for
+24
+Req. No. 19 Page 3
+
+1
+districts experiencing a shortage, a school district’s educational
+1
+2
+improvement plan shall include the following information:
+2
+3
+1. Evidence that the district posted the Library Media
+3
+4
+Specialist job opening on multiple job boards or websites for a
+4
+5
+minimum of thirty (30) consecutive calendar days in the six (6)
+5
+6
+months preceding submission of the educational improvement plan to
+6
+7
+the State Board of Education;
+7
+8
+2. Evidence that the district contacted teacher preparation
+8
+9
+programs in this state accredited by the Commission for Educational
+9
+10
+Quality and Accountability with information about the Library Media
+10
+11
+Specialist job opening to be circulated among teacher candidates and
+11
+12
+graduates;
+12
+13
+3. Documentation that the district contacted neighboring school
+13
+14
+districts to pursue formation of an interlocal cooperative agreement
+14
+15
+and the reasons why formation of such an agreement was not feasible;
+15
+16
+4. Documentation of district efforts to encourage certified
+16
+17
+personnel employed by the district to pursue certification as a
+17
+18
+Library Media Specialist;
+18
+19
+5. A schedule of district library operations, a description of
+19
+20
+how students and staff will have regular access to library materials
+20
+21
+and instruction during the period for which the exemption is sought,
+21
+22
+and identification of the individual or individuals responsible for
+22
+23
+library services within the district. The responsible individual or
+23
+24
+individuals shall complete professional development in collection
+24
+Req. No. 19 Page 4
+
+1
+development, curation, and maintenance; intellectual freedom and
+1
+2
+related state and federal law; and basic cataloging and organizing
+2
+3
+of library materials. The professional development shall be
+3
+4
+completed within one (1) year of the exemption being granted, and
+4
+5
+evidence of such completion shall be available for review upon the
+5
+6
+request of State Department of Education staff; and
+6
+7
+6. Any additional documentation explaining why the district
+7
+8
+should be granted a district-wide exemption from certification
+8
+9
+requirements for Library Media Specialists.
+9
+10
+E. In reviewing educational improvement plans submitted
+10
+11
+pursuant to subsection D of this section, the State Board of
+11
+12
+Education may deny exemption requests that:
+12
+13
+1. Do not substantively document the efforts of the school
+13
+14
+district to fill the Library Media Specialist job opening with an
+14
+15
+individual who meets the certification requirements; and
+15
+16
+2. Do not provide a feasible plan to fill the Library Media
+16
+17
+Specialist job opening with an individual who meets the
+17
+18
+certification requirements within the time period allowed by
+18
+19
+subsection F of this section.
+19
+20
+F. 1. A district-wide exemption from certification
+20
+21
+requirements for Library Media Specialists granted pursuant to this
+21
+22
+section shall not exceed one (1) school year.
+22
+23
+2. A district may apply for an exemption renewal by submitting
+23
+24
+the documentation and evidence required by subsection D of this
+24
+Req. No. 19 Page 5
+
+1
+section for each school year for which an exemption is sought. The
+1
+2
+State Board of Education may grant an exemption for no more than
+2
+3
+three (3) school years in any ten-year period.
+3
+4
+G. A school district granted a district-wide exemption from
+4
+5
+certification requirements for Library Media Specialists pursuant to
+5
+6
+this section shall electronically submit a report to the State
+6
+7
+Department of Education following each year an exemption is granted.
+7
+8
+The report shall include:
+8
+9
+1. Updates to information submitted as part of the educational
+9
+10
+improvement plan required by subsection D of this section; and
+10
+11
+2. Documentation regarding progress made toward hiring a
+11
+12
+certified Library Media Specialist.
+12
+13
+H. A school district granted a district-wide exemption from
+13
+14
+certification requirements for Library Media Specialists pursuant to
+14
+15
+this section shall provide notification in writing to parents and
+15
+16
+legal guardians of students enrolled in the district and shall post
+16
+17
+on the district’s website the following:
+17
+18
+1. Information about the exemption granted to the school
+18
+19
+district pursuant to this section;
+19
+20
+2. The specific steps being taken by the district toward hiring
+20
+21
+a certified Library Media Specialist; and
+21
+22
+3. A schedule of district library operations, a description of
+22
+23
+how students and staff will have regular access to library materials
+23
+24
+and instruction during the period for which the exemption is sought,
+24
+Req. No. 19 Page 6
+
+1
+and identification of the individual or individuals responsible for
+1
+2
+library services within the district during the time for which the
+2
+3
+exemption has been granted.
+3
+4
+I. Each school district shall make educational improvement
+4
+5
+plans submitted pursuant to subsection D of this section and reports
+5
+6
+submitted to subsection G of this section available for public
+6
+7
+inspection on the district’s website.
+7
+8
+J. The State Board of Education may promulgate rules to
+8
+9
+implement the provisions of this section.
+9
+10
+SECTION 2. This act shall become effective July 1, 2027.
+10
+11
+SECTION 3. It being immediately necessary for the preservation
+11
+12
+of the public peace, health, or safety, an emergency is hereby
+12
+13
+declared to exist, by reason whereof this act shall take effect and
+13
+14
+be in full force from and after its passage and approval.
+14
+15
+15
+16
+61-1-19 EB 11/20/2026 3:29:21 PM
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 19 Page 7

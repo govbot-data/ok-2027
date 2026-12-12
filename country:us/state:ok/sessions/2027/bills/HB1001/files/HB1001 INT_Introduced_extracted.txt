@@ -1,0 +1,605 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1 STATE OF OKLAHOMA
+2 1st Session of the 61st Legislature (2027)
+3 HOUSE BILL 1001 By: Gann
+4
+5
+6 AS INTRODUCED
+7 An Act relating to surveillance and biometric
+technology; creating the Oklahoma Freedom of Movement
+8 and Government Surveillance Prohibition Act;
+providing definitions; prohibiting governmental
+9 entities from directly or indirectly using an
+automated license plate reader system for non-toll
+10 collection purposes; prohibiting governmental
+entities from creating or sharing certain protected
+11 movement data; prohibiting governmental entities from
+having a private holder or another governmental
+12 entity monitor or collect protected movement data;
+prohibiting actions meant to evade prohibitions;
+13 prohibiting certain continuous or recurring
+identification of persons or vehicles unknown prior
+14 to search; prohibiting use of prohibited date for
+prosecution, administrative action, or denial of a
+15 benefit; clarifying that consent implied by person's
+presence in public does not create authority to
+16 conduct prohibited activity; establishing that no act
+may create an exception unless citing this act and
+17 states the specific exception created; requiring
+governmental entities and law enforcement to obtain a
+18 warrant before using protected movement data or
+biometric identifying information; requiring warrant
+19 applications to identify criminal offense and
+describe information sought; directing court to limit
+20 disclosure to minimum information necessary;
+stipulating that no warrant issued shall authorize
+21 bulk disclosure or continuous access; permitting
+limited bounded recording for time period; clarifying
+22 searches across an unrelated network or population
+are not authorized; clarifying warrants do not
+23 authorize governmental entities to install or operate
+a covered surveillance system; prohibiting private
+24 holders from providing continuing credentials or
+Req. No. 10087 Page 1
+
+1 standing access; permitting private holders to seek
+modification of a warrant; clarifying that private
+2 persons are not required to collect or preserve data;
+providing procedure for emergency warrants;
+3 permitting the Oklahoma Turnpike Authority to operate
+photo-monitoring or video toll-collection technology;
+4 clarifying that collected information may not be used
+for general governmental surveillance or network-wide
+5 searches; providing procedure for disclosure to law
+enforcement; directing the Authority to limit
+6 collection and retention to legitimate toll purposes;
+clarifying acts not prohibited; clarifying authority
+7 not granted by the plain-view doctrine; prohibiting
+governmental entities from using an automated speed
+8 enforcement system; prohibiting compensation for
+governmental enforcement contractors to be based on
+9 certain information; prohibiting use of prohibited
+automated-enforcement proceeds to fund ordinary
+10 operating expenses; clarifying citations based on
+ordinary observation or radar equipment are not
+11 prohibited; prohibiting seizure of property based on
+protected movement data obtained or used in violation
+12 of this act; establishing a felony offense for
+knowing or intentional engagement in prohibited
+13 conduct; providing penalties; establishing a separate
+felony offense for knowing or intentional engagement
+14 in prohibited conduct for personal gain; establishing
+a felony offense for knowingly falsifying certain
+15 information or destroying evidence of a violation;
+clarifying exception for inadvertent technical error,
+16 good-faith mistake of warrant boundaries, or failure
+to complete a ministerial reporting task without
+17 knowledge or intent; clarifying that consent of a
+supervisor, agency policy, vendor agreement, or
+18 instruction from another governmental entity is not a
+defense; granting the Attorney General authority to
+19 investigate alleged violations; creating a civil
+right of action for persons whose protected movement
+20 data or biometric identifying information was using
+in violation of this act; clarifying waiver of
+21 sovereign and governmental immunity; providing
+awards; establishing that unlawfully obtained
+22 protected movement data and evidence derived
+therefrom is inadmissible; abolishing the current
+23 Uninsured Vehicle Enforcement Program and Uninsured
+Vehicle Enforcement Diversion Program; clarifying
+24 that other compulsory-insurance requirements are not
+Req. No. 10087 Page 2
+
+1 repealed; establishing that certain funds shall be
+requested and paid through the legislative budget
+2 process; limiting use of certain fines, diversion
+charges, civil assessments, fees, or vendor
+3 commissions for general operation of the District
+Attorneys Council or participating prosecutor or
+4 police agency; directing for all governmental
+entities to cease prohibited use, search, and
+5 collection on effective date of act; providing
+timeline for disconnection of prohibited equipment
+6 and termination of contracts; requiring heads of
+governmental entities to certify compliance with the
+7 Attorney General; establishing standards for exempted
+entities; requiring notification of material
+8 violations to be made within ten days to the Attorney
+General; requiring annual compliance audits;
+9 directing the State Auditor and Inspector to audit
+the final financial disposition of repealed programs;
+10 requiring the District Attorneys Council to submit an
+accounting to the Governor and legislative
+11 appropriations leaders; repealing 47 O.S. 2021,
+Sections 7-606.1 and 7-606.2, which relate to the
+12 Uninsured Vehicle Enforcement Diversion Program;
+providing for codification; and providing an
+13 effective date.
+14
+15
+16 BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+17 SECTION 1. NEW LAW A new section of law to be codified
+18 in the Oklahoma Statutes as Section 201 of Title 75A, unless there
+19 is created a duplication in numbering, reads as follows:
+20 This act shall be known and may be cited as the "Oklahoma
+21 Freedom of Movement and Government Surveillance Prohibition Act."
+22 SECTION 2. NEW LAW A new section of law to be codified
+23 in the Oklahoma Statutes as Section 202 of Title 75A, unless there
+24 is created a duplication in numbering, reads as follows:
+Req. No. 10087 Page 3
+
+1 As used in this act:
+2 1. "Automated license plate reader system" or "ALPR system"
+3 means cameras, sensors, software, services, or algorithms that
+4 automatically capture, recognize, identify, distinguish, or index
+5 vehicle registration plates or other vehicle characteristics and
+6 associate an observation with a time, place, image, or searchable
+7 identifier, whether or not a plate number is successfully read;
+8 2. "Automated speed enforcement system" means a fixed or mobile
+9 camera, software, or device that automatically identifies an alleged
+10 speeding violation and generates data used to issue or support a
+11 citation, civil assessment, or penalty, including in school, work,
+12 or construction zones. The term excludes radar or lidar directly
+13 operated by an officer who personally observes the violation and
+14 conducts an otherwise lawful enforcement contact;
+15 3. "Biometric identifying information" means an automated
+16 measurement, template, numerical signature, or other representation
+17 of a physical, physiological, or behavioral characteristic capable
+18 of singling out or reidentifying a person, including facial
+19 geometry, iris patterns, gait, or distinctive body characteristics,
+20 whether or not the individual’s legal name is known;
+21 4. "Covered surveillance system" means any fixed, portable,
+22 mobile, airborne, networked, or subsequently developed device,
+23 camera, sensor, application, service, database, artificial
+24 intelligence system, or combination thereof that is deployed,
+Req. No. 10087 Page 4
+
+1 conf igured, or used to automatically identify, single out,
+2 reidentify, locate, follow, link observations of, or reconstruct the
+3 movements of an identifiable individual, whether traveling on foot,
+4 in a motor vehicle, bicycle, motorcycle, aircraft, watercraft,
+5 public transit vehicle, mobility device, or other conveyance. The
+6 term includes ALPR systems, automated facial, iris, gait, voice,
+7 body-shape, or other biometric recognition, vehicle fingerprinting,
+8 automated analysis of video, location-derived device identifiers,
+9 and correlation of GPS, geolocation, radio-frequency, wireless,
+10 cellular, Bluetooth, Wi-Fi, or comparable signals when used for such
+11 tracking. The term applies even if a person is identified only by
+12 an anonymous or pseudonymous persistent identifier;
+13 5. "Governmental entity" means the State of Oklahoma and every
+14 state agency, department, commission, board, public trust, public
+15 authority, county, municipality, school district, political
+16 subdivision, law enforcement agency, district attorney, the District
+17 Attorneys Council, and every officer, employee, contractor, grant
+18 recipient, or agent acting on behalf of any such entity. The term
+19 does not purport to regulate an agency or officer of the United
+20 States acting independently under lawful federal authority; however,
+21 Oklahoma entities remain subject to this act when cooperating with
+22 such persons to the extent permitted by federal law;
+23 6. "Particularized warrant" means a search warrant issued by a
+24 court of competent jurisdiction on a sworn showing of probable
+Req. No. 10087 Page 5
+
+1 caus e, stating the specific offense, the identified person, vehicle,
+2 device, or a specifically described incident, the records sought,
+3 the particular source, and narrowly limited times and locations. A
+4 generalized authorization, subpoena, administrative demand, or order
+5 not supported by probable cause is not a particularized warrant;
+6 7. "Plain view" means the limited exception to the Fourth
+7 Amendment of the United States Constitution warrant requirement
+8 permitting seizure of a particular item without a warrant only when
+9 all three of the following elements are satisfied:
+10 a. the officer is lawfully present at the location from
+11 which the evidence is observed and has not violated
+12 the Fourth Amendment in arriving at that location,
+13 b. at the time of seizure, the officer has probable
+14 cause, based upon lawfully obtained facts, to believe
+15 the item is contraband, evidence of a crime, or an
+16 instrumentality or fruit of a crime, without
+17 conducting an additional unlawful exploratory search
+18 to establish its incriminating significance, and
+19 c. the officer possesses independent legal authority to
+20 access the particular item or location from which the
+21 evidence is seized;
+22 8. "Private holder" means a nongovernmental person or legal
+23 entity that possesses, maintains, or controls protected movement
+24
+Req. No. 10087 Page 6
+
+1 data independently of a governmental entity, and does not include an
+2 entity collecting such data as a governmental agent or contractor;
+3 9. "Protected movement data" means any image, observation,
+4 plate number, person- or device-specific location or time stamp,
+5 biometric template, feature vector, descriptor, location history,
+6 inference, movement pattern, association, database record, or
+7 information derived from a covered surveillance system that
+8 identifies, distinguishes, singles out, reidentifies, or may be used
+9 to trace a person’s whereabouts. The term includes raw data,
+10 metadata, backups, analytical outputs, and information obtained by
+11 combining separate datasets;
+12 10. "Tracking" means automatically collecting, correlating,
+13 searching, retaining, or analyzing observations for the purpose or
+14 effect of determining a person’s location, travel, whereabouts,
+15 movement history, or patterns, including by linking two or more
+16 otherwise separate observations. Identification by legal name is
+17 not required.
+18 The mere public visibility of a person, vehicle, registration
+19 plate, face, biometric characteristic, or other identifier does not,
+20 by itself, satisfy these requirements or authorize automated
+21 collection, retention, analysis, aggregation, or tracking of
+22 protected movement data under this act.
+23
+24
+Req. No. 10087 Page 7
+
+1 SECTION 3. NEW LAW A new section of law to be codified
+2 in the Oklahoma Statutes as Section 203 of Title 75A, unless there
+3 is created a duplication in numbering, reads as follows:
+4 A. Except as expressly allowed in Section 5 of this act for
+5 toll collection, a governmental entity shall not, directly or
+6 indirectly:
+7 1. Purchase, own, lease, install, place, deploy, fund, operate,
+8 administer, maintain, or contract for an ALPR system for any
+9 governmental enforcement or surveillance purpose, or any other
+10 covered surveillance system when configured or used to record or
+11 track person-specific movements;
+12 2. Create, access, search, query, acquire, purchase, solicit,
+13 receive, retain, analyze, disclose, or share protected movement
+14 data, except under Section 4 or Section 5 of this act;
+15 3. Require, request, subsidize, or induce a private holder or
+16 another governmental entity to conduct monitoring or collect
+17 protected movement data that the governmental entity could not
+18 collect itself;
+19 4. Use a vendor, private database, fusion center, federal,
+20 interstate, regional, or other information-sharing arrangement to
+21 evade the prohibitions of this act;
+22 5. Operate continuous or recurring identification alerts, hot
+23 lists, watch lists, geofences, reverse searches, or searches for
+24
+Req. No. 10087 Page 8
+
+1 pers ons or vehicles unknown before the search, using a covered
+2 surveillance system; or
+3 6. Use prohibited data to initiate or support a stop, arrest,
+4 search, seizure, investigation, citation, prosecution,
+5 administrative action, or denial of a benefit.
+6 B. Neither consent implied by a person’s presence in public nor
+7 the public visibility of a person, vehicle, registration plate,
+8 face, or other characteristic shall constitute authority for an
+9 activity prohibited by this section.
+10 C. No other statute shall be construed to authorize conduct
+11 prohibited by this act unless a later-enacted statute expressly
+12 identifies this act and states the specific exception created.
+13 SECTION 4. NEW LAW A new section of law to be codified
+14 in the Oklahoma Statutes as Section 204 of Title 75A, unless there
+15 is created a duplication in numbering, reads as follows:
+16 A. A governmental entity or law enforcement officer shall not
+17 view, request, acquire, search, receive, or use protected movement
+18 data or biometric identifying information held by a private holder
+19 without first obtaining a particularized warrant based upon probable
+20 cause. This requirement also applies to privately held camera
+21 images or recordings when sought for the purpose of identifying or
+22 reconstructing a particular individual’s movements, whether or not
+23 those images were originally indexed by automated software, and
+24
+Req. No. 10087 Page 9
+
+1 whet her the data is offered voluntarily, by contract, through a data
+2 broker, or by electronic interface.
+3 B. The application shall identify the criminal offense under
+4 investigation and describe with particularity the person, vehicle,
+5 device, or discrete event, data source, dates, times, geographical
+6 limits, and data categories sought. The court shall limit
+7 disclosure to the minimum information necessary for the stated
+8 probable cause.
+9 C. No warrant issued under this act shall authorize bulk
+10 disclosure, continuous access, live network access, generalized
+11 screening, pattern-of-life searches, or reverse, categorical,
+12 proximity, cohort, association, or area-wide searches intended
+13 primarily to discover unknown persons or vehicles. When a suspect’s
+14 identity is unknown, a warrant may describe a specific incident and
+15 a narrowly bounded recording and time period, but shall not
+16 authorize searches across an unrelated network or population.
+17 D. A warrant shall not authorize a governmental entity to
+18 install, operate, fund, or control a covered surveillance system. A
+19 private holder shall disclose only records expressly covered by the
+20 warrant and shall not provide continuing credentials or standing
+21 access.
+22 E. Private holders may seek judicial review, narrowing, or
+23 modification of a warrant. Nothing in this act creates a duty for a
+24 private person to collect or preserve data that the person does not
+Req. No. 10087 Page 10
+
+1 othe rwise maintain or to create a tracking system for the
+2 government.
+3 F. Emergency requests shall be made through any available
+4 expedited judicial warrant procedure. This act creates no
+5 independent warrantless emergency exception to governmental access
+6 to protected movement data held by a private holder. Nothing in
+7 this act limits the receipt of a witness’s firsthand verbal
+8 description or an officer’s direct observations.
+9 SECTION 5. NEW LAW A new section of law to be codified
+10 in the Oklahoma Statutes as Section 205 of Title 75A, unless there
+11 is created a duplication in numbering, reads as follows:
+12 A. The Oklahoma Turnpike Authority may operate photo-monitoring
+13 or video toll-collection technology, including plate reading
+14 necessary to assess, invoice, collect, and adjudicate tolls and
+15 toll-evasion liabilities, only as authorized by Section 11-1401.2 of
+16 Title 47 of the Oklahoma Statutes. No other governmental entity
+17 obtains authority to operate an ALPR system under this exception.
+18 B. Photographs, recordings, registration information, and other
+19 records created for toll collection shall not be made available for
+20 general governmental surveillance or network-wide searches.
+21 Disclosures to law enforcement concerning a criminal investigation
+22 shall conform to paragraph 16 of subsection B of Section 11-1401.2
+23 of Title 47, including its requirement for a duly issued search
+24
+Req. No. 10087 Page 11
+
+1 warr ant, subpoena, or order of the court, and any more protective
+2 constitutional requirement applicable to the particular request.
+3 C. The Authority shall limit collection and retention to
+4 legitimate toll purposes, prohibit vendor resale or secondary
+5 tracking uses, maintain individual access logs, and publish annual
+6 aggregate disclosures. No toll collection exception authorizes
+7 facial recognition, biometric tracking of occupants, or tracking of
+8 pedestrians for unrelated purposes.
+9 SECTION 6. NEW LAW A new section of law to be codified
+10 in the Oklahoma Statutes as Section 206 of Title 75A, unless there
+11 is created a duplication in numbering, reads as follows:
+12 A. This act does not prohibit an officer’s personal
+13 observation, a manual license-plate or insurance-status check
+14 following an otherwise lawful enforcement contact, ordinary body-
+15 worn or dashboard-camera recording, or security-camera recording not
+16 configured or used to automatically identify, reidentify, index,
+17 link, or reconstruct persons’ movements. Ordinary recordings do not
+18 become authorized databases for automated person-tracking by virtue
+19 of this subsection.
+20 B. This act does not prohibit systems that count aggregate
+21 traffic or pedestrian volumes without retaining person-specific or
+22 reasonably reidentifiable information; vehicle safety systems used
+23 solely by their owners; or consensual emergency dispatch locating an
+24 individual requesting assistance, provided that any governmental
+Req. No. 10087 Page 12
+
+1 reco rd is limited to the particular emergency and is not used as an
+2 ongoing tracking database.
+3 C. This section does not excuse otherwise unlawful surveillance
+4 or authorize access to private protected movement data without the
+5 warrant required by Section 4.
+6 D. The plain-view doctrine shall not be construed as
+7 independent statutory authority for a governmental entity to deploy,
+8 operate, or access an automated license plate reader, biometric
+9 surveillance system, or other covered surveillance system prohibited
+10 by this act. The visual observation of an individual, vehicle,
+11 registration plate, or other identifying characteristic in a public
+12 place does not constitute consent to or authorization for automated
+13 recording, indexing, retention, aggregation, dissemination, or
+14 reconstruction of that person’s movements. No governmental entity
+15 may invoke the plain-view doctrine to circumvent Section 3 or the
+16 particularized warrant requirements of Section 4. Nothing in this
+17 subsection prohibits lawful direct observation or an otherwise
+18 lawful seizure of evidence when all applicable constitutional
+19 requirements are satisfied.
+20 SECTION 7. NEW LAW A new section of law to be codified
+21 in the Oklahoma Statutes as Section 207 of Title 75A, unless there
+22 is created a duplication in numbering, reads as follows:
+23 A. A governmental entity shall not purchase, operate, fund,
+24 contract for, access, or use an automated speed enforcement system
+Req. No. 10087 Page 13
+
+1 or i ssue or support a speeding citation, civil penalty, or
+2 assessment based upon such a system, including in school zones, work
+3 zones, construction zones, or other public roadways.
+4 B. No governmental enforcement contractor shall be compensated
+5 by the number of persons or vehicles identified, citations issued,
+6 diversion agreements executed, or fines, fees, or penalties assessed
+7 or collected. No governmental entity may use prohibited automated-
+8 enforcement proceeds to fund its ordinary operating expenses.
+9 C. This section does not prohibit a citation based on an
+10 officer’s contemporaneous personal observation using ordinary radar
+11 or lidar equipment during a lawful enforcement contact, or the
+12 Oklahoma Turnpike Authority’s lawful collection of tolls under
+13 Section 5.
+14 D. A governmental entity shall not seize property, initiate or
+15 pursue a forfeiture, or seek forfeiture proceeds based in whole or
+16 in part on protected movement data obtained or used in violation of
+17 this act, or on evidence derived from that data. Such data shall
+18 not establish probable cause or serve as a basis for forfeiture.
+19 This subsection does not bar a forfeiture supported by evidence
+20 obtained from a genuinely independent lawful source.
+21 SECTION 8. NEW LAW A new section of law to be codified
+22 in the Oklahoma Statutes as Section 208 of Title 75A, unless there
+23 is created a duplication in numbering, reads as follows:
+24
+Req. No. 10087 Page 14
+
+1 A. Any law enforcement officer, district attorney, public
+2 officer, employee, or other person acting with governmental
+3 authority who knowingly and intentionally engages in conduct
+4 prohibited by paragraph 1, 2, 4, or 5 of subsection A of Section 3,
+5 or subsection A of Section 4, commits the felony offense of unlawful
+6 governmental tracking or surveillance. The offense is punishable by
+7 imprisonment in the custody of the Department of Corrections for a
+8 term not exceeding five (5) years, a fine not exceeding Twenty-five
+9 Thousand Dollars ($25,000.00), or both. Each separate intentional
+10 unauthorized access or deployment is an offense; a single database
+11 query shall not be multiplied solely by the number of records
+12 returned.
+13 B. A person described in subsection A who knowingly and
+14 intentionally discloses, sells, transfers, or exploits protected
+15 movement data obtained in violation of this act for personal gain,
+16 to stalk or intimidate another person, to retaliate against a person
+17 for exercising a constitutional right, or to conceal another
+18 violation commits aggravated unlawful governmental surveillance, a
+19 felony punishable by imprisonment for a term not less than one (1)
+20 year nor more than ten (10) years, a fine not exceeding Fifty
+21 Thousand Dollars ($50,000.00), or both.
+22 C. An officer, employee, or contractor who knowingly falsifies
+23 a warrant return, access log, compliance certification, deletion
+24 certification, or audit record, or knowingly destroys evidence of a
+Req. No. 10087 Page 15
+
+1 viol ation with intent to prevent investigation, commits a felony
+2 punishable by imprisonment for a term not exceeding five (5) years,
+3 a fine not exceeding Twenty-five Thousand Dollars ($25,000.00), or
+4 both.
+5 D. No felony under this section shall be based solely upon an
+6 inadvertent technical error, a good-faith mistaken interpretation of
+7 a warrant’s boundaries, or a failure to complete a ministerial
+8 reporting task without knowing and intentional prohibited conduct.
+9 This subsection does not defeat civil, administrative, employment,
+10 or disciplinary remedies.
+11 E. Consent of a supervisor, an agency policy, vendor agreement,
+12 or an instruction from another governmental entity is not a defense
+13 to an intentional act clearly prohibited by this act. No department
+14 shall retain fines imposed under this section. Any officer
+15 convicted under this section is subject to applicable professional
+16 certification and employment laws.
+17 F. The Attorney General may investigate alleged violations
+18 within the Attorney General’s existing statutory authority; nothing
+19 in this act limits a district attorney’s lawful prosecutorial
+20 jurisdiction or a court’s authority to appoint a disinterested
+21 prosecutor when required by law.
+22 SECTION 9. NEW LAW A new section of law to be codified
+23 in the Oklahoma Statutes as Section 209 of Title 75A, unless there
+24 is created a duplication in numbering, reads as follows:
+Req. No. 10087 Page 16
+
+1 A. A person whose protected movement data or biometric
+2 identifying information is collected, accessed, retained, used, or
+3 disclosed in violation of this act may bring an independent
+4 statutory civil action against the responsible governmental entity
+5 and, for a knowing or reckless violation, the responsible
+6 individual.
+7 B. The State of Oklahoma and its political subdivisions
+8 expressly waive sovereign and governmental immunity for actions
+9 under this section. The Governmental Tort Claims Act shall not
+10 limit this independent cause of action or its remedies, except where
+11 required by the Oklahoma Constitution or controlling federal law.
+12 C. The court may award the greater of actual damages, including
+13 proven emotional distress, or statutory damages of One Thousand
+14 Dollars ($1,000.00) for each discrete prohibited collection, query,
+15 use, disclosure, or failure to delete after the statutory deadline;
+16 reasonable attorney fees and litigation costs; and declaratory or
+17 injunctive relief. One query is one violation regardless of the
+18 number of records returned. No recovery shall be duplicated for the
+19 same injury under this section.
+20 D. Protected movement data unlawfully obtained under this act
+21 and evidence derived therefrom shall be inadmissible in any
+22 criminal, civil, or administrative proceeding brought by a
+23 governmental entity, unless the government proves by clear and
+24 convincing evidence that the proffered evidence was obtained from a
+Req. No. 10087 Page 17
+
+1 genu inely independent lawful source. This section does not prevent
+2 an accused person from obtaining or offering exculpatory information
+3 or diminish greater constitutional protections.
+4 SECTION 10. NEW LAW A new section of law to be codified
+5 in the Oklahoma Statutes as Section 210 of Title 75A, unless there
+6 is created a duplication in numbering, reads as follows:
+7 A. On the effective date of this act, the Uninsured Vehicle
+8 Enforcement Program and Uninsured Vehicle Enforcement Diversion
+9 Program created under Sections 7-606.1 and 7-606.2 of Title 47 are
+10 abolished. No new camera-based insurance notice, program citation,
+11 program diversion assessment, or associated fee may be initiated
+12 after that date.
+13 B. The compulsory-insurance requirement otherwise imposed by
+14 state law and an officer’s lawful manual verification of insurance
+15 during a lawful stop are not repealed by this act. A citation for
+16 an insurance offense shall not be based on a covered surveillance
+17 system.
+18 C. Notwithstanding other provisions concerning revolving funds,
+19 beginning with the state fiscal year commencing July 1, 2028,
+20 ordinary administrative operating expenses of the District Attorneys
+21 Council shall be requested through the legislative budget process
+22 and paid from legislative appropriations. Restricted-purpose grants
+23 and lawful reimbursements may be administered for their stated
+24
+Req. No. 10087 Page 18
+
+1 purp oses but shall not replace appropriations through receipts
+2 generated by automated enforcement or diversion programs.
+3 D. No fines, diversion charges, civil assessments, fees, or
+4 vendor commissions derived from an automated vehicle or person-
+5 surveillance program shall be used for the general operations of the
+6 District Attorneys Council or any participating prosecutor or police
+7 agency. Existing legal obligations, court-ordered refunds, and
+8 program termination costs shall be resolved through a separately
+9 audited closeout; remaining balances shall be disposed of as
+10 provided by law.
+11 SECTION 11. NEW LAW A new section of law to be codified
+12 in the Oklahoma Statutes as Section 211 of Title 75A, unless there
+13 is created a duplication in numbering, reads as follows:
+14 A. All governmental entities shall cease prohibited use,
+15 search, and collection on the effective date. Prohibited equipment
+16 shall be disconnected or rendered incapable of surveillance within
+17 thirty (30) days; inconsistent contracts shall be terminated or
+18 amended and prohibited datasets deleted within sixty (60) days,
+19 subject to preservation under a specific court order in a pending
+20 proceeding.
+21 B. Within sixty (60) days, the head of each governmental entity
+22 shall certify to the Attorney General compliance with the
+23 prohibition, removal or deactivation of equipment, contract
+24 disposition, and destruction of datasets. Each vendor shall
+Req. No. 10087 Page 19
+
+1 sepa rately certify deletion from its active systems, backups,
+2 caches, and replicas, except records subject to a particular
+3 preservation order.
+4 C. An entity acting under the limited Turnpike exception or a
+5 particularized private-data warrant shall maintain tamper-evident
+6 access logs stating the user, date, time, lawful authority, limited
+7 purpose, search criteria, and records disclosed; shall protect
+8 records against unauthorized access; and shall retain audit logs for
+9 five (5) years subject to applicable confidentiality laws.
+10 D. The Attorney General shall receive notice within ten (10)
+11 days after a governmental entity discovers a material violation;
+12 shall cause annual compliance audits; and shall publish aggregate
+13 findings without disclosing protected personal information.
+14 Governmental entities shall report the number of warrants, accesses,
+15 violations, contracts terminated, and data deletions. The State
+16 Auditor and Inspector shall audit the final financial disposition of
+17 the programs repealed by this act.
+18 E. Within ninety (90) days after the effective date, the
+19 District Attorneys Council shall submit an accounting of five fiscal
+20 years of program revenue, enforcement fees, payments to vendors,
+21 distributions to district attorney offices, outstanding obligations,
+22 and remaining balances to the Governor and legislative
+23 appropriations leaders.
+24
+Req. No. 10087 Page 20
+
+1 SECTION 12. REPEALER 47 O.S. 2021, Section 7-606.1, is
+2 hereby repealed.
+3 SECTION 13. REPEALER 47 O.S. 2021, Section 7-606.2, is
+4 hereby repealed.
+5 SECTION 14. This act shall become effective November 1, 2027.
+6
+7 61-1-10087 MJ 11/09/26
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+Req. No. 10087 Page 21

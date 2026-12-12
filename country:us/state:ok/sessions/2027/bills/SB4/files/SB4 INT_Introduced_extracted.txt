@@ -1,0 +1,661 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 4 By: Mann
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to the Oklahoma Open Meeting Act;
+7
+amending 25 O.S. 2021, Section 311, as last amended
+8
+by Section 1, Chapter 238, O.S.L. 2026 (25 O.S. Supp.
+8
+2026, Section 311), which relates to notice;
+9
+permitting public bodies to provide opportunity for
+9
+public comment; authorizing certain limitations on
+10
+public comment; updating statutory language; updating
+10
+statutory references; and providing an effective
+11
+date.
+11
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. AMENDATORY 25 O.S. 2021, Section 311, as last
+15
+16
+amended by Section 1, Chapter 238, O.S.L. 2026 (25 O.S. Supp. 2026,
+16
+17
+Section 311), is amended to read as follows:
+17
+18
+Section 311. A. Notwithstanding any other provisions of law,
+18
+19
+all regularly scheduled, continued or reconvened, special or
+19
+20
+emergency meetings of public bodies shall be preceded by public
+20
+21
+notice as follows:
+21
+22
+1. All public bodies shall give notice in writing by December
+22
+23
+15 of each calendar year of the schedule showing the date, time and
+23
+24
+24
+Req. No. 8 Page 1
+
+1
+place of the regularly scheduled meetings of such public bodies for
+1
+2
+the following calendar year;
+2
+3
+2. All state public bodies including, but not limited to,
+3
+4
+public trusts and other bodies with the state as beneficiary, shall
+4
+5
+give such notice to the Secretary of State;
+5
+6
+3. All county public bodies including, but not limited to,
+6
+7
+public trusts and any other bodies with the county as beneficiary,
+7
+8
+shall give such notice to the county clerk of the county wherein
+8
+9
+they are principally located;
+9
+10
+4. All municipal public bodies including, but not limited to,
+10
+11
+public trusts and any other bodies with the municipality as
+11
+12
+beneficiary, shall give such notice to the municipal clerk of the
+12
+13
+municipality wherein they are principally located;
+13
+14
+5. All multicounty, regional, areawide area-wide or district
+14
+15
+public bodies including, but not limited to, district boards of
+15
+16
+education, shall give such notice to the county clerk of the county
+16
+17
+wherein they are principally located, or if no office exists, to the
+17
+18
+county clerk of the county or counties served by such public body;
+18
+19
+6. All governing boards of state institutions of higher
+19
+20
+education, and committees and subcommittees thereof, shall give such
+20
+21
+notice to the Secretary of State. All other public bodies covered
+21
+22
+by the provisions of the Oklahoma Open Meeting Act which exist under
+22
+23
+the auspices of a state institution of higher education, but a
+23
+24
+majority of whose members are not members of the institution’s
+24
+Req. No. 8 Page 2
+
+1
+governing board, shall give such notice to the county clerk of the
+1
+2
+county wherein the institution is principally located;
+2
+3
+7. The Secretary of State and each county clerk or municipal
+3
+4
+clerk shall keep a record of all notices received in a register open
+4
+5
+to the public for inspection during regular office hours, and, in
+5
+6
+addition, shall make known upon any request of any person the
+6
+7
+contents of the register;
+7
+8
+8. If any change is to be made of the date, time or place of
+8
+9
+regularly scheduled meetings of public bodies, then notice in
+9
+10
+writing shall be given to the Secretary of State or county clerk or
+10
+11
+municipal clerk, as required herein, not less than ten (10) days
+11
+12
+prior to the implementation of any such change;
+12
+13
+9. a. In addition to the advance public notice in writing
+13
+14
+required to be filed for regularly scheduled meetings,
+14
+15
+described in paragraph 1 of this subsection, all
+15
+16
+public bodies shall, at least twenty-four (24) hours
+16
+17
+prior to such regularly scheduled meetings, display
+17
+18
+public notice of the meeting by at least one of the
+18
+19
+following methods:
+19
+20
+(1) by posting information that includes the date,
+20
+21
+time, place and agenda for the meeting in
+21
+22
+prominent public view at the principal office of
+22
+23
+the public body or at the location of the meeting
+23
+24
+if no office exists, or
+24
+Req. No. 8 Page 3
+
+1
+(2) by posting on the public body’s Internet website
+1
+2
+the date, time, place and agenda for the meeting
+2
+3
+in accordance with Section 3106.2 311.1 of Title
+3
+4
+74 of the Oklahoma Statutes this title.
+4
+5
+Additionally, the public body shall offer and
+5
+6
+consistently maintain an email distribution
+6
+7
+system for distribution of such notice of a
+7
+8
+public meeting required by this subsection, and
+8
+9
+any person may request to be included without
+9
+10
+charge, and their request shall be accepted. The
+10
+11
+emailed notice of a public meeting required by
+11
+12
+this subsection shall include in the body of the
+12
+13
+email or as an attachment to the email the date,
+13
+14
+time, place and agenda for the meeting and it
+14
+15
+shall be sent no less than twenty-four (24) hours
+15
+16
+prior to the meeting. Additionally, the public
+16
+17
+body shall make the notice of a public meeting
+17
+18
+required by this subsection available to the
+18
+19
+public in the principal office of the public body
+19
+20
+or at the location of the meeting during normal
+20
+21
+business hours at least twenty–four (24) hours
+21
+22
+prior to the meeting. Public bodies may require
+22
+23
+persons participating in the email distribution
+23
+24
+system to biennially confirm the request to be
+24
+Req. No. 8 Page 4
+
+1
+included in the email distribution system. If
+1
+2
+the person does not confirm the request, public
+2
+3
+bodies may remove that person from the email
+3
+4
+distribution system. Nothing herein prohibits an
+4
+5
+individual from participating in an email
+5
+6
+distribution system from which that individual
+6
+7
+was previously removed.
+7
+8
+b. In addition to the notice requirements of this
+8
+9
+section, all state public bodies, as defined provided
+9
+10
+in paragraph 2 of this subsection, shall, at least
+10
+11
+twenty-four (24) hours prior to regularly scheduled
+11
+12
+meetings, display public notice of the meeting by:
+12
+13
+(1) posting information that includes the date, time,
+13
+14
+place and agenda for the meeting in prominent
+14
+15
+public view at the principal office of the public
+15
+16
+body or at the location of the meeting if no
+16
+17
+office exists, and
+17
+18
+(2) posting on the public body’s Internet website the
+18
+19
+date, time, place and agenda for the meeting in
+19
+20
+accordance with Section 3106.2 311.1 of Title 74
+20
+21
+of the Oklahoma Statutes this title;
+21
+22
+10. The twenty-four (24) hours required in paragraph 9 of this
+22
+23
+subsection shall exclude Saturdays, Sundays and holidays legally
+23
+24
+declared by the State of Oklahoma. The posting or distribution of a
+24
+Req. No. 8 Page 5
+
+1
+notice of a public meeting as described in paragraph 9 of this
+1
+2
+subsection shall not preclude a public body from considering at its
+2
+3
+regularly scheduled meeting any new business. “New business”, as
+3
+4
+used herein, shall mean any matter not known about or which could
+4
+5
+not have been reasonably foreseen prior to the time of the posting;
+5
+6
+11. In the event any meeting is to be continued or reconvened,
+6
+7
+public notice of such action including the date, time and place of
+7
+8
+the continued meeting, shall be given by announcement at the
+8
+9
+original meeting. Only matters appearing on the agenda of the
+9
+10
+meeting which is continued may be discussed at the continued or
+10
+11
+reconvened meeting;
+11
+12
+12. Special meetings of public bodies shall not be held without
+12
+13
+public notice being given at least forty-eight (48) hours prior to
+13
+14
+the meetings. Such public notice of date, time and place shall be
+14
+15
+given in writing, in person or by telephonic means to the Secretary
+15
+16
+of State or to the county clerk or to the municipal clerk by public
+16
+17
+bodies in the manner set forth in paragraphs 2, 3, 4, 5 and 6 of
+17
+18
+this subsection. The public body also shall cause written notice of
+18
+19
+the date, time and place of the meeting to be mailed or delivered to
+19
+20
+each person, newspaper, wire service, radio station and television
+20
+21
+station that has filed a written request for notice of meetings of
+21
+22
+the public body with the clerk or secretary of the public body or
+22
+23
+with some other person designated by the public body. Such written
+23
+24
+notice shall be mailed or delivered at least forty-eight (48) hours
+24
+Req. No. 8 Page 6
+
+1
+prior to the special meeting. The public body may charge a fee of
+1
+2
+up to Eighteen Dollars ($18.00) per year to persons or entities
+2
+3
+filing a written request for notice of meetings, and may require
+3
+4
+such persons or entities to renew the request for notice annually.
+4
+5
+In addition, all public bodies shall, at least twenty-four (24)
+5
+6
+hours prior to such special meetings, display public notice of the
+6
+7
+meeting, setting forth thereon the date, time, place and agenda for
+7
+8
+the meeting. Only matters appearing on the posted agenda may be
+8
+9
+considered at the special meeting. Such public notice shall be
+9
+10
+posted in prominent public view at the principal office of the
+10
+11
+public body or at the location of the meeting if no office exists.
+11
+12
+Twenty-four (24) hours hours’ prior public posting shall exclude
+12
+13
+Saturdays, Sundays and holidays legally declared by the State of
+13
+14
+Oklahoma. In lieu of the public posting requirements of this
+14
+15
+paragraph, a public body may elect to follow the requirements found
+15
+16
+in division (2) of subparagraph a of paragraph 9 of this subsection,
+16
+17
+provided that forty-eight-hour notice is required for special
+17
+18
+meetings and that the forty-eight-hour requirement shall exclude
+18
+19
+Saturdays, Sundays and holidays legally declared by the State of
+19
+20
+Oklahoma;
+20
+21
+13. In the event of an emergency, an emergency meeting of a
+21
+22
+public body may be held without the public notice heretofore
+22
+23
+required. Should an emergency meeting of a public body be
+23
+24
+necessary, the person calling such a meeting shall give as much
+24
+Req. No. 8 Page 7
+
+1
+advance public notice as is reasonable and possible under the
+1
+2
+circumstances existing, in person or by telephonic or electronic
+2
+3
+means; and
+3
+4
+14. A public body that gives public notice of a meeting for
+4
+5
+which there will be a videoconference option in accordance with
+5
+6
+Section 307.1 of this title shall not modify the method of meeting
+6
+7
+described in the notice prior to the meeting and shall conduct the
+7
+8
+meeting according to the methods described in the notice. If a code
+8
+9
+or password is required to access the videoconference meeting, the
+9
+10
+code or password shall be included in the public notice.
+10
+11
+B. 1. All agendas required pursuant to the provisions of this
+11
+12
+section shall identify all items of business to be transacted by a
+12
+13
+public body at a meeting including, but not limited to, any proposed
+13
+14
+executive session for the purpose of engaging in deliberations or
+14
+15
+rendering a final or intermediate decision in an individual
+15
+16
+proceeding prescribed by the Administrative Procedures Act.
+16
+17
+2. If a public body proposes to conduct an executive session,
+17
+18
+the agenda shall:
+18
+19
+a. contain sufficient information for the public to
+19
+20
+ascertain that an executive session will be proposed,
+20
+21
+b. identify the items of business and purposes of the
+21
+22
+executive session, and
+22
+23
+c. state specifically the provision of Section 307 of
+23
+24
+this title authorizing the executive session.
+24
+Req. No. 8 Page 8
+
+1
+C. A public body may provide a reasonable opportunity for
+1
+2
+public comment on agenda items prior to any business being
+2
+3
+transacted. A public body may adopt written rules governing the
+3
+4
+time, manner, and order of public comment. Such rules, if adopted,
+4
+5
+shall allow a person an opportunity to speak on an item appearing on
+5
+6
+the agenda. A public body may limit the duration of individual
+6
+7
+comments, limit total comment time for an agenda item, or require
+7
+8
+commenters to register prior to the item being heard, provided that
+8
+9
+such limits are applied uniformly and are reasonably related to the
+9
+10
+efficient conduct of the meeting. Nothing in this section shall be
+10
+11
+construed to require a public body to permit public comment.
+11
+12
+SECTION 2. This act shall become effective November 1, 2027.
+12
+13
+13
+14
+61-1-8 BLB 11/19/2026 1:47:42 PM
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 8 Page 9

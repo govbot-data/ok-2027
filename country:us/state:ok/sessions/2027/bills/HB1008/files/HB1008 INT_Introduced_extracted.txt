@@ -1,0 +1,191 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1 STATE OF OKLAHOMA
+2 1st Session of the 61st Legislature (2027)
+3 HOUSE BILL 1008 By: Olsen
+4
+5
+6 AS INTRODUCED
+7 An Act relating to assisted reproductive technology;
+defining terms; providing reporting requirements;
+8 mandating publication of certain data points of
+report by the State Department of Health; providing
+9 for codification; and providing an effective date.
+10
+11
+12 BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+13 SECTION 1. NEW LAW A new section of law to be codified
+14 in the Oklahoma Statutes as Section 1-770 of Title 63, unless there
+15 is created a duplication in numbering, reads as follows:
+16 As used in this act:
+17 1. "Assisted reproductive technology" means treatment or
+18 procedure involving the handling of a human egg, sperm, and embryo
+19 outside of the body with the intent of facilitating a pregnancy,
+20 including:
+21 a. artificial insemination,
+22 b. intrauterine insemination,
+23 c. in vitro fertilization,
+24 d. gamete intrafallopian fertilization,
+Req. No. 10021 Page 1
+
+1 e. zygote intrafallopian fertilization,
+2 f. egg, embryo, and sperm cryopreservation, and
+3 g. egg, sperm, or embryo donation;
+4 2. "Cycle" means a single procedure of in vitro fertilization,
+5 zygote intrafallopian transfer, gamete intrafallopian transfer, or
+6 egg retrieval. A cycle that is completed may only refer to egg
+7 retrieval if no eggs are fertilized and implanted into the patient
+8 or may mean the complete process from egg retrieval to the transfer
+9 of human reproductive material;
+10 3. "Egg donor" means a person unrelated by marriage to the
+11 recipient who provides or agrees to provide ovum for the purpose of
+12 human reproduction, regardless of if the recipient has a diagnosis
+13 of infertility;
+14 4. "Embryo cryopreservation" means the process when human
+15 embryos are frozen in an undisturbed environment for the purpose of
+16 saving these embryos for future procreative use;
+17 5. "Fertility clinic" means a medical facility that is
+18 licensed, registered, or certified under federal laws or regulations
+19 or state laws and rules and is responsible for the collection and
+20 preservation of transfer or egg retrieval;
+21 6. "Health care professional" means an individual licensed,
+22 registered, or certified under federal laws or regulations or state
+23 laws and rules to provide health care services;
+24
+Req. No. 10021 Page 2
+
+1 7. "Human embryo" means a distinct and living organism of the
+2 species Homo sapiens conceived either in the human body or produced
+3 in an artificial environment other than the human body, from the
+4 moment of fertilization, including the single-cell stage, until
+5 natural death, including such embryos that are in a state of
+6 cryopreservation or are otherwise unused;
+7 8. "Human embryo implantation" means a human embryo has
+8 successfully attached to a patient's uterine wall lining which marks
+9 the beginning of pregnancy;
+10 9. "Human reproductive material" means all of any part of a
+11 sperm, ovum, or embryo at any stage of development;
+12 10. "Infertility" means a symptom of an underlying disease or
+13 condition within a person's body that makes successfully conceiving
+14 and carrying a child to term difficult or impossible, which is
+15 diagnosed after:
+16 a. twelve (12) months of intercourse without the use of
+17 chemical, barrier, or other contraceptive method for
+18 women under thirty-five (35) years of age, or
+19 b. six (6) months of targeted intercourse without the use
+20 of a chemical, barrier, or other contraceptive method
+21 for women who are thirty-five (35) years of age and
+22 older, where conception should otherwise be possible;
+23
+24
+Req. No. 10021 Page 3
+
+1 11. "Prospective patient" means the patient who may undergo
+2 assisted reproductive technology treatments, including the transfer
+3 of human embryos for the purpose of initiating pregnancy;
+4 12. "Sperm donor" means a person unrelated by marriage to a
+5 prospective patient who provides or agrees to provide sperm for the
+6 purpose of human reproduction, regardless of whether the prospective
+7 patient has a diagnosis of infertility; and
+8 13. "Transfer" means the process by which a health care
+9 professional places a fresh or frozen embryo within the uterus,
+10 fallopian tubes, or other part of a patient's body for the purpose
+11 of initiating a pregnancy.
+12 SECTION 2. NEW LAW A new section of law to be codified
+13 in the Oklahoma Statutes as Section 1-771 of Title 63, unless there
+14 is created a duplication in numbering, reads as follows:
+15 A. The State Department of Health shall require fertility
+16 clinics to track and report key data points, including but not
+17 limited to:
+18 1. How many embryos each fertility clinic creates in total
+19 through assisted reproductive technology cycles;
+20 2. What happens to each of the embryos created and the number
+21 of embryos that:
+22 a. are negligently destroyed each year due to the failure
+23 of a cryopreservation tank or technical or human
+24 error,
+Req. No. 10021 Page 4
+
+1 b. perish due to natural causes during fertilization,
+2 development, or implantation in assisted reproductive
+3 technology,
+4 c. perish due to preimplantation genetic testing in
+5 assisted reproductive technology,
+6 d. (1) are intentionally destroyed at the discretion of
+7 the fertility clinic or the prospective patient,
+8 and
+9 (2) the fertility clinic shall specify why the
+10 fertility clinic or prospective patient chose to
+11 discard or destroy the embryo,
+12 e. are relinquished by prospective patients to a clinic,
+13 f. are donated by prospective patients for research
+14 purposes, and
+15 g. are created in each cycle of assisted reproductive
+16 technology;
+17 3. If, and how often, the fertility clinic loses the human
+18 reproductive material of prospective patients due to unknown or
+19 undisclosed reasons;
+20 4. Any instances of a health care professional knowingly
+21 transferring nonviable human reproductive material into a patient,
+22 with or without the patient's knowledge;
+23 5. The total number of embryos that are frozen in
+24 cryopreservation storage units and the number of embryos frozen
+Req. No. 10021 Page 5
+
+1 prio r to submitting the report each year, whenever that occurs,
+2 under the supervision of the reporting fertility clinic;
+3 6. How many embryos are transferred fresh versus frozen;
+4 7. How many embryos are transferred in a single transfer cycle;
+5 8. How many embryos successfully implant when conceived with
+6 assisted reproductive technology but are miscarried, perish
+7 naturally in the womb, or are stillborn;
+8 9. How many pregnancies result from assisted reproductive
+9 technology procedures;
+10 10. How many live births result from assisted reproductive
+11 technology procedures; and
+12 11. How many cases of multiple gestation occur from assisted
+13 reproductive technology procedures.
+14 B. The information reported pursuant to this section shall not
+15 include any personal identifiable information and shall only include
+16 statistical aggregate information.
+17 SECTION 3. NEW LAW A new section of law to be codified
+18 in the Oklahoma Statutes as Section 1-772 of Title 63, unless there
+19 is created a duplication in numbering, reads as follows:
+20 A. Within twelve (12) months of receiving the annual assisted
+21 reproductive technology data from fertility clinics, the State
+22 Department of Health shall compile and publish a comprehensive
+23 report, available for public use, cataloging key data points for
+24
+Req. No. 10021 Page 6
+
+1 rese arch, accountability, and prospective patient use, including but
+2 not limited to:
+3 1. How many fertility clinics are registered to practice
+4 assisted reproductive technology;
+5 2. How many assisted reproductive technology and egg retrieval
+6 cycles each fertility clinic performs;
+7 3. A percentage breakdown of the types of assisted reproductive
+8 technology procedures each fertility clinic performs;
+9 4. The success rate of each form of assisted reproductive
+10 technology, broken down by age of the patient, whether donor ovum or
+11 sperm was used, and the total number of cycles required for the
+12 successful live birth of a child per patient; and
+13 5. Compile and report the outcomes of each of the individual
+14 fertility clinic data collection points described pursuant to
+15 Section 2 of this act.
+16 B. The comprehensive report described pursuant to subsection A
+17 of this section shall not include any personal identifiable
+18 information and shall only include statistical aggregate
+19 information.
+20 SECTION 4. This act shall become effective November 1, 2027.
+21
+22 61-1-10021 TJ 09/17/26
+23
+24
+Req. No. 10021 Page 7
