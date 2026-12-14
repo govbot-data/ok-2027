@@ -1,0 +1,377 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 50 By: Bullard
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to the State Auditor and Inspector;
+7
+amending 74 O.S. 2021, Section 213.2, as amended by
+8
+Section 315, Chapter 445, O.S.L. 2026 (74 O.S. Supp.
+8
+2026, Section 213.2), which relates to the
+9
+Performance Audit Division; allowing for certain
+9
+audit in certain circumstance; requiring certain
+10
+audit upon submission of certain request; requiring
+10
+the submission of certain audit to Legislative Office
+11
+of Fiscal Transparency; requiring certain review;
+11
+requiring certain submission of certain review;
+12
+prohibiting the Legislature from approving certain
+12
+budget in certain circumstance; providing exception;
+13
+updating statutory language; updating statutory
+13
+references; providing for codification; providing an
+14
+effective date; and declaring an emergency.
+14
+15
+15
+16
+16
+17
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+17
+18
+SECTION 1. AMENDATORY 74 O.S. 2021, Section 213.2, as
+18
+19
+amended by Section 315, Chapter 445, O.S.L. 2026 (74 O.S. Supp.
+19
+20
+2026, Section 213.2), is amended to read as follows:
+20
+21
+Section 213.2. A. There is hereby created in the Office of the
+21
+22
+State Auditor and Inspector a Performance Audit Division, subject to
+22
+23
+the discretion of the State Auditor and Inspector. An Assistant
+23
+24
+State Auditor and Inspector may be appointed to direct the
+24
+Req. No. 89 Page 1
+
+1
+operations of the Division, subject to the supervision and control
+1
+2
+of the State Auditor and Inspector at all times.
+2
+3
+B. 1. The State Auditor and Inspector, deputies, and agents of
+3
+4
+the Performance Audit Division may examine all books and accounts of
+4
+5
+all public officers, institutions, and other governmental entities
+5
+6
+specified in Sections 212 through 227.9 of this title to instruct
+6
+7
+the proper officers thereof of such in the performance of their
+7
+8
+duties and to prescribe cost-effective methods of operating such
+8
+9
+governmental entities; provided, however, the State Auditor and
+9
+10
+Inspector shall perform the examinations authorized in this
+10
+11
+subsection paragraph only upon receiving receipt of a written
+11
+12
+request to do so by from the Governor, or the chief executive
+12
+13
+officer of a governmental entity or, pursuant to a joint or
+13
+14
+concurrent resolution of the Legislature, or as provided for in
+14
+15
+Section 2 of this act.
+15
+16
+2. A copy of the examination shall be given to the examined
+16
+17
+entity. A copy of any examination conducted pursuant to paragraph 1
+17
+18
+of this subsection shall be electronically submitted to the
+18
+19
+Governor, the Speaker of the House of Representatives, the President
+19
+20
+Pro Tempore of the Senate, the appropriations and budget chairs of
+20
+21
+the House of Representatives and the Senate, and the Minority Leader
+21
+22
+of the House of Representatives and of the Senate utilizing the
+22
+23
+centralized filing system provided for in Section 378 Section 600 of
+23
+24
+this act Title 75 of the Oklahoma Statutes.
+24
+Req. No. 89 Page 2
+
+1
+C. 1. The cost of the examinations authorized pursuant to
+1
+2
+paragraph 1 of subsection B of this section shall be borne by the
+2
+3
+examined agency in an amount not to exceed the actual costs of the
+3
+4
+examination. Prior to the start of such an examination, the State
+4
+5
+Auditor and Inspector shall prepare in writing and present to the
+5
+6
+affected state agency an estimate of the cost of the examination.
+6
+7
+If the estimate requires revision, the State Auditor and Inspector
+7
+8
+shall notify the agency in a prompt manner.
+8
+9
+2. Except as otherwise provided, the State Auditor and
+9
+10
+Inspector shall recover its costs for the examination pursuant to
+10
+11
+monthly progress billings presented by the State Auditor and
+11
+12
+Inspector to the Office of Management and Enterprise Services
+12
+13
+detailing current monthly costs for each examination. In addition,
+13
+14
+the State Auditor and Inspector shall provide a copy of the billing
+14
+15
+to the affected state agency. The Office of Management and
+15
+16
+Enterprise Services may deduct the amounts billed from the next
+16
+17
+subsequent allotment for the corresponding state agency and transfer
+17
+18
+the funds to the State Auditor and Inspector Revolving Fund.
+18
+19
+D. The salaries and traveling expenses of the Assistant State
+19
+20
+Auditor and Inspector, deputies, and agents of the Performance Audit
+20
+21
+Division and the costs of material, supplies, and equipment for the
+21
+22
+Division shall be paid from funds made available through
+22
+23
+appropriation by the Legislature.
+23
+24
+24
+Req. No. 89 Page 3
+
+1
+E. The State Auditor and Inspector shall, utilizing the
+1
+2
+centralized filing system provided for in Section 378 Section 600 of
+2
+3
+this act Title 75 of the Oklahoma Statutes, electronically submit an
+3
+4
+annual report of the Performance Audit Division to the Governor, the
+4
+5
+President Pro Tempore of the Senate, the Speaker of the House of
+5
+6
+Representatives, appropriations and budget chairs of the House of
+6
+7
+Representatives and the Senate, and the Minority Leader of the
+7
+8
+Senate and of the House of Representatives.
+8
+9
+SECTION 2. NEW LAW A new section of law to be codified
+9
+10
+in the Oklahoma Statutes as Section 213.3 of Title 74, unless there
+10
+11
+is created a duplication in numbering, reads as follows:
+11
+12
+A. If a state agency, pursuant to Section 34.36 of Title 62 of
+12
+13
+the Oklahoma Statutes, submits an itemized request showing the
+13
+14
+amount needed for the ensuing fiscal year is greater than the amount
+14
+15
+requested the previous year, the Performance Audit Division of the
+15
+16
+Office of the State Auditor and Inspector shall perform a
+16
+17
+performance audit of the state agency submitting such request. Such
+17
+18
+audit shall be performed pursuant to the provisions of Section 213.2
+18
+19
+of Title 74 of the Oklahoma Statutes. Following the submission of
+19
+20
+such request, such audit shall be completed by or before April 1.
+20
+21
+B. Upon the completion of the performance audit, the
+21
+22
+Performance Audit Division shall electronically submit the completed
+22
+23
+audit to the Legislative Office of Fiscal Transparency, utilizing
+23
+24
+the centralized filing system provided for in Section 600 of Title
+24
+Req. No. 89 Page 4
+
+1
+75 of the Oklahoma Statutes. The Legislative Office of Fiscal
+1
+2
+Transparency shall perform a review of the audit and electronically
+2
+3
+submit the conclusions of its review to the Senate, the House of
+3
+4
+Representatives, and the Governor, utilizing the centralized filing
+4
+5
+system provided for in Section 600 of Title 75 of the Oklahoma
+5
+6
+Statutes.
+6
+7
+C. The Legislature shall not vote to approve a budget prior to
+7
+8
+the completion of all audits and reviews required under the
+8
+9
+provisions of this section, unless such budget does not increase the
+9
+10
+amount of funds appropriated to any state agency that:
+10
+11
+1. Requested an amount greater than the amount requested the
+11
+12
+previous year; and
+12
+13
+2. Has not received a completed audit and review of such
+13
+14
+request.
+14
+15
+SECTION 3. This act shall become effective July 1, 2027.
+15
+16
+SECTION 4. It being immediately necessary for the preservation
+16
+17
+of the public peace, health or safety, an emergency is hereby
+17
+18
+declared to exist, by reason whereof this act shall take effect and
+18
+19
+be in full force from and after its passage and approval.
+19
+20
+20
+21
+61-1-89 MSBB 12/14/2026 3:10:38 PM
+21
+22
+22
+23
+23
+24
+24
+Req. No. 89 Page 5

@@ -1,0 +1,1545 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 45 By: Wingard
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to the Oklahoma Electronic Toll
+7
+Collection Act; amending 47 O.S. 2021, Section 11-
+8
+1401.2, as amended by Section 96, Chapter 282, O.S.L.
+8
+2022 (47 O.S. Supp. 2026, Section 11-1401.2), which
+9
+relates to procedures; defining term; requiring the
+9
+Oklahoma Turnpike Authority to send certain
+10
+individuals certain certified letter; updating
+10
+statutory language; updating statutory references;
+11
+providing an effective date; and declaring an
+11
+emergency.
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. AMENDATORY 47 O.S. 2021, Section 11-1401.2,
+15
+16
+as amended by Section 96, Chapter 282, O.S.L. 2022 (47 O.S. Supp.
+16
+17
+2026, Section 11-1401.2), is amended to read as follows:
+17
+18
+Section 11-1401.2. A. For purposes of this section:
+18
+19
+1. “Authority” means the Oklahoma Turnpike Authority;
+19
+20
+2. “Department” means the Department of Public Safety;
+20
+21
+3. “Electronic toll collection system” means a system of
+21
+22
+collecting tolls or charges which is capable of charging an account
+22
+23
+holder the appropriate toll or charge by transmission of information
+23
+24
+from an electronic device on a motor vehicle to the toll lane, which
+24
+Req. No. 189 Page 1
+
+1
+information is used to charge the account the appropriate toll or
+1
+2
+charge;
+2
+3
+4. “Owner” means any person, corporation, partnership, firm,
+3
+4
+agency, association, or organization who, at the time of the
+4
+5
+violation and with respect to the vehicle identified in the notice
+5
+6
+of toll evasion violation:
+6
+7
+a. is the beneficial or equitable owner of the vehicle,
+7
+8
+b. has title to the vehicle,
+8
+9
+c. is the registrant or coregistrant co-registrant of the
+9
+10
+vehicle which is registered with Service Oklahoma or a
+10
+11
+similar registering agency of any other state,
+11
+12
+territory, district, province, nation, or other
+12
+13
+jurisdiction,
+13
+14
+d. uses the vehicle in its vehicle renting businesses, or
+14
+15
+e. is a person entitled to the use and possession of a
+15
+16
+vehicle subject to a security interest in another
+16
+17
+person;
+17
+18
+5. “Photo-monitoring system” means a vehicle sensor installed
+18
+19
+to work in conjunction with a toll collection facility which
+19
+20
+automatically produces one or more photographs, one or more
+20
+21
+microphotographs, a videotape, or other recorded images of each
+21
+22
+vehicle at the time it is used or operated on the turnpikes under
+22
+23
+the Authority’s jurisdiction;
+23
+24
+24
+Req. No. 189 Page 2
+
+1
+6. “Toll collection regulations” means those rules and
+1
+2
+regulations of the Oklahoma Turnpike Authority or statutes providing
+2
+3
+for and requiring the payment of tolls and/or or charges prescribed
+3
+4
+by the Authority for the use of turnpikes under its jurisdiction or
+4
+5
+those rules and regulations of the Authority or statutes making it
+5
+6
+unlawful to refuse to pay or to evade or to attempt to evade the
+6
+7
+payment of all or part of any toll and/or or charge for the use of
+7
+8
+turnpikes under the jurisdiction of the Authority;
+8
+9
+7. “Toll evasion violation” means a failure to comply with the
+9
+10
+Authority’s toll collection regulations, including the failure to
+10
+11
+pay an invoice submitted by the Authority via its video toll
+11
+12
+collection system;
+12
+13
+8. “Transponder account holder” means an individual who has
+13
+14
+registered an account with the Authority, or any state or
+14
+15
+organization with which the Authority has entered into an
+15
+16
+interoperability agreement, and has installed a transponder in his
+16
+17
+or her vehicle to allow for automated electronic tolling;
+17
+18
+9. “Vehicle” means every device in, upon or by which a person
+18
+19
+or property is or may be transported or drawn upon a highway, except
+19
+20
+devices used exclusively upon stationary rails or tracks;
+20
+21
+9. 10. “Video toll collection system” means a photo-monitoring
+21
+22
+system used to charge and collect tolls from owners of vehicles
+22
+23
+imaged using the turnpike system. The owner of a vehicle imaged by
+23
+24
+24
+Req. No. 189 Page 3
+
+1
+the photo-monitoring system may or may not be an Authority account
+1
+2
+holder; and
+2
+3
+10. 11. “Video toll collection system account” means the
+3
+4
+administrative assignment of all vehicles registered to an owner to
+4
+5
+an account for efficient billing of the appropriate toll or charge
+5
+6
+to an owner.
+6
+7
+B. 1. Notwithstanding any other provision of law, there shall
+7
+8
+be imposed monetary liability on the owner of a vehicle for failure
+8
+9
+of an operator thereof to comply with the toll collection
+9
+10
+regulations of the Oklahoma Turnpike Authority in accordance with
+10
+11
+the provisions of this section.
+11
+12
+2. An owner’s vehicle shall be registered with Service Oklahoma
+12
+13
+or a similar registering agency of this state or any other state,
+13
+14
+territory, district, province, nation, or other jurisdiction that
+14
+15
+permits access to owner registration information upon request by or
+15
+16
+agreement with the Authority for the purpose of carrying out the
+16
+17
+Authority’s governmental functions. If a registering agency does
+17
+18
+not permit access to the Authority, an owner may comply by direct
+18
+19
+registration with the Authority.
+19
+20
+3. a. The owner of a vehicle shall be liable for a civil
+20
+21
+penalty imposed pursuant to this section if the
+21
+22
+vehicle was used or operated with the permission of
+22
+23
+the owner, express or implied, in violation of the
+23
+24
+toll collection regulations, and such violation is
+24
+Req. No. 189 Page 4
+
+1
+evidenced by information obtained from a photo-
+1
+2
+monitoring system.
+2
+3
+b. No owner of a vehicle shall be liable for a penalty
+3
+4
+imposed pursuant to this section where the operator of
+4
+5
+the vehicle has been convicted of failing to pay a
+5
+6
+cash toll, in violation of toll collection
+6
+7
+regulations, for the same incident.
+7
+8
+c. An owner or operator of a vehicle is subject to a
+8
+9
+charge by the Department or other law enforcement
+9
+10
+agency for an owner’s failure to timely pay an invoice
+10
+11
+for tolls and/or or charges submitted by the Authority
+11
+12
+through its video toll collection system.
+12
+13
+4. A certificate, sworn to or affirmed by an agent of the
+13
+14
+Authority, or facsimile thereof, based upon inspection of
+14
+15
+photographs, microphotographs, videotape, or other recorded images
+15
+16
+produced by a photo-monitoring system shall be prima facie evidence
+16
+17
+of the facts contained therein and shall be admissible in any
+17
+18
+proceeding charging a violation of toll collection regulations. The
+18
+19
+photographs, microphotographs, videotape, or other recorded images
+19
+20
+evidencing such a violation shall be available for inspection and
+20
+21
+admission into evidence in any proceeding to adjudicate the
+21
+22
+liability for the violation. Each photo-monitoring system shall be
+22
+23
+checked bimonthly for accuracy, and shall be maintained, adjusted,
+23
+24
+24
+Req. No. 189 Page 5
+
+1
+or replaced if necessary to ensure the systems are operating
+1
+2
+properly.
+2
+3
+5. An owner found liable for a violation of toll collection
+3
+4
+regulations pursuant to this section shall be liable for a monetary
+4
+5
+penalty of Twenty-five Dollars ($25.00) for each violation.
+5
+6
+Liability for this monetary penalty does not abrogate an owner’s
+6
+7
+obligation to pay toll charges associated with the violation, and
+7
+8
+the Authority may pursue collection of such unpaid toll charges
+8
+9
+pursuant to this section.
+9
+10
+6. An imposition of liability pursuant to this section shall be
+10
+11
+based upon a preponderance of evidence as submitted. An imposition
+11
+12
+of liability pursuant to this section shall not be deemed a
+12
+13
+conviction as an operator and shall not be made part of the motor
+13
+14
+vehicle operating record of the person upon whom such liability is
+14
+15
+imposed nor shall it be used for insurance purposes in the provision
+15
+16
+of motor vehicle insurance coverage.
+16
+17
+7. a. A notice of toll evasion violation shall be sent by
+17
+18
+regular first-class mail to each person alleged to be
+18
+19
+liable as an owner for a violation of toll collection
+19
+20
+regulations. The notice shall be mailed no later than
+20
+21
+forty-five (45) days after the alleged violation. A
+21
+22
+manual or automatic record of mailing prepared in the
+22
+23
+ordinary course of business shall be prima facie
+23
+24
+evidence of the receipt of the notice.
+24
+Req. No. 189 Page 6
+
+1
+b. A notice of toll evasion violation shall contain the
+1
+2
+name and address of the person alleged to be liable as
+2
+3
+an owner for a violation of toll collection
+3
+4
+regulations pursuant to this section, the registration
+4
+5
+or the license tag number of the vehicle involved in
+5
+6
+the violation, the location where the photo-monitoring
+6
+7
+system recorded the vehicle’s image, the date and time
+7
+8
+of the image, the identification number of the photo-
+8
+9
+monitoring system which recorded the image or other
+9
+10
+document locator number and the nature of the
+10
+11
+violation.
+11
+12
+c. Notice of toll evasion violation shall be prepared and
+12
+13
+mailed by the Authority or its agents and shall
+13
+14
+contain information advising the person of the
+14
+15
+applicable monetary penalty and method of payment
+15
+16
+thereof and the manner and the time in which the
+16
+17
+person may contest the liability alleged in the
+17
+18
+notice. The notice of toll evasion violation shall
+18
+19
+contain, or be accompanied with, an affidavit of
+19
+20
+nonliability non-liability and information of what
+20
+21
+constitutes nonliability non-liability, information as
+21
+22
+to the effect of executing the affidavit and
+22
+23
+instructions for returning the affidavit to the
+23
+24
+Authority and shall also contain a warning to advise
+24
+Req. No. 189 Page 7
+
+1
+the persons charged that failure to contest in the
+1
+2
+manner and time provided shall be deemed an admission
+2
+3
+of liability and that the penalty shall be imposed and
+3
+4
+may be collected as authorized by law. In addition to
+4
+5
+the notice required by subparagraph a of this
+5
+6
+paragraph, the Authority may elect to send a
+6
+7
+subsequent notice of toll evasion violation by
+7
+8
+certified mail or other comparable form of private or
+8
+9
+public delivery service. Such notice shall contain a
+9
+10
+statement to the registered owner that, unless the
+10
+11
+registered owner pays the toll evasion penalty or
+11
+12
+contests the notice within twenty-one (21) days after
+12
+13
+receipt of the certified mail notice of toll evasion
+13
+14
+violation or completes and files the affidavit of
+14
+15
+nonliability non-liability, the renewal of the vehicle
+15
+16
+registration shall be contingent upon compliance with
+16
+17
+the notice of toll evasion violation.
+17
+18
+d. If the toll evasion penalty is received by the
+18
+19
+Authority and there is no contest as to that toll
+19
+20
+evasion violation, the proceedings under this section
+20
+21
+shall terminate.
+21
+22
+e. If the registered owner fails to pay the toll evasion
+22
+23
+penalty as required in this section, or fails to
+23
+24
+contest the notice of toll evasion violation issued
+24
+Req. No. 189 Page 8
+
+1
+pursuant to subparagraph c of this paragraph as
+1
+2
+provided in subparagraph a of paragraph 8 of this
+2
+3
+subsection, the registered owner shall be deemed
+3
+4
+liable for the violation by operation of law. The
+4
+5
+toll evasion penalty and any administrative fees or
+5
+6
+charges shall be considered a debt due and owing the
+6
+7
+Authority by the registered owner and the Authority
+7
+8
+may proceed to collect such penalty, fees, or charges
+8
+9
+under paragraph 10 of this subsection.
+9
+10
+8. a. Within twenty-one (21) days after receipt of a notice
+10
+11
+of toll evasion violation, a person may contest a
+11
+12
+notice of toll evasion violation. In that case, the
+12
+13
+Authority shall do the following:
+13
+14
+(1) the Authority shall investigate the circumstances
+14
+15
+of the notice with respect to the contestant’s
+15
+16
+written explanation of reasons for contesting the
+16
+17
+toll evasion violation. If, based upon the
+17
+18
+results of the investigation, the Authority is
+18
+19
+satisfied that the violation did not occur or
+19
+20
+that the registered owner was not responsible for
+20
+21
+the violation, the Authority shall maintain an
+21
+22
+adequate record of the findings of the
+22
+23
+investigation. Within thirty (30) days of
+23
+24
+receipt of a notice of contest, the Authority
+24
+Req. No. 189 Page 9
+
+1
+shall complete such investigation and mail the
+1
+2
+results of the investigation to the person who
+2
+3
+contested the notice of toll evasion violation,
+3
+4
+and
+4
+5
+(2) if the person contesting a notice of toll evasion
+5
+6
+violation is not satisfied with the results of
+6
+7
+the investigation provided for in division (1) of
+7
+8
+this subparagraph, the person may, within fifteen
+8
+9
+(15) days of the mailing of the results of the
+9
+10
+investigation, deposit the amount of the toll
+10
+11
+evasion penalty and request an administrative
+11
+12
+review. An administrative review shall be held
+12
+13
+within ninety (90) calendar days following the
+13
+14
+receipt of a request for an administrative
+14
+15
+review, excluding any continuance time. The
+15
+16
+person requesting the review may request and
+16
+17
+shall be allowed one continuance, not to exceed
+17
+18
+twenty-one (21) calendar days.
+18
+19
+b. The administrative review procedure shall consist of
+19
+20
+the following:
+20
+21
+(1) the person requesting an administrative review
+21
+22
+shall indicate to the Authority his or her
+22
+23
+election for a review by mail or personal
+23
+24
+conference and may provide materials in support
+24
+Req. No. 189 Page 10
+
+1
+of the contest of the results of the
+1
+2
+investigation,
+2
+3
+(2) upon ten (10) days’ written notice mailed to the
+3
+4
+contestant, the administrative review shall be
+4
+5
+conducted before an examiner designated to
+5
+6
+conduct review by the Authority’s governing body
+6
+7
+or Executive Director of the Oklahoma Turnpike
+7
+8
+Authority. In addition to any other requirements
+8
+9
+of employment, an examiner shall demonstrate
+9
+10
+those qualifications, training, and objectivity
+10
+11
+prescribed by the Authority’s governing body or
+11
+12
+Executive Director as are necessary and which are
+12
+13
+consistent with the duties and responsibilities
+13
+14
+set forth in this section and Section 11-1401.1
+14
+15
+et seq. of this title,
+15
+16
+(3) the officer or person authorized to issue a
+16
+17
+notice of toll evasion violation shall be
+17
+18
+required to participate in an administrative
+18
+19
+review. The Authority shall not be required to
+19
+20
+produce any evidence other than the notice of
+20
+21
+toll evasion violation or copy thereof, a
+21
+22
+photograph of the rear of the vehicle,
+22
+23
+information received from Service Oklahoma
+23
+24
+identifying the registered owner of the vehicle,
+24
+Req. No. 189 Page 11
+
+1
+and a notarized statement from the person
+1
+2
+reporting the violations. The documentation in
+2
+3
+proper form shall be considered prima facie
+3
+4
+evidence of the violation, and
+4
+5
+(4) the review shall be conducted in accordance with
+5
+6
+paragraph 6 of this subsection and in accordance
+6
+7
+with the written procedure established by the
+7
+8
+Authority which shall ensure fair and impartial
+8
+9
+review of contested toll evasion violations. The
+9
+10
+examiner’s final decision shall be in writing and
+10
+11
+shall be delivered personally or by registered
+11
+12
+mail to the contestant within ten (10) days of
+12
+13
+the review. A manual or automatic record of
+13
+14
+mailing prepared in the ordinary course of
+14
+15
+business shall be prima facie evidence of the
+15
+16
+receipt of such decision.
+16
+17
+9. a. Within twenty (20) days after receipt of the final
+17
+18
+decision described in division (4) of subparagraph b
+18
+19
+of paragraph 8 of this subsection, the contestant may
+19
+20
+seek review by filing an appeal to the district court
+20
+21
+having jurisdiction in the county in which the
+21
+22
+contestant lives, where the same shall be heard on the
+22
+23
+record. A copy of the notice of appeal shall be
+23
+24
+served in person or by first-class mail upon the
+24
+Req. No. 189 Page 12
+
+1
+Authority by the contestants. For purposes of
+1
+2
+computing the twenty-day period, the Code of Civil
+2
+3
+Procedure, the provisions of Section 2006 of Title 12
+3
+4
+of the Oklahoma Statutes, shall be applicable.
+4
+5
+b. The conduct of the hearing on appeal under this
+5
+6
+section is a subordinate judicial duty which may be
+6
+7
+performed by referees, masters, or other subordinate
+7
+8
+judicial officials at the direction of the district
+8
+9
+court.
+9
+10
+c. If no notice of appeal of the Authority’s decision is
+10
+11
+filed within the period set forth in subparagraph a of
+11
+12
+this paragraph, the examiner’s decision shall be
+12
+13
+deemed final.
+13
+14
+10. Except as otherwise provided in paragraphs 11 and, 12, and
+14
+15
+13 of this subsection, the Authority shall proceed under one or more
+15
+16
+of the following options to collect an unpaid toll evasion penalty:
+16
+17
+a. the Authority may file an itemization of unpaid toll
+17
+18
+evasion penalties and administrative and service fees
+18
+19
+with the Commission Service Oklahoma for collection at
+19
+20
+the time of registration of the vehicle pursuant to
+20
+21
+paragraph 19 20 of this subsection, or
+21
+22
+b. the Authority may contract with a collection agency to
+22
+23
+collect unpaid toll evasion penalties, fees, and
+23
+24
+charges.
+24
+Req. No. 189 Page 13
+
+1
+11. The Authority shall not file a civil judgment with the
+1
+2
+district court relating to a toll evasion violation which has been
+2
+3
+filed with Service Oklahoma unless the Authority has determined that
+3
+4
+the registration of the vehicle has not been renewed for sixty (60)
+4
+5
+days beyond the renewal date and the notice has not been mailed by
+5
+6
+Service Oklahoma pursuant to paragraph 19 of this subsection.
+6
+7
+12. If an owner receives a notice of toll evasion violation
+7
+8
+pursuant to this paragraph for any time period during which the
+8
+9
+vehicle was reported to the police department as having been stolen,
+9
+10
+it shall be a valid defense to an allegation of liability for a
+10
+11
+violation of toll collection regulations that the vehicle had been
+11
+12
+reported to the police as stolen prior to the time the violation
+12
+13
+occurred and had not been recovered by such time. If an owner
+13
+14
+receives a notice of toll evasion violation pursuant to this
+14
+15
+paragraph for any time period during which the vehicle was stolen,
+15
+16
+but not yet reported to the police as having been stolen, it shall
+16
+17
+be a valid defense to an allegation of liability for a violation of
+17
+18
+toll collection regulations pursuant to this paragraph that the
+18
+19
+vehicle was reported as stolen within two (2) hours after the
+19
+20
+discovery of the theft by the owner. For purposes of asserting the
+20
+21
+defense provided by this subsection paragraph, it shall be
+21
+22
+sufficient that a certified copy of the police report of the stolen
+22
+23
+vehicle be sent by first-class mail to the Authority and the
+23
+24
+district court having jurisdiction.
+24
+Req. No. 189 Page 14
+
+1
+13. Prior to proceeding with the options provided for in
+1
+2
+paragraph 10 of this subsection to collect unpaid toll evasion
+2
+3
+penalties from a transponder account holder, the Authority shall
+3
+4
+send a certified letter to the mailing address of the transponder
+4
+5
+account holder on file with the Authority listing all evasion
+5
+6
+penalties, fees, and charges associated with his or her account. If
+6
+7
+thirty (30) calendar days pass after the mailing of such certified
+7
+8
+letter and the transponder account holder has not paid the unpaid
+8
+9
+toll evasion penalties or contested such, the Authority shall
+9
+10
+proceed with the options provided for in paragraph 10 of this
+10
+11
+subsection to collect unpaid toll evasion penalties from the
+11
+12
+transponder account holder.
+12
+13
+14. Subject to the review procedures contained in paragraph 8
+13
+14
+of this subsection, an owner of a vehicle to which a notice of toll
+14
+15
+evasion violation was issued pursuant to paragraph 7 of this
+15
+16
+subsection shall not be liable for the violation of the toll
+16
+17
+collection regulations provided that the owner sends to the
+17
+18
+Authority the affidavit of nonliability non-liability described in
+18
+19
+paragraph 7 of this subsection, within twenty-one (21) days after
+19
+20
+receiving the original notice of toll evasion violation. Failure to
+20
+21
+send such information within the time period shall render the owner
+21
+22
+liable for the penalty prescribed by this section.
+22
+23
+14. 15. In connection with the preparation and mailing of a
+23
+24
+notice of toll evasion violation, the Authority shall ensure
+24
+Req. No. 189 Page 15
+
+1
+adequate and timely notice to all video toll collection system and
+1
+2
+electronic toll collection system account holders to inform them
+2
+3
+when their accounts are delinquent. An owner who is an account
+3
+4
+holder under the video toll collection system or electronic toll
+4
+5
+collection system shall not be found liable for a violation of this
+5
+6
+section unless the Authority has first sent a notice of delinquency
+6
+7
+to the account holder and the account holder was in fact delinquent
+7
+8
+at the time of the violation.
+8
+9
+15. 16. Nothing in this section shall be construed to limit the
+9
+10
+liability of an operator of a vehicle for any violation of toll
+10
+11
+collection laws or regulations.
+11
+12
+16. 17. Notwithstanding any other provision of law, all
+12
+13
+photographs, microphotographs, videotape, or other recorded images
+13
+14
+prepared pursuant to this section shall be for the exclusive use of
+14
+15
+the Authority in the discharge of its duties under this section and
+15
+16
+shall not be open to the public nor be used in any court in any
+16
+17
+action or proceeding pending therein unless the action or proceeding
+17
+18
+relates to:
+18
+19
+a. the imposition of or indemnification for liability
+19
+20
+pursuant to this section, or
+20
+21
+b. an investigation or prosecution for a criminal
+21
+22
+violation of the laws of the State of Oklahoma this
+22
+23
+state. Such records shall be available to a law
+23
+24
+enforcement officer or law enforcement agency for law
+24
+Req. No. 189 Page 16
+
+1
+enforcement purposes related to an investigation or
+1
+2
+prosecution of a criminal violation of the laws of the
+2
+3
+State of Oklahoma this state pursuant to a duly issued
+3
+4
+search warrant, subpoena, or order of the court
+4
+5
+requiring such disclosure to a law enforcement officer
+5
+6
+or agency.
+6
+7
+17. 18. The Authority shall not sell, distribute, or make
+7
+8
+available in any way, the names and addresses of video toll
+8
+9
+collection system and electronic toll collection system account
+9
+10
+holders or Authority patrons, without the consent of the account
+10
+11
+holders or patrons, to any entity that will use the information for
+11
+12
+any commercial purpose.
+12
+13
+18. 19. a. Except as provided in subparagraph c of this
+13
+14
+paragraph, Service Oklahoma shall refuse to renew the
+14
+15
+registration of any vehicle if the registered owner or
+15
+16
+lessee has been mailed by certified mail a notice of
+16
+17
+toll evasion violation as provided in subparagraph c
+17
+18
+of paragraph 7 of this subsection, the Authority has
+18
+19
+transmitted to Service Oklahoma an itemization of
+19
+20
+unpaid toll evasion penalties, including
+20
+21
+administrative fees, pursuant to paragraph 10 of this
+21
+22
+subsection, and the toll evasion penalty and
+22
+23
+administrative fee have not been paid pursuant to
+23
+24
+paragraph 9 of this subsection, unless the full amount
+24
+Req. No. 189 Page 17
+
+1
+of all outstanding toll evasion penalties and
+1
+2
+administrative fees, as shown by records of Service
+2
+3
+Oklahoma, are paid to Service Oklahoma at the time of
+3
+4
+application for renewal.
+4
+5
+b. The Authority shall issue a notice of disposition of
+5
+6
+toll evasion violation to a lessor, if the lessor
+6
+7
+provides the Authority with the name, address, and
+7
+8
+driver license number of the lessee at the time of the
+8
+9
+occurrence of the toll evasion violation.
+9
+10
+c. Service Oklahoma shall renew the registration of any
+10
+11
+vehicle if the applicant provides Service Oklahoma
+11
+12
+with the notice of disposition of toll evasion
+12
+13
+violation issued pursuant to subparagraph b of this
+13
+14
+paragraph for clearing all outstanding toll evasion
+14
+15
+penalties, fees, and assessments, as shown by the
+15
+16
+records of Service Oklahoma, and the applicant has met
+16
+17
+all other requirements for registration.
+17
+18
+19. 20. Service Oklahoma shall include on each vehicle
+18
+19
+registration renewal notice issued for use at the time of renewal,
+19
+20
+or on an accompanying document, an itemization of unpaid toll
+20
+21
+evasion penalties, fees, and assessments, showing the amount thereof
+21
+22
+and the date of toll evasion relating thereto, which the registered
+22
+23
+owner or lessee is required to pay pursuant to paragraph 18 19 of
+23
+24
+this subsection.
+24
+Req. No. 189 Page 18
+
+1
+20. 21. a. Except as provided in subparagraph b of this
+1
+2
+paragraph, Service Oklahoma shall remit all toll
+2
+3
+evasion penalties, fees, and assessments collected,
+3
+4
+after deducting the administrative fee authorized by
+4
+5
+paragraph 21 22 of this subsection, for each notice of
+5
+6
+toll evasion violation for which toll evasion
+6
+7
+penalties, fees, and assessments have been collected
+7
+8
+pursuant to paragraph 18 19 of this subsection, to the
+8
+9
+Authority. Within forty-five (45) days from the time
+9
+10
+penalties, fees, and assessments are paid to Service
+10
+11
+Oklahoma, Service Oklahoma shall inform the Authority
+11
+12
+which of its notices of toll evasion violation have
+12
+13
+been collected.
+13
+14
+b. For each notice of toll evasion violation for which
+14
+15
+toll evasion penalties, fees, and assessments have
+15
+16
+been collected by Service Oklahoma pursuant to
+16
+17
+paragraph 17 19 of this subsection, the Authority is
+17
+18
+due an amount equal to the sum of the unpaid toll,
+18
+19
+administrative fees, other costs incurred by the
+19
+20
+Authority that are related to toll evasion, process
+20
+21
+service fees, and fees and collection costs related to
+21
+22
+civil debt collection. After deducting Service
+22
+23
+Oklahoma’s administrative fee authorized by paragraph
+23
+24
+21 22 of this subsection, Service Oklahoma shall
+24
+Req. No. 189 Page 19
+
+1
+promptly pay to the Authority the amounts due the
+1
+2
+Authority for unpaid tolls, administrative fees, other
+2
+3
+costs incurred by the Authority that are related to
+3
+4
+toll evasion, process service fees, and fees and
+4
+5
+collection costs related to civil debt collection.
+5
+6
+21. 22. Service Oklahoma shall assess a fee for the recording
+6
+7
+of the notice of toll evasion violation, which is given to Service
+7
+8
+Oklahoma pursuant to paragraph 10 of this subsection, in an amount,
+8
+9
+as determined by Service Oklahoma, that is sufficient to provide a
+9
+10
+total amount equal to at least its actual costs of administering
+10
+11
+paragraphs 18, 19, 20, and 22 23 of this subsection.
+11
+12
+22. 23. Whenever a vehicle is transferred or not renewed for
+12
+13
+two renewal periods and the former registered owner or lessee of the
+13
+14
+vehicle owes a toll evasion penalty and administrative fees for a
+14
+15
+notice of toll evasion violation filed with Service Oklahoma
+15
+16
+pursuant to paragraph 10 of this subsection, Service Oklahoma shall
+16
+17
+notify the Authority of that fact and is not required thereafter to
+17
+18
+attempt collection of the toll evasion penalty and administrative
+18
+19
+fees.
+19
+20
+This legislation shall not be construed to affect in any way the
+20
+21
+power which the Oklahoma Turnpike Authority possesses to establish
+21
+22
+tolls and other charges in connection with their its turnpike
+22
+23
+facilities, including the authority to establish a one-way toll
+23
+24
+collection system for any of its facilities or a toll discount
+24
+Req. No. 189 Page 20
+
+1
+structure for certain classes of patrons using any of its
+1
+2
+facilities.
+2
+3
+SECTION 2. This act shall become effective July 1, 2027.
+3
+4
+SECTION 3. It being immediately necessary for the preservation
+4
+5
+of the public peace, health or safety, an emergency is hereby
+5
+6
+declared to exist, by reason whereof this act shall take effect and
+6
+7
+be in full force from and after its passage and approval.
+7
+8
+8
+9
+61-1-189 MSBB 12/14/2026 11:34:10 AM
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 189 Page 21

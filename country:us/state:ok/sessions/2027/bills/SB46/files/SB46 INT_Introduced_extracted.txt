@@ -1,0 +1,368 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 46 By: Sacchieri
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to firearms; amending 21 O.S. 2021,
+6
+Section 1280.1, which relates to possession of
+7
+firearms on school property; removing certain
+7
+provision regarding firearms and weapons on school
+8
+property; clarifying liability provision; authorizing
+8
+certain storage in a privately owned motor vehicle;
+9
+removing certain license requirement; updating
+9
+statutory language; updating statutory references;
+10
+and providing an effective date.
+10
+11
+11
+12
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+12
+13
+SECTION 1. AMENDATORY 21 O.S. 2021, Section 1280.1, is
+13
+14
+amended to read as follows:
+14
+15
+Section 1280.1.
+15
+16
+POSSESSION OF FIREARM ON SCHOOL PROPERTY
+16
+17
+A. It shall be unlawful for any person to have in his or her
+17
+18
+possession on any public or private school property or while in any
+18
+19
+school bus or vehicle used by any school for transportation of
+19
+20
+students or teachers any firearm or weapon designated in Section
+20
+21
+1272 of this title, except as provided in subsection C of this
+21
+22
+section or as otherwise authorized by law.
+22
+23
+B. For purposes of this section:
+23
+24
+24
+Req. No. 77 Page 1
+
+1
+1. “School property” means any publicly owned property held for
+1
+2
+purposes of elementary, secondary, or vocational-technical
+2
+3
+education, and shall not include property owned by public school
+3
+4
+districts or where such property is leased or rented to an
+4
+5
+individual or corporation and used for purposes other than
+5
+6
+educational;
+6
+7
+2. “Private school” means a school that offers a course of
+7
+8
+instruction for students in one or more grades from prekindergarten
+8
+9
+through grade twelve and is not operated by a governmental entity;
+9
+10
+and
+10
+11
+3. “Motor vehicle” means any automobile, truck, minivan, or
+11
+12
+sports utility vehicle.
+12
+13
+C. Firearms and weapons are allowed on school property and
+13
+14
+deemed not in violation of subsection A of this section as follows:
+14
+15
+1. A gun or knife designed for hunting or fishing purposes kept
+15
+16
+in a privately owned vehicle and properly displayed or stored as
+16
+17
+required by law, provided such vehicle containing said gun or knife
+17
+18
+is driven onto school property only to transport a student to and
+18
+19
+from school and such vehicle does not remain unattended on school
+19
+20
+property;
+20
+21
+2. A gun firearm or knife used for the purposes of
+21
+22
+participating in the Oklahoma Department of Wildlife Conservation
+22
+23
+certified hunter training education course or any other hunting,
+23
+24
+fishing, safety, or firearms training courses, or a recognized
+24
+Req. No. 77 Page 2
+
+1
+firearms sports event, team shooting program or competition, or
+1
+2
+living history reenactment, provided the course or event is approved
+2
+3
+by the principal or chief administrator of the school where the
+3
+4
+course or event is offered, and provided the weapon is properly
+4
+5
+displayed or stored as required by law pending participation in the
+5
+6
+course, event, program, or competition;
+6
+7
+3. Weapons 2. A firearm or weapon in the possession of any
+7
+8
+peace officer or other person authorized by law to possess a firearm
+8
+9
+or weapon in the performance of his or her duties and
+9
+10
+responsibilities;
+10
+11
+4. 3. A concealed or unconcealed firearm or weapon carried onto
+11
+12
+private school property or in any school bus or vehicle used by any
+12
+13
+private school for transportation of students or teachers by a
+13
+14
+person who is licensed pursuant to the Oklahoma Self-Defense Act,
+14
+15
+provided a policy has been adopted by the governing entity of the
+15
+16
+private school that authorizes the possession of a firearm or weapon
+16
+17
+on private school property or in any school bus or vehicle used by a
+17
+18
+private school. Except for acts of gross negligence or willful or
+18
+19
+wanton misconduct, a governing entity of a private school that
+19
+20
+adopts a policy which authorizes the possession of a firearm or
+20
+21
+weapon on private school property, a school bus, or a vehicle used
+21
+22
+by the private school shall be immune from and not subject to
+22
+23
+liability for any injuries arising from the adoption of the policy.
+23
+24
+24
+Req. No. 77 Page 3
+
+1
+The provisions of this paragraph shall not apply to claims pursuant
+1
+2
+to the Administrative Workers’ Compensation Code Act;
+2
+3
+5. 4. A gun firearm, knife, bayonet, or other weapon in the
+3
+4
+possession of a member of a veterans group, the national guard
+4
+5
+National Guard, active military, the Reserve Officers’ Training
+5
+6
+Corps (ROTC), or Junior ROTC, in order to participate in a ceremony,
+6
+7
+assembly, or educational program approved by the principal or chief
+7
+8
+administrator of a school or school district where the ceremony,
+8
+9
+assembly, or educational program is being held; provided, however,
+9
+10
+the gun firearm or other weapon that uses projectiles is not loaded
+10
+11
+and is inoperable at all times while on school property;
+11
+12
+6. 5. A handgun firearm carried in a privately owned motor
+12
+13
+vehicle pursuant to a valid handgun license authorized by the
+13
+14
+provisions of the Oklahoma Self-Defense Act onto property set aside
+14
+15
+by a public or private elementary or secondary school for the use or
+15
+16
+parking of any vehicle; provided, however, said handgun the firearm
+16
+17
+shall be stored and hidden from view in a locked motor vehicle when
+17
+18
+the motor vehicle is left unattended on school property; and
+18
+19
+7. 6. A handgun carried onto public school property by school
+19
+20
+personnel who have been designated by the board of education,
+20
+21
+provided such personnel either:
+21
+22
+a. possess a valid armed security guard license as
+22
+23
+provided for in Section 1750.1 et seq. of Title 59 of
+23
+24
+the Oklahoma Statutes, or
+24
+Req. No. 77 Page 4
+
+1
+b. hold a valid reserve peace officer certification as
+1
+2
+provided for in Section 3311 of Title 70 of the
+2
+3
+Oklahoma Statutes,
+3
+4
+if a policy has been adopted by the board of education of the school
+4
+5
+district that authorizes the carrying of a handgun onto public
+5
+6
+school property by such personnel. Nothing in this subsection shall
+6
+7
+be construed to restrict authority granted elsewhere in law to carry
+7
+8
+firearms.
+8
+9
+D. Any person violating the provisions of this section shall,
+9
+10
+upon conviction, be guilty of a misdemeanor punishable by a fine of
+10
+11
+not to exceed Two Hundred Fifty Dollars ($250.00).
+11
+12
+SECTION 2. This act shall become effective November 1, 2027.
+12
+13
+13
+14
+61-1-77 CN 12/14/2026 11:35:24 AM
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 77 Page 5

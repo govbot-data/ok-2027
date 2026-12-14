@@ -1,0 +1,378 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 48 By: Wingard
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to motor vehicles; amending 47 O.S.
+6
+2021, Section 11-1302, which relates to flooded
+7
+highways or maintenance and construction zones;
+7
+modifying elements of certain offense that results in
+8
+death; providing for penalties; making language
+8
+gender neutral; updating statutory language; and
+9
+providing an effective date.
+9
+10
+10
+11
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+11
+12
+SECTION 1. AMENDATORY 47 O.S. 2021, Section 11-1302, is
+12
+13
+amended to read as follows:
+13
+14
+Section 11-1302. A. The Department of Transportation, Oklahoma
+14
+15
+Turnpike Authority, and any county or city in this state are hereby
+15
+16
+authorized to close any highway or section thereof, within their
+16
+17
+respective jurisdiction, to traffic while the highway is flooded or
+17
+18
+under repair, maintenance, or construction and, in exercising the
+18
+19
+authority, shall erect or cause to be erected traffic-control
+19
+20
+devices and barricades to warn and notify the public that the
+20
+21
+highway has been closed to traffic.
+21
+22
+B. When any highway has been closed to traffic under the
+22
+23
+provisions of subsection A of this section and traffic-control
+23
+24
+devices or barricades have been erected, it shall be unlawful for
+24
+Req. No. 117 Page 1
+
+1
+any person to drive any vehicle through, under, over, or around the
+1
+2
+traffic-control devices or barricades, or otherwise to enter the
+2
+3
+closed area. The provisions of this subsection shall not apply to
+3
+4
+persons while engaged in the construction, maintenance, and repair
+4
+5
+of the highway or to persons entering therein for the protection of
+5
+6
+lives or property; provided, that persons having their places of
+6
+7
+residence or places of business within the closed area may travel,
+7
+8
+when possible to do so, through the area at their own risk.
+8
+9
+C. Whenever construction, repair, and maintenance of any
+9
+10
+highway is are being performed under traffic, the Oklahoma Turnpike
+10
+11
+Authority, Department of Transportation, county, or city having
+11
+12
+jurisdiction over the highway shall erect, or cause to be erected,
+12
+13
+traffic-control devices to warn and guide the public. Each person
+13
+14
+using the highway shall obey all signs, signals, markings, flagmen
+14
+15
+flagpersons, or other traffic-control devices which are placed to
+15
+16
+regulate, control, and guide traffic through the construction or
+16
+17
+maintenance area. As used in this subsection, “construction or
+17
+18
+maintenance area” means any area upon or around any highway that is
+18
+19
+visibly marked as an area where construction, repair, and
+19
+20
+maintenance is are temporarily occurring. The construction or
+20
+21
+maintenance area also includes the lanes of highway leading up to
+21
+22
+the area upon which an activity described in this section is being
+22
+23
+performed, beginning at the point where properly posted traffic-
+23
+24
+control devices start to warn and guide the public into and through
+24
+Req. No. 117 Page 2
+
+1
+the construction or maintenance including, but not limited to,
+1
+2
+instructions to merge from one lane into another lane, to reduce
+2
+3
+speed, or to follow directions of flagmen flagpersons.
+3
+4
+D. The “Merge Now” traffic-control device that is used to warn
+4
+5
+and guide the public using the highway to merge shall be located in
+5
+6
+advance of the highway construction or maintenance area in
+6
+7
+accordance with the standards set forth in the most current edition
+7
+8
+of the Federal Highway Administration’s Manual on Uniform Traffic
+8
+9
+Control Devices. Whenever any traffic-control device requires
+9
+10
+traffic to merge due to the closure of a section or lane of highway,
+10
+11
+the merge shall be completed:
+11
+12
+1. As soon as practicable after passing the traffic-control
+12
+13
+device; and
+13
+14
+2. Without passing any other traffic proceeding in the same
+14
+15
+direction.
+15
+16
+E. No person shall remove, change, modify, deface, or alter any
+16
+17
+traffic-control device or barricade which that has been erected on
+17
+18
+any highway under the provisions of this section.
+18
+19
+F. Nothing in this section shall relieve the state or any of
+19
+20
+its subdivisions or their contractors, agents, servants, or
+20
+21
+employees from liability for failure to perform any of the duties
+21
+22
+imposed herein.
+22
+23
+G. Except as provided in subsection H of this section, any
+23
+24
+person who violates any provision of this section shall, upon
+24
+Req. No. 117 Page 3
+
+1
+conviction, be guilty of a misdemeanor punishable by a fine of not
+1
+2
+less than One Hundred Dollars ($100.00) nor more than One Thousand
+2
+3
+Dollars ($1,000.00), or by imprisonment in the county jail not to
+3
+4
+exceed thirty (30) days, or by both such fine and imprisonment, and
+4
+5
+shall be liable for any damage to property, or injury to or death to
+5
+6
+persons caused by the violations. In addition, the court may order
+6
+7
+restitution in an amount equal to the actual costs of the emergency
+7
+8
+response and repair or replacement of any damaged or lost emergency
+8
+9
+equipment.
+9
+10
+H. 1. When any section of a highway, turnpike, county road, or
+10
+11
+city street has been closed to traffic due to flooding that is
+11
+12
+ongoing and traffic-control devices or barricades have been erected
+12
+13
+by law enforcement or other government officials with authority over
+13
+14
+traffic control, it shall be unlawful for any person to tear down,
+14
+15
+damage, or remove any traffic-control devices or barricades or drive
+15
+16
+any vehicle through, under, over, or around the traffic-control
+16
+17
+devices or barricades, or otherwise to enter the closed area. Any
+17
+18
+person who violates the provisions of this subsection shall, upon
+18
+19
+conviction, be guilty of a misdemeanor punishable by a fine of not
+19
+20
+less than One Hundred Dollars ($100.00) nor more than One Thousand
+20
+21
+Dollars ($1,000.00). The person shall be guilty of a misdemeanor
+21
+22
+punishable by a fine of not less than One Hundred Dollars ($100.00)
+22
+23
+nor more than Two Thousand Five Hundred Dollars ($2,500.00) and by
+23
+24
+imprisonment in the county jail for not more than one (1) year if
+24
+Req. No. 117 Page 4
+
+1
+the operator of the motor vehicle was transporting a person eighteen
+1
+2
+(18) years of age or younger at the time of the violation.
+2
+3
+2. When a violation of the provisions of paragraph 1 of this
+3
+4
+subsection results in the death of a person:
+4
+5
+a. eighteen (18) years of age or younger shall, upon
+5
+6
+conviction, be guilty of manslaughter in the first
+6
+7
+degree, a Class A2 felony offense, punishable as
+7
+8
+provided for in Section 715 of Title 21 of the
+8
+9
+Oklahoma Statutes, or
+9
+10
+b. older than eighteen (18) years of age shall, upon
+10
+11
+conviction, be guilty of manslaughter in the second
+11
+12
+degree, a Class B5 felony offense, punishable as
+12
+13
+provided for in Section 722 of Title 21 of the
+13
+14
+Oklahoma Statutes.
+14
+15
+3. Persons convicted pursuant to the provisions of this
+15
+16
+subsection shall be ordered to pay restitution in an amount equal to
+16
+17
+the actual costs of the emergency response and repair or replacement
+17
+18
+of any damaged or lost emergency equipment. In addition, the person
+18
+19
+shall be liable for any damage to property or injury or death to
+19
+20
+persons caused by the violation.
+20
+21
+SECTION 2. This act shall become effective November 1, 2027.
+21
+22
+22
+23
+61-1-117 CK 12/14/2026 2:27:32 PM
+23
+24
+24
+Req. No. 117 Page 5

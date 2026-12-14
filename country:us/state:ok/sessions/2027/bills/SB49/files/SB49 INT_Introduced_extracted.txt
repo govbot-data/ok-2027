@@ -1,0 +1,442 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 49 By: Rosino
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to state government; amending 74 O.S.
+7
+2021, Section 5003.12, as amended by Section 26,
+8
+Chapter 126, O.S.L. 2023 (74 O.S. Supp. 2026, Section
+8
+5003.12), which relates to the Aerospace Commerce
+9
+Economic Services Act; transferring certain entity to
+9
+the Oklahoma Department of Aerospace and Aeronautics;
+10
+updating statutory references; updating statutory
+10
+language; providing for recodification; providing an
+11
+effective date; and declaring an emergency.
+11
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. AMENDATORY 74 O.S. 2021, Section 5003.12, as
+15
+16
+amended by Section 26, Chapter 126, O.S.L. 2023 (74 O.S. Supp. 2026,
+16
+17
+Section 5003.12), is amended to read as follows:
+17
+18
+Section 5003.12. A. This act shall be known and may be cited
+18
+19
+as the “Aerospace Commerce Economic Services Act”.
+19
+20
+B. There is hereby created within the Oklahoma Department of
+20
+21
+Commerce Oklahoma Department of Aerospace and Aeronautics, the
+21
+22
+Aerospace Commerce Economic Services (ACES), whose purpose shall be
+22
+23
+to create a partnership of service providers to more effectively
+23
+24
+respond to the needs of the aviation, aerospace, and defense
+24
+Req. No. 810 Page 1
+
+1
+industries in the areas of education and training, research, and
+1
+2
+economic development. ACES will focus available resources to
+2
+3
+promote cooperation and collaboration among businesses,
+3
+4
+manufacturers, military installations, commercial aviation,
+4
+5
+educational institutions, nonprofit research institutions, and state
+5
+6
+government for the purpose of strengthening the economy of this
+6
+7
+state. Contingent upon the availability of funds, the Oklahoma
+7
+8
+Department of Commerce Oklahoma Department of Aerospace and
+8
+9
+Aeronautics may employ established program processes or may contract
+9
+10
+with other qualified entities to operate ACES. The Oklahoma
+10
+11
+Department of Commerce Oklahoma Department of Aerospace and
+11
+12
+Aeronautics shall partner with the Oklahoma Department of Aerospace
+12
+13
+and Aeronautics Oklahoma Department of Commerce to implement the
+13
+14
+provisions of this section.
+14
+15
+C. ACES is designed to coordinate and integrate the various
+15
+16
+aerospace resources that currently exist within state and local
+16
+17
+agencies. The primary goal of ACES is to establish a common
+17
+18
+statewide strategy for the growth of the Oklahoma aerospace
+18
+19
+industry. ACES will focus the collective aerospace resources, all
+19
+20
+or new aerospace resources, to achieve one or more of the following
+20
+21
+objectives into an integrated, coordinated statewide effort that
+21
+22
+will:
+22
+23
+23
+24
+24
+Req. No. 810 Page 2
+
+1
+1. Increase contracts between companies in the aviation,
+1
+2
+aerospace, and defense industries in this state and the United
+2
+3
+States Department of Defense and its prime contractors;
+3
+4
+2. Create and retain more high-wage, high-skill jobs;
+4
+5
+3. Strengthen collaborations between businesses and aviation,
+5
+6
+aerospace, and defense interests;
+6
+7
+4. Reduce the flow of federal defense contract dollars out of
+7
+8
+state;
+8
+9
+5. Expand the aviation, aerospace, and defense industries in
+9
+10
+this state;
+10
+11
+6. Provide engineering and technical assistance;
+11
+12
+7. Provide more suppliers for Oklahoma military installations
+12
+13
+and the aviation, aerospace, and defense industries;
+13
+14
+8. Reduce costs for the United States Department of Defense and
+14
+15
+Oklahoma military installations and increase the competitiveness of
+15
+16
+aviation, aerospace, and defense businesses in this state;
+16
+17
+9. Create and align goals to grow aerospace business to a top
+17
+18
+industry in this state by providing a forum to bring agencies,
+18
+19
+industry, and government together;
+19
+20
+10. Enhance Oklahoma’s supply chain utilization in the industry
+20
+21
+to fill existing gaps in supplier networks;
+21
+22
+11. Develop a recruitment strategy to attract new businesses
+22
+23
+that reside or have a presence in this state; and
+23
+24
+24
+Req. No. 810 Page 3
+
+1
+12. Create a forum for all aerospace stakeholders in this state
+1
+2
+to come together to pool ideas and resources to advance aerospace in
+2
+3
+the state. State aerospace stakeholders include but are not limited
+3
+4
+to Federal Aviation Administration, Oklahoma Department of Veterans
+4
+5
+Affairs, Tinker Air Force Base, all Oklahoma military installations,
+5
+6
+chambers of commerce, Oklahoma Space Industry Development Authority,
+6
+7
+Oklahoma Department of Commerce, Oklahoma State Regents for Higher
+7
+8
+Education, Oklahoma Department of Aerospace and Aeronautics, federal
+8
+9
+Small Business Administration, Unmanned Aerial Systems Cluster
+9
+10
+Initiative of Oklahoma and Kansas, Oklahoma Manufacturing Alliance,
+10
+11
+Oklahoma CareerTech Department of Career and Technology Education,
+11
+12
+Oklahoma Center for the Advancement of Science and Technology,
+12
+13
+Unmanned Systems Alliance of Oklahoma, Unmanned Aerial Systems
+13
+14
+Council, and Oklahoma Bid Assistance Network APEX Accelerator.
+14
+15
+D. ACES shall establish an Aerospace and Defense Industry
+15
+16
+Integrator. The integrator shall be used to engage key players from
+16
+17
+the government, academia, and other key stakeholders to create an
+17
+18
+industry-wide vision and strategic map that details a plan to
+18
+19
+enhance the industry. The integrator shall initiate the following
+19
+20
+activities:
+20
+21
+1. Assessing the current state of the industry, developing, and
+21
+22
+defining a vision for the future of the industry;
+22
+23
+2. Identifying supplier network gaps and developing solutions
+23
+24
+to fill those gaps;
+24
+Req. No. 810 Page 4
+
+1
+3. Identifying funding requirements and developing funding
+1
+2
+opportunities; and
+2
+3
+4. Establishing ongoing mechanisms to monitor activities and
+3
+4
+devising a process that includes the development and reporting of
+4
+5
+metrics to track and manage ongoing progress.
+5
+6
+E. In order to streamline the use of resources with the goal of
+6
+7
+eliminating duplication of efforts, ACES shall act as a facilitator
+7
+8
+for the collection and sharing of information and activities
+8
+9
+concerning the aviation, aerospace, and defense industries. ACES
+9
+10
+shall provide coordination and assistance for the plans and
+10
+11
+activities of state agencies, task forces, departments, boards,
+11
+12
+commissions, and other entities that have responsibilities or duties
+12
+13
+regarding the aviation, aerospace, and defense industries with the
+13
+14
+goal of eliminating duplication of effort.
+14
+15
+F. ACES shall support and foster the growth of the aviation,
+15
+16
+aerospace, and defense industries. ACES shall acquire aerospace
+16
+17
+executive expertise and provide consulting services to the aviation,
+17
+18
+aerospace, and defense industries, government agencies, and
+18
+19
+organizations across this state in order to strengthen the policy
+19
+20
+framework, economic development initiatives, and activities of the
+20
+21
+state.
+21
+22
+G. ACES may accept funding that includes, but is not limited
+22
+23
+to:
+23
+24
+1. Monetary contributions;
+24
+Req. No. 810 Page 5
+
+1
+2. Contractual arrangements;
+1
+2
+3. In-kind services;
+2
+3
+4. Federal- and state-appropriated dollars;
+3
+4
+5. Private and public foundation grants; and
+4
+5
+6. Fee-for-service products.
+5
+6
+SECTION 2. RECODIFICATION 74 O.S. 2021, Section 5003.12,
+6
+7
+as amended by Section 26, Chapter 126, O.S.L. 2023 (74 O.S. Supp.
+7
+8
+2026, Section 5003.12), and as amended by Section 1 of this act,
+8
+9
+shall be recodified as Section 600 of Title 3 of the Oklahoma
+9
+10
+Statutes, unless there is created a duplication in numbering.
+10
+11
+SECTION 3. This act shall become effective July 1, 2027.
+11
+12
+SECTION 4. It being immediately necessary for the preservation
+12
+13
+of the public peace, health or safety, an emergency is hereby
+13
+14
+declared to exist, by reason whereof this act shall take effect and
+14
+15
+be in full force from and after its passage and approval.
+15
+16
+16
+17
+61-1-810 MSBB 12/14/2026 3:08:35 PM
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 810 Page 6

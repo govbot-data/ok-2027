@@ -1,0 +1,1701 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 42 By: Guthrie
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to medical marijuana; requiring
+7
+certain licensees to submit certain odor control
+8
+plan; directing rule promulgation; amending 63 O.S.
+8
+2021, Section 427.14, as last amended by Section 2,
+9
+Chapter 494, O.S.L. 2025 (63 O.S. Supp. 2026, Section
+9
+427.14), which relates to medical marijuana business
+10
+license; requiring submission of certain odor control
+10
+plan; requiring certain affidavit; updating statutory
+11
+language; updating statutory references; providing
+11
+for codification; and providing an effective date.
+12
+12
+13
+13
+14
+14
+15
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+15
+16
+SECTION 1. NEW LAW A new section of law to be codified
+16
+17
+in the Oklahoma Statutes as Section 426.2 of Title 63, unless there
+17
+18
+is created a duplication in numbering, reads as follows:
+18
+19
+A. The Oklahoma Medical Marijuana Authority shall require all
+19
+20
+medical marijuana commercial growers licensed as an indoor grow
+20
+21
+facility operating within the corporate limits of a municipality to
+21
+22
+submit an odor control plan on or before January 1, 2029. An odor
+22
+23
+control plan shall include:
+23
+24
+1. Facility information including, but not limited to:
+24
+Req. No. 322 Page 1
+
+1
+a. the name of the facility,
+1
+2
+b. the contact information of the owner or operator,
+2
+3
+c. the facility’s physical and mailing address,
+3
+4
+d. the facility type,
+4
+5
+e. the facility’s hours of operation, and
+5
+6
+f. a description of the facility’s operations;
+6
+7
+2. Facility odor emissions information including, but not
+7
+8
+limited to:
+8
+9
+a. the facility floor plan,
+9
+10
+b. odor-emitting activities, and
+10
+11
+c. the timing and duration of odor-emitting activities;
+11
+12
+and
+12
+13
+3. Odor mitigation best management practices, which shall
+13
+14
+include:
+14
+15
+a. odor mitigation practices to be deployed to control
+15
+16
+odor-emitting activities, sources, and locations,
+16
+17
+b. how such practices will be utilized, and
+17
+18
+c. during what times such practices will be utilized.
+18
+19
+B. The Authority shall promulgate rules as necessary to
+19
+20
+implement the provisions of this section.
+20
+21
+SECTION 2. AMENDATORY 63 O.S. 2021, Section 427.14, as
+21
+22
+last amended by Section 2, Chapter 494, O.S.L. 2025 (63 O.S. Supp.
+22
+23
+2026, Section 427.14), is amended to read as follows:
+23
+24
+24
+Req. No. 322 Page 2
+
+1
+Section 427.14. A. There is hereby created the medical
+1
+2
+marijuana business license, which shall include the following
+2
+3
+categories:
+3
+4
+1. Medical marijuana commercial grower;
+4
+5
+2. Medical marijuana processor;
+5
+6
+3. Medical marijuana dispensary;
+6
+7
+4. Medical marijuana transporter; and
+7
+8
+5. Medical marijuana testing laboratory.
+8
+9
+B. The Oklahoma Medical Marijuana Authority, with the aid of
+9
+10
+the Office of Management and Enterprise Services, shall develop a
+10
+11
+website for medical marijuana business applications.
+11
+12
+C. The Authority shall make available on its website in an
+12
+13
+easy-to-find location, applications for a medical marijuana
+13
+14
+business.
+14
+15
+D. 1. The annual, nonrefundable fee for a medical marijuana
+15
+16
+transporter license shall be Two Thousand Five Hundred Dollars
+16
+17
+($2,500.00).
+17
+18
+2. The initial, nonrefundable fee for a medical marijuana
+18
+19
+commercial grower license shall be calculated based upon the total
+19
+20
+amount of square feet of canopy or acres the grower estimates will
+20
+21
+be harvested, transferred, or sold for the year. The annual,
+21
+22
+nonrefundable license fee shall be based upon the total amount of
+22
+23
+square feet of canopy or acres harvested, transferred, or sold by
+23
+24
+24
+Req. No. 322 Page 3
+
+1
+the grower during the previous twelve (12) months. The amount of
+1
+2
+the fees shall be determined as follows:
+2
+3
+a. For an indoor, greenhouse, or light deprivation
+3
+4
+medical marijuana grow facility:
+4
+5
+(1) Tier 1: Up to ten thousand (10,000) square feet
+5
+6
+of canopy, the fee shall be Two Thousand Five
+6
+7
+Hundred Dollars ($2,500.00),
+7
+8
+(2) Tier 2: Ten thousand one (10,001) square feet of
+8
+9
+canopy to twenty thousand (20,000) square feet of
+9
+10
+canopy, the fee shall be Five Thousand Dollars
+10
+11
+($5,000.00),
+11
+12
+(3) Tier 3: Twenty thousand one (20,001) square feet
+12
+13
+of canopy to forty thousand (40,000) square feet
+13
+14
+of canopy, the fee shall be Ten Thousand Dollars
+14
+15
+($10,000.00),
+15
+16
+(4) Tier 4: Forty thousand one (40,001) square feet
+16
+17
+of canopy to sixty thousand (60,000) square feet
+17
+18
+of canopy, the fee shall be Twenty Thousand
+18
+19
+Dollars ($20,000.00),
+19
+20
+(5) Tier 5: Sixty thousand one (60,001) square feet
+20
+21
+of canopy to eighty thousand (80,000) square feet
+21
+22
+of canopy, the fee shall be Thirty Thousand
+22
+23
+Dollars ($30,000.00),
+23
+24
+24
+Req. No. 322 Page 4
+
+1
+(6) Tier 6: Eighty thousand one (80,001) square feet
+1
+2
+of canopy to ninety-nine thousand nine hundred
+2
+3
+ninety-nine (99,999) square feet of canopy, the
+3
+4
+fee shall be Forty Thousand Dollars ($40,000.00),
+4
+5
+and
+5
+6
+(7) Tier 7: One hundred thousand (100,000) square
+6
+7
+feet of canopy and beyond, the fee shall be Fifty
+7
+8
+Thousand Dollars ($50,000.00), plus an additional
+8
+9
+twenty-five cents ($0.25) per square foot of
+9
+10
+canopy over one hundred thousand (100,000) square
+10
+11
+feet.
+11
+12
+b. For an outdoor medical marijuana grow facility:
+12
+13
+(1) Tier 1: Less than two and one-half (2 1/2)
+13
+14
+acres, the fee shall be Two Thousand Five Hundred
+14
+15
+Dollars ($2,500.00),
+15
+16
+(2) Tier 2: More than two and one-half (2 1/2) acres
+16
+17
+up to five (5) acres, the fee shall be Five
+17
+18
+Thousand Dollars ($5,000.00),
+18
+19
+(3) Tier 3: More than five (5) acres up to ten (10)
+19
+20
+acres, the fee shall be Ten Thousand Dollars
+20
+21
+($10,000.00),
+21
+22
+(4) Tier 4: More than ten (10) acres up to twenty
+22
+23
+(20) acres, the fee shall be Twenty Thousand
+23
+24
+Dollars ($20,000.00),
+24
+Req. No. 322 Page 5
+
+1
+(5) Tier 5: More than twenty (20) acres up to thirty
+1
+2
+(30) acres, the fee shall be Thirty Thousand
+2
+3
+Dollars ($30,000.00),
+3
+4
+(6) Tier 6: More than thirty (30) acres up to forty
+4
+5
+(40) acres, the fee shall be Forty Thousand
+5
+6
+Dollars ($40,000.00),
+6
+7
+(7) Tier 7: More than forty (40) acres up to fifty
+7
+8
+(50) acres, the fee shall be Fifty Thousand
+8
+9
+Dollars ($50,000.00), and
+9
+10
+(8) Tier 8: If the amount of acreage exceeds fifty
+10
+11
+(50) acres, the fee shall be Fifty Thousand
+11
+12
+Dollars ($50,000.00) plus an additional Two
+12
+13
+Hundred Fifty Dollars ($250.00) per acre.
+13
+14
+c. For a medical marijuana commercial grower that has a
+14
+15
+combination of both indoor and outdoor growing
+15
+16
+facilities at one location, the medical marijuana
+16
+17
+commercial grower shall be required to obtain a
+17
+18
+separate license from the Authority for each type of
+18
+19
+grow operation and shall be subject to the licensing
+19
+20
+fees provided for in subparagraphs a and b of this
+20
+21
+paragraph.
+21
+22
+d. As used in this paragraph:
+22
+23
+(1) “canopy” means the total surface area within a
+23
+24
+cultivation area that is dedicated to the
+24
+Req. No. 322 Page 6
+
+1
+cultivation of flowering marijuana plants. The
+1
+2
+surface area of the plant canopy must be
+2
+3
+calculated in square feet and measured and must
+3
+4
+include all of the area within the boundaries
+4
+5
+where the cultivation of the flowering marijuana
+5
+6
+plants occurs. If the surface of the plant
+6
+7
+canopy consists of noncontiguous areas, each
+7
+8
+component area must be separated by identifiable
+8
+9
+boundaries. If a tiered or shelving system is
+9
+10
+used in the cultivation area, the surface area of
+10
+11
+each tier or shelf must be included in
+11
+12
+calculating the area of the plant canopy.
+12
+13
+Calculation of the area of the plant canopy may
+13
+14
+not include the areas within the cultivation area
+14
+15
+that are used to cultivate immature marijuana
+15
+16
+plants and seedlings, prior to flowering, and
+16
+17
+that are not used at any time to cultivate mature
+17
+18
+marijuana plants. If the flowering plants are
+18
+19
+vertically grown in cylinders, the square footage
+19
+20
+of the canopy shall be measured by the
+20
+21
+circumference of the cylinder multiplied by the
+21
+22
+total length of the cylinder,
+22
+23
+(2) “greenhouse” means a structure located outdoors
+23
+24
+that is completely covered by a material that
+24
+Req. No. 322 Page 7
+
+1
+allows a controlled level of light transmission,
+1
+2
+and
+2
+3
+(3) “light deprivation” means a structure that has
+3
+4
+concrete floors and the ability to manipulate
+4
+5
+natural light.
+5
+6
+3. The initial, nonrefundable fee for a medical marijuana
+6
+7
+processor license shall be Two Thousand Five Hundred Dollars
+7
+8
+($2,500.00). The annual, nonrefundable license fee for a medical
+8
+9
+marijuana processor license shall be determined based on the
+9
+10
+previous twelve (12) months as follows:
+10
+11
+a. Tier 1: The transfer or sale of zero (0) to ten
+11
+12
+thousand (10,000) pounds of biomass or the production,
+12
+13
+transfer, or sale of up to one hundred (100) liters of
+13
+14
+cannabis concentrate, whichever is greater, the annual
+14
+15
+fee shall be Two Thousand Five Hundred Dollars
+15
+16
+($2,500.00),
+16
+17
+b. Tier 2: The transfer or sale of ten thousand one
+17
+18
+(10,001) pounds to fifty thousand (50,000) pounds of
+18
+19
+biomass or the production, transfer, or sale of one
+19
+20
+hundred one (101) to three hundred fifty (350) liters
+20
+21
+of cannabis concentrate, whichever is greater, the
+21
+22
+annual fee shall be Five Thousand Dollars ($5,000.00),
+22
+23
+c. Tier 3: The transfer or sale of fifty thousand one
+23
+24
+(50,001) pounds to one hundred fifty thousand
+24
+Req. No. 322 Page 8
+
+1
+(150,000) pounds of biomass or the production,
+1
+2
+transfer, or sale of three hundred fifty-one (351) to
+2
+3
+six hundred fifty (650) liters of cannabis
+3
+4
+concentrate, whichever is greater, the annual fee
+4
+5
+shall be Ten Thousand Dollars ($10,000.00),
+5
+6
+d. Tier 4: The transfer or sale of one hundred fifty
+6
+7
+thousand one (150,001) pounds to three hundred
+7
+8
+thousand (300,000) pounds of biomass or the
+8
+9
+production, transfer, or sale of six hundred fifty-one
+9
+10
+(651) to one thousand (1,000) liters of cannabis
+10
+11
+concentrate, whichever is greater, the annual fee
+11
+12
+shall be Fifteen Thousand Dollars ($15,000.00), and
+12
+13
+e. Tier 5: The transfer or sale of more than three
+13
+14
+hundred thousand one (300,001) pounds of biomass or
+14
+15
+the production, transfer, or sale in excess of one
+15
+16
+thousand one (1,001) liters of cannabis concentrate,
+16
+17
+the annual fee shall be Twenty Thousand Dollars
+17
+18
+($20,000.00).
+18
+19
+For purposes of this paragraph only, if the cannabis concentrate
+19
+20
+is in nonliquid form, every one thousand (1,000) grams of
+20
+21
+concentrated marijuana shall be calculated as one (1) liter of
+21
+22
+cannabis concentrate.
+22
+23
+4. The initial, nonrefundable fee for a medical marijuana
+23
+24
+dispensary license shall be Two Thousand Five Hundred Dollars
+24
+Req. No. 322 Page 9
+
+1
+($2,500.00). The annual, nonrefundable license fee for a medical
+1
+2
+marijuana dispensary license shall be calculated at ten percent
+2
+3
+(10%) of the sum of twelve (12) calendar months of the combined
+3
+4
+annual state sales tax and state excise tax of the dispensary during
+4
+5
+the previous twelve (12) months. The minimum fee shall be not less
+5
+6
+than Two Thousand Five Hundred Dollars ($2,500.00) and the maximum
+6
+7
+fee shall not exceed Ten Thousand Dollars ($10,000.00).
+7
+8
+5. The annual, nonrefundable license fee for a medical
+8
+9
+marijuana testing laboratory shall be Twenty Thousand Dollars
+9
+10
+($20,000.00).
+10
+11
+E. All applicants seeking licensure or licensure renewal as a
+11
+12
+medical marijuana business shall comply with the following general
+12
+13
+requirements:
+13
+14
+1. All applications for licenses and registrations authorized
+14
+15
+pursuant to this section shall be made upon forms prescribed by the
+15
+16
+Authority;
+16
+17
+2. Each application shall identify the city or county in which
+17
+18
+the applicant seeks to obtain licensure as a medical marijuana
+18
+19
+business;
+19
+20
+3. Applicants shall submit a complete application to the
+20
+21
+Authority before the application may be accepted or considered;
+21
+22
+4. All applications shall be complete and accurate in every
+22
+23
+detail;
+23
+24
+24
+Req. No. 322 Page 10
+
+1
+5. All applications shall include all attachments or
+1
+2
+supplemental information required by the forms supplied by the
+2
+3
+Authority;
+3
+4
+6. All applications for a transporter license, initial
+4
+5
+dispensary license, initial processor license, or testing laboratory
+5
+6
+license shall be accompanied by a full remittance for the whole
+6
+7
+amount of the license fee as set forth in subsection D of this
+7
+8
+section. All submissions of commercial grower applications, renewal
+8
+9
+processor applications, and renewal dispensary applications shall be
+9
+10
+accompanied by a remittance of a fee of Two Thousand Five Hundred
+10
+11
+Dollars ($2,500.00). The Authority shall invoice license
+11
+12
+applicants, if applicable, and notify applicants in the same method
+12
+13
+and manner as the application was submitted to the Authority for any
+13
+14
+additional licensing fees owed pursuant to subsection D of this
+14
+15
+section prior to approval of a license application. Applicants and
+15
+16
+licensees shall remit all required license and application fees,
+16
+17
+including any additional licensing fees, if applicable, in full
+17
+18
+within forty-five (45) days of notification by the Authority.
+18
+19
+Failure to remit such fees shall result in the denial of the
+19
+20
+application. License fees are nonrefundable;
+20
+21
+7. All applicants shall be approved for licensing review that,
+21
+22
+at a minimum, meet the following criteria:
+22
+23
+a. twenty-five (25) years of age or older,
+23
+24
+24
+Req. No. 322 Page 11
+
+1
+b. if applying as an individual, proof that the applicant
+1
+2
+is a resident of this state pursuant to paragraph 12
+2
+3
+of this subsection,
+3
+4
+c. if applying as an entity, proof that seventy-five
+4
+5
+percent (75%) of all members, managers, executive
+5
+6
+officers, partners, board members, or any other form
+6
+7
+of business ownership are residents of this state
+7
+8
+pursuant to paragraph 12 of this subsection,
+8
+9
+d. if applying as an individual or entity, proof that the
+9
+10
+individual or entity is registered to conduct business
+10
+11
+in this state,
+11
+12
+e. disclosure of all ownership interests pursuant to the
+12
+13
+Oklahoma Medical Marijuana and Patient Protection Act,
+13
+14
+and
+14
+15
+f. proof that the medical marijuana business, medical
+15
+16
+marijuana research facility, medical marijuana
+16
+17
+education facility, and medical marijuana waste
+17
+18
+disposal facility applicant or licensee has not been
+18
+19
+convicted of a nonviolent felony in the last two (2)
+19
+20
+years, or any other felony conviction within the last
+20
+21
+five (5) years, is not a current inmate in the custody
+21
+22
+of the Department of Corrections, or currently
+22
+23
+incarcerated in a jail or corrections facility.
+23
+24
+24
+Req. No. 322 Page 12
+
+1
+Upon reasonable suspicion that a medical marijuana business licensee
+1
+2
+is illegally growing, processing, transferring, selling, disposing,
+2
+3
+or diverting marijuana, the Authority, the Oklahoma State Bureau of
+3
+4
+Narcotics and Dangerous Drugs Control, the Oklahoma State Bureau of
+4
+5
+Investigation (OSBI), or the Attorney General may subpoena documents
+5
+6
+necessary to establish the personal identifying information of all
+6
+7
+owners and individuals with any ownership interest in the business;
+7
+8
+8. There shall be no limit to the number of medical marijuana
+8
+9
+business licenses or categories that an individual or entity can
+9
+10
+apply for or receive, although each application and each category
+10
+11
+shall require a separate application, application fee, or license
+11
+12
+fee. A commercial grower, processor, and dispensary, or any
+12
+13
+combination thereof, are is authorized to share the same address or
+13
+14
+physical location, subject to the restrictions set forth in the
+14
+15
+Oklahoma Medical Marijuana and Patient Protection Act;
+15
+16
+9. No medical marijuana business premises is permitted to have
+16
+17
+multiple licenses of the same type pursuant to the licensing
+17
+18
+requirements of this section, excluding the following:
+18
+19
+a. a commercial grower with a combination of an indoor or
+19
+20
+outdoor growing facility on one parcel of land,
+20
+21
+b. a licensed medical marijuana processor used by
+21
+22
+multiple licensees, and
+22
+23
+c. a licensed medical marijuana business that has an
+23
+24
+approved application by the Authority while the new
+24
+Req. No. 322 Page 13
+
+1
+business seeks registration from the Oklahoma State
+1
+2
+Bureau of Narcotics and Dangerous Drugs Control
+2
+3
+pursuant to Section 427.14c of this title;
+3
+4
+10. All applicants for a medical marijuana business license,
+4
+5
+research facility license, or education facility license authorized
+5
+6
+by the Oklahoma Medical Marijuana and Patient Protection Act, or for
+6
+7
+a renewal of such license, shall undergo a national fingerprint-
+7
+8
+based background check conducted by the Oklahoma State Bureau of
+8
+9
+Investigation within thirty (30) days prior to the application for
+9
+10
+the license, including:
+10
+11
+a. individual applicants applying on their own behalf,
+11
+12
+b. individuals applying on behalf of an entity,
+12
+13
+c. all principal officers of an entity, and
+13
+14
+d. all owners of an entity as defined by the Oklahoma
+14
+15
+Medical Marijuana and Patient Protection Act;
+15
+16
+11. All applicable fees charged by the OSBI are the
+16
+17
+responsibility of the applicant and shall not be higher than fees
+17
+18
+charged to any other person or industry for such background checks;
+18
+19
+12. In order to be considered a resident of this state for
+19
+20
+purposes of a medical marijuana business application, all applicants
+20
+21
+shall provide proof of state residency for at least two (2) years
+21
+22
+immediately preceding the date of application or five (5) years of
+22
+23
+continuous state residency during the preceding twenty-five (25)
+23
+24
+years immediately preceding the date of application. Sufficient
+24
+Req. No. 322 Page 14
+
+1
+documentation of proof of residency shall include a combination of
+1
+2
+the following:
+2
+3
+a. an unexpired state-issued driver license,
+3
+4
+b. a state-issued identification card,
+4
+5
+c. a utility bill preceding the date of application,
+5
+6
+excluding cellular telephone and Internet bills,
+6
+7
+d. a residential property deed to property in this state,
+7
+8
+and
+8
+9
+e. a rental agreement preceding the date of application
+9
+10
+for residential property located in this state.
+10
+11
+Applicants that were issued a medical marijuana business license
+11
+12
+prior to August 30, 2019, are hereby exempt from the two-year or
+12
+13
+five-year Oklahoma residence requirement mentioned above;
+13
+14
+13. All license applicants shall be required to submit a
+14
+15
+registration with the Oklahoma State Bureau of Narcotics and
+15
+16
+Dangerous Drugs Control as provided in Sections 2-301 through 2-309
+16
+17
+of this title;
+17
+18
+14. All applicants shall establish their identity through
+18
+19
+submission of a color copy or digital image of one of the following
+19
+20
+unexpired documents:
+20
+21
+a. front of a state-issued driver license,
+21
+22
+b. front of a state-issued identification card,
+22
+23
+c. a United States passport or other photo identification
+23
+24
+issued by the United States government, or
+24
+Req. No. 322 Page 15
+
+1
+d. a tribal identification card approved for
+1
+2
+identification purposes by the Department of Public
+2
+3
+Safety;
+3
+4
+15. All applicants shall submit an applicant photograph; and
+4
+5
+16. All applicants for a medical marijuana business license
+5
+6
+seeking to operate a commercial growing operation shall file along
+6
+7
+with their application a bond as prescribed in Section 427.26 of
+7
+8
+this title; and
+8
+9
+17. All applicants for a medical marijuana commercial grower
+9
+10
+license shall submit an odor control plan pursuant to Section 1 of
+10
+11
+this act. Renewal medical marijuana commercial grower license
+11
+12
+applications shall require:
+12
+13
+a. a current odor control plan when a licensee’s odor
+13
+14
+control plan is inconsistent with the odor control
+14
+15
+plan on file with the Authority, or
+15
+16
+b. an affidavit confirming the odor control plan on file
+16
+17
+is current.
+17
+18
+F. The Authority shall review the medical marijuana business
+18
+19
+application; approve, reject, or deny the application; and send the
+19
+20
+approval, rejection, denial, or status-update letter to the
+20
+21
+applicant in the same method the application was submitted to the
+21
+22
+Authority within ninety (90) business days of receipt of the
+22
+23
+application.
+23
+24
+24
+Req. No. 322 Page 16
+
+1
+G. 1. The Authority shall review the medical marijuana
+1
+2
+business applications, conduct all investigations, inspections, and
+2
+3
+interviews, and collect all license and application fees before
+3
+4
+approving the application.
+4
+5
+2. Approved applicants shall be issued a medical marijuana
+5
+6
+business license for the specific category applied under, which
+6
+7
+shall act as proof of their approved status. Rejection and denial
+7
+8
+letters shall provide a reason for the rejection or denial.
+8
+9
+Applications may only be rejected or denied based on the applicant
+9
+10
+not meeting the standards set forth in the provisions of the
+10
+11
+Oklahoma Medical Marijuana and Patient Protection Act and Sections
+11
+12
+420 through 427.28 of this title, improper completion of the
+12
+13
+application, unpaid license or application fees, or for a reason
+13
+14
+provided for in the Oklahoma Medical Marijuana and Patient
+14
+15
+Protection Act and Sections 420 through 427.28 of this title. If an
+15
+16
+application is rejected for failure to provide required information,
+16
+17
+the applicant shall have thirty (30) days to submit the required
+17
+18
+information for reconsideration. Unless the Authority determines
+18
+19
+otherwise, an application that has been resubmitted but is still
+19
+20
+incomplete or contains errors that are not clerical or typographical
+20
+21
+in nature shall be denied.
+21
+22
+3. Status-update letters shall provide a reason for delay in
+22
+23
+either approval, rejection, or denial should a situation arise in
+23
+24
+24
+Req. No. 322 Page 17
+
+1
+which an application was submitted properly but a delay in
+1
+2
+processing the application occurred.
+2
+3
+4. Approval, rejection, denial, or status-update letters shall
+3
+4
+be sent to the applicant in the same method the application was
+4
+5
+submitted to the Authority.
+5
+6
+H. A license for a medical marijuana business, medical
+6
+7
+marijuana research facility, medical marijuana education facility,
+7
+8
+or medical marijuana waste disposal facility shall not be issued to
+8
+9
+or held by:
+9
+10
+1. A person until all required fees have been paid;
+10
+11
+2. A person who has been convicted of a nonviolent felony
+11
+12
+within two (2) years of the date of application, or within five (5)
+12
+13
+years for any other felony;
+13
+14
+3. A corporation, if the criminal history of any of its
+14
+15
+officers, directors, or stockholders indicates that the an officer,
+15
+16
+director, or stockholder has been convicted of a nonviolent felony
+16
+17
+within two (2) years of the date of application, or within five (5)
+17
+18
+years for any other felony;
+18
+19
+4. A person under twenty-five (25) years of age;
+19
+20
+5. A person licensed pursuant to this section who, during a
+20
+21
+period of licensure, or who, at the time of application, has failed
+21
+22
+to:
+22
+23
+a. file taxes, interest, or penalties due related to a
+23
+24
+medical marijuana business, or
+24
+Req. No. 322 Page 18
+
+1
+b. pay taxes, interest, or penalties due related to a
+1
+2
+medical marijuana business;
+2
+3
+6. A sheriff, deputy sheriff, police officer or prosecuting
+3
+4
+officer, or an officer or employee of the Authority or municipality;
+4
+5
+7. A person whose authority to be a caregiver, as defined in
+5
+6
+Section 427.2 of this title, has been revoked by the Authority; or
+6
+7
+8. A person who was involved in the management or operations of
+7
+8
+any medical marijuana business, medical marijuana research facility,
+8
+9
+medical marijuana education facility, or medical marijuana waste
+9
+10
+disposal facility that, after the initiation of a disciplinary
+10
+11
+action, has had a medical marijuana license revoked, not renewed, or
+11
+12
+surrendered during the five (5) years preceding submission of the
+12
+13
+application and for the following violations:
+13
+14
+a. unlawful sales or purchases,
+14
+15
+b. any fraudulent acts, falsification of records, or
+15
+16
+misrepresentation to the Authority, medical marijuana
+16
+17
+patient licensees, caregiver licensees, or medical
+17
+18
+marijuana business licensees,
+18
+19
+c. any grossly inaccurate or fraudulent reporting,
+19
+20
+d. threatening or harming any medical marijuana patient,
+20
+21
+caregiver, medical practitioner, or employee of the
+21
+22
+Authority,
+22
+23
+e. knowingly or intentionally refusing to permit the
+23
+24
+Authority access to premises or records,
+24
+Req. No. 322 Page 19
+
+1
+f. using a prohibited, hazardous substance for processing
+1
+2
+in a residential area,
+2
+3
+g. criminal acts relating to the operation of a medical
+3
+4
+marijuana business, or
+4
+5
+h. any violations that endanger public health and safety
+5
+6
+or product safety.
+6
+7
+I. In investigating the qualifications of an applicant or a
+7
+8
+licensee, the Authority and municipalities may have access to
+8
+9
+criminal history record information furnished by a criminal justice
+9
+10
+agency subject to any restrictions imposed by such an agency.
+10
+11
+J. The failure of an applicant or licensee to provide the
+11
+12
+requested information by the Authority deadline may be grounds for
+12
+13
+denial of the application.
+13
+14
+K. All applicants and licensees shall submit information to the
+14
+15
+Authority in a full, faithful, truthful, and fair manner. The
+15
+16
+Authority may recommend denial of an application where the applicant
+16
+17
+or licensee made misstatements, omissions, misrepresentations, or
+17
+18
+untruths in the application or in connection with the background
+18
+19
+investigation of the applicant. This type of conduct may be grounds
+19
+20
+for administrative action against the applicant or licensee. Typos
+20
+21
+and scrivener errors shall not be grounds for denial.
+21
+22
+L. A licensed medical marijuana business premises shall be
+22
+23
+subject to and responsible for compliance with applicable provisions
+23
+24
+consistent with the zoning where such business is located as
+24
+Req. No. 322 Page 20
+
+1
+described in the most recent versions of the Oklahoma Uniform
+1
+2
+Building Code, the International Building Code, and the
+2
+3
+International Fire Code, unless granted an exemption by a
+3
+4
+municipality or appropriate code enforcement entity.
+4
+5
+M. All medical marijuana business, medical marijuana research
+5
+6
+facility, medical marijuana education facility, and medical
+6
+7
+marijuana waste disposal facility licensees shall pay the relevant
+7
+8
+licensure fees prior to receiving licensure to operate. Applicants
+8
+9
+and licensees shall remit all required license and application fees,
+9
+10
+including any additional licensing fees, if applicable, in full
+10
+11
+within forty-five (45) days of notification by the Authority.
+11
+12
+Failure to remit such fees shall result in the denial of the
+12
+13
+application.
+13
+14
+N. A medical marijuana business, medical marijuana research
+14
+15
+facility, medical marijuana education facility, or medical marijuana
+15
+16
+waste disposal facility that attempts to renew its license after the
+16
+17
+expiration date of the license shall pay a late renewal fee of Five
+17
+18
+Hundred Dollars ($500.00) per week that the license is expired.
+18
+19
+Late renewal fees are nonrefundable. A license that has been
+19
+20
+expired for more than sixty (60) calendar days shall not be renewed.
+20
+21
+Only license renewal applications submitted at least sixty (60)
+21
+22
+calendar days prior to the expiration date shall be considered
+22
+23
+timely submitted and subject to the provisions of subsection F of
+23
+24
+this section. A medical marijuana business license shall remain
+24
+Req. No. 322 Page 21
+
+1
+unexpired during the pendency of the application for renewal
+1
+2
+provided that such application was timely submitted. The Authority
+2
+3
+shall allow renewal applications to be submitted at least one
+3
+4
+hundred twenty (120) calendar days prior to the expiration date of a
+4
+5
+medical marijuana business license.
+5
+6
+O. Except as provided by this section, immediately upon
+6
+7
+expiration of a license, any medical marijuana business, medical
+7
+8
+marijuana research facility, medical marijuana education facility,
+8
+9
+or medical marijuana waste disposal facility shall cease all
+9
+10
+possession, transfer, or sale of medical marijuana or medical
+10
+11
+marijuana products. Any continued possession, sale, or transfer
+11
+12
+shall subject the business owners and operators to felony
+12
+13
+prosecution pursuant to the Uniform Controlled Dangerous Substances
+13
+14
+Act.
+14
+15
+P. A medical marijuana business license holder shall require
+15
+16
+all individuals employed under his or her license to be issued a
+16
+17
+credential pursuant to the provisions of Section 427.14b of this
+17
+18
+title prior to employment.
+18
+19
+Q. An original medical marijuana business license issued on or
+19
+20
+after June 26, 2018, by the Authority, for a medical marijuana
+20
+21
+commercial grower, a medical marijuana processor, or a medical
+21
+22
+marijuana dispensary shall be deemed to have been grandfathered into
+22
+23
+the location on the date the original license was first issued for
+23
+24
+purposes of determining the authority of the business to conduct and
+24
+Req. No. 322 Page 22
+
+1
+continue the same type of business at that location under a license
+1
+2
+issued by the Authority, except as may be provided in Sections 425
+2
+3
+and 426.1 of this title. Any change in ownership after the original
+3
+4
+medical marijuana business license has been issued by the Authority
+4
+5
+shall be construed by the Authority to be a continuation of the same
+5
+6
+type of business originally licensed at that location. Nothing
+6
+7
+shall authorize the Authority to deny issuance or renewal of a
+7
+8
+license or transfer of license due to a change in ownership for the
+8
+9
+same business location previously licensed, except when a revocation
+9
+10
+is otherwise authorized by law or a protest is made under the
+10
+11
+municipal compliance provisions of Section 426.1 of this title.
+11
+12
+R. A medical marijuana business license holder shall require
+12
+13
+all individuals employed under their his or her license to be issued
+13
+14
+a credential pursuant to the provisions of Section 427.14b of this
+14
+15
+title prior to employment.
+15
+16
+S. The Executive Director of the Authority may promulgate rules
+16
+17
+to implement the provisions of this section including, but not
+17
+18
+limited to, required application materials to be submitted by the
+18
+19
+applicant and utilized by the Authority to determine medical
+19
+20
+marijuana business licensing fees pursuant to this section.
+20
+21
+SECTION 3. This act shall become effective November 1, 2027.
+21
+22
+22
+23
+61-1-322 MSBB 12/14/2026 8:51:53 AM
+23
+24
+24
+Req. No. 322 Page 23
