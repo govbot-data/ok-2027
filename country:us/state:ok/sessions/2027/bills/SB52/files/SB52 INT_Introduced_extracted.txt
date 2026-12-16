@@ -1,0 +1,435 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 52 By: Boren
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to firearms; amending 21 O.S. 2021,
+7
+Section 1273, which relates to minors possessing
+8
+firearms; stating certain criminal negligence;
+8
+providing certain affirmative defense; authorizing
+9
+delay of investigation or arrest in certain
+9
+circumstances; modifying definitions; amending 23
+10
+O.S. 2021, Section 10, which relates to recovery of
+10
+damages; expanding applicability for recovery of
+11
+certain damages; increasing maximum amount of certain
+11
+damages to be awarded; conforming language; updating
+12
+statutory reference; and providing an effective date.
+12
+13
+13
+14
+14
+15
+15
+16
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+16
+17
+SECTION 1. AMENDATORY 21 O.S. 2021, Section 1273, is
+17
+18
+amended to read as follows:
+18
+19
+Section 1273.
+19
+20
+ALLOWING MINORS TO POSSESS FIREARMS
+20
+21
+A. It shall be unlawful for any person within this state to
+21
+22
+sell or give to any child minor any of the arms or weapons
+22
+23
+designated in Section 1272 of this title; provided, the provisions
+23
+24
+of this section shall not prohibit a parent of a child minor or
+24
+Req. No. 1417 Page 1
+
+1
+legal guardian of a child minor, or a person acting with the
+1
+2
+permission of the parent of the child minor or legal guardian of the
+2
+3
+child minor, from giving the child minor a firearm for participation
+3
+4
+in hunting animals or fowl, hunter safety classes, education, and
+4
+5
+training in the safe use and handling of firearms, target shooting,
+5
+6
+skeet, trap, or other sporting events or competitions, except as
+6
+7
+provided in subsection B of this section.
+7
+8
+B. It shall be unlawful for any parent or guardian person to
+8
+9
+intentionally, knowingly, or recklessly permit his or her child a
+9
+10
+minor to possess any of the arms or weapons designated in Section
+10
+11
+1272 of this title, including any firearm, if such parent person is
+11
+12
+aware of a substantial risk that the child minor will use the weapon
+12
+13
+to commit a criminal offense or if the child minor has either been
+13
+14
+adjudicated a delinquent or has been convicted as an adult for any
+14
+15
+criminal offense that contains as an element the threat or use of
+15
+16
+physical force against the person of another.
+16
+17
+C. It shall be unlawful for any child minor to possess any of
+17
+18
+the arms or weapons designated in Section 1272 of this title, except
+18
+19
+firearms used for participation in hunting animals or fowl, hunter
+19
+20
+safety classes, education, and training in the safe use and handling
+20
+21
+of firearms, target shooting, skeet, trap, or other sporting events
+21
+22
+or competitions. Provided, this section shall not authorize the
+22
+23
+possession of such weapons by any person who is subject to the
+23
+24
+provisions of Section 1283 of this title.
+24
+Req. No. 1417 Page 2
+
+1
+D. It shall be criminal negligence for a firearm owner to
+1
+2
+permit a minor to gain access to a readily dischargeable firearm and
+2
+3
+use it to inflict fear of injury or death or inflict injury or death
+3
+4
+upon himself or herself or any other person if the firearm owner:
+4
+5
+1. Failed to secure the firearm; or
+5
+6
+2. Left the firearm in a place where the owner knew or should
+6
+7
+have known the minor could gain access to the firearm.
+7
+8
+E. Any person violating the provisions of this section shall,
+8
+9
+upon conviction, be punished as provided in Section 1276 of this
+9
+10
+title, and, any child minor violating the provisions of this section
+10
+11
+shall be subject to adjudication as a delinquent.
+11
+12
+F. It is an affirmative defense to the prosecution for criminal
+12
+13
+negligence of an adult firearm owner under this section if the owner
+13
+14
+of the firearm proves by a preponderance of the evidence that:
+14
+15
+1. The firearm was stored or left in a securely locked box or
+15
+16
+container or placed in a location that would prevent access to the
+16
+17
+firearm by a minor;
+17
+18
+2. The firearm was temporarily rendered inoperable by a trigger
+18
+19
+lock or other means;
+19
+20
+3. The minor’s access to the firearm was supervised by a person
+20
+21
+older than eighteen (18) years of age and was for hunting, sporting,
+21
+22
+or other lawful purpose;
+22
+23
+4. The minor’s access to the firearm consisted of lawful
+23
+24
+defense of people or property by the minor;
+24
+Req. No. 1417 Page 3
+
+1
+5. Injuries resulted from an accident related to target or
+1
+2
+sport shooting or hunting;
+2
+3
+6. The minor’s access to the firearm was in connection to
+3
+4
+training or service with members of the Armed Forces of the United
+4
+5
+States, National Guard, or state militia, or to police or other law
+5
+6
+enforcement officers incidental to the performance of their official
+6
+7
+duties;
+7
+8
+7. The minor’s access to the firearm was gained by unlawfully
+8
+9
+entering property; or
+9
+10
+8. The minor’s access to the firearm occurred during a time
+10
+11
+when the adult firearm owner was engaged in an agricultural
+11
+12
+enterprise.
+12
+13
+G. A peace officer may delay the investigation or arrest of the
+13
+14
+adult firearm owner suspected of violating the provisions of this
+14
+15
+section in order to permit sufficient time for family to care for a
+15
+16
+deceased or injured family member.
+16
+17
+H. In addition, any person violating the provisions of
+17
+18
+subsection A or B of this section shall be liable for civil damages
+18
+19
+for any injury or death to any person and for any damage to
+19
+20
+property, as provided in Section 10 of Title 23 of the Oklahoma
+20
+21
+Statutes, resulting from any discharge of a firearm by the child
+21
+22
+minor or use of any other weapon that the person had given to the
+22
+23
+child minor or permitted the child minor to possess. Any person
+23
+24
+convicted of violating the provisions of this section after having
+24
+Req. No. 1417 Page 4
+
+1
+been issued a handgun license pursuant to the provisions of the
+1
+2
+Oklahoma Self-Defense Act may be liable for an administrative
+2
+3
+violation as provided in Section 1276 of this title.
+3
+4
+E. I. As used in this section, “child”:
+4
+5
+1. “Minor” means a person under eighteen (18) years of age; and
+5
+6
+2. “Readily dischargeable firearm” means a firearm that is
+6
+7
+loaded with ammunition or in close proximity to accessible
+7
+8
+ammunition, whether or not a round is in the chamber.
+8
+9
+SECTION 2. AMENDATORY 23 O.S. 2021, Section 10, is
+9
+10
+amended to read as follows:
+10
+11
+Section 10. A. The state or any county, city, town, municipal
+11
+12
+corporation, or school district, or any person, corporation, or
+12
+13
+organization, shall be entitled to recover damages in a court of
+13
+14
+competent jurisdiction from a parent or parents of any child minor
+14
+15
+under the age of eighteen (18) years when the child minor is living
+15
+16
+with the parent or parents at the time of the act, and commits any
+16
+17
+criminal or delinquent act resulting in bodily injury to any person
+17
+18
+or damage to or larceny of any property, real, personal, or mixed,
+18
+19
+belonging to the state or a county, city, town, municipal
+19
+20
+corporation, school district, person, corporation, or organization.
+20
+21
+The amount of damages awarded pursuant to this subsection shall not
+21
+22
+exceed Two Thousand Five Hundred Dollars ($2,500.00) Ten Thousand
+22
+23
+Dollars ($10,000.00).
+23
+24
+24
+Req. No. 1417 Page 5
+
+1
+B. Any victim, or the victim’s representative in the event of
+1
+2
+the victim’s death, shall be entitled to recover damages in a court
+2
+3
+of competent jurisdiction from any person convicted of a violation
+3
+4
+of subsection B or D of Section 1273 of Title 21 of the Oklahoma
+4
+5
+Statutes or as otherwise allowed by law.
+5
+6
+SECTION 3. This act shall become effective November 1, 2027.
+6
+7
+7
+8
+61-1-1417 CK 12/15/2026 11:53:13 AM
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1417 Page 6
