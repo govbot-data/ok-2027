@@ -1,0 +1,525 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 54 By: Rader
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to orphaned wells; amending 17 O.S.
+7
+2021, Section 518, as amended by Section 1, Chapter
+8
+367, O.S.L. 2023 (17 O.S. Supp. 2026, Section 518),
+8
+which relates to the Oklahoma Brine Development Act;
+9
+modifying amount of certain proceeds to be used by
+9
+Corporation Commission; modifying amount of funds to
+10
+be placed in Corporation Commission Plugging Fund;
+10
+amending 52 O.S. 2021, Section 310, as amended by
+11
+Section 2, Chapter 367, O.S.L. 2023 (52 O.S. Supp.
+11
+2026, Section 310), which relates to leaking wells;
+12
+modifying amount of certain proceeds to be used by
+12
+Corporation Commission; modifying amount of funds to
+13
+be placed in Corporation Commission Plugging Fund;
+13
+and providing an effective date.
+14
+14
+15
+15
+16
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+16
+17
+SECTION 1. AMENDATORY 17 O.S. 2021, Section 518, as
+17
+18
+amended by Section 1, Chapter 367, O.S.L. 2023 (17 O.S. Supp. 2026,
+18
+19
+Section 518), is amended to read as follows:
+19
+20
+Section 518. A. Any person who drills or operates any well or
+20
+21
+unit for the exploration, development, or production of oil or
+21
+22
+brine, or as an injection or disposal well, within this state, shall
+22
+23
+furnish in writing, on forms approved by the Corporation Commission,
+23
+24
+his or her agreement to drill, operate, and plug wells in compliance
+24
+Req. No. 562 Page 1
+
+1
+with the rules of the Commission and the laws of this state,
+1
+2
+together with evidence of financial ability to comply with the
+2
+3
+requirements for plugging, closure of surface impoundments, removal
+3
+4
+of trash, and equipment as established by the rules of the
+4
+5
+Commission and by law.
+5
+6
+B. To establish evidence of financial ability, the Commission
+6
+7
+shall require an irrevocable commercial letter of credit, cash, a
+7
+8
+cashier’s check, a certificate of deposit, bank joint custody
+8
+9
+receipt, other negotiable instrument, or a blanket surety bond. The
+9
+10
+amount of such letter of credit, cash, cashier’s check, certificate,
+10
+11
+bond, receipt, or other negotiable instrument shall be in the amount
+11
+12
+of Twenty-five Thousand Dollars ($25,000.00) per well. If an
+12
+13
+operator operates more than four wells subject to this requirement,
+13
+14
+the operator may file appropriate evidence of financial ability in a
+14
+15
+blanket amount of One Hundred Thousand Dollars ($100,000.00). Any
+15
+16
+instrument shall constitute an unconditional promise to pay and be
+16
+17
+in a form negotiable by the Commission.
+17
+18
+C. The agreement provided for in subsection A of this section
+18
+19
+shall provide that if the Commission determines that the person
+19
+20
+furnishing the agreement has neglected, failed, or refused to plug
+20
+21
+and abandon, or cause to be plugged and abandoned, or replug any
+21
+22
+well or has neglected, failed, or refused to close any surface
+22
+23
+impoundment or removed or cause to be removed trash and equipment in
+23
+24
+compliance with the rules of the Commission, then the person shall
+24
+Req. No. 562 Page 2
+
+1
+forfeit from his or her bond, letter of credit, or negotiable
+1
+2
+instrument or shall pay to this state, through the Commission, for
+2
+3
+deposit in the State Treasury, a sum equal to the cost of plugging
+3
+4
+the well, closure of any surface impoundment or removal of trash and
+4
+5
+equipment. The Commission may cause the remedial work to be done,
+5
+6
+issuing a warrant in payment of the cost thereof drawn against the
+6
+7
+monies accruing in the State Treasury from the forfeiture or
+7
+8
+payment. In the event that a well on the Commission’s orphaned
+8
+9
+wells list has measurable methane, pursuant to the American Carbon
+9
+10
+Registry standards or pursuant to the standards of other carbon
+10
+11
+registries chosen by the Commission, the Commission may test and
+11
+12
+record the measurements of such emissions from the well pursuant to
+12
+13
+the requirements of the American Carbon Registry or pursuant to the
+13
+14
+standards of other carbon registries chosen by the Commission and
+14
+15
+obtain any carbon credits that may be available for the measured
+15
+16
+emissions. The Commission may use twenty percent (20%) of the
+16
+17
+proceeds received from the sale of carbon credits, which shall be
+17
+18
+deposited into the Oil and Gas Division Revolving Fund, to offset
+18
+19
+the cost of administering the program and testing for methane. The
+19
+20
+Commission may hire an administrator to assist in facilitating the
+20
+21
+program. All funds remaining after testing, administration, and the
+21
+22
+cost to market and secure the credits value thereafter shall be
+22
+23
+placed in the Corporation Commission Plugging Fund. Nothing in this
+23
+24
+section shall prohibit the Commission from transferring an orphaned
+24
+Req. No. 562 Page 3
+
+1
+well, and all associated potential carbon credits, pursuant to the
+1
+2
+Commission’s well transfer program. The Commission may promulgate
+2
+3
+rules as needed to effectuate the capture of emissions and obtaining
+3
+4
+of credits under this section. Any monies accruing in the State
+4
+5
+Treasury by reason of a determination that there has been a
+5
+6
+noncompliance with the provisions of the agreement or the rules of
+6
+7
+the Commission, in excess of the cost of remedial action ordered by
+7
+8
+the Commission, shall be credited to the Oil and Gas Division
+8
+9
+Revolving Fund. The Commission shall also recover any costs arising
+9
+10
+from litigation to enforce this provision. Provided, before a
+10
+11
+person is required to forfeit or pay any monies to the state
+11
+12
+pursuant to this section, the Commission shall notify the person at
+12
+13
+his or her last-known address of the determination of neglect,
+13
+14
+failure, or refusal to plug or replug any well, or close any surface
+14
+15
+impoundment or remove trash and equipment and such person shall have
+15
+16
+ten (10) days from the date of notification within which to commence
+16
+17
+remedial operations. Failure to commence remedial operations shall
+17
+18
+result in forfeiture or payment as provided in this subsection.
+18
+19
+D. If title to property or a well is transferred, the
+19
+20
+transferee shall furnish the evidence of financial ability to plug
+20
+21
+the well and close surface impoundments required by the provisions
+21
+22
+of this section, prior to the transfer.
+22
+23
+23
+24
+24
+Req. No. 562 Page 4
+
+1
+SECTION 2. AMENDATORY 52 O.S. 2021, Section 310, as
+1
+2
+amended by Section 2, Chapter 367, O.S.L. 2023 (52 O.S. Supp. 2026,
+2
+3
+Section 310), is amended to read as follows:
+3
+4
+Section 310. A. If, after notice and hearing, the Corporation
+4
+5
+Commission finds that:
+5
+6
+1. A well drilled for the exploration, development, or
+6
+7
+production of oil or gas, or as an injection or disposal well, is
+7
+8
+abandoned and unplugged or improperly plugged or is causing or is
+8
+9
+likely to cause surface or subsurface pollution of any fresh water
+9
+10
+or is purging or is likely to purge salt water, oil, gas, or other
+10
+11
+deleterious substances onto the surface of the land in the vicinity
+11
+12
+of the well; and
+12
+13
+2. The operator of the well or any other person responsible for
+13
+14
+plugging, replugging, or repairing the well in such manner as is
+14
+15
+necessary to prevent further or future pollution cannot be found or
+15
+16
+is financially unable to pay the cost of performing the work, the
+16
+17
+Commission or any person authorized by the Commission may enter upon
+17
+18
+the land upon which the well is located and plug, replug, or repair
+18
+19
+the well as may be reasonably required to remedy the condition. If
+19
+20
+an emergency exists or if it otherwise appears to the Commission
+20
+21
+that irreparable injury will result if immediate remedial action is
+21
+22
+not taken, such entry upon the land may be made or authorized by the
+22
+23
+Commission without notice or hearing, for the purpose of taking such
+23
+24
+temporary remedial action as the Commission considers necessary to
+24
+Req. No. 562 Page 5
+
+1
+prevent or minimize the injury, pending the giving of notice and
+1
+2
+hearing. The operation shall be conducted in the manner prescribed
+2
+3
+by the Commission.
+3
+4
+B. For the purpose of immediately responding to emergency
+4
+5
+situations within the Commission’s jurisdiction having potentially
+5
+6
+critical environmental or public safety impact, the Commission may
+6
+7
+take whatever necessary action, without notice and hearing,
+7
+8
+including the expenditure of monies from the Corporation Commission
+8
+9
+Plugging Fund, to promptly respond to the emergency. Such emergency
+9
+10
+expenditure shall be made pursuant to the provisions of the Oklahoma
+10
+11
+Central Purchasing Act upon such terms and conditions established by
+11
+12
+the Office of Management and Enterprise Services to accomplish the
+12
+13
+purposes of this section. Thereafter, the Commission shall seek
+13
+14
+reimbursement from the responsible person, firm, or corporation for
+14
+15
+all expenditures made from the Corporation Commission Plugging Fund.
+15
+16
+Any monies received as reimbursement shall be deposited to the
+16
+17
+credit of the Corporation Commission Plugging Fund.
+17
+18
+C. In the event that a well on the Commission’s orphaned wells
+18
+19
+list has measurable methane, pursuant to the American Carbon
+19
+20
+Registry standards or pursuant to the standards of other carbon
+20
+21
+registries chosen by the Commission, the Commission may test and
+21
+22
+record the measurements of such emissions from the well pursuant to
+22
+23
+the requirements of the American Carbon Registry or pursuant to the
+23
+24
+standards of other carbon registries chosen by the Commission and
+24
+Req. No. 562 Page 6
+
+1
+obtain any carbon credits that may be available for the measured
+1
+2
+emissions. The Commission may use twenty percent (20%) of the
+2
+3
+proceeds received from the sale of carbon credits, which shall be
+3
+4
+deposited into the Oil and Gas Division Revolving Fund, to offset
+4
+5
+the cost of administering the program and testing for methane. The
+5
+6
+Commission may hire an administrator to assist in facilitating the
+6
+7
+program. All funds remaining after testing, administration, and the
+7
+8
+cost to market and secure the credits value thereafter shall be
+8
+9
+placed in the Corporation Commission Plugging Fund. Nothing in this
+9
+10
+section shall prohibit the Commission from transferring an orphaned
+10
+11
+well, and all associated potential carbon credits, pursuant to the
+11
+12
+Commission’s well transfer program. The Commission may promulgate
+12
+13
+rules as needed to effectuate the capture of emissions and obtaining
+13
+14
+of credits under this section.
+14
+15
+D. If, at any time, the monies in the Corporation Commission
+15
+16
+Plugging Fund are insufficient to cover the cost of remedial action
+16
+17
+for all wells eligible for plugging, replugging, or repair under
+17
+18
+this statute, the Commission shall prioritize expenditures according
+18
+19
+to degree of actual or potential environmental harm.
+19
+20
+SECTION 3. This act shall become effective November 1, 2027.
+20
+21
+21
+22
+61-1-562 CK 12/16/2026 1:43:50 PM
+22
+23
+23
+24
+24
+Req. No. 562 Page 7

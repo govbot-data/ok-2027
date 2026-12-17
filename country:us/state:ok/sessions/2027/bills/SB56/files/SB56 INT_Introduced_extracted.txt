@@ -1,0 +1,1255 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 56 By: Nice
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to the Oklahoma Juvenile Code;
+7
+amending 10A O.S. 2021, Section 2-1-103, which
+8
+relates to definitions; modifying definitions;
+8
+updating statutory language; updating statutory
+9
+reference; and providing an effective date.
+9
+10
+10
+11
+11
+12
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+12
+13
+SECTION 1. AMENDATORY 10A O.S. 2021, Section 2-1-103, is
+13
+14
+amended to read as follows:
+14
+15
+Section 2-1-103. When used in the Oklahoma Juvenile Code,
+15
+16
+unless the context otherwise requires:
+16
+17
+1. “Adjudicatory hearing” means a hearing to determine whether
+17
+18
+the allegations of a petition filed pursuant to the provisions of
+18
+19
+Chapter 2 of the Oklahoma Juvenile Code are supported by the
+19
+20
+evidence and whether a juvenile should be adjudged to be a ward of
+20
+21
+the court;
+21
+22
+2. “Alternatives to secure detention” means those services and
+22
+23
+facilities which are included in the State Plan for the
+23
+24
+Establishment of Juvenile Detention Services adopted by the Board of
+24
+Req. No. 362 Page 1
+
+1
+Juvenile Affairs and which are used for the temporary detention of
+1
+2
+juveniles in lieu of secure detention in a juvenile detention
+2
+3
+facility;
+3
+4
+3. “Behavioral health” means mental health, substance abuse or
+4
+5
+co-occurring mental health and substance abuse diagnoses, and the
+5
+6
+continuum of mental health, substance abuse, or co-occurring mental
+6
+7
+health and substance abuse treatment;
+7
+8
+4. “Behavioral health facility” means a mental health or
+8
+9
+substance abuse facility as provided for by the Inpatient Mental
+9
+10
+Health and Substance Abuse Treatment of Minors Act;
+10
+11
+5. “Board” means the Board of Juvenile Affairs;
+11
+12
+6. “Child” or “juvenile” means any person under eighteen (18)
+12
+13
+years of age, except for any person charged and convicted for any
+13
+14
+offense specified in the Youthful Offender Act or against whom
+14
+15
+judgment and sentence has been deferred for such offense, or any
+15
+16
+person who is certified as an adult pursuant to any certification
+16
+17
+procedure authorized in the Oklahoma Juvenile Code for any offense
+17
+18
+which results in a conviction or against whom judgment and sentence
+18
+19
+has been deferred for such offense;
+19
+20
+7. “Child or juvenile in need of mental health and substance
+20
+21
+abuse treatment” means a juvenile in need of mental health and
+21
+22
+substance abuse treatment as defined by the Inpatient Mental Health
+22
+23
+and Substance Abuse Treatment of Minors Act;
+23
+24
+24
+Req. No. 362 Page 2
+
+1
+8. “Child or juvenile in need of supervision” means a juvenile
+1
+2
+who:
+2
+3
+a. has repeatedly disobeyed reasonable and lawful
+3
+4
+commands or directives of the parent, legal guardian,
+4
+5
+or other custodian,
+5
+6
+b. is willfully and voluntarily absent from his or her
+6
+7
+home without the consent of the parent, legal
+7
+8
+guardian, or other custodian for a substantial length
+8
+9
+of time or without intent to return,
+9
+10
+c. is willfully and voluntarily absent from school, as
+10
+11
+specified in Section 10-106 of Title 70 of the
+11
+12
+Oklahoma Statutes, if the juvenile is subject to
+12
+13
+compulsory school attendance, or
+13
+14
+d. has been served with an ex parte or final protective
+14
+15
+order pursuant to the Protection from Domestic Abuse
+15
+16
+Act, or
+16
+17
+e. is under twelve (12) years of age and is alleged to
+17
+18
+have committed an act that would constitute a felony
+18
+19
+or misdemeanor offense if committed by a child of
+19
+20
+sufficient age to be adjudicated a delinquent but who
+20
+21
+is not subject to delinquency jurisdiction solely due
+21
+22
+to the child’s age;
+22
+23
+9. “Community-based” means a facility, program or service
+23
+24
+located near the home or family of the juvenile, and programs of
+24
+Req. No. 362 Page 3
+
+1
+community prevention, diversion, supervision and service which
+1
+2
+maintain community participation in their planning, operation, and
+2
+3
+evaluation. These programs may include, but are not limited to,
+3
+4
+medical, educational, vocational, social, and psychological
+4
+5
+guidance, training, counseling, alcoholism treatment, drug
+5
+6
+treatment, prevention and diversion programs, diversion programs for
+6
+7
+first-time offenders, transitional living, independent living and
+7
+8
+other rehabilitative services;
+8
+9
+10. “Community intervention center” means a facility which
+9
+10
+serves as a short-term reception facility to receive and hold
+10
+11
+juveniles for an alleged violation of a municipal ordinance, or
+11
+12
+state law or who are alleged to be in need of supervision, as
+12
+13
+provided for in subsection D of Section 2-7-305 of this title;
+13
+14
+11. “Core community-based” means the following community-based
+14
+15
+facilities, programs or services provided through contract with the
+15
+16
+Office of Juvenile Affairs as provided in Section 2-7-306 of this
+16
+17
+title:
+17
+18
+a. screening, evaluation and assessment which includes a
+18
+19
+face-to-face screening and evaluation to establish
+19
+20
+problem identification and to determine the risk level
+20
+21
+of a child or adolescent and may result in clinical
+21
+22
+diagnosis or diagnostic impression,
+22
+23
+23
+24
+24
+Req. No. 362 Page 4
+
+1
+b. treatment planning which includes preparation of an
+1
+2
+individualized treatment plan which is usually done as
+2
+3
+part of the screening, evaluation and assessment,
+3
+4
+c. treatment plan reviewing which includes a
+4
+5
+comprehensive review and evaluation of the
+5
+6
+effectiveness of the treatment plan,
+6
+7
+d. individual counseling which includes face-to-face,
+7
+8
+one-on-one interaction between a counselor and a
+8
+9
+juvenile to promote emotional or psychological change
+9
+10
+to alleviate the issues, problems, and difficulties
+10
+11
+that led to a referral, including ongoing assessment
+11
+12
+of the status and response of the juvenile to
+12
+13
+treatment as well as psychoeducational intervention,
+13
+14
+e. group counseling which includes a method of treating a
+14
+15
+group of individuals using the interaction between a
+15
+16
+counselor and two or more juveniles or parents or
+16
+17
+guardians to promote positive emotional or behavioral
+17
+18
+change, not including social skills development or
+18
+19
+daily living skills,
+19
+20
+f. family counseling which includes a face-to-face
+20
+21
+interaction between a counselor and the family of the
+21
+22
+juvenile to facilitate emotional, psychological or
+22
+23
+behavior behavioral changes and promote successful
+23
+24
+communication and understanding,
+24
+Req. No. 362 Page 5
+
+1
+g. crisis intervention counseling which includes
+1
+2
+unanticipated, unscheduled face-to-face emergency
+2
+3
+intervention provided by a licensed level provider or
+3
+4
+qualified staff with immediate access to a licensed
+4
+5
+provider to resolve immediate, overwhelming problems
+5
+6
+that severely impair the ability of the juvenile to
+6
+7
+function or maintain in the community,
+7
+8
+h. crisis intervention telephone support which includes
+8
+9
+supportive telephone assistance provided by a licensed
+9
+10
+level provider or qualified staff with immediate
+10
+11
+access to a licensed provider to resolve immediate,
+11
+12
+overwhelming problems that severely impair the ability
+12
+13
+of the juvenile to function or maintain in the
+13
+14
+community,
+14
+15
+i. case management which includes planned linkage,
+15
+16
+advocacy and referral assistance provided in
+16
+17
+partnership with a client to support that client in
+17
+18
+self-sufficiency and community tenure,
+18
+19
+j. case management and home-based services which includes
+19
+20
+that part of case management services dedicated to
+20
+21
+travel for the purpose of linkage, advocacy and
+21
+22
+referral assistance and travel to provide counseling
+22
+23
+and support services to families of children as needed
+23
+24
+24
+Req. No. 362 Page 6
+
+1
+to support specific youth and families in self-
+1
+2
+sufficiency and community tenure,
+2
+3
+k. individual rehabilitative treatment which includes
+3
+4
+face-to-face service provided one-on-one by qualified
+4
+5
+staff to maintain or develop skills necessary to
+5
+6
+perform activities of daily living and successful
+6
+7
+integration into community life, including educational
+7
+8
+and supportive services regarding independent living,
+8
+9
+self-care, social skills regarding development,
+9
+10
+lifestyle changes and recovery principles and
+10
+11
+practices,
+11
+12
+l. group rehabilitative treatment which includes face-to-
+12
+13
+face group services provided by qualified staff to
+13
+14
+maintain or develop skills necessary to perform
+14
+15
+activities of daily living and successful integration
+15
+16
+into community life, including educational and
+16
+17
+supportive services regarding independent living,
+17
+18
+self-care, social skills regarding development,
+18
+19
+lifestyle changes and recovery principles and
+19
+20
+practices,
+20
+21
+m. community-based prevention services which include
+21
+22
+services delivered in an individual or group setting
+22
+23
+by a qualified provider designed to meet the services
+23
+24
+needs of a child or youth and family of the child or
+24
+Req. No. 362 Page 7
+
+1
+youth who has been referred because of identified
+1
+2
+problems in the family or community. The group
+2
+3
+prevention planned activities must shall be focused on
+3
+4
+reducing the risk that individuals will experience
+4
+5
+behavioral, substance abuse or delinquency-related
+5
+6
+problems. Appropriate curriculum-based group
+6
+7
+activities include, but are not limited to, First
+7
+8
+Offender first time offenders groups, prevention and
+8
+9
+relationship enhancement groups, anger management
+9
+10
+groups, life skills groups, substance abuse education
+10
+11
+groups, smoking cessation groups, STD/HIV groups and
+11
+12
+parenting groups,
+12
+13
+n. individual paraprofessional services which include
+13
+14
+services delineated in the treatment plan of the
+14
+15
+juvenile which are necessary for full integration of
+15
+16
+the juvenile into the home and community, but do not
+16
+17
+require a professional level of education and
+17
+18
+experience. Activities include assisting families
+18
+19
+with Medicaid applications, assisting with school and
+19
+20
+General Educational Development (GED) enrollment,
+20
+21
+assisting youth with independent living arrangements,
+21
+22
+providing assistance with educational problems and
+22
+23
+deficiencies, acting as a role model for youth while
+23
+24
+engaging them in community activities, assisting youth
+24
+Req. No. 362 Page 8
+
+1
+in seeking and obtaining employment, providing
+1
+2
+transportation for required appointments and
+2
+3
+activities, participating in recreational activities
+3
+4
+and accessing other required community support
+4
+5
+services necessary for full community integration and
+5
+6
+successful treatment,
+6
+7
+o. tutoring which includes a tutor and student working
+7
+8
+together as a learning team to bring about overall
+8
+9
+academic success, improved self-esteem and increased
+9
+10
+independence as a learner for the student,
+10
+11
+p. community relations which include public or community
+11
+12
+relations activities directed toward the community or
+12
+13
+public at large or any segment of the public to
+13
+14
+encourage understanding, accessibility and use of
+14
+15
+community-based facilities, programs or services,
+15
+16
+q. children’s emergency resource centers that are
+16
+17
+community-based and that may provide emergency care
+17
+18
+and a safe and structured homelike environment or a
+18
+19
+host home for children providing food, clothing,
+19
+20
+shelter and hygiene products to each child served;
+20
+21
+after-school tutoring; counseling services; life-
+21
+22
+skills training; transition services; assessments;
+22
+23
+family reunification; respite care; transportation to
+23
+24
+or from school, doctors’ appointments, visitations and
+24
+Req. No. 362 Page 9
+
+1
+other social, school, court or other activities when
+1
+2
+necessary; and a stable environment for children who
+2
+3
+have been detained as delinquent or in need of
+3
+4
+supervision and temporarily placed by a court, or
+4
+5
+children in crisis who are in custody of the Office of
+5
+6
+Juvenile Affairs if permitted under the Office’s
+6
+7
+policies and regulations or who have been voluntarily
+7
+8
+placed by a parent or custodian during a temporary
+8
+9
+crisis,
+9
+10
+r. transitional living programs which include a
+10
+11
+structured program to help older homeless youth
+11
+12
+achieve self-sufficiency and avoid long-term
+12
+13
+dependence on social services,
+13
+14
+s. community-at-risk services (C.A.R.S.) (CARS) which
+14
+15
+include a program provided to juveniles in custody or
+15
+16
+under the supervision of the Office of Juvenile
+16
+17
+Affairs or a juvenile bureau to prevent out-of-home
+17
+18
+placement and to reintegrate juveniles returning from
+18
+19
+placements. The program shall include, but not be
+19
+20
+limited to, treatment plan development, counseling,
+20
+21
+diagnostic and evaluation services, mentoring,
+21
+22
+tutoring, and supervision of youth in independent
+22
+23
+living,
+23
+24
+24
+Req. No. 362 Page 10
+
+1
+t. first time offender programs which include alternative
+1
+2
+diversion programs, as defined by Section 2-2-404 of
+2
+3
+this title, and
+3
+4
+u. other community-based facilities, programs or services
+4
+5
+designated by the Board as core community-based
+5
+6
+facilities, programs or services;
+6
+7
+12. “Day treatment” means a program which provides intensive
+7
+8
+services to juveniles who reside in their own home, the home of a
+8
+9
+relative, or a foster home. Day treatment programs include
+9
+10
+educational services and may be operated as a part of a residential
+10
+11
+facility;
+11
+12
+13. “Delinquent child or juvenile” means a juvenile who:
+12
+13
+a. has violated any federal or state law or municipal
+13
+14
+ordinance except a traffic statute or traffic
+14
+15
+ordinance or any provision of the Oklahoma Wildlife
+15
+16
+Conservation Code, the Oklahoma Vessel and Motor
+16
+17
+Regulation Registration Act or the Oklahoma Boating
+17
+18
+Safety Regulation Act, or has violated any lawful
+18
+19
+order of the court made pursuant to the provisions of
+19
+20
+the Oklahoma Juvenile Code, or
+20
+21
+b. has habitually violated traffic laws, traffic
+21
+22
+ordinances or boating safety laws or rules, or
+22
+23
+c. has committed an act that would constitute a felony or
+23
+24
+misdemeanor offense if committed by an adult and who
+24
+Req. No. 362 Page 11
+
+1
+was twelve (12) years of age or older when the act was
+1
+2
+committed. Any child who is under twelve (12) years
+2
+3
+of age when he or she is alleged to have committed any
+3
+4
+of the following offenses is within the jurisdiction
+4
+5
+of the juvenile court, which may adjudicate the child
+5
+6
+to be a ward of the court as a delinquent:
+6
+7
+(1) murder in the first degree,
+7
+8
+(2) manslaughter in the first degree,
+8
+9
+(3) robbery with a dangerous weapon or a
+9
+10
+firearm,
+10
+11
+(4) rape by instrumentation,
+11
+12
+(5) forcible sodomy, or
+12
+13
+(6) rape in the first degree.
+13
+14
+In order to ensure the safety and well-being of a
+14
+15
+child who is under twelve (12) years of age, and whose
+15
+16
+conduct, if committed by a child older than twelve
+16
+17
+(12) years of age, would otherwise subject the child
+17
+18
+to the jurisdiction of the juvenile court as a
+18
+19
+delinquent child, the state may initiate proceedings
+19
+20
+pursuant to the Inpatient Mental Health and Substance
+20
+21
+Abuse Treatment of Minors Act or paragraph 8 of this
+21
+22
+section, where the child’s conduct or condition meets
+22
+23
+the statutory criteria for such proceedings;
+23
+24
+24
+Req. No. 362 Page 12
+
+1
+14. “Dispositional hearing” means a hearing to determine the
+1
+2
+order of disposition which should be made with respect to a juvenile
+2
+3
+adjudged to be a ward of the court;
+3
+4
+15. “Executive Director” means the Executive Director of the
+4
+5
+Office of Juvenile Affairs;
+5
+6
+16. “Facility” means a place, an institution, a building or
+6
+7
+part thereof, a set of buildings, or an area whether or not
+7
+8
+enclosing a building or set of buildings which is used for the
+8
+9
+lawful custody and treatment of juveniles. A facility shall not be
+9
+10
+considered a correctional facility subject to the provisions of
+10
+11
+Title 57 of the Oklahoma Statutes;
+11
+12
+17. “Graduated sanctions” means a calibrated system of
+12
+13
+sanctions designed to ensure that juvenile offenders face uniform,
+13
+14
+immediate, and consistent consequences that correspond to the
+14
+15
+seriousness of each offender’s current offense, prior delinquent
+15
+16
+history, and compliance with prior interventions;
+16
+17
+18. “Group home” means a residential facility with a program
+17
+18
+which emphasizes family-style living in a homelike environment.
+18
+19
+Said Such group home may also offer a program within the community
+19
+20
+to meet the specialized treatment needs of its residents. A group
+20
+21
+home shall not be considered a correctional facility subject to the
+21
+22
+provisions of Title 57 of the Oklahoma Statutes;
+22
+23
+19. “Independent living program” means a program designed to
+23
+24
+assist a juvenile to enhance skills and abilities necessary for
+24
+Req. No. 362 Page 13
+
+1
+successful adult living and may include, but shall not be limited
+1
+2
+to, minimal direct staff supervision and supportive services in
+2
+3
+making the arrangements necessary for an appropriate place of
+3
+4
+residence, completing an education, vocational training, obtaining
+4
+5
+employment or other similar services;
+5
+6
+20. “Institution” means a residential facility offering care
+6
+7
+and treatment for more than twenty residents. An institution shall
+7
+8
+not be considered a correctional facility subject to the provisions
+8
+9
+of Title 57 of the Oklahoma Statutes. Said Such institution may:
+9
+10
+a. have a program which includes community participation
+10
+11
+and community-based services, or
+11
+12
+b. be a secure facility with a program exclusively
+12
+13
+designed for a particular category of resident;
+13
+14
+21. “Juvenile detention facility” means a facility which is
+14
+15
+secured by locked rooms, buildings and fences, and meets the
+15
+16
+certification standards of the Office and which is entirely separate
+16
+17
+from any prison, jail, adult lockup, or other adult facility, for
+17
+18
+the temporary care of children. A juvenile detention facility shall
+18
+19
+not be considered a correctional facility subject to the provisions
+19
+20
+of Title 57 of the Oklahoma Statutes;
+20
+21
+22. “Municipal juvenile facility” means a facility other than a
+21
+22
+community intervention center that accepts a child under eighteen
+22
+23
+(18) years of age charged with violating a municipal ordinance and
+23
+24
+meets the requirements of Section 2-2-102 of this title;
+24
+Req. No. 362 Page 14
+
+1
+23. “Office” means the Office of Juvenile Affairs;
+1
+2
+24. “Peer Review” review” means an initial or annual review and
+2
+3
+report to the Office of Juvenile Affairs of the organization,
+3
+4
+programs, records and financial condition of a Youth Services Agency
+4
+5
+by the Oklahoma Association of Youth Services, or another Oklahoma
+5
+6
+nonprofit corporation whose membership consists solely of Youth
+6
+7
+Services Agencies and of whom at least a majority of Youth Services
+7
+8
+Agencies are members. An annual review may consist of a review of
+8
+9
+one or more major areas of the operation of the Youth Services
+9
+10
+Agency being reviewed;
+10
+11
+25. “Person responsible for a juvenile’s health or welfare”
+11
+12
+includes a parent, a legal guardian, a custodian, a foster parent, a
+12
+13
+person eighteen (18) years of age or older with whom the juvenile’s
+13
+14
+parent cohabitates or any other adult residing in the home of the
+14
+15
+child, an agent or employee of a public or private residential home,
+15
+16
+institution or facility, or an owner, operator, or employee of a
+16
+17
+child care facility as defined by Section 402 of Title 10 of the
+17
+18
+Oklahoma Statutes;
+18
+19
+26. “Preliminary inquiry” or “intake” means a mandatory,
+19
+20
+preadjudicatory interview of the juvenile and, if available, the
+20
+21
+parents, legal guardian, or other custodian of the juvenile, which
+21
+22
+is performed by a duly authorized individual to determine whether a
+22
+23
+juvenile comes within the purview of the Oklahoma Juvenile Code,
+23
+24
+24
+Req. No. 362 Page 15
+
+1
+whether nonadjudicatory alternatives are available and appropriate,
+1
+2
+and if the filing of a petition is necessary;
+2
+3
+27. “Probation” means a legal status created by court order
+3
+4
+whereby a delinquent juvenile is permitted to remain outside an
+4
+5
+Office of Juvenile Affairs facility directly or by contract under
+5
+6
+prescribed conditions and under supervision by the Office, subject
+6
+7
+to return to the court for violation of any of the conditions
+7
+8
+prescribed;
+8
+9
+28. “Rehabilitative facility” means a facility maintained by
+9
+10
+the state exclusively for the care, education, training, treatment,
+10
+11
+and rehabilitation of juveniles in need of supervision;
+11
+12
+29. “Responsible adult” means a stepparent, foster parent,
+12
+13
+person related to the juvenile in any manner who is eighteen (18)
+13
+14
+years of age or older, or any person having an obligation and
+14
+15
+authority to care for or safeguard the juvenile in the absence of
+15
+16
+another person who is eighteen (18) years of age or older;
+16
+17
+30. “Secure detention” means the temporary care of juveniles
+17
+18
+who require secure custody in physically restricting facilities:
+18
+19
+a. while under the continuing jurisdiction of the court
+19
+20
+pending court disposition, or
+20
+21
+b. pending placement by the Office of Juvenile Affairs
+21
+22
+after adjudication;
+22
+23
+31. “Secure facility” means a facility, maintained by the state
+23
+24
+exclusively for the care, education, training, treatment, and
+24
+Req. No. 362 Page 16
+
+1
+rehabilitation of delinquent juveniles or youthful offenders which
+1
+2
+relies on locked rooms and buildings, and fences for physical
+2
+3
+restraint in order to control behavior of its residents. A secure
+3
+4
+facility shall not be considered a correctional facility subject to
+4
+5
+the provisions of Title 57 of the Oklahoma Statutes;
+5
+6
+32. “Transitional living program” means a residential program
+6
+7
+that may be attached to an existing facility or operated solely for
+7
+8
+the purpose of assisting juveniles to develop the skills and
+8
+9
+abilities necessary for successful adult living. Said Such program
+9
+10
+may include, but shall not be limited to, reduced staff supervision,
+10
+11
+vocational training, educational services, employment and employment
+11
+12
+training, and other appropriate independent living skills training
+12
+13
+as a part of the transitional living program; and
+13
+14
+33. “Youth Services Agency” means a nonprofit corporation with
+14
+15
+a local board of directors, officers and staff that has been
+15
+16
+designated by the Board as a Youth Services Agency, that is peer
+16
+17
+reviewed annually, and that provides community-based facilities,
+17
+18
+programs or services to juveniles and their families in the youth
+18
+19
+services service area in which it is located.
+19
+20
+SECTION 2. This act shall become effective November 1, 2027.
+20
+21
+21
+22
+61-1-362 BLB 12/16/2026 4:49:05 PM
+22
+23
+23
+24
+24
+Req. No. 362 Page 17

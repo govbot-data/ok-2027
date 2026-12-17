@@ -1,0 +1,370 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE JOINT
+3
+RESOLUTION 2 By: Grellner
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+A Joint Resolution directing the Secretary of State
+7
+to refer to the people for their approval or
+8
+rejection a proposed amendment to Section 21 of
+8
+Article V, which relates to the Board of Legislative
+9
+Compensation and legislator pay, and a proposed
+9
+amendment adding a new Section 21A to Article V of
+10
+the Oklahoma Constitution; eliminating the Board on
+10
+Legislative Compensation; setting legislator salaries
+11
+based on certain date; providing procedures for
+11
+referral of question to voters; prescribing certain
+12
+General Elections for voting; providing ballot title;
+12
+and directing filing.
+13
+13
+14
+14
+15
+BE IT RESOLVED BY THE SENATE AND THE HOUSE OF REPRESENTATIVES OF THE
+15
+16
+1ST SESSION OF THE 61ST OKLAHOMA LEGISLATURE:
+16
+17
+SECTION 1. The Secretary of State shall refer to the people for
+17
+18
+their approval or rejection, as and in the manner provided by law,
+18
+19
+the following proposed amendment to Section 21 of Article V of the
+19
+20
+Oklahoma Constitution to read as follows:
+20
+21
+Section 21. A. The Legislature shall enact laws to prohibit
+21
+22
+members of the Legislature from engaging in activities or having
+22
+23
+interests which conflict with the proper discharge of their duties
+23
+24
+and responsibilities.
+24
+Req. No. 1221 Page 1
+
+1
+B. The Board on Legislative Compensation is hereby created.
+1
+2
+Said Board shall be composed of five members appointed by the
+2
+3
+Governor, two members appointed by the President Pro Tempore of the
+3
+4
+Senate, and two members appointed by the Speaker of the House of
+4
+5
+Representatives. The members appointed by the Governor shall be
+5
+6
+from religious organizations, communications media, nonstate-
+6
+7
+supported educational institutions, labor organizations, and retail
+7
+8
+business; the members appointed by the President Pro Tempore of the
+8
+9
+Senate shall be from agricultural and civic organizations; and the
+9
+10
+members appointed by the Speaker of the House of Representatives
+10
+11
+shall be from manufacturing and from professional fields not
+11
+12
+otherwise specified. No member of the Legislature may be appointed
+12
+13
+to or serve on the Board. In addition to the members above provided
+13
+14
+for, the Chairman of the Oklahoma Tax Commission and the Director of
+14
+15
+State Finance shall serve as ex officio nonvoting members of said
+15
+16
+Board. The Chairman of said Board shall be designated by the
+16
+17
+Governor. Members of the Legislature shall receive such
+17
+18
+compensation as shall be fixed by the Board on Legislative
+18
+19
+Compensation. If a member of the Legislature is incarcerated due to
+19
+20
+being charged with a criminal offense and subsequently is found
+20
+21
+guilty of the offense or pleads guilty or nolo contendere to the
+21
+22
+offense, the legislator shall return to the state any compensation
+22
+23
+the legislator received from the state while the legislator was
+23
+24
+incarcerated prior to the guilty verdict or plea or nolo contendere
+24
+Req. No. 1221 Page 2
+
+1
+plea and shall not receive any compensation from the state during
+1
+2
+any incarceration following such verdict or plea. Said Board shall
+2
+3
+each two years review the compensation paid to the members of the
+3
+4
+Legislature and shall be empowered to change such compensation; such
+4
+5
+change to become effective on the fifteenth day following the
+5
+6
+succeeding general election. The members of the Board shall serve
+6
+7
+without compensation, but shall be entitled to receive necessary
+7
+8
+travel and subsistence expense as provided by law for other state
+8
+9
+officers.
+9
+10
+SECTION 2. The Secretary of State shall refer to the people for
+10
+11
+their approval or rejection, as and in the manner provided by law,
+11
+12
+the following proposed amendment to the Oklahoma Constitution by
+12
+13
+adding a new Section 21A to Article V to read as follows:
+13
+14
+Section 21A. A. Except as otherwise provided by this section,
+14
+15
+compensation for legislators shall be fixed at the amount in effect
+15
+16
+as of November 1, 2026.
+16
+17
+B. The Legislature may submit a question for modifications to
+17
+18
+the salary amounts for legislators to a vote of the people to occur
+18
+19
+in the year of a General Election which also occurs during the year
+19
+20
+of the election for the office of President of the United States.
+20
+21
+C. The question shall be submitted using either a Joint
+21
+22
+Resolution or a bill, but the measure shall not be presented to the
+22
+23
+Governor for action.
+23
+24
+24
+Req. No. 1221 Page 3
+
+1
+D. If a majority of the people approve the proposal at the
+1
+2
+applicable General Election, the salary of legislators shall remain
+2
+3
+in effect until any further modification to such salary amount in
+3
+4
+the manner prescribed by this section.
+4
+5
+E. The methods prescribed by this section shall be exclusive
+5
+6
+and the salary of legislators shall not be modified using any other
+6
+7
+procedure.
+7
+8
+SECTION 3. The Ballot Title for the proposed Constitutional
+8
+9
+amendment as set forth in SECTIONS 1 and 2 of this resolution shall
+9
+10
+be in the following form:
+10
+11
+BALLOT TITLE
+11
+12
+Legislative Referendum No. ____ State Question No. ____
+12
+13
+THE GIST OF THE PROPOSITION IS AS FOLLOWS:
+13
+14
+This measure amends the Oklahoma Constitution. It amends
+14
+15
+Section 21 of Article 5 and it would create a new Section 21A of
+15
+16
+Article 5. It would eliminate the Board on Legislative
+16
+17
+Compensation. Salaries for legislators would be fixed at the
+17
+18
+amount in effect as of November 1, 2026, unless modified using a
+18
+19
+new process. In any year in which the General Election is also
+19
+20
+the year of the Presidential Election, the Legislature could
+20
+21
+submit a question to modify the salary of legislators to a vote
+21
+22
+of the people. The proposal could be contained in either a
+22
+23
+joint resolution or a bill, but it would not be sent to the
+23
+24
+Governor. Instead, the measure would always be a state
+24
+Req. No. 1221 Page 4
+
+1
+question. If a majority of voters approve the modification, the
+1
+2
+salary amount would be in effect until any other changes were
+2
+3
+made. All changes to legislator salaries would have to be
+3
+4
+approved using this method.
+4
+5
+SHALL THE PROPOSAL BE APPROVED?
+5
+6
+FOR THE PROPOSAL — YES _____________
+6
+7
+AGAINST THE PROPOSAL — NO _____________
+7
+8
+SECTION 4. The President Pro Tempore of the Senate shall,
+8
+9
+immediately after the passage of this resolution, prepare and file
+9
+10
+one copy thereof, including the Ballot Title set forth in SECTION 3
+10
+11
+hereof, with the Secretary of State and one copy with the Attorney
+11
+12
+General.
+12
+13
+13
+14
+61-1-1221 BRC 12/16/2026 2:08:54 PM
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1221 Page 5
