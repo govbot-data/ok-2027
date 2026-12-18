@@ -1,0 +1,669 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 66 By: Coleman
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to incentives; amending 68 O.S. 2021,
+6
+Sections 4303, 4304, 4305, and 4308, which relate to
+7
+the Oklahoma Quality Events Incentive Act; modifying
+7
+definitions; expanding eligible expenses; prescribing
+8
+limit on incentive payment for certain quality event;
+8
+updating statutory language; updating statutory
+9
+references; and declaring an emergency.
+9
+10
+10
+11
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+11
+12
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 4303, is
+12
+13
+amended to read as follows:
+13
+14
+Section 4303. As used in the Oklahoma Quality Events Incentive
+14
+15
+Act:
+15
+16
+1. “Certified sponsor” means an entity or organization
+16
+17
+authorized to promote and conduct a quality event, which is
+17
+18
+incurring expenses for the promotion of such event to be conducted
+18
+19
+within the corporate limits of an eligible municipality or an
+19
+20
+unincorporated area within a county;
+20
+21
+2. “Economic impact study” means a study which includes:
+21
+22
+a. a description and, if applicable, history of the
+22
+23
+quality event,
+23
+24
+24
+Req. No. 892 Page 1
+
+1
+b. information regarding the site selection process for
+1
+2
+the quality event,
+2
+3
+c. an estimate of the expenses anticipated to be incurred
+3
+4
+in connection with hosting the quality event,
+4
+5
+d. an estimate of the total gross sales made by vendors
+5
+6
+during any period of time during which no quality
+6
+7
+event activity occurs,
+7
+8
+e. a detailed estimate of the anticipated increase in
+8
+9
+sales tax revenue directly attributable to the quality
+9
+10
+event, and
+10
+11
+f. the general economic impact likely to occur as a
+11
+12
+result of the preparation for, occurrence of, and any
+12
+13
+activity occurring in connection with the dissolution
+13
+14
+of, a quality event;
+14
+15
+3. “Eligible local support amounts” means:
+15
+16
+a. any payment made by a local government entity or
+16
+17
+transfer of monies from the general fund or transfer
+17
+18
+of tax revenues derived from a locally imposed tax to
+18
+19
+a certified sponsor for the purpose of attracting,
+19
+20
+promoting, advertising, organizing, conducting, or
+20
+21
+otherwise supporting a quality event, or
+21
+22
+b. any direct payment made by a certified sponsor to a
+22
+23
+for-profit or nonprofit entity, other than the host
+23
+24
+community, for the purpose of attracting, promoting,
+24
+Req. No. 892 Page 2
+
+1
+advertising, organizing, conducting, or otherwise
+1
+2
+supporting a quality event;
+2
+3
+4. “Event history” means:
+3
+4
+a. historical information on the event including past
+4
+5
+locations of the event,
+5
+6
+b. a description of previous attempts by the host
+6
+7
+community to secure the event,
+7
+8
+c. information regarding attempts by other communities to
+8
+9
+recruit the event, and
+9
+10
+d. if applicable, the competitive bidding process for
+10
+11
+securing the event by the host community;
+11
+12
+5. “Host community” means any county, incorporated city or
+12
+13
+town, or any combination of counties, incorporated cities or towns
+13
+14
+of the state which are authorized by their respective governing
+14
+15
+bodies to host or assist in the presentation of a quality event;
+15
+16
+6. “Incremental sales tax revenue” means the amount of
+16
+17
+additional state sales tax revenue collected as a result of the
+17
+18
+quality event, as determined by an economic impact study verified by
+18
+19
+the Oklahoma Tax Commission;
+19
+20
+7. “New event” means a quality event which did not occur within
+20
+21
+a period of twenty-four (24) months prior to the month during which
+21
+22
+a quality event is held;
+22
+23
+7. “Projected incremental sales tax revenue” means the amount
+23
+24
+of additional state sales tax revenue that is projected to occur as
+24
+Req. No. 892 Page 3
+
+1
+a result of the quality event, as determined by an economic impact
+1
+2
+study verified by the Oklahoma Tax Commission;
+2
+3
+8. “Quality event” means:
+3
+4
+a. a new event or a meeting of a nationally recognized
+4
+5
+organization or its members,
+5
+6
+b. a new or existing event that is a national,
+6
+7
+international, or world championship, or
+7
+8
+c. a new or existing event that is managed or produced by
+8
+9
+an Oklahoma-based national or international
+9
+10
+organization, or
+10
+11
+d. any new or existing event designated by an
+11
+12
+incorporated city or town as a quality event
+12
+13
+regardless of whether it meets the conditions
+13
+14
+prescribed by subparagraph a, b, or c of this
+14
+15
+paragraph. Provided, such city or town may only
+15
+16
+designate one quality event each year and such city or
+16
+17
+town or a certified sponsor shall invest a minimum of
+17
+18
+Five Thousand Dollars ($5,000.00) in promoting,
+18
+19
+marketing, or signage associated with the event in
+19
+20
+order for the event to qualify under this
+20
+21
+subparagraph;
+21
+22
+9. “Recurring event” means a quality event which occurred at
+22
+23
+least once within the twenty-four (24) months prior to the month
+23
+24
+during which a quality event is held;
+24
+Req. No. 892 Page 4
+
+1
+10. “State sales tax revenue” means the proceeds from the state
+1
+2
+sales tax levy imposed pursuant to Section 1354 of this title upon
+2
+3
+taxable transactions occurring as a result of the quality event, as
+3
+4
+determined by an economic impact study verified by the Oklahoma Tax
+4
+5
+Commission; and
+5
+6
+11. “Vendors” means those persons or business entities making
+6
+7
+taxable sales of tangible personal property or services as a result
+7
+8
+of the quality event, as determined by an economic impact study
+8
+9
+verified by the Oklahoma Tax Commission and, unless the context
+9
+10
+otherwise requires, shall have the same meaning as defined by
+10
+11
+Section 1352 of this title.
+11
+12
+SECTION 2. AMENDATORY 68 O.S. 2021, Section 4304, is
+12
+13
+amended to read as follows:
+13
+14
+Section 4304. A. Not later than thirty (30) days prior to the
+14
+15
+initial date of a quality event, a host community may designate:
+15
+16
+1. The dates during which a quality event will be hosted; and
+16
+17
+2. The type of expenses eligible for distribution of captured
+17
+18
+revenues to the host community including, but not limited to,
+18
+19
+advertising, facility rental, promotional materials and security,
+19
+20
+equipment rental or purchase of equipment that will be owned by the
+20
+21
+host community, professional services, musical talent and
+21
+22
+production, and safety and security equipment and services including
+22
+23
+services provided by local fire and police departments.
+23
+24
+24
+Req. No. 892 Page 5
+
+1
+B. Any designation made by a host community for purposes of the
+1
+2
+Oklahoma Quality Events Incentive Act shall be made pursuant to an
+2
+3
+ordinance or resolution duly adopted by the governing body of the
+3
+4
+host community.
+4
+5
+C. A host community may only designate one quality event during
+5
+6
+the time frame in which a designated quality event will occur.
+6
+7
+D. Within sixty (60) days of the date on which the host
+7
+8
+community adopts an ordinance or resolution pursuant to subsection A
+8
+9
+B of this section, such host community shall submit to the Oklahoma
+9
+10
+Tax Commission, on such forms as the Tax Commission may prescribe, a
+10
+11
+copy of such ordinance or resolution, an economic impact study, and
+11
+12
+the event history. The Oklahoma Tax Commission shall designate a
+12
+13
+single employee or division responsible for processing information,
+13
+14
+making determinations, and any other duties related to the Oklahoma
+14
+15
+Quality Events Incentive Act.
+15
+16
+E. Within sixty (60) days from the date of receipt of the
+16
+17
+information from the host community as required by subsection D of
+17
+18
+this section, the Tax Commission shall approve or disapprove, in
+18
+19
+whole or in part, the submission and analysis of the required
+19
+20
+information. The Oklahoma Department of Commerce and the Oklahoma
+20
+21
+Tourism and Recreation Department shall provide such assistance and
+21
+22
+information as requested by the Tax Commission.
+22
+23
+SECTION 3. AMENDATORY 68 O.S. 2021, Section 4305, is
+23
+24
+amended to read as follows:
+24
+Req. No. 892 Page 6
+
+1
+Section 4305. A. The host community shall provide to the
+1
+2
+Oklahoma Tax Commission detailed information disclosing the total
+2
+3
+amount of eligible local support amounts for purposes of determining
+3
+4
+the amount of incremental state sales tax revenue that may be paid
+4
+5
+to a host community in which a quality event occurs.
+5
+6
+B. The Tax Commission shall verify the amount of eligible local
+6
+7
+support amounts prior to making any payment to a host community.
+7
+8
+C. After the conclusion of an event, the host community shall
+8
+9
+provide information related to the event, such as attendance
+9
+10
+figures, financial information, or other public information held by
+10
+11
+the host community that the Tax Commission considers necessary to
+11
+12
+evaluate the actual economic impact of the event.
+12
+13
+D. The Tax Commission shall compare the total amount of
+13
+14
+eligible local support amounts with the total amount of projected
+14
+15
+incremental state sales tax revenues remitted by vendors, such
+15
+16
+revenues to be established through the economic impact study.
+16
+17
+E. If the Tax Commission determines through an analysis of the
+17
+18
+economic impact study that the total amount of incremental state
+18
+19
+sales tax revenues is zero, no payment shall be made to a host
+19
+20
+community.
+20
+21
+F. If the Tax Commission determines through an analysis of the
+21
+22
+economic impact study that the total amount of projected incremental
+22
+23
+state sales tax revenues is greater than zero, but less than the
+23
+24
+total amount of eligible local support amounts, the Tax Commission
+24
+Req. No. 892 Page 7
+
+1
+shall make payment, subject to the limitations of subsection I H of
+1
+2
+this section, to the host community of the quality event in an
+2
+3
+amount equal to the projected incremental state sales tax revenues.
+3
+4
+G. F. If the Tax Commission determines through an analysis of
+4
+5
+the economic impact study that the total amount of projected
+5
+6
+incremental state sales tax revenues is at least equal to the amount
+6
+7
+of eligible local support amounts, the Tax Commission shall make
+7
+8
+payment, subject to the limitations of subsection I H of this
+8
+9
+section, to the host community in which the quality event occurs in
+9
+10
+an amount equal to, but not greater than, the eligible local support
+10
+11
+amounts.
+11
+12
+H. G. No payment shall be made to any host community from a
+12
+13
+source other than the projected incremental state sales tax
+13
+14
+revenues, if any, derived from state sales tax remittances of
+14
+15
+vendors as a result of the quality event, as determined by an
+15
+16
+economic impact study verified by the Oklahoma Tax Commission.
+16
+17
+I. No H. Regardless of the amount of eligible local support
+17
+18
+paid by the host community or certified sponsor, no payment shall be
+18
+19
+made to any host community in excess of:
+19
+20
+1. Two Hundred Fifty Thousand Dollars ($250,000.00) for a
+20
+21
+single quality event regardless of the amount of eligible local
+21
+22
+support paid by the host community defined pursuant to subparagraphs
+22
+23
+a through c of paragraph 8 of Section 4303 of this title; or
+23
+24
+24
+Req. No. 892 Page 8
+
+1
+2. One Hundred Thousand Dollars ($100,000.00) for a single
+1
+2
+quality event defined pursuant to subparagraph d of paragraph 8 of
+2
+3
+Section 4303 of this title.
+3
+4
+SECTION 4. AMENDATORY 68 O.S. 2021, Section 4308, is
+4
+5
+amended to read as follows:
+5
+6
+Section 4308. After the conclusion of a quality event for which
+6
+7
+the Oklahoma Tax Commission has given approval pursuant to
+7
+8
+subsection E of Section 4 of this act 4304 of this title, and within
+8
+9
+the time limit prescribed by Section 5 of this act, the Tax
+9
+10
+Commission shall utilize the amount of projected incremental sales
+10
+11
+tax revenues derived from the levy of the state sales tax imposed
+11
+12
+pursuant to Section 1354 of Title 68 of the Oklahoma Statutes this
+12
+13
+title necessary to make payment to a host community based upon
+13
+14
+eligible local support payments according to the requirements of
+14
+15
+Section 5 of this act 4305 of this title.
+15
+16
+SECTION 5. It being immediately necessary for the preservation
+16
+17
+of the public peace, health, or safety, an emergency is hereby
+17
+18
+declared to exist, by reason whereof this act shall take effect and
+18
+19
+be in full force from and after its passage and approval.
+19
+20
+20
+21
+61-1-892 BRC 12/17/2026 4:01:11 PM
+21
+22
+22
+23
+23
+24
+24
+Req. No. 892 Page 9
