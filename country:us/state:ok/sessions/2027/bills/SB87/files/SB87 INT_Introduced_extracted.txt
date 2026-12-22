@@ -1,0 +1,808 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 87 By: Hines
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to student discipline; amending 70
+7
+O.S. 2021, Section 6-149.7, which relates to
+8
+suspension for certain actions against an education
+8
+employee or volunteer; directing students in certain
+9
+grades who commit certain acts to be subject to
+9
+certain suspension; allowing a school district
+10
+superintendent to modify certain term of suspension;
+10
+amending 70 O.S. 2021, Section 24-101.3, which
+11
+relates to out-of-school suspension for certain
+11
+actions; providing for suspension of students in
+12
+certain grades who commit certain acts against an
+12
+education employee or volunteer; providing graduated
+13
+terms of suspension; requiring virtual instruction to
+13
+be provided to students in certain suspension;
+14
+allowing a school district superintendent to modify
+14
+certain term of suspension; providing certain
+15
+construction; updating statutory language; updating
+15
+statutory references; providing an effective date;
+16
+and declaring an emergency.
+16
+17
+17
+18
+18
+19
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+19
+20
+SECTION 1. AMENDATORY 70 O.S. 2021, Section 6-149.7, is
+20
+21
+amended to read as follows:
+21
+22
+Section 6-149.7. A. No student enrolled in a school shall
+22
+23
+assault, attempt to cause physical bodily injury, or act in a manner
+23
+24
+that could reasonably cause bodily injury to an education employee
+24
+Req. No. 449 Page 1
+
+1
+or a person who is volunteering for the school. Any student in
+1
+2
+grades three through five who violates the provisions of this
+2
+3
+section shall be subject to suspension as provided for in Section
+3
+4
+24-101.3 of this title. The term of suspension may be modified by
+4
+5
+the school district superintendent on a case-by-case basis. Any
+5
+6
+student in grades six through twelve who violates the provisions of
+6
+7
+this section shall be subject to out-of-school suspension as
+7
+8
+provided for in Section 24-101.3 of this title. This section shall
+8
+9
+be in addition to and does not limit the criminal liability of a
+9
+10
+person who causes or commits an assault, battery, or assault and
+10
+11
+battery upon a school employee as provided for in Section 650.7 of
+11
+12
+Title 21 of the Oklahoma Statutes.
+12
+13
+B. No education employee shall be liable for the use of
+13
+14
+necessary and reasonable force to control and discipline a student
+14
+15
+during the time the student is in attendance at the school or in
+15
+16
+transit to or from the school, or any other function authorized by
+16
+17
+the school district.
+17
+18
+SECTION 2. AMENDATORY 70 O.S. 2021, Section 24-101.3, is
+18
+19
+amended to read as follows:
+19
+20
+Section 24-101.3. A. Any student who is guilty of an act
+20
+21
+described in paragraph 1 of subsection C of this section may be
+21
+22
+suspended out-of-school in accordance with the provisions of this
+22
+23
+section. Each school district board of education shall adopt a
+23
+24
+policy with procedures which provides for out-of-school suspension
+24
+Req. No. 449 Page 2
+
+1
+of students. The policy shall address the term of the out-of-school
+1
+2
+suspension, provide an appeals process as described in subsection B
+2
+3
+of this section, and provide that before a student is suspended out-
+3
+4
+of-school, the school or district administration shall consider and
+4
+5
+apply, if appropriate, alternative in-school placement options that
+5
+6
+are not to be considered suspension, such as placement in an
+6
+7
+alternative school setting, reassignment to another classroom, or
+7
+8
+in-school detention. The policy shall address education for
+8
+9
+students subject to the provisions of subsection D of this section
+9
+10
+and whether participation in extracurricular activities shall be
+10
+11
+permitted.
+11
+12
+B. 1. Students suspended out-of-school for ten (10) or fewer
+12
+13
+days shall have the right to appeal the decision of the
+13
+14
+administration as provided in the policy required in subsection A of
+14
+15
+this section. The policy shall specify whether appeals for short-
+15
+16
+term suspensions as provided in this subsection shall be to a local
+16
+17
+committee composed of district administrators or teachers or both,
+17
+18
+or to the district board of education. Upon full investigation of
+18
+19
+the matter, the committee or board shall determine the guilt or
+19
+20
+innocence of the student and the reasonableness of the term of the
+20
+21
+out-of-school suspension. If the policy requires appeals for short-
+21
+22
+term suspensions to a committee, the policy adopted by the board
+22
+23
+may, but is not required to, provide for appeal of the committee’s
+23
+24
+decision to the board.
+24
+Req. No. 449 Page 3
+
+1
+2. Students suspended out-of-school for more than ten (10) days
+1
+2
+and students suspended pursuant to the provisions of paragraph 2 of
+2
+3
+subsection C of this section may request a review of the suspension
+3
+4
+with the administration of the district. If the administration does
+4
+5
+not withdraw the suspension, the student shall have the right to
+5
+6
+appeal the decision of the administration to the district board of
+6
+7
+education. Except as otherwise provided for in paragraph 2 of
+7
+8
+subsection C of this section, no out-of-school suspension shall
+8
+9
+extend beyond the current semester and the succeeding semester.
+9
+10
+Upon full investigation of the matter, the board of education shall
+10
+11
+determine the guilt or innocence of the student and the
+11
+12
+reasonableness of the term of the out-of-school suspension. A board
+12
+13
+of education may conduct the hearing and render the final decision
+13
+14
+or may appoint a hearing officer to conduct the hearing and render
+14
+15
+the final decision. The decision of the district board of education
+15
+16
+or the hearing officer, if applicable, shall be final.
+16
+17
+C. 1. Students who are guilty of any of the following acts may
+17
+18
+be suspended out-of-school by the administration of the school or
+18
+19
+district:
+19
+20
+a. violation of a school regulation,
+20
+21
+b. possession of an intoxicating alcoholic beverage, low-
+21
+22
+point beer, as defined by Section 163.2 of Title 37 of
+22
+23
+the Oklahoma Statutes, or missing or stolen property
+23
+24
+if the property is reasonably suspected to have been
+24
+Req. No. 449 Page 4
+
+1
+taken from a student, a school employee, or the school
+1
+2
+during school activities, and
+2
+3
+c. possession of a dangerous weapon or a controlled
+3
+4
+dangerous substance while on or within two thousand
+4
+5
+(2,000) feet of public school property, or at a school
+5
+6
+event, as defined in the Uniform Controlled Dangerous
+6
+7
+Substances Act. Possession of a firearm shall result
+7
+8
+in out-of-school suspension as provided in paragraph 2
+8
+9
+of this subsection.
+9
+10
+2. Any student found in possession of a firearm while on any
+10
+11
+public school property or while in any school bus or other vehicle
+11
+12
+used by a public school for transportation of students or teachers
+12
+13
+shall be suspended out-of-school for a period of not less than one
+13
+14
+(1) year, to be determined by the district board of education
+14
+15
+pursuant to the provisions of this section. The term of the
+15
+16
+suspension may be modified by the district superintendent on a case-
+16
+17
+by-case basis. For purposes of this paragraph, the term “firearm”
+17
+18
+shall mean and include all weapons as defined by 18 U.S.C., Section
+18
+19
+921.
+19
+20
+3. a. Any student in grades three through five found to have
+20
+21
+assaulted, attempted to cause physical bodily injury,
+21
+22
+or acted in a manner that could reasonably cause
+22
+23
+bodily injury to a school employee or a person
+23
+24
+volunteering for a school as prohibited pursuant to
+24
+Req. No. 449 Page 5
+
+1
+Section 6-149.7 of this title shall be suspended in
+1
+2
+the following manner:
+2
+3
+(1) a three-day in-school suspension for the first
+3
+4
+offense occurring in any given school year,
+4
+5
+(2) a seven-day out-of-school suspension for the
+5
+6
+second offense occurring in any given school
+6
+7
+year, and
+7
+8
+(3) out-of-school suspension for the remainder of the
+8
+9
+school year for a third offense occurring in any
+9
+10
+given school year. The school district shall
+10
+11
+provide the student with virtual instruction
+11
+12
+during the period of suspension.
+12
+13
+b. Terms of suspension provided for in subparagraph a of
+13
+14
+this paragraph may be modified by the school district
+14
+15
+superintendent on a case-by-case basis.
+15
+16
+4. Any student in grades six through twelve found to have
+16
+17
+assaulted, attempted to cause physical bodily injury, or acted in a
+17
+18
+manner that could reasonably cause bodily injury to a school
+18
+19
+employee or a person volunteering for a school as prohibited
+19
+20
+pursuant to Section 6-146 6-149.7 of this title shall be suspended
+20
+21
+for the remainder of the current semester and the next consecutive
+21
+22
+semester, to be determined by the board of education pursuant to the
+22
+23
+provisions of this section. The term of the suspension may be
+23
+24
+modified by the district superintendent on a case-by-case basis.
+24
+Req. No. 449 Page 6
+
+1
+D. At its discretion a school district may provide an education
+1
+2
+plan for students suspended out-of-school for five (5) or fewer days
+2
+3
+pursuant to the provisions of this subsection. The following
+3
+4
+provisions of this subsection shall apply to students who are
+4
+5
+suspended out-of-school for more than five (5) days and who are
+5
+6
+guilty of acts listed in subparagraphs a and b of paragraph 1 of
+6
+7
+subsection C of this section. Upon the out-of-school suspension,
+7
+8
+the parent or legal guardian of a student suspended out-of-school
+8
+9
+pursuant to the provisions of this subsection shall be responsible
+9
+10
+for the provision of a supervised, structured environment in which
+10
+11
+the parent or legal guardian shall place the student and bear
+11
+12
+responsibility for monitoring the student’s educational progress
+12
+13
+until the student is readmitted into school. The school
+13
+14
+administration shall provide the student with an education plan
+14
+15
+designed for the eventual reintegration of the student into school
+15
+16
+which provides only for the core units in which the student is
+16
+17
+enrolled. A copy of the education plan shall also be provided to
+17
+18
+the student’s parent or legal guardian. For the purposes of this
+18
+19
+section, the core units shall consist of the minimum English,
+19
+20
+mathematics, science, social studies, and art units required by the
+20
+21
+State Board of Education for grade completion in grades kindergarten
+21
+22
+through eight and for high school graduation in grades nine through
+22
+23
+twelve. The plan shall set out the procedure for education and
+23
+24
+shall address academic credit for work satisfactorily completed.
+24
+Req. No. 449 Page 7
+
+1
+E. A student who has been suspended out-of-school from a public
+1
+2
+or private school in the State of Oklahoma this state or another
+2
+3
+state for a violent act or an act showing deliberate or reckless
+3
+4
+disregard for the health or safety of faculty or other students
+4
+5
+shall not be entitled to enroll in a public school of this state,
+5
+6
+and no public school shall be required to enroll the student, until
+6
+7
+the terms of the suspension have been met or the time of suspension
+7
+8
+has expired.
+8
+9
+F. 1. No public school of this state shall be required to
+9
+10
+provide education services in the regular school setting to any
+10
+11
+student who has been:
+11
+12
+a. adjudicated as a delinquent for an offense defined as
+12
+13
+a violent crime in Section 571 of Title 57 of the
+13
+14
+Oklahoma Statutes,
+14
+15
+b. convicted as an adult of an offense defined as a
+15
+16
+violent crime in Section 571 of Title 57 of the
+16
+17
+Oklahoma Statutes,
+17
+18
+c. who has been removed from a public or private school
+18
+19
+in the State of Oklahoma this state or another state
+19
+20
+by administrative or judicial process for a violent
+20
+21
+act or an act showing deliberate or reckless disregard
+21
+22
+for the health or safety of faculty or other students,
+22
+23
+d. suspended as provided for in paragraph 3 of subsection
+23
+24
+C of this section, or
+24
+Req. No. 449 Page 8
+
+1
+e. has been removed from a public or private school in
+1
+2
+the this state or another state by administrative or
+2
+3
+judicial process for an act of using electronic
+3
+4
+communication, as defined in Section 24-100.3 of this
+4
+5
+title, with intent to terrify, intimidate or harass,
+5
+6
+or threaten to inflict injury or physical harm to
+6
+7
+faculty or other students.
+7
+8
+2. The school in which a student as described in paragraph 1 of
+8
+9
+this subsection is subsequently enrolled may elect to not provide
+9
+10
+education services in the regular school setting until the school
+10
+11
+determines that the student no longer poses a threat to self, other
+11
+12
+students, or school district faculty or employees. Until the school
+12
+13
+in which such student subsequently enrolls or re-enrolls determines
+13
+14
+that the student no longer poses a threat to self, other students,
+14
+15
+or school district faculty or employees, the school may provide
+15
+16
+education services through an alternative school setting, home-based
+16
+17
+instruction, or other appropriate setting. If the school provides
+17
+18
+education services to the student at a district school facility, the
+18
+19
+school shall notify any student or school district faculty or
+19
+20
+employee victims of the student, when known, and shall ensure that
+20
+21
+the student will not be allowed in the general vicinity of or
+21
+22
+contact with a victim of the student, provided the victim notifies
+22
+23
+the school of the victim’s desire to refrain from contact with the
+23
+24
+offending student.
+24
+Req. No. 449 Page 9
+
+1
+G. Students suspended out-of-school who are on an
+1
+2
+individualized education plan pursuant to the Individuals with
+2
+3
+Disabilities Education Act, P.L. No. 101-476 108-446, or who are
+3
+4
+subject to the provisions of subsection F of this section and who
+4
+5
+are on an individualized education plan shall be provided the
+5
+6
+education and related services in accordance with the student’s
+6
+7
+individualized education plan.
+7
+8
+H. A student who has been suspended for a violent offense which
+8
+9
+is directed towards toward a classroom teacher shall not be allowed
+9
+10
+to return to that teacher’s classroom without the approval of that
+10
+11
+teacher.
+11
+12
+I. At its discretion, a school district may require a student
+12
+13
+guilty of acts listed in subparagraph a or b of paragraph 1 of
+13
+14
+subsection C of this section to complete intervention and prevention
+14
+15
+programs as provided by designated Youth Service Services Agencies,
+15
+16
+if available.
+16
+17
+J. No school district board of education, administrator, or
+17
+18
+teacher may be held civilly liable for any action taken in good
+18
+19
+faith which is authorized by this section.
+19
+20
+K. Nothing in this section shall be construed as superseding
+20
+21
+the discipline protections required by the Individuals with
+21
+22
+Disabilities Education Act (IDEA), P.L. No. 108-446.
+22
+23
+SECTION 3. This act shall become effective July 1, 2027.
+23
+24
+24
+Req. No. 449 Page 10
+
+1
+SECTION 4. It being immediately necessary for the preservation
+1
+2
+of the public peace, health, or safety, an emergency is hereby
+2
+3
+declared to exist, by reason whereof this act shall take effect and
+3
+4
+be in full force from and after its passage and approval.
+4
+5
+5
+6
+61-1-449 EB 12/21/2026 10:29:01 AM
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 449 Page 11

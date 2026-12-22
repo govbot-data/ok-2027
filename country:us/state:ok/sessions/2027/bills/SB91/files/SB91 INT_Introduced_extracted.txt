@@ -1,0 +1,380 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 91 By: Frix
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to teacher certification; creating
+7
+the Oklahoma Educator Certification Fee Assistance
+8
+Pilot Act; providing short title; directing the
+8
+Office of Educational Quality and Accountability to
+9
+establish and maintain a three-year pilot program;
+9
+providing purpose; directing assistance to be
+10
+provided, subject to funding; providing eligibility
+10
+criteria; requiring attestation affirming certain
+11
+intent; limiting assistance to certain examination;
+11
+establishing maximum amount of assistance; directing
+12
+the Office to coordinate with certain provider or
+12
+providers; allowing fee reimbursement when up-front
+13
+fee waivers are unavailable; directing the State
+13
+Department of Education, in certain consultation, to
+14
+annually publish certain list within certain time
+14
+period; requiring the Office, in certain
+15
+consultation, to submit certain annual report;
+15
+providing for contents of report; creating the
+16
+Educator Certification Fee Assistance Revolving Fund;
+16
+specifying source of fund; providing for
+17
+expenditures; providing purpose of fund; providing
+17
+for codification; providing an effective date; and
+18
+declaring an emergency.
+18
+19
+19
+20
+20
+21
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+21
+22
+SECTION 1. NEW LAW A new section of law to be codified
+22
+23
+in the Oklahoma Statutes as Section 6-217 of Title 70, unless there
+23
+24
+is created a duplication in numbering, reads as follows:
+24
+Req. No. 480 Page 1
+
+1
+A. This act shall be known and may be cited as the “Oklahoma
+1
+2
+Educator Certification Fee Assistance Pilot Act”.
+2
+3
+B. The Office of Educational Quality and Accountability (OEQA)
+3
+4
+shall establish and maintain a three-year pilot program to provide a
+4
+5
+fee waiver or reimbursement for teacher certification competency
+5
+6
+examinations required by Section 6-187 of Title 70 of the Oklahoma
+6
+7
+Statutes. Subject to the availability of funding, assistance shall
+7
+8
+be provided on a first-come, first-served basis and shall be granted
+8
+9
+without any limitation other than the amount of funds available for
+9
+10
+the pilot program and the number of eligible individuals who apply.
+10
+11
+C. To be eligible for assistance pursuant to this section, an
+11
+12
+individual shall be a resident of this state or employed by a public
+12
+13
+school district in this state and meet one of the following
+13
+14
+criteria:
+14
+15
+1. Holds an emergency or provisional certificate to teach
+15
+16
+issued by the State Board of Education pursuant to Section 6-187 of
+16
+17
+Title 70 of the Oklahoma Statutes;
+17
+18
+2. Is a prospective teacher pursuing a standard teaching
+18
+19
+certificate through an approved teacher preparation degree program,
+19
+20
+an alternative teaching certificate, or certification through a
+20
+21
+pathway approved by the State Board of Education; or
+21
+22
+3. Holds a standard teaching certificate and is pursuing
+22
+23
+additional certification as a reading specialist or in a subject
+23
+24
+area or grade level designated by the State Board of Education as a
+24
+Req. No. 480 Page 2
+
+1
+critical teacher shortage area for the applicable school year as
+1
+2
+provided for in subsection G of this section.
+2
+3
+D. An individual who meets the requirements of subsection C of
+3
+4
+this section shall sign an attestation affirming his or her intent
+4
+5
+to seek or maintain employment as a full-time certified teacher in a
+5
+6
+public school district in this state.
+6
+7
+E. Assistance provided pursuant to this section shall only be
+7
+8
+available for an individual’s first attempt at each required teacher
+8
+9
+certification competency examination, not to exceed Five Hundred
+9
+10
+Dollars ($500.00) per individual who meets the requirements of
+10
+11
+subsection C of this section.
+11
+12
+F. OEQA shall coordinate with the provider or providers of
+12
+13
+teacher certification competency examinations in this state to
+13
+14
+provide up-front fee waivers when possible. If up-front fee waivers
+14
+15
+are unavailable, OEQA may provide a fee reimbursement to an
+15
+16
+individual who meets the requirements of subsection C of this
+16
+17
+section and submits an application to OEQA with evidence he or she
+17
+18
+completed the certification competency examination.
+18
+19
+G. Within thirty (30) days of the effective date of this act,
+19
+20
+and by May 1 of each year of the pilot program, the State Department
+20
+21
+of Education, in consultation with OEQA, shall publish on its
+21
+22
+website a list of critical teacher shortage areas and grade levels.
+22
+23
+H. By November 1, 2028, and by November 1 of each subsequent
+23
+24
+year of the pilot program, OEQA, in consultation with the State
+24
+Req. No. 480 Page 3
+
+1
+Department of Education, shall electronically submit a report to the
+1
+2
+Governor, the President Pro Tempore of the Senate, and the Speaker
+2
+3
+of the House of Representatives utilizing the centralized filing
+3
+4
+system provided for in Section 600 of Title 75 of the Oklahoma
+4
+5
+Statutes. The report shall include:
+5
+6
+1. The total number of individuals served and total funds
+6
+7
+expended, disaggregated by the eligibility provision provided for in
+7
+8
+subsection C of this section;
+8
+9
+2. Teacher certification competency examination completion and
+9
+10
+successful passage rates for individuals who received assistance
+10
+11
+pursuant to this section;
+11
+12
+3. The number and percentage of individuals who received
+12
+13
+assistance pursuant to this section who subsequently obtained
+13
+14
+standard certification or certification in an additional subject
+14
+15
+area or grade level and were employed by a public school district in
+15
+16
+this state the following school year;
+16
+17
+4. The number of individuals who met the eligibility criteria
+17
+18
+of subsection C of this section but were not provided assistance due
+18
+19
+to lack of funding; and
+19
+20
+5. Recommendations regarding the program.
+20
+21
+SECTION 2. NEW LAW A new section of law to be codified
+21
+22
+in the Oklahoma Statutes as Section 6-218 of Title 70, unless there
+22
+23
+is created a duplication in numbering, reads as follows:
+23
+24
+24
+Req. No. 480 Page 4
+
+1
+There is hereby created in the State Treasury a revolving fund
+1
+2
+for the Office of Educational Quality and Accountability (OEQA) to
+2
+3
+be designated the “Educator Certification Fee Assistance Revolving
+3
+4
+Fund”. The fund shall be a continuing fund, not subject to fiscal
+4
+5
+year limitations, and shall consist of all monies received by OEQA
+5
+6
+from state appropriations provided for the purpose of implementing
+6
+7
+the pilot program created in Section 1 of this act. All monies
+7
+8
+accruing to the credit of the fund are hereby appropriated and may
+8
+9
+be budgeted and expended by OEQA for the purpose provided for in
+9
+10
+this section. Expenditures from the fund shall be made upon
+10
+11
+warrants issued by the State Treasurer against claims filed as
+11
+12
+prescribed by law with the Director of the Office of Management and
+12
+13
+Enterprise Services for approval and payment.
+13
+14
+SECTION 3. This act shall become effective July 1, 2027.
+14
+15
+SECTION 4. It being immediately necessary for the preservation
+15
+16
+of the public peace, health, or safety, an emergency is hereby
+16
+17
+declared to exist, by reason whereof this act shall take effect and
+17
+18
+be in full force from and after its passage and approval.
+18
+19
+19
+20
+61-1-480 EB 12/21/2026 3:09:52 PM
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 480 Page 5

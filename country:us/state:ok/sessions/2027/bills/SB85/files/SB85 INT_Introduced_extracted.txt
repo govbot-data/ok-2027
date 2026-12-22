@@ -1,0 +1,362 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 85 By: Hamilton
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to medical marijuana; requiring
+7
+medical marijuana dispensaries to limit hours of
+8
+operation to certain times; providing for medical
+8
+marijuana dispensaries to demonstrate compliance by
+9
+certain date; requiring the promulgation of rules;
+9
+amending Section 3, Chapter 328, O.S.L. 2022, as last
+10
+amended by Section 1, Chapter 389, O.S.L. 2025 (63
+10
+O.S. Supp. 2026, Section 427.14b), which relates to
+11
+credentialing; prohibiting medical marijuana
+11
+dispensaries from hiring certain persons; requiring
+12
+medical marijuana dispensaries to demonstrate
+12
+compliance; updating statutory reference; providing
+13
+for codification; and providing an effective date.
+13
+14
+14
+15
+15
+16
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+16
+17
+SECTION 1. NEW LAW A new section of law to be codified
+17
+18
+in the Oklahoma Statutes as Section 425.1 of Title 63, unless there
+18
+19
+is created a duplication in numbering, reads as follows:
+19
+20
+On and after the effective date of this act, no licensed medical
+20
+21
+marijuana dispensary shall be open for public business at any time
+21
+22
+other than between the hours of 8:00 a.m. and 10:00 p.m. All
+22
+23
+licensed medical marijuana dispensaries in this state shall
+23
+24
+24
+Req. No. 678 Page 1
+
+1
+demonstrate compliance with the provisions of this section to the
+1
+2
+Oklahoma Medical Marijuana Authority.
+2
+3
+SECTION 2. AMENDATORY Section 3, Chapter 328, O.S.L.
+3
+4
+2022, as last amended by Section 1, Chapter 389, O.S.L. 2025 (63
+4
+5
+O.S. Supp. 2026, Section 427.14b), is amended to read as follows:
+5
+6
+Section 427.14b. A. Beginning January 1, 2024, the Oklahoma
+6
+7
+Medical Marijuana Authority shall require employees of a medical
+7
+8
+marijuana business licensee to apply for and receive a credential
+8
+9
+authorizing the employee to work in a licensed medical marijuana
+9
+10
+business.
+10
+11
+B. The Authority may contract with one or more third-party
+11
+12
+vendors to provide the credentialing services necessary to carry out
+12
+13
+the provisions of this section.
+13
+14
+C. The Authority shall determine the services to be provided by
+14
+15
+such third-party vendor and shall establish costs and prices. If
+15
+16
+contracted for credentialing services, a third-party vendor shall on
+16
+17
+behalf of the Authority conduct the background checks and verify
+17
+18
+eligibility for any employees of a medical marijuana business
+18
+19
+license holder to obtain a credential.
+19
+20
+D. Upon successful completion of the national fingerprint-based
+20
+21
+background check conducted by the Oklahoma State Bureau of
+21
+22
+Investigation within thirty (30) days prior to the application,
+22
+23
+completion of the educational training required pursuant to the
+23
+24
+provisions of this section, and verification of eligibility for an
+24
+Req. No. 678 Page 2
+
+1
+employee, the Authority shall issue a credential to the employee.
+1
+2
+The applicant shall submit proof of completion of the required
+2
+3
+educational training in the credential application, and the results
+3
+4
+of background checks and verifications shall be provided to the
+4
+5
+Authority by the third-party vendor.
+5
+6
+E. Beginning January 1, 2027, in order to receive an employee
+6
+7
+credential, all employees of a licensed medical marijuana business
+7
+8
+shall annually complete an educational training course provided by
+8
+9
+or approved by the Authority. The employee shall submit proof of
+9
+10
+completion of the required educational training in order to receive
+10
+11
+an employee credential. Such training may include an overview of
+11
+12
+state statutes and administrative rules, patient privacy
+12
+13
+requirements, and the safe handling and storage of medical
+13
+14
+marijuana.
+14
+15
+F. If the third-party vendor determines that an employee of a
+15
+16
+medical marijuana business holder does not meet the minimum
+16
+17
+statutory requirements for a credential, the applicant or employee
+17
+18
+shall have no recourse against the third-party vendor but may appeal
+18
+19
+such adverse determination to the Authority.
+19
+20
+G. The third-party vendor shall not be civilly liable to an
+20
+21
+applicant, licensee, or employee of a licensee for any acts taken in
+21
+22
+good-faith compliance with the provisions of Section 420 et seq. of
+22
+23
+this title and the Oklahoma Medical Marijuana and Patient Protection
+23
+24
+24
+Req. No. 678 Page 3
+
+1
+Act and the rules promulgated by the Oklahoma Medical Marijuana
+1
+2
+Authority.
+2
+3
+H. 1. The Authority shall review the medical marijuana
+3
+4
+credential application; approve, reject, or deny the application;
+4
+5
+and send the approval, rejection, or denial letter to the applicant
+5
+6
+by the same method in which the application was submitted to the
+6
+7
+Authority.
+7
+8
+2. Each approved applicant shall be issued a credential, which
+8
+9
+shall act as proof of his or her approved status, to be worn or
+9
+10
+displayed during the hours of work of the employee. Rejection and
+10
+11
+denial letters shall provide a reason for the rejection or denial.
+11
+12
+Applications may only be rejected or denied for failure to meet the
+12
+13
+standards set forth in the provisions of the Oklahoma Medical
+13
+14
+Marijuana and Patient Protection Act or rules promulgated by the
+14
+15
+Executive Director of the Oklahoma Medical Marijuana Authority. If
+15
+16
+an application is rejected for failure to provide required
+16
+17
+information, the applicant shall have thirty (30) days to submit the
+17
+18
+required information for reconsideration. Unless the Authority
+18
+19
+determines otherwise, an application that has been resubmitted but
+19
+20
+is still incomplete or contains errors that are not clerical or
+20
+21
+typographical in nature shall be denied.
+21
+22
+I. On and after the effective date of this act, a licensed
+22
+23
+medical marijuana dispensary shall not employ any person with a
+23
+24
+nonviolent felony conviction in the last two (2) years or any other
+24
+Req. No. 678 Page 4
+
+1
+felony conviction in the last five (5) years. All licensed medical
+1
+2
+marijuana dispensaries in this state shall demonstrate compliance
+2
+3
+with the provisions of this subsection to the Authority.
+3
+4
+J. The Executive Director of the Authority may promulgate rules
+4
+5
+to implement the provisions of this section.
+5
+6
+SECTION 3. This act shall become effective November 1, 2027.
+6
+7
+7
+8
+61-1-678 MSBB 12/21/2026 9:40:48 AM
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 678 Page 5

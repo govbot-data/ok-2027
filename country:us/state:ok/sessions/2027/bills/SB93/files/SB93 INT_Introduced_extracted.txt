@@ -1,0 +1,444 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 93 By: Wood
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to health insurance; amending 36 O.S.
+7
+2021, Section 6060.2, as amended by Section 1,
+8
+Chapter 199, O.S.L. 2022 (36 O.S. Supp. 2026, Section
+8
+6060.2), which relates to treatment of diabetes;
+9
+decreasing certain cap price for insulin for certain
+9
+persons; updating statutory language; updating
+10
+statutory reference; and providing an effective date.
+10
+11
+11
+12
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+12
+13
+SECTION 1. AMENDATORY 36 O.S. 2021, Section 6060.2, as
+13
+14
+amended by Section 1, Chapter 199, O.S.L. 2022 (36 O.S. Supp. 2026,
+14
+15
+Section 6060.2), is amended to read as follows:
+15
+16
+Section 6060.2. A. 1. Every health benefit plan issued or
+16
+17
+renewed on or after November 1, 1996, shall, subject to the terms of
+17
+18
+the policy contract or agreement, include coverage for the following
+18
+19
+equipment, supplies and related services for the treatment of Type
+19
+20
+I, Type II, and gestational diabetes, when medically necessary and
+20
+21
+when recommended or prescribed by a physician or other licensed
+21
+22
+health care provider legally authorized to prescribe under the laws
+22
+23
+of this state:
+23
+24
+a. blood glucose monitors,
+24
+Req. No. 1081 Page 1
+
+1
+b. blood glucose monitors to the legally blind,
+1
+2
+c. test strips for glucose monitors,
+2
+3
+d. visual reading and urine testing strips,
+3
+4
+e. insulin,
+4
+5
+f. injection aids,
+5
+6
+g. cartridges for the legally blind,
+6
+7
+h. syringes,
+7
+8
+i. insulin pumps and appurtenances thereto,
+8
+9
+j. insulin infusion devices,
+9
+10
+k. oral agents for controlling blood sugar, and
+10
+11
+l. podiatric appliances for prevention of complications
+11
+12
+associated with diabetes.
+12
+13
+2. The State Board of Health shall develop and annually update,
+13
+14
+by rule, a list of additional diabetes equipment, related supplies
+14
+15
+and health care provider services that are medically necessary for
+15
+16
+the treatment of diabetes, for which coverage shall also be
+16
+17
+included, subject to the terms of the policy, contract, or
+17
+18
+agreement, if the equipment and supplies have been approved by the
+18
+19
+federal Food and Drug Administration (FDA). Additional FDA-approved
+19
+20
+diabetes equipment and related supplies, and health care provider
+20
+21
+services, shall be determined in consultation with a national
+21
+22
+diabetes association affiliated with this state, and at least three
+22
+23
+(3) medical directors of health benefit plans, to be selected by the
+23
+24
+State Department of Health.
+24
+Req. No. 1081 Page 2
+
+1
+3. All policies specified in this section shall also include
+1
+2
+coverage for:
+2
+3
+a. podiatric health care provider services as are deemed
+3
+4
+medically necessary to prevent complications from
+4
+5
+diabetes, and
+5
+6
+b. diabetes self-management training. As used in this
+6
+7
+subparagraph, “diabetes self-management training”
+7
+8
+means instruction in an inpatient or outpatient
+8
+9
+setting which enables diabetic patients to understand
+9
+10
+the diabetic management process and daily management
+10
+11
+of diabetic therapy as a method of avoiding frequent
+11
+12
+hospitalizations and complications. Diabetes self-
+12
+13
+management training shall comply with standards
+13
+14
+developed by the State Board of Health in consultation
+14
+15
+with a national diabetes association affiliated with
+15
+16
+this state and at least three medical directors of
+16
+17
+health benefit plans selected by the State Department
+17
+18
+of Health. Coverage for diabetes self-management
+18
+19
+training, including medical nutrition therapy relating
+19
+20
+to diet, caloric intake, and diabetes management, but
+20
+21
+excluding programs the only purpose of which are is
+21
+22
+weight reduction, shall be limited to the following:
+22
+23
+(1) visits medically necessary upon the diagnosis of
+23
+24
+diabetes,
+24
+Req. No. 1081 Page 3
+
+1
+(2) a physician diagnosis which represents a
+1
+2
+significant change in the symptoms or condition
+2
+3
+of the patient making medically necessary changes
+3
+4
+in the self-management of the patient, and
+4
+5
+(3) visits when reeducation or refresher training is
+5
+6
+medically necessary;
+6
+7
+provided, however, payment for the coverage required for diabetes
+7
+8
+self-management training pursuant to the provisions of this section
+8
+9
+shall be required only upon certification by the health care
+9
+10
+provider providing the training that the patient has successfully
+10
+11
+completed diabetes self-management training.
+11
+12
+4. Diabetes self-management training shall be supervised by a
+12
+13
+licensed physician or other licensed health care provider legally
+13
+14
+authorized to prescribe under the laws of this state. Diabetes
+14
+15
+self-management training may be provided by the physician or other
+15
+16
+appropriately registered, certified, or licensed health care
+16
+17
+professional as part of an office visit for diabetes diagnosis or
+17
+18
+treatment. Training provided by appropriately registered,
+18
+19
+certified, or licensed health care professionals may be provided in
+19
+20
+group settings where practicable.
+20
+21
+5. Coverage for diabetes self-management training and training
+21
+22
+related to medical nutrition therapy, when provided by a registered,
+22
+23
+certified, or licensed health care professional, shall also include
+23
+24
+home visits when medically necessary and shall include instruction
+24
+Req. No. 1081 Page 4
+
+1
+in medical nutrition therapy only by a licensed registered dietician
+1
+2
+or licensed certified nutritionist when authorized by the
+2
+3
+supervising physician of the patient when medically necessary.
+3
+4
+6. Coverage may be subject to the same annual deductibles or
+4
+5
+coinsurance as may be deemed appropriate and as are is consistent
+5
+6
+with those established for other covered benefits within a given
+6
+7
+policy.
+7
+8
+7. Any health benefit plan, as defined pursuant to Section
+8
+9
+6060.4 of this title, that provides coverage for insulin pursuant to
+9
+10
+this section shall cap the total amount that a covered person is
+10
+11
+required to pay for insulin at an amount not to exceed Thirty
+11
+12
+Dollars ($30.00) Twenty-five Dollars ($25.00) per thirty-day supply
+12
+13
+or Ninety Dollars ($90.00) Seventy-five Dollars ($75.00) per ninety-
+13
+14
+day supply of insulin for each covered insulin prescription,
+14
+15
+regardless of the amount or type of insulin needed to fill the
+15
+16
+prescription or prescriptions of the covered person.
+16
+17
+a. Nothing in this paragraph shall prevent a health
+17
+18
+benefit plan from reducing the cost-sharing of a
+18
+19
+covered person to an amount less than Thirty Dollars
+19
+20
+($30.00) Twenty-five Dollars ($25.00) per thirty-day
+20
+21
+supply or Ninety Dollars ($90.00) Seventy-five Dollars
+21
+22
+($75.00) per ninety-day supply.
+22
+23
+23
+24
+24
+Req. No. 1081 Page 5
+
+1
+b. The Insurance Commissioner shall ensure all health
+1
+2
+benefit plans comply with the requirements of this
+2
+3
+paragraph.
+3
+4
+c. The Commissioner may promulgate rules as necessary to
+4
+5
+implement and administer the requirements of this
+5
+6
+paragraph and to align with federal requirements.
+6
+7
+B. 1. Health benefit plans shall not reduce or eliminate
+7
+8
+coverage due to the requirements of this section.
+8
+9
+2. Enforcement of the provisions of this act section and
+9
+10
+Section 1307.2 of Title 74 of the Oklahoma Statutes shall be
+10
+11
+performed by the Insurance Department and the State Department of
+11
+12
+Health.
+12
+13
+C. As used in this section, “health benefit plan” means any
+13
+14
+plan or arrangement as defined in subsection C of Section 6060.4 of
+14
+15
+this title.
+15
+16
+SECTION 2. This act shall become effective November 1, 2027.
+16
+17
+17
+18
+61-1-1081 CAD 12/21/2026 4:17:16 PM
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1081 Page 6

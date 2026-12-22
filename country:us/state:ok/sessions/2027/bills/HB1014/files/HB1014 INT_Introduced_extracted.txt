@@ -1,0 +1,410 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1 STATE OF OKLAHOMA
+2 1st Session of the 61st Legislature (2027)
+3 HOUSE BILL 1014 By: Rosecrants
+4
+5
+6 AS INTRODUCED
+7 An Act relating to schools; creating the Recess is
+Learning Act; amending 70 O.S. 2021, Section 1-109,
+8 as last amended by Section 1, Chapter 118, O.S.L.
+2026 (70 O.S. Supp. 2026, Section 1-109), which
+9 relates to school year schedules; allowing school
+districts to count required recess periods toward
+10 classroom instruction time; clarifying calculation
+purposes; prohibiting certain alterations to employee
+11 obligations; clarifying recess requirement; amending
+70 O.S. 2021, Section 11-103.9, as amended by Section
+12 1, Chapter 83, O.S.L. 2026 (70 O.S. Supp. 2026,
+Section 11-103.9), which relates to physical
+13 education and recess mandates; permitting additional
+recess time to count as physical activity required;
+14 allowing districts to divide required recess as
+needed; permitting defining certain recess periods as
+15 classroom time for calculation purposes; allowing
+school district boards of education to adopt policies
+16 for case-by-case disciplinary recess withholding;
+requiring certain recess accommodations; clarifying
+17 nonapplication to virtual schools or programs;
+providing for noncodification; providing an effective
+18 date; and declaring an emergency.
+19
+20
+21 BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+22 SECTION 1. NEW LAW A new section of law not to be
+23 codified in the Oklahoma Statutes reads as follows:
+24
+Req. No. 10223 Page 1
+
+1 This act shall be known and may be cited as the "Recess is
+2 Learning Act".
+3 SECTION 2. AMENDATORY 70 O.S. 2021, Section 1-109, as
+4 last amended by Section 1, Chapter 118, O.S.L. 2026 (70 O.S. Supp.
+5 2026, Section 1-109), is amended to read as follows:
+6 Section 1-109. A. For all public schools in this state, school
+7 shall actually be in session and classroom instruction offered:
+8 1. For not less than one hundred eighty-one (181) days;
+9 2. For not less than one thousand eighty-six (1,086) hours each
+10 school year, if a district board of education adopts a school-hours
+11 policy and notifies the State Board of Education prior to October 15
+12 of the applicable school year;
+13 3. Beginning with the 2027-2028 school year, for not less than
+14 one thousand eighty-six (1,086) hours with a minimum of one hundred
+15 seventy-three (173) days of instruction each school year, if a
+16 district board of education adopts a school-hours policy and
+17 notifies the State Board of Education prior to October 15 of the
+18 applicable school year; or
+19 4. Beginning with the 2025-2026 school year, for not less than
+20 one thousand eighty-six (1,086) hours each school year, if a
+21 district board of education adopts a school-hours policy, notifies
+22 the State Board of Education prior to October 15 of the applicable
+23 school year, and meets the requirements established by the State
+24 Board of Education pursuant to subsection H of this section.
+Req. No. 10223 Page 2
+
+1 B. A school district may not count more than thirty (30) hours
+2 each school year that are used for attendance of professional
+3 meetings toward the one hundred eighty-one (181) days or one
+4 thousand eighty-six (1,086) hours of classroom instruction time
+5 required in subsection A of this section.
+6 C. Teachers off contract with an employing district shall not
+7 be required by the employing school district to attend professional
+8 meetings unless the teacher is paid additional compensation for the
+9 additional time. Teachers may be paid additional compensation for
+10 attending professional meetings in excess of their contract term.
+11 Subject to district board of education policy or collective
+12 bargaining agreement, additional paid professional days may be
+13 granted for individual teachers to attend or participate in
+14 professional meetings, staff development training, or National Board
+15 certification portfolio development as provided for in Section 6-
+16 204.2 of this title.
+17 D. A school district may authorize parent-teacher conferences
+18 to be held during a regular school day. If authorized by the school
+19 district, parent-teacher conferences shall be counted as classroom
+20 instruction time for no more than six (6) hours per semester, for a
+21 total of twelve (12) hours per school year and shall provide an in-
+22 person meeting option for parents and legal guardians.
+23 E. A school district may maintain school for less than a full
+24 school year only when conditions beyond the control of school
+Req. No. 10223 Page 3
+
+1 auth orities make the maintenance of the term impossible and the
+2 State Board of Education has been apprised and has expressed
+3 concurrence in writing.
+4 F. The State Board of Education shall establish criteria for an
+5 extended-day schedule for schools subject to paragraph 1 of
+6 subsection A of this section. The criteria shall:
+7 1. Prescribe a lengthened school day within limits determined
+8 not to be detrimental to quality instruction;
+9 2. Ensure that the schedule is equivalent in annual hours of
+10 instruction to the one-hundred-eighty-one-day school year specified
+11 in paragraph 1 of subsection A of this section; and
+12 3. Be consistent with the provisions of this section and
+13 Sections 1-111 and 1-112 of this title but may result in fewer
+14 annual days of instruction.
+15 G. Notwithstanding the provisions of subsection F of this
+16 section, a school district board of education subject to paragraph 1
+17 of subsection A of this section may adopt and implement an extended-
+18 day schedule subject to the following requirements:
+19 1. The annual number of hours of instruction shall equal or
+20 exceed one thousand eighty-six (1,086) hours, which is the
+21 equivalent of one hundred eighty-one (181) days of instruction as
+22 specified in subsection A of this section for six (6) hours each day
+23 as specified in Section 1-111 of this title;
+24
+Req. No. 10223 Page 4
+
+1 2. The annual number of days of instruction shall equal or
+2 exceed one hundred eighty-one (181) days as specified in subsection
+3 A of this section;
+4 3. The schedule adopted shall be consistent with the provisions
+5 of Sections 1-111 and 1-112 of this title, except that for not more
+6 than one (1) day per week, a school day shall consist of not less
+7 than five (5) hours devoted to academic instruction in a regular
+8 classroom setting;
+9 4. The district shall hold a public hearing prior to the
+10 adoption of an extended-day schedule authorized pursuant to this
+11 subsection; and
+12 5. The district shall document the impact on student
+13 achievement as determined by the academic performance data score and
+14 any other relevant factors that are a result of implementation of an
+15 extended-day schedule authorized pursuant to this subsection and
+16 provide an annual report to the State Board of Education of the
+17 results. If improvement in student achievement cannot be documented
+18 in the report, the district board of education shall revoke
+19 authorization as provided by this subsection. If the district board
+20 of education does not revoke authorization after student achievement
+21 is not documented in the report, the State Board of Education may
+22 deny accreditation of any school in violation of this subsection.
+23 H. Beginning with the 2021-2022 school year, a school district
+24 board of education may adopt a school-hours policy as provided for
+Req. No. 10223 Page 5
+
+1 by p aragraph 4 of subsection A of this section only if it meets or
+2 exceeds the minimum guidelines for student performance and school
+3 district cost savings established by the State Board of Education.
+4 The State Board of Education shall promulgate rules, subject to
+5 approval by the Legislature, establishing the minimum guidelines for
+6 student performance and school district cost savings.
+7 I. If subject to paragraph 2 or 3 of subsection A of this
+8 section, a district board of education or designee may elect to
+9 close a school during the school day for inclement weather purposes.
+10 In such an event, the number of hours incurred in classroom
+11 instruction time prior to school closure shall be counted toward the
+12 one thousand eighty-six (1,086) hours per year requirement.
+13 J. 1. Except as provided for in paragraph 2 of this
+14 subsection, beginning with the 2026-2027 school year a school
+15 district or charter school shall not count days or portions of days
+16 when school is closed and virtual instruction is provided toward the
+17 one hundred eighty-one (181) days or one thousand eighty-six (1,086)
+18 hours of classroom instruction time required by subsection A of this
+19 section. For the purposes of this subsection, "virtual instruction"
+20 means the use of the Internet or other digital information
+21 transmission systems as a form of instruction.
+22 2. Beginning with the 2026-2027 school year, a school district
+23 or charter school may count up to two (2) days or twelve (12) hours
+24 when school is closed and virtual instruction is provided toward the
+Req. No. 10223 Page 6
+
+1 one hundred eighty-one (181) days or one thousand eighty-six (1,086)
+2 hours of classroom instruction time required by subsection A of this
+3 section only if:
+4 a. the State Superintendent of Public Instruction has
+5 approved the virtual instruction plan submitted by a
+6 school district board of education or charter school
+7 governing board. A school district board of education
+8 or charter school governing board shall approve its
+9 virtual instruction plan, publish the plan on the
+10 website for the school district or charter school, and
+11 submit it to the State Superintendent of Public
+12 Instruction by November 1, 2025. The State
+13 Superintendent shall approve or disapprove all
+14 submitted virtual instruction plans by January 31,
+15 2026. A school district board of education or charter
+16 school governing board shall review its virtual
+17 instruction plan annually and approve any necessary
+18 revisions for submission to the State Superintendent
+19 of Public Instruction by November 1 each subsequent
+20 year, and the State Superintendent shall approve or
+21 disapprove submitted plans by January 31 each
+22 subsequent year. If a plan is disapproved, the school
+23 district board of education or charter school
+24 governing board may approve a revised plan, publish it
+Req. No. 10223 Page 7
+
+1 on the website for the school district or charter
+2 school, and submit it to the State Superintendent.
+3 The plan shall include a virtual needs assessment
+4 which shall address availability of technology
+5 infrastructure to deliver virtual instruction. The
+6 plan shall also address how the school district or
+7 charter school plans to provide:
+8 (1) instruction to students on an Individualized
+9 Education Program (IEP),
+10 (2) child nutrition services, and
+11 (3) transportation for students enrolled in
+12 technology center school courses or programs,
+13 b. a state of emergency or proclamation has been issued
+14 by the Governor for a specific reason relating to
+15 school district or charter school operations, and
+16 c. the school district board of education or charter
+17 school governing board approves the use of virtual
+18 instruction.
+19 3. The provisions of this subsection shall not apply to
+20 statewide virtual charter schools or full-time virtual education
+21 programs operated by a school district.
+22 K. By June 30, 2027, and by June 30 each subsequent year, the
+23 State Department of Education shall publish on its website and
+24 electronically submit to the Governor, the President Pro Tempore of
+Req. No. 10223 Page 8
+
+1 the Senate, and the Speaker of the House of Representatives a report
+2 with information regarding the use of virtual instruction as
+3 authorized by subsection J of this section. The report shall
+4 include, at a minimum:
+5 1. The school districts and charter schools that closed school
+6 and provided virtual instruction as authorized by subsection J of
+7 this section and the length of time virtual instruction was
+8 provided; and
+9 2. The reason for which school was closed and virtual
+10 instruction was provided.
+11 L. Nothing in this section shall be construed as affecting the
+12 right of an employing school district to require teachers as defined
+13 in Section 6-101.3 of this title to work in excess of the one
+14 thousand eighty-six (1,086) hours required for student instruction.
+15 In addition, nothing in this section shall be construed to affect
+16 the Fair Labor Standards Act of 1938 status of any school district
+17 employee.
+18 M. The provisions of this section shall not prohibit the
+19 Oklahoma School for the Blind or the Oklahoma School for the Deaf
+20 from adopting an alternative school-hours policy if the Oklahoma
+21 School for the Blind or the Oklahoma School for the Deaf notifies
+22 and receives approval from the State Board of Education prior to
+23 October 15 of the applicable school year.
+24
+Req. No. 10223 Page 9
+
+1 N. Beginning with the 2027-2028 school year, a school district
+2 may count up to forty (40) minutes of recess per school day, as
+3 required in subsection D of Section 11-103.9 of this title, toward
+4 the one hundred eighty-one (181) days or one thousand eighty-six
+5 (1,086) hours of classroom instruction time required by subsection A
+6 of this section. Such recess periods may be used for time
+7 calculation purposes only. Calculating recess as classroom
+8 instruction time under this subsection shall not, by itself, alter
+9 employee compensation, contractual obligations, or working
+10 conditions such as allotted planning periods or lunch time. Nothing
+11 in this subsection shall be construed to exempt schools from
+12 providing recess as required by subsection D of Section 11-103.9 of
+13 this title.
+14 SECTION 3. AMENDATORY 70 O.S. 2021, Section 11-103.9, as
+15 amended by Section 1, Chapter 83, O.S.L. 2026 (70 O.S. Supp. 2026,
+16 Section 11-103.9), is amended to read as follows:
+17 Section 11-103.9. A. Except as otherwise provided for in this
+18 section, the State Board of Education shall require, as a condition
+19 of accreditation, that school districts provide to all students
+20 physical education programs which may include athletics.
+21 B. The Board shall require, as a condition of accreditation,
+22 that public elementary schools provide instruction, for students in
+23 full-day kindergarten and grades one through five, in physical
+24 education or exercise programs for a minimum of an average of sixty
+Req. No. 10223 Page 10
+
+1 (60) minutes each week. The time students participate in recess
+2 shall not be counted toward the sixty-minutes-per-week physical
+3 education requirement. Schools may exclude from participation in
+4 the physical education or exercise programs required in this
+5 subsection those students who have been placed into an in-school
+6 suspension or detention class or placement or those students who are
+7 under an in-school restriction or are subject to an administrative
+8 disciplinary action.
+9 C. The Board shall require, as a condition of accreditation,
+10 that public elementary schools provide to students in full-day
+11 kindergarten and grades one through five, in addition to the
+12 requirements set forth in subsection subsections B and D of this
+13 section, an average of sixty (60) minutes each week of physical
+14 activity, which may include, but not be limited to, physical
+15 education, exercise programs, fitness breaks, recess, classroom
+16 activities, and wellness and nutrition education. Each school
+17 district board of education shall determine the specific activities
+18 and means of compliance with the provisions of this subsection,
+19 giving consideration to the recommendations of each school's Healthy
+20 and Fit School Advisory Committee as submitted to the school
+21 principal pursuant to the provisions of Section 24-100a of this
+22 title.
+23 D. 1. The Board shall require, as a condition of
+24 accreditation, that public elementary schools provide to students in
+Req. No. 10223 Page 11
+
+1 full -day kindergarten and grades one through five, in addition to
+2 the requirements of subsections B and C of this section, forty (40)
+3 minutes of recess per school day, which may be divided into two
+4 recess periods of twenty (20) minutes each segments that best fit
+5 the schedules of each school district as determined by the district
+6 board of education. Recess shall consist of supervised,
+7 unstructured time for play. No student shall be prohibited from
+8 participating in recess as a form of discipline, except as provided
+9 in paragraph 2 of this subsection. Up to forty (40) minutes of
+10 recess per school day as required by this section may be defined as
+11 classroom instructional time under Section 1-109 of this title for
+12 purposes of calculating classroom instructional time only.
+13 2. School district boards of education may adopt a policy
+14 regarding reasonable, case-by-case basis evaluations for withholding
+15 recess from an individual student for behavioral or safety concerns,
+16 conflict resolution, or restorative needs. Such policy shall limit
+17 individualized recess withholding to the minimum time reasonably
+18 necessary and encourage an alternative supervised opportunity for
+19 physical activity or play. Policies created pursuant to this
+20 paragraph shall not include generalized, blanket, or routine
+21 practices, or the systemic denial of required recess as a
+22 disciplinary action.
+23 3. In implementing recess as required by this subsection,
+24 school districts shall arrange:
+Req. No. 10223 Page 12
+
+1 a. proper accommodations for inclement weather or other
+2 unsafe outdoor conditions,
+3 b. adequate and appropriate adult supervision, and
+4 c. reasonable accommodations for students with
+5 disabilities, including those with IEP and Section 504
+6 plan requirements.
+7 4. The provisions of this subsection shall not apply to
+8 statewide virtual charter schools or full-time virtual education
+9 programs operated by a school district.
+10 E. The Board shall disseminate information to each school
+11 district on the benefits of physical education programs and shall
+12 strongly encourage districts to provide physical education
+13 instruction to students in grades six through twelve. The Board
+14 shall also strongly encourage school districts to incorporate
+15 physical activity into the school day by providing all students
+16 brief physical activity breaks throughout the day, physical activity
+17 clubs, and special events.
+18 F. Instruction in physical education required by this section
+19 shall be aligned with the subject matter standards as adopted by the
+20 Board.
+21 G. The physical education curriculum shall be sequential,
+22 developmentally appropriate, and designed, implemented, and
+23 evaluated to enable students to develop the motor and self-
+24 management skills and knowledge necessary to participate in physical
+Req. No. 10223 Page 13
+
+1 acti vity throughout life. Each school district shall establish
+2 specific objectives and goals the district intends to accomplish
+3 through the physical education curriculum.
+4 H. In identifying the essential knowledge and skills, the State
+5 Board of Education shall ensure that the subject matter standards
+6 for physical education:
+7 1. Emphasize the knowledge and skills capable of being used
+8 during a lifetime of regular physical activity;
+9 2. Are consistent with national physical education standards
+10 for:
+11 a. the information that students should learn about
+12 physical activity, and
+13 b. the physical activities that students should be able
+14 to perform;
+15 3. Require that, on a weekly basis, at least fifty percent
+16 (50%) of the physical education class be used for actual student
+17 physical activity and that the activity be, to the extent
+18 practicable, at a moderate or vigorous level;
+19 4. Offer students an opportunity to choose among many types of
+20 physical activity in which to participate;
+21 5. Offer students both cooperative and competitive games;
+22 6. Meet the needs of students of all physical ability levels
+23 including students who have a disability, chronic health problem, or
+24 other special need that precludes the student from participating in
+Req. No. 10223 Page 14
+
+1 regu lar physical education instruction but who might be able to
+2 participate in physical education that is suitably adapted and, if
+3 applicable, included in the student's individualized education
+4 program;
+5 7. Teach self-management and movement skills;
+6 8. Teach cooperation, fair play, and responsible participation
+7 in physical activity;
+8 9. Promote student participation in physical activity outside
+9 of school; and
+10 10. Allow physical education classes to be an enjoyable
+11 experience for students.
+12 I. The Board shall promulgate rules to implement the provisions
+13 of this section.
+14 SECTION 4. This act shall become effective July 1, 2027.
+15 SECTION 5. It being immediately necessary for the preservation
+16 of the public peace, health or safety, an emergency is hereby
+17 declared to exist, by reason whereof this act shall take effect and
+18 be in full force from and after its passage and approval.
+19
+20 61-1-10223 SW 12/16/26
+21
+22
+23
+24
+Req. No. 10223 Page 15

@@ -1,0 +1,529 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 86 By: Hines
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to higher education; authorizing the
+7
+Oklahoma State Regents for Higher Education to
+8
+establish Valley Forge Military College of Oklahoma
+8
+as a two-year military junior college in certain
+9
+county; directing the college to provide certain
+9
+education leading to completion of certain degree;
+10
+creating the Board of Regents of Valley Forge
+10
+Military College of Oklahoma; providing for
+11
+appointments; prohibiting certain number of members
+11
+from being from the same profession or occupation;
+12
+providing for terms of members; providing for filling
+12
+of vacancies; prohibiting members from certain
+13
+employment; prohibiting members from entering into
+13
+certain contracts or transactions; requiring initial
+14
+appointments to be made within certain time period;
+14
+directing the Board to adopt certain seal; directing
+15
+the Board to have certain supervision and management;
+15
+requiring the keeping of certain minutes; providing
+16
+powers and duties of the Board; amending 70 O.S.
+16
+2021, Section 3201, which relates to composition of
+17
+The Oklahoma State System of Higher Education; adding
+17
+certain college; providing for codification; and
+18
+declaring an emergency.
+18
+19
+19
+20
+20
+21
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+21
+22
+SECTION 1. NEW LAW A new section of law to be codified
+22
+23
+in the Oklahoma Statutes as Section 3850 of Title 70, unless there
+23
+24
+is created a duplication in numbering, reads as follows:
+24
+Req. No. 456 Page 1
+
+1
+A. The Oklahoma State Regents for Higher Education shall have
+1
+2
+the authority to establish Valley Forge Military College of Oklahoma
+2
+3
+as a two-year military junior college in Oklahoma County, which
+3
+4
+shall serve as an integral part of The Oklahoma State System of
+4
+5
+Higher Education and shall be entitled to the same privileges and be
+5
+6
+subject to the same laws as other member institutions of The
+6
+7
+Oklahoma State System of Higher Education. Valley Forge Military
+7
+8
+College of Oklahoma shall provide high-quality academic and military
+8
+9
+education to students leading to a transfer to a four-year
+9
+10
+institution of higher education for completion of a bachelor’s
+10
+11
+degree.
+11
+12
+B. There is hereby created the Board of Regents of Valley Forge
+12
+13
+Military College of Oklahoma, which shall consist of five (5)
+13
+14
+members appointed by the Governor, with the advice and consent of
+14
+15
+the Senate. No two members of the Board shall be chosen from the
+15
+16
+same profession or occupation. Appointments shall be to numbered
+16
+17
+positions on the Board, and the terms of members shall be as
+17
+18
+follows:
+18
+19
+1. Position No. 1. The term of office of one member shall
+19
+20
+expire on the 30th day of June 2028, and each five (5) years
+20
+21
+thereafter;
+21
+22
+2. Position No. 2. The term of office of one member shall
+22
+23
+expire on the 30th day of June 2029, and each five (5) years
+23
+24
+thereafter;
+24
+Req. No. 456 Page 2
+
+1
+3. Position No. 3. The term of office of one member shall
+1
+2
+expire on the 30th day of June 2030, and each five (5) years
+2
+3
+thereafter;
+3
+4
+4. Position No. 4. The term of office of one member shall
+4
+5
+expire on the 30th day of June 2031, and each five (5) years
+5
+6
+thereafter; and
+6
+7
+5. Position No. 5. The term of office of one member shall
+7
+8
+expire on the 30th day of June 2032, and each five (5) years
+8
+9
+thereafter.
+9
+10
+Vacancies in positions on the Board shall be filled by the
+10
+11
+Governor for the unexpired term, with the advice and consent of the
+11
+12
+Senate. No member of the Board shall be employed upon any work to
+12
+13
+be performed in connection with Valley Forge Military College of
+13
+14
+Oklahoma, nor shall any member of the Board enter into any contract
+14
+15
+or business transaction involving a financial consideration with
+15
+16
+Valley Forge Military College of Oklahoma.
+16
+17
+C. Initial appointments to the Board of Regents of Valley Forge
+17
+18
+Military College of Oklahoma shall be made within thirty (30) days
+18
+19
+of the effective date of this act.
+19
+20
+D. The Board of Regents of Valley Forge Military College of
+20
+21
+Oklahoma shall be a body corporate and shall adopt and use an
+21
+22
+official seal. The Board shall have the supervision and management
+22
+23
+of Valley Forge Military College of Oklahoma and shall have the same
+23
+24
+powers and duties as governing boards of other institutions within
+24
+Req. No. 456 Page 3
+
+1
+The Oklahoma State System of Higher Education and may do all things
+1
+2
+necessary or convenient to make the college effective for the
+2
+3
+functions and purposes for which it is established. The Board shall
+3
+4
+keep minutes of all meetings and transactions considered at each
+4
+5
+meeting. The Board shall have the following additional powers and
+5
+6
+duties:
+6
+7
+1. Annually elect a chair, vice chair, and a secretary, each of
+7
+8
+whom shall serve for a term of one fiscal year and until his or her
+8
+9
+successor is elected and qualified, and who shall perform such
+9
+10
+duties as the Board directs;
+10
+11
+2. Adopt rules and regulations as it deems necessary for its
+11
+12
+governance and the discharge of its duties;
+12
+13
+3. Employ and fix the compensation and duties of such personnel
+13
+14
+as it deems necessary for its operation and the operation of Valley
+14
+15
+Forge Military College of Oklahoma. Any such personnel having
+15
+16
+custody of public funds or other public property may be required to
+16
+17
+furnish corporate surety bonds in such amounts as may be deemed
+17
+18
+necessary by the Board, payable to the State of Oklahoma and
+18
+19
+conditioned upon faithful accounting of all such funds and property;
+19
+20
+4. Enter into contracts, purchase supplies, materials, and
+20
+21
+equipment, and incur such other expenses as may be necessary to make
+21
+22
+any of its powers effective;
+22
+23
+23
+24
+24
+Req. No. 456 Page 4
+
+1
+5. Authorize officials at Valley Forge Military College of
+1
+2
+Oklahoma to act in its behalf in the making of contracts or in
+2
+3
+carrying out the powers conferred upon it;
+3
+4
+6. Receive and make disposition of monies, grants, and property
+4
+5
+from federal agencies and administer the same in accordance with
+5
+6
+federal requirements;
+6
+7
+7. Direct the disposition of all monies appropriated by the
+7
+8
+Legislature or by Congress or derived from the sale of bonds or
+8
+9
+received from any other source by Valley Forge Military College of
+9
+10
+Oklahoma;
+10
+11
+8. Acquire and take title to real and personal property in its
+11
+12
+name, on behalf of Valley Forge Military College of Oklahoma, and
+12
+13
+convey, exchange, or dispose of, or otherwise manage or control,
+13
+14
+such property in the interest of the institution including the
+14
+15
+granting of leases, permits, easements, and licenses over or upon
+15
+16
+any such real property. The Board shall have the power to institute
+16
+17
+any legal action in the name of the Board before any court having
+17
+18
+jurisdiction of such actions. The Board shall have custody of
+18
+19
+abstracts of title and instruments affecting the ownership of or
+19
+20
+title to real property belonging to Valley Forge Military College of
+20
+21
+Oklahoma;
+21
+22
+9. Have supervision and charge of the construction of all
+22
+23
+buildings at Valley Forge Military College of Oklahoma;
+23
+24
+24
+Req. No. 456 Page 5
+
+1
+10. Determine the need for and cause to be constructed or
+1
+2
+acquired dormitories and other buildings at Valley Forge Military
+2
+3
+College of Oklahoma;
+3
+4
+11. Establish and maintain plans for tenure and retirement of
+4
+5
+employees of Valley Forge Military College of Oklahoma and for
+5
+6
+payment of deferred compensation for such employees and provide
+6
+7
+hospital and medical benefits, health and life insurance, and
+7
+8
+annuity contracts for such employees. The Board may pay for all or
+8
+9
+part of the cost thereof for employees with funds available for the
+9
+10
+operation of the institution. Amounts payable by an employee for
+10
+11
+such insurance or annuity contracts may, with the consent of the
+11
+12
+employee, be deducted from his or her salary;
+12
+13
+12. Maintain an inventory of all property belonging to Valley
+13
+14
+Forge Military College of Oklahoma;
+14
+15
+13. Audit all accounts against funds allocated to Valley Forge
+15
+16
+Military College of Oklahoma;
+16
+17
+14. Provide penalties and forfeitures by way of damages and
+17
+18
+otherwise for the violation of rules and regulations of the Board,
+18
+19
+which may be sued for and collected in the name of the Board before
+19
+20
+any court having jurisdiction of such actions; and
+20
+21
+15. Do all things necessary or convenient to carry out the
+21
+22
+powers expressly granted to it or to make Valley Forge Military
+22
+23
+College of Oklahoma effective for the purposes for which it is
+23
+24
+maintained or operated.
+24
+Req. No. 456 Page 6
+
+1
+SECTION 2. AMENDATORY 70 O.S. 2021, Section 3201, is
+1
+2
+amended to read as follows:
+2
+3
+Section 3201. The following state educational institutions
+3
+4
+shall be members of The Oklahoma State System of Higher Education:
+4
+5
+University of Oklahoma, Oklahoma State University, Langston
+5
+6
+University, Oklahoma Panhandle State University, Murray State
+6
+7
+College, Connors State College, Cameron University, Eastern Oklahoma
+7
+8
+State College, Northeastern Oklahoma Agricultural and Mechanical
+8
+9
+College, University of Central Oklahoma, East Central University,
+9
+10
+Northeastern State University, Northwestern Oklahoma State
+10
+11
+University, Southeastern Oklahoma State University, Southwestern
+11
+12
+Oklahoma State University, University of Science and Arts of
+12
+13
+Oklahoma, Rogers State University, Carl Albert State College,
+13
+14
+Redlands Community College, Northern Oklahoma College, Oklahoma City
+14
+15
+Community College, Rose State College, Seminole State College, Tulsa
+15
+16
+Community College, Valley Forge Military College of Oklahoma, and
+16
+17
+Western Oklahoma State College.
+17
+18
+SECTION 3. It being immediately necessary for the preservation
+18
+19
+of the public peace, health, or safety, an emergency is hereby
+19
+20
+declared to exist, by reason whereof this act shall take effect and
+20
+21
+be in full force from and after its passage and approval.
+21
+22
+22
+23
+61-1-456 EB 12/21/2026 10:04:52 AM
+23
+24
+24
+Req. No. 456 Page 7
