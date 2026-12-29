@@ -1,0 +1,300 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 130 By: Rader
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to marijuana excise tax; authorizing
+7
+county to levy tax; limiting tax rate; requiring
+8
+approval of voters; requiring resolution or
+8
+initiative petition for special election; prohibiting
+9
+subsequent election for certain period upon failure
+9
+to approve of levy; providing for effectiveness;
+10
+designating proceeds from levy to certain purpose;
+10
+prescribing deposit of proceeds; prescribing period
+11
+of levy; requiring disclosure of levy period;
+11
+requiring certain counties to enter into a contract
+12
+with the Oklahoma Tax Commission for collection and
+12
+enforcement; prescribing elements of contract;
+13
+providing fee for collection; authorizing
+13
+municipality to levy tax; requiring certain
+14
+municipalities to enter into a contract with the
+14
+Oklahoma Tax Commission for collection and
+15
+enforcement; prescribing elements of contract;
+15
+providing for codification; and providing an
+16
+effective date.
+16
+17
+17
+18
+18
+19
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+19
+20
+SECTION 1. NEW LAW A new section of law to be codified
+20
+21
+in the Oklahoma Statutes as Section 426.2 of Title 63, unless there
+21
+22
+is created a duplication in numbering, reads as follows:
+22
+23
+A. In addition to the tax levied pursuant to Section 426 of
+23
+24
+Title 63 of the Oklahoma Statutes, any county of this state may levy
+24
+Req. No. 432 Page 1
+
+1
+a tax on retail medical marijuana sales, not to exceed ten percent
+1
+2
+(10%) of the gross amount received by the seller.
+2
+3
+B. The imposition of the tax authorized pursuant to subsection
+3
+4
+A of this section shall first be approved by a majority of the
+4
+5
+registered voters of the county voting thereon at a special election
+5
+6
+called by a resolution of the board of county commissioners or by
+6
+7
+initiative petition signed by not less than five percent (5%) of the
+7
+8
+registered voters of the county who were registered at the time of
+8
+9
+the last general election. Provided, if a majority of the
+9
+10
+registered voters of a county voting fail to approve the tax, the
+10
+11
+board of county commissioners shall not call another special
+11
+12
+election for such purpose for six (6) months. Any tax levied or any
+12
+13
+change in the rate of a tax levied pursuant to the provisions of
+13
+14
+this section shall become effective on the first day of the calendar
+14
+15
+quarter following approval by the voters of the county unless
+15
+16
+another effective date, which shall also be on the first day of a
+16
+17
+calendar quarter, is specified in the ordinance or resolution
+17
+18
+levying the tax or changing the rate of tax.
+18
+19
+C. Any tax which may be levied by a county pursuant to the
+19
+20
+provisions of this section shall be designated for public safety and
+20
+21
+infrastructure. The proceeds of any tax levied by a county pursuant
+21
+22
+to the provisions of this section shall be deposited in the general
+22
+23
+revenue or a public safety and infrastructure revolving fund of the
+23
+24
+county.
+24
+Req. No. 432 Page 2
+
+1
+D. The tax may be limited or unlimited in duration. The county
+1
+2
+shall identify the duration of the tax when it is presented to the
+2
+3
+voters pursuant to the provisions of subsection B of this section.
+3
+4
+E. Any tax levied by a county pursuant to the provisions of
+4
+5
+this section shall be paid by the consumer to the seller. The board
+5
+6
+of county commissioners and the Oklahoma Tax Commission shall enter
+6
+7
+into a contract whereby the Tax Commission shall have authority to
+7
+8
+assess, collect, and enforce the tax, and any penalties or interest
+8
+9
+thereon, levied by such county, and to remit the same to the county.
+9
+10
+Such assessment, collection, and enforcement authority shall apply
+10
+11
+to any tax, and any penalty or interest liability existing at the
+11
+12
+time of contracting. Upon contracting, the Tax Commission shall
+12
+13
+have the power of enforcement of the tax, and any penalties or
+13
+14
+interest that are vested in the county. The contract shall provide
+14
+15
+for the assessment, collection, and enforcement of the tax, and the
+15
+16
+penalties or interest, in the same manner as the administration,
+16
+17
+collection, and enforcement of the tax levied pursuant to Section
+17
+18
+426 of Title 63 of the Oklahoma Statutes by the Tax Commission. For
+18
+19
+providing such collection assistance, the Tax Commission shall
+19
+20
+charge the county a fee of one-half of one percent (0.5%) of the
+20
+21
+gross collection proceeds.
+21
+22
+SECTION 2. NEW LAW A new section of law to be codified
+22
+23
+in the Oklahoma Statutes as Section 2707 of Title 68, unless there
+23
+24
+is created a duplication in numbering, reads as follows:
+24
+Req. No. 432 Page 3
+
+1
+A. The governing body of any city or town in this state may
+1
+2
+levy and assess, pursuant to Section 2701 of Title 68 of the
+2
+3
+Oklahoma Statutes, an excise tax, not to exceed ten percent (10%),
+3
+4
+upon the gross receipts derived from the sale of medical marijuana
+4
+5
+and medical marijuana products for the purposes of funding public
+5
+6
+safety and infrastructure.
+6
+7
+B. The Oklahoma Tax Commission shall have the authority to
+7
+8
+collect, assess, and enforce any tax levied pursuant to this
+8
+9
+section. The governing body of any city or town in this state
+9
+10
+levying a tax pursuant to this section shall enter into a contract
+10
+11
+with the Oklahoma Tax Commission as required pursuant to Section
+11
+12
+2702 of Title 68 of the Oklahoma Statutes.
+12
+13
+SECTION 3. This act shall become effective November 1, 2027.
+13
+14
+14
+15
+61-1-432 QD 12/28/2026 6:52:08 PM
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 432 Page 4

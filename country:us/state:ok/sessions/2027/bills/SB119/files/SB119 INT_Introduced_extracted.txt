@@ -1,0 +1,373 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 119 By: Seifried
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to teacher preparation; amending
+7
+Section 1, Chapter 400, O.S.L. 2025, as amended by
+8
+Section 1, Chapter 370, O.S.L. 2026 (70 O.S. Supp.
+8
+2026, Section 6-186.1), which relates to
+9
+TeachForwardOK; removing language establishing
+9
+TeachForwardOK as a two-year pilot program; directing
+10
+certain amount of funding, subject to availability,
+10
+to be allocated annually to certain teacher education
+11
+programs; removing language authorizing selection of
+11
+more than one teacher education program; directing
+12
+certain report to be submitted with certain
+12
+frequency; providing method of report submission;
+13
+providing an effective date; and declaring an
+13
+emergency.
+14
+14
+15
+15
+16
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+16
+17
+SECTION 1. AMENDATORY Section 1, Chapter 400, O.S.L.
+17
+18
+2025, as amended by Section 1, Chapter 370, O.S.L. 2026 (70 O.S.
+18
+19
+Supp. 2026, Section 6-186.1), is amended to read as follows:
+19
+20
+Section 6-186.1. A. The Commission for Educational Quality and
+20
+21
+Accountability shall establish and maintain a two-year pilot program
+21
+22
+to be known as TeachForwardOK to provide new, high-quality pathways
+22
+23
+to enter the teaching profession and increase the number of teachers
+23
+24
+in this state’s workforce.
+24
+Req. No. 392 Page 1
+
+1
+B. Within thirty (30) days of August 29, 2025, the Commission
+1
+2
+shall issue a request for proposals to select technical assistance
+2
+3
+providers to evaluate teacher education programs in institutions of
+3
+4
+higher education within The Oklahoma State System of Higher
+4
+5
+Education that are accredited by the Commission pursuant to Section
+5
+6
+6-186 of this title.
+6
+7
+C. To participate in TeachForwardOK, a teacher education
+7
+8
+program shall submit an application to the Commission in the manner
+8
+9
+and on a form prescribed by the Commission. The Commission shall
+9
+10
+establish criteria to approve applicants. Subject to the
+10
+11
+availability of funds, the Commission shall award grants to approved
+11
+12
+applicant teacher education programs. The Commission may use any
+12
+13
+gifts, grants, devises, and donations from any public or private
+13
+14
+source and monies appropriated by the Legislature for the purpose of
+14
+15
+implementing the provisions of this section. Grants shall be used
+15
+16
+as incentives to participate and to contract with a technical
+16
+17
+assistance provider selected by the Commission pursuant to
+17
+18
+subsection B of this section. The provider shall evaluate, at a
+18
+19
+minimum, the following:
+19
+20
+1. Teacher candidate recruitment and completion;
+20
+21
+2. Whether the teacher education program prepares teacher
+21
+22
+candidates effectively;
+22
+23
+3. Whether the teacher education program meets workforce needs
+23
+24
+in this state; and
+24
+Req. No. 392 Page 2
+
+1
+4. Innovative ways to recruit nontraditional teacher candidates
+1
+2
+unique to the teacher education program.
+2
+3
+D. 1. Evaluation reports prepared by a technical assistance
+3
+4
+provider shall be electronically submitted to the approved applicant
+4
+5
+teacher education program and the Commission.
+5
+6
+2. Within ninety (90) days of receiving the report, the teacher
+6
+7
+education program shall electronically submit a report response to
+7
+8
+the Commission detailing how the teacher education program plans to
+8
+9
+address the evaluation report’s findings. The report response shall
+9
+10
+prioritize innovative approaches to provide new, high-quality
+10
+11
+pathways to enter the teaching profession and increase the number of
+11
+12
+teachers in this state’s workforce including, but not limited to:
+12
+13
+a. developing a system for recruiting eligible teacher
+13
+14
+candidates, such as:
+14
+15
+(1) a pathway for high school students to become
+15
+16
+paraprofessionals,
+16
+17
+(2) a pathway for paraprofessionals to become
+17
+18
+teachers, and
+18
+19
+(3) a pathway for individuals with bachelor’s degrees
+19
+20
+to become teachers,
+20
+21
+b. developing a curriculum that includes intensive on-
+21
+22
+the-job training for teacher candidates,
+22
+23
+c. identifying a mastery-based evaluation system to
+23
+24
+determine when eligible teacher candidates have
+24
+Req. No. 392 Page 3
+
+1
+mastered the skills and competencies necessary for
+1
+2
+graduation from an apprenticeship program and
+2
+3
+outlining benchmarks that teacher candidates must meet
+3
+4
+as they progress through on-the-job training,
+4
+5
+d. offering a schedule that enables teacher candidates to
+5
+6
+work full-time in a public school district while
+6
+7
+participating in an apprenticeship program and
+7
+8
+allowing paraprofessionals to continue in their
+8
+9
+positions, or
+9
+10
+e. providing a flexible schedule for paraprofessionals
+10
+11
+participating in an apprenticeship program to support
+11
+12
+their success in the program that will facilitate
+12
+13
+course completion and on-the-job training.
+13
+14
+E. Subject to the availability of funding, the The Commission
+14
+15
+shall review the report responses submitted pursuant to subsection D
+15
+16
+of this section and select one. Subject to the availability of
+16
+17
+funding, One Million Dollars ($1,000,000.00) shall be allocated
+17
+18
+annually by the Commission to approved applicant teacher education
+18
+19
+program to receive Five Hundred Thousand Dollars ($500,000.00)
+19
+20
+programs to enact the initiatives outlined in the program’s report
+20
+21
+response. If funds are sufficient, the Commission may select more
+21
+22
+than one approved applicant teacher education program to receive a
+22
+23
+monetary award based on the report response submitted pursuant to
+23
+24
+24
+Req. No. 392 Page 4
+
+1
+subsection D of this section to enact the initiatives outlined in
+1
+2
+the report response.
+2
+3
+F. By December 31, 2027, and by December 31 every third year
+3
+4
+thereafter, the Commission shall electronically submit a report of
+4
+5
+TeachForwardOK’s findings and recommendations to the Governor, the
+5
+6
+President Pro Tempore of the Senate, and the Speaker of the House of
+6
+7
+Representatives utilizing the centralized filing system provided for
+7
+8
+in Section 600 of Title 75 of the Oklahoma Statutes.
+8
+9
+G. The Commission shall promulgate rules to implement the
+9
+10
+provisions of this section.
+10
+11
+SECTION 2. This act shall become effective July 1, 2027.
+11
+12
+SECTION 3. It being immediately necessary for the preservation
+12
+13
+of the public peace, health, or safety, an emergency is hereby
+13
+14
+declared to exist, by reason whereof this act shall take effect and
+14
+15
+be in full force from and after its passage and approval.
+15
+16
+16
+17
+61-1-392 EB 12/28/2026 9:49:38 AM
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 392 Page 5

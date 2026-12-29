@@ -1,0 +1,246 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1 STATE OF OKLAHOMA
+2 1st Session of the 61st Legislature (2027)
+3 HOUSE BILL 1025 By: Branham
+4
+5
+6
+7 AS INTRODUCED
+8 An Act relating to the Oklahoma Housing Authority
+Act; amending 63 O.S. 2021, Section 1061, which
+9 relates to the powers of housing authorities;
+removing additional public hearing requirements on
+10 the construction, purchasing, leasing, or renting of
+more than twenty new housing units; modernizing
+11 references; and providing an effective date.
+12
+13
+14 BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+15 SECTION 1. AMENDATORY 63 O.S. 2021, Section 1061, is
+16 amended to read as follows:
+17 Section 1061. Every authority shall have all powers necessary
+18 or convenient to carry out and effectuate the purposes and
+19 provisions of this act, including the following powers in addition
+20 to others herein specifically granted:
+21 (a) To sue and to be sued; to have a seal and to alter the same
+22 at pleasure; to have perpetual succession; to make and execute
+23 contracts and other instruments necessary or convenient to the
+24
+Req. No. 11283 Page 1
+
+1 exer cise of the powers of the authority; and to make and from time
+2 to time amend and repeal bylaws, rules and regulations.
+3 (b) Within its area of operation: to prepare, carry out and
+4 operate projects and to provide for the acquisition, construction,
+5 reconstruction, improvement, extension, alteration or repair of any
+6 project or any part thereof. Provided, however, that a public
+7 hearing to consider a proposed project requiring construction,
+8 purchasing, leasing or renting of more than twenty new housing units
+9 shall be held together by the authority and governing body, and any
+10 such project must be found to be in the public interest by a
+11 majority of the members constituting said authority and a majority
+12 of the members constituting said governing body as a condition
+13 precedent to the implementation of any such project. Notice of the
+14 public hearing required by this provision shall be given by
+15 publication in a newspaper of general circulation within the
+16 jurisdiction of the authority at least ten (10) days and not more
+17 than thirty (30) days prior to said hearing; provided that an
+18 additional public hearing shall be held by the authority before the
+19 same shall select any location for any contiguous or noncontiguous
+20 area of land on which the authority proposes to construct more than
+21 twenty additional new housing units, and such hearing shall have as
+22 its subject the location of the proposed additional units. Notice
+23 of the public hearing required by this provision shall be given in a
+24 newspaper of general circulation within the jurisdiction of the
+Req. No. 11283 Page 2
+
+1 auth ority at least ten (10) days and not more than thirty (30) days
+2 prior to said hearing and three members of the Commission must
+3 concur in the selection of any such location, except that the
+4 aforesaid proviso concerning an additional public hearing shall not
+5 apply to a location in an approved urban renewal project area.
+6 (c) To undertake and carry out studies and analyses of housing
+7 needs within its area of operation and ways of meeting such needs,
+8 including data with respect to population and family groups and the
+9 distribution thereof according to income groups, the amount and
+10 quality of available housing and its distribution according to
+11 rental and sale prices, employment, wages and other factors
+12 affecting the local housing needs and the meeting thereof, and to
+13 make the results of such studies and analyses available to the
+14 public and the building, housing and supply industries; and to
+15 engage in research and disseminate information on housing and slum
+16 clearance.
+17 (d) To utilize, contract with, act through, assist and
+18 cooperate or deal with any person, agency, institution or
+19 organization, public or private, for the provision of services,
+20 privileges, works or facilities for or in connection with its
+21 projects; and, notwithstanding anything to the contrary contained in
+22 this act or in any other provision of law, to agree to any
+23 conditions attached to federal financial assistance relating to the
+24 determination of prevailing salaries or wages or payment of not less
+Req. No. 11283 Page 3
+
+1 than prevailing salaries or wages or compliance with labor
+2 standards, in the development or administration of projects, and to
+3 include in any contract awarded or entered into in connection with a
+4 project stipulations requiring that the contractor and all
+5 subcontractors comply with requirements as to minimum salaries or
+6 wages and maximum hours of labor, and comply with any conditions
+7 attached to the financial aid of the project. Construction,
+8 restitution, improvement, extension, alteration or major repair of
+9 any project or any part thereof shall be open to competitive
+10 bidding: provided, however, nothing in this section shall prevent a
+11 local housing authority from requesting proposals from property
+12 owners and/or developers to provide certain kinds of housing to the
+13 housing authority either presently existing or to be developed;
+14 provided, that the local authority establish safeguards relating to
+15 laws and regulations of the United States wherein the same has
+16 entered into contracts with the authority to provide financial
+17 assistance in acquiring the same; provided, further, that no
+18 authority shall discriminate in its seeking, or in the award, of any
+19 contract for services, acquisition of real or personal property,
+20 construction of buildings, dwelling units, streets, utilities, site
+21 grading, landscaping and repairs to any of its holdings or upon
+22 property that the authority plans to acquire, to include
+23 renovations, solely based on the race, sex, color, religious beliefs
+24 or national origin of a person or firm; except an Indian a tribal
+Req. No. 11283 Page 4
+
+1 hous ing authority may give preference in its awarding of a contract
+2 in all forms so long as the services to be performed, or the
+3 construction of buildings, dwellings, site improvements, repairs or
+4 renovation is to be performed or carried out on a federally
+5 recognized tribal reservation or former reservations and only then
+6 upon land held in trust by, or owned by, the respective Indian tribe
+7 tribal nation; and provided, further, that all previously listed
+8 restrictions and regulations concerning public hearings and
+9 locations of said projects are complied with in their entirety.
+10 (e) To lease, rent, sell or lease with option to purchase any
+11 dwelling, accommodations, lands, buildings, structures or facilities
+12 embraced in any project and, subject to the limitations contained in
+13 this act with respect to the rental of or charges for dwellings in
+14 housing projects, to establish and revise the rents or charges
+15 therefor; to own, hold and improve real or personal property; to
+16 purchase, lease, obtain options upon, acquire by gift, grant,
+17 bequest, devise or otherwise any real or personal property or any
+18 interest therein; to acquire by the exercise of the power of eminent
+19 domain any real property or interest therein; to sell, lease,
+20 exchange, transfer, assign, pledge or dispose of any real or
+21 personal property or any interest therein, provided, however, that
+22 before any such personal property shall be sold it shall be
+23 advertised for sale in a newspaper of general circulation within the
+24 jurisdiction of the authority, and such advertisement shall state
+Req. No. 11283 Page 5
+
+1 the time and place where written bids shall be received, or public
+2 auction shall be held, that such property shall be sold to the
+3 highest bidder, and that the authority may, within its discretion,
+4 reject all bids and readvertise such property for sale in the event
+5 any property, real or personal, acquired by the authority, by
+6 eminent domain or otherwise, is later found to be in excess of its
+7 needs, or unsuitable or unuseable for any reason, such property
+8 shall, before being sold, leased, exchanged, transferred, assigned,
+9 pledged or disposed of in any other manner, be first offered to
+10 those persons, individuals, groups, organizations, corporations,
+11 municipalities or their successors from whom it was first procured
+12 by the authority, at the same price as paid by the authority at the
+13 time of acquiring same, and except that lands acquired by the
+14 authority may be sold to other governmental agencies for public
+15 purposes, as long as such parcel of land does not exceed one percent
+16 (1%) of the total land held by the authority and the sale is made
+17 within ninety (90) days of the effective date of this act; to make
+18 loans for the provisions of housing for occupancy by persons of low
+19 income; to insure or provide for the insurance of any real or
+20 personal property or operations of the authority against any risks
+21 or hazards; to procure or agree to the procurement of government
+22 insurance or guarantees of the payment of any bonds or parts thereof
+23 issued by the authority, including the power to pay premiums on any
+24 such insurance; provided, however, that notwithstanding any
+Req. No. 11283 Page 6
+
+1 prov isions in this law, the authority may develop programs for the
+2 sale of individual homes and/or two-family units to low income
+3 families or to families who have at one time qualified as low income
+4 families under this act, under terms which the housing authority may
+5 establish under conditions acceptable to bondholders, other lenders
+6 and the federal government.
+7 (f) To invest any funds held in reserves or sinking funds or
+8 any funds not required for immediate disbursement in property or
+9 securities in which public funds in the custody of a county
+10 treasurer or the Treasurer of the State of Oklahoma may be legally
+11 invested; to redeem its bonds at the redemption price established
+12 therein or to purchase its bonds at less than such redemption price,
+13 all bonds so redeemed or purchased to be cancelled.
+14 (g) Within its area of operation: to determine where slum
+15 areas exist or where there is unsafe, unsanitary or overcrowded
+16 housing; to make studies and recommendations relating to the problem
+17 of clearing, replanning and reconstruction of slum areas and the
+18 problem of eliminating unsafe, unsanitary or overcrowded housing and
+19 providing dwelling accommodations for persons of low income; and to
+20 cooperate with the state or any state public body in action taken in
+21 connection with such problems. Provided, however, the authority
+22 shall not have the power to relocate any persons to other areas
+23 until housing has been provided for such persons under this act.
+24
+Req. No. 11283 Page 7
+
+1 (h) Acting through one or more commissioners or other persons
+2 designated by the authority: to conduct examinations and
+3 investigations and to hear testimony and take proof under oath at
+4 public hearings on any matter material for its information; to
+5 administer oaths, issue subpoenas requiring the attendance of
+6 witnesses or the production of books and papers and to issue
+7 commissions for the examination of witnesses who are outside of the
+8 state or unable to attend before the authority, or excused from
+9 attendance; to make available to appropriate agencies, including
+10 those charged with the duty of abating or requiring the correction
+11 of nuisances or like conditions or of demolishing unsafe or
+12 unsanitary structures within its area of operation, its findings and
+13 recommendations with regard to any building or property where
+14 conditions exist which are dangerous to the public health, morals,
+15 safety or welfare.
+16 (i) To exercise all or any part or combination of powers herein
+17 granted.
+18 The powers of an authority shall not include: (1) the power to
+19 appropriate funds of a city or county; (2) the power to levy taxes
+20 and assessments; (3) the power to zone or rezone; or (4) the power
+21 to make exceptions to zoning ordinances or building regulations of a
+22 city or county.
+23 No provision by law with respect to the acquisition, operation
+24 or disposition of property by other public bodies shall be
+Req. No. 11283 Page 8
+
+1 appl icable to an authority unless the Legislature shall specifically
+2 so state.
+3 SECTION 2. This act shall become effective November 1, 2027.
+4
+5 61-1-11283 MJ 12/11/26
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+Req. No. 11283 Page 9

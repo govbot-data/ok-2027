@@ -1,0 +1,304 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 121 By: Guthrie
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to school security; creating the
+7
+School Emergency Access Act; providing short title;
+8
+requiring school district boards of education and
+8
+charter school governing boards to install exterior
+9
+master key boxes on certain school sites prior to the
+9
+beginning of certain school year; requiring boxes to
+10
+meet certain criteria; providing certain exception
+10
+for school districts and charter schools that enter
+11
+into certain agreement; exempting certain location
+11
+from certain act; providing certain construction;
+12
+amending Section 2, Chapter 281, O.S.L. 2023, as
+12
+amended by Section 2, Chapter 408, O.S.L. 2024 (70
+13
+O.S. Supp. 2026, Section 5-148.2), which relates to
+13
+the School Security Revolving Fund; allowing the fund
+14
+to be used for the purchase and installation of
+14
+certain boxes; providing for codification; and
+15
+providing an effective date.
+15
+16
+16
+17
+17
+18
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+18
+19
+SECTION 1. NEW LAW A new section of law to be codified
+19
+20
+in the Oklahoma Statutes as Section 5-149.5 of Title 70, unless
+20
+21
+there is created a duplication in numbering, reads as follows:
+21
+22
+A. This act shall be known and may be cited as the “School
+22
+23
+Emergency Access Act”.
+23
+24
+24
+Req. No. 861 Page 1
+
+1
+B. Prior to the beginning of the 2028-2029 school year, each
+1
+2
+school district board of education and the governing board of each
+2
+3
+brick-and-mortar charter school in this state shall install at least
+3
+4
+one exterior master key box on the campus of each school site
+4
+5
+comprising the school district or charter school. Each exterior
+5
+6
+master key box shall:
+6
+7
+1. Meet or exceed Underwriters Laboratories Standard 1037 for
+7
+8
+anti-theft alarms and devices;
+8
+9
+2. Be installed at a location determined by the school district
+9
+10
+or charter school in consultation with the law enforcement agency
+10
+11
+that serves the area in which the school district or charter school
+11
+12
+is located;
+12
+13
+3. Contain, at a minimum, keys or access control devices
+13
+14
+necessary to gain entry to the school buildings and to all interior
+14
+15
+doors and rooms and current maps or floor plans of the school
+15
+16
+buildings and grounds; and
+16
+17
+4. Permit emergency access by law enforcement and emergency
+17
+18
+medical service providers from the exterior of the school site.
+18
+19
+C. A school district or charter school shall not be required to
+19
+20
+install an exterior master key box if it has entered into a written
+20
+21
+agreement with the law enforcement agency that serves the area in
+21
+22
+which the school district or charter school is located. The
+22
+23
+agreement shall include an alternative system or procedure that
+23
+24
+24
+Req. No. 861 Page 2
+
+1
+provides equivalent emergency access for law enforcement and
+1
+2
+emergency medical service providers.
+2
+3
+D. The location of an exterior master key box installed
+3
+4
+pursuant to the provisions of this section shall not be subject to
+4
+5
+the Oklahoma Open Records Act.
+5
+6
+E. Nothing in this section shall prohibit a school district or
+6
+7
+charter school from installing additional exterior master key boxes.
+7
+8
+SECTION 2. AMENDATORY Section 2, Chapter 281, O.S.L.
+8
+9
+2023, as amended by Section 2, Chapter 408, O.S.L. 2024 (70 O.S.
+9
+10
+Supp. 2026, Section 5-148.2), is amended to read as follows:
+10
+11
+Section 5-148.2. A. There is hereby created in the State
+11
+12
+Treasury a revolving fund for the State Department of Education to
+12
+13
+be designated the “School Security Revolving Fund”. The fund shall
+13
+14
+be a continuing fund, not subject to fiscal year limitations, and
+14
+15
+shall consist of all monies received by the State Department of
+15
+16
+Education from:
+16
+17
+1. Reimbursements, grants, or other monies received from other
+17
+18
+state agencies and entities for school security;
+18
+19
+2. Reimbursements, grants, or other monies received from the
+19
+20
+United States government obligated to school security projects;
+20
+21
+3. Gifts, donations, and bequests; and
+21
+22
+4. Monies appropriated or apportioned by the Legislature.
+22
+23
+23
+24
+24
+Req. No. 861 Page 3
+
+1
+B. All monies accruing to the credit of the School Security
+1
+2
+Revolving Fund are hereby appropriated and may be budgeted and
+2
+3
+expended by the State Department of Education for the purposes of:
+3
+4
+1. Establishing and maintaining a School Resource Officer
+4
+5
+Program; and
+5
+6
+2. Providing physical security enhancements for schools
+6
+7
+including, but not limited to, school resource officers, cameras,
+7
+8
+gates, lighting, locks, doors, windows, security geofencing,
+8
+9
+ballistic storm shelters, and mobile panic alert systems, and the
+9
+10
+purchase and installation of exterior master key boxes as required
+10
+11
+by Section 1 of this act.
+11
+12
+Monies in the School Security Revolving Fund shall supplement
+12
+13
+and not supplant existing school security funding.
+13
+14
+C. Expenditures from the School Security Revolving Fund shall
+14
+15
+be made upon warrants issued by the State Treasurer against claims
+15
+16
+filed as prescribed by law with the Director of the Office of
+16
+17
+Management and Enterprise Services for approval and payment.
+17
+18
+Expenditures from the School Security Revolving Fund shall not
+18
+19
+exceed Fifty Million Dollars ($50,000,000.00) in any fiscal year and
+19
+20
+shall be divided equally among every public school district in the
+20
+21
+state.
+21
+22
+SECTION 3. This act shall become effective November 1, 2027.
+22
+23
+23
+24
+61-1-861 EB 12/28/2026 10:18:47 AM
+24
+Req. No. 861 Page 4

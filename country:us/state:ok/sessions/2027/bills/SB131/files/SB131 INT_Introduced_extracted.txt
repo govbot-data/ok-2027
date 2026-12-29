@@ -1,0 +1,1756 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 131 By: Rader
+3
+4
+4
+5
+5
+6
+6
+7
+7
+8
+AS INTRODUCED
+8
+9
+An Act relating to sales tax; amending 68 O.S. 2021,
+9
+Section 1357, as last amended by Section 122, Chapter
+10
+217, O.S.L. 2026 (68 O.S. Supp. 2026, Section 1357),
+10
+which relates to exemptions; modifying eligibility
+11
+requirements for the exemption for machinery and
+11
+equipment purchased and used by persons and
+12
+establishments primarily engaged in computer services
+12
+and data processing; requiring the Oklahoma Tax
+13
+Commission to provide a separate line for reporting
+13
+the exemption; updating statutory language; updating
+14
+statutory references; providing an effective date;
+14
+and declaring an emergency.
+15
+15
+16
+16
+17
+17
+18
+18
+19
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+19
+20
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 1357, as
+20
+21
+last amended by Section 122, Chapter 217, O.S.L. 2026 (68 O.S. Supp.
+21
+22
+2026, Section 1357), is amended to read as follows:
+22
+23
+23
+24
+24
+Req. No. 185 Page 1
+
+1
+Section 1357. Exemptions – General. There are hereby
+1
+2
+specifically exempted from the tax levied by the Oklahoma Sales Tax
+2
+3
+Code:
+3
+4
+1. Transportation of school pupils to and from elementary
+4
+5
+schools or high schools in motor or other vehicles;
+5
+6
+2. Transportation of persons where the fare of each person does
+6
+7
+not exceed One Dollar ($1.00), or local transportation of persons
+7
+8
+within the corporate limits of a municipality except by taxicabs;
+8
+9
+3. Sales for resale to persons engaged in the business of
+9
+10
+reselling the articles purchased, whether within or without the
+10
+11
+state, provided that such sales to residents of this state are made
+11
+12
+to persons to whom sales tax permits have been issued as provided in
+12
+13
+the Oklahoma Sales Tax Code. This exemption shall not apply to the
+13
+14
+sales of articles made to persons holding permits when such persons
+14
+15
+purchase items for their use and which they are not regularly
+15
+16
+engaged in the business of reselling; neither shall this exemption
+16
+17
+apply to sales of tangible personal property to peddlers, solicitors
+17
+18
+and other salespersons who do not have an established place of
+18
+19
+business and a sales tax permit. The exemption provided by this
+19
+20
+paragraph shall apply to sales of motor fuel or diesel fuel to a
+20
+21
+Group Five vendor, but the use of such motor fuel or diesel fuel by
+21
+22
+the Group Five vendor shall not be exempt from the tax levied by the
+22
+23
+Oklahoma Sales Tax Code. The purchase of motor fuel or diesel fuel
+23
+24
+is exempt from sales tax when the motor fuel is for shipment outside
+24
+Req. No. 185 Page 2
+
+1
+this state and consumed by a common carrier by rail in the conduct
+1
+2
+of its business. The sales tax shall apply to the purchase of motor
+2
+3
+fuel or diesel fuel in Oklahoma by a common carrier by rail when
+3
+4
+such motor fuel is purchased for fueling, within this state, of any
+4
+5
+locomotive or other motorized flanged wheel equipment;
+5
+6
+4. Sales of advertising space in newspapers and periodicals;
+6
+7
+5. Sales of programs relating to sporting and entertainment
+7
+8
+events, and sales of advertising on billboards (including, including
+8
+9
+signage, posters, panels, marquees or on other similar surfaces,
+9
+10
+whether indoors or outdoors) outdoors, or in programs relating to
+10
+11
+sporting and entertainment events, and sales of any advertising, to
+11
+12
+be displayed at or in connection with a sporting event, via the
+12
+13
+Internet, electronic display devices or through public address or
+13
+14
+broadcast systems. The exemption authorized by this paragraph shall
+14
+15
+be effective for all sales made on or after January 1, 2001;
+15
+16
+6. Sales of any advertising, other than the advertising
+16
+17
+described by paragraph 5 of this section, via the Internet,
+17
+18
+electronic display devices or through the electronic media including
+18
+19
+radio, public address or broadcast systems, television (whether,
+19
+20
+whether through closed circuit broadcasting systems or otherwise)
+20
+21
+otherwise, and cable and satellite television, and the servicing of
+21
+22
+any advertising devices;
+22
+23
+7. Eggs, feed, supplies, machinery, and equipment purchased by
+23
+24
+persons regularly engaged in the business of raising worms, fish,
+24
+Req. No. 185 Page 3
+
+1
+any insect, or any other form of terrestrial or aquatic animal life
+1
+2
+and used for the purpose of raising same for marketing. This
+2
+3
+exemption shall only be granted and extended to the purchaser when
+3
+4
+the items are to be used and in fact are used in the raising of
+4
+5
+animal life as set out above. Each purchaser shall certify, in
+5
+6
+writing, on the invoice or sales ticket retained by the vendor that
+6
+7
+the purchaser is regularly engaged in the business of raising such
+7
+8
+animal life and that the items purchased will be used only in such
+8
+9
+business. The vendor shall certify to the Oklahoma Tax Commission
+9
+10
+that the price of the items has been reduced to grant the full
+10
+11
+benefit of the exemption. Violation hereof by the purchaser or
+11
+12
+vendor shall be a misdemeanor;
+12
+13
+8. Sale of natural or artificial gas and electricity, and
+13
+14
+associated delivery or transmission services, when sold exclusively
+14
+15
+for residential use. Provided, this exemption shall not apply to
+15
+16
+any sales tax levied by a city or town, or a county or any other
+16
+17
+jurisdiction in this state;
+17
+18
+9. In addition to the exemptions authorized by Section 1357.6
+18
+19
+of this title, sales of drugs sold pursuant to a prescription
+19
+20
+written for the treatment of human beings by a person licensed to
+20
+21
+prescribe the drugs, and sales of insulin and medical oxygen.
+21
+22
+Provided, this exemption shall not apply to over-the-counter drugs;
+22
+23
+10. Transfers of title or possession of empty, partially
+23
+24
+filled, or filled returnable oil and chemical drums to any person
+24
+Req. No. 185 Page 4
+
+1
+who is not regularly engaged in the business of selling, reselling
+1
+2
+or otherwise transferring empty, partially filled or filled
+2
+3
+returnable oil drums;
+3
+4
+11. Sales of one-way utensils, paper napkins, paper cups,
+4
+5
+disposable hot containers, and other one-way carry out materials to
+5
+6
+a vendor of meals or beverages;
+6
+7
+12. Sales of food or food products for home consumption which
+7
+8
+are purchased in whole or in part with coupons issued pursuant to
+8
+9
+the federal food stamp program as authorized by 7 U.S.C., Sections
+9
+10
+2011 through 2036d of Title 7 of the United States Code, as to that
+10
+11
+portion purchased with such coupons. The exemption provided for
+11
+12
+such sales shall be inapplicable to such sales upon the effective
+12
+13
+date of any federal law that removes the requirement of the
+13
+14
+exemption as a condition for participation by the state in the
+14
+15
+federal food stamp program;
+15
+16
+13. Sales of food or food products, or any equipment or
+16
+17
+supplies used in the preparation of the food or food products to or
+17
+18
+by an organization which:
+18
+19
+a. is exempt from taxation pursuant to the provisions of
+19
+20
+Section 501(c)(3) of the Internal Revenue Code of
+20
+21
+1986, as amended, 26 U.S.C., Section 501(c)(3), and
+21
+22
+which provides and delivers prepared meals for home
+22
+23
+consumption to elderly or homebound persons as part of
+23
+24
+24
+Req. No. 185 Page 5
+
+1
+a program commonly known as “Meals on Wheels” or
+1
+2
+“Mobile Meals”, or
+2
+3
+b. is exempt from taxation pursuant to the provisions of
+3
+4
+Section 501(c)(3) of the Internal Revenue Code of
+4
+5
+1986, as amended, 26 U.S.C., Section 501(c)(3), and
+5
+6
+which receives federal funding pursuant to the Older
+6
+7
+Americans Act of 1965, as amended, for the purpose of
+7
+8
+providing nutrition programs for the care and benefit
+8
+9
+of elderly persons;
+9
+10
+14. a. Sales of tangible personal property or services to or
+10
+11
+by organizations which are exempt from taxation
+11
+12
+pursuant to the provisions of Section 501(c)(3) of the
+12
+13
+Internal Revenue Code of 1986, as amended, 26 U.S.C.,
+13
+14
+Section 501(c)(3), and:
+14
+15
+(1) are primarily involved in the collection and
+15
+16
+distribution of food and other household products
+16
+17
+to other organizations that facilitate the
+17
+18
+distribution of such products to the needy and
+18
+19
+such distributee organizations are exempt from
+19
+20
+taxation pursuant to the provisions of Section
+20
+21
+501(c)(3) of the Internal Revenue Code of 1986,
+21
+22
+as amended, 26 U.S.C., Section 501(c)(3), or
+22
+23
+(2) facilitate the distribution of such products to
+23
+24
+the needy.
+24
+Req. No. 185 Page 6
+
+1
+b. Sales made in the course of business for profit or
+1
+2
+savings, competing with other persons engaged in the
+2
+3
+same or similar business shall not be exempt under
+3
+4
+this paragraph;
+4
+5
+15. Sales of tangible personal property or services to
+5
+6
+children’s homes which are located on church-owned property and are
+6
+7
+operated by organizations exempt from taxation pursuant to the
+7
+8
+provisions of the Internal Revenue Code of 1986, as amended, 26
+8
+9
+U.S.C., Section 501(c)(3);
+9
+10
+16. Sales of computers, data processing equipment, related
+10
+11
+peripherals, and telephone, telegraph or telecommunications service
+11
+12
+and equipment for use in a qualified aircraft maintenance or
+12
+13
+manufacturing facility. For purposes of this paragraph, “qualified
+13
+14
+aircraft maintenance or manufacturing facility” means a new or
+14
+15
+expanding facility primarily engaged in aircraft repair, building or
+15
+16
+rebuilding, whether or not on a factory basis, whose total cost of
+16
+17
+construction exceeds the sum of Five Million Dollars ($5,000,000.00)
+17
+18
+and which employs at least two hundred fifty new full-time-
+18
+19
+equivalent employees, as certified by the Oklahoma Employment
+19
+20
+Security Commission, upon completion of the facility. In order to
+20
+21
+qualify for the exemption provided for by this paragraph, the cost
+21
+22
+of the items purchased by the qualified aircraft maintenance or
+22
+23
+manufacturing facility shall equal or exceed the sum of Two Million
+23
+24
+Dollars ($2,000,000.00);
+24
+Req. No. 185 Page 7
+
+1
+17. Sales of tangible personal property consumed or
+1
+2
+incorporated in the construction or expansion of a qualified
+2
+3
+aircraft maintenance or manufacturing facility as defined in
+3
+4
+paragraph 16 of this section. For purposes of this paragraph, sales
+4
+5
+made to a contractor or subcontractor that has previously entered
+5
+6
+into a contractual relationship with a qualified aircraft
+6
+7
+maintenance or manufacturing facility for construction or expansion
+7
+8
+of such a facility shall be considered sales made to a qualified
+8
+9
+aircraft maintenance or manufacturing facility;
+9
+10
+18. Sales of the following telecommunications services:
+10
+11
+a. interstate and international 800 service. “800
+11
+12
+service” means a telecommunications service that
+12
+13
+allows a caller to dial a toll-free number without
+13
+14
+incurring a charge for the call. The service is
+14
+15
+typically marketed under the name “800”, “855”, “866”,
+15
+16
+“877” and “888” toll-free calling, and any subsequent
+16
+17
+numbers designated by the Federal Communications
+17
+18
+Commission,
+18
+19
+b. interstate and international 900 service. “900
+19
+20
+service” means an inbound toll telecommunications
+20
+21
+service purchased by a subscriber that allows the
+21
+22
+subscriber’s customers to call in to the subscriber’s
+22
+23
+prerecorded announcement or live service. 900 service
+23
+24
+does not include the charge for: collection services
+24
+Req. No. 185 Page 8
+
+1
+provided by the seller of the telecommunications
+1
+2
+services to the subscriber, or service or product sold
+2
+3
+by the subscriber to the subscriber’s customer. The
+3
+4
+service is typically marketed under the name “900”
+4
+5
+service, and any subsequent numbers designated by the
+5
+6
+Federal Communications Commission,
+6
+7
+c. interstate and international private communications
+7
+8
+service. “Private communications service” means a
+8
+9
+telecommunications service that entitles the customer
+9
+10
+to exclusive or priority use of a communications
+10
+11
+channel or group of channels between or among
+11
+12
+termination points, regardless of the manner in which
+12
+13
+such channel or channels are connected, and includes
+13
+14
+switching capacity, extension lines, stations and any
+14
+15
+other associated services that are provided in
+15
+16
+connection with the use of such channel or channels,
+16
+17
+d. value-added nonvoice data service. “Value-added
+17
+18
+nonvoice data service” means a service that otherwise
+18
+19
+meets the definition of telecommunications services in
+19
+20
+which computer processing applications are used to act
+20
+21
+on the form, content, code or protocol of the
+21
+22
+information or data primarily for a purpose other than
+22
+23
+transmission, conveyance, or routing,
+23
+24
+24
+Req. No. 185 Page 9
+
+1
+e. interstate and international telecommunications
+1
+2
+service which is:
+2
+3
+(1) rendered by a company for private use within its
+3
+4
+organization, or
+4
+5
+(2) used, allocated or distributed by a company to
+5
+6
+its affiliated group,
+6
+7
+f. regulatory assessments and charges including charges
+7
+8
+to fund the Oklahoma Universal Service Fund, and the
+8
+9
+Oklahoma Lifeline Fund and the Oklahoma High Cost
+9
+10
+Fund, and
+10
+11
+g. telecommunications nonrecurring charges including, but
+11
+12
+not limited to, the installation, connection, change,
+12
+13
+or initiation of telecommunications services which are
+13
+14
+not associated with a retail consumer sale;
+14
+15
+19. Sales of railroad track spikes manufactured and sold for
+15
+16
+use in this state in the construction or repair of railroad tracks,
+16
+17
+switches, sidings, and turnouts;
+17
+18
+20. Sales of aircraft and aircraft parts provided such sales
+18
+19
+occur at a qualified aircraft maintenance facility. As used in this
+19
+20
+paragraph, “qualified aircraft maintenance facility” means a
+20
+21
+facility operated by an air common carrier including one or more
+21
+22
+component overhaul support buildings or structures in an area owned,
+22
+23
+leased, or controlled by the air common carrier, at which there were
+23
+24
+employed at least two thousand full-time-equivalent employees in the
+24
+Req. No. 185 Page 10
+
+1
+preceding year as certified by the Oklahoma Employment Security
+1
+2
+Commission and which is primarily related to the fabrication,
+2
+3
+repair, alteration, modification, refurbishing, maintenance,
+3
+4
+building, or rebuilding of commercial aircraft or aircraft parts
+4
+5
+used in air common carriage. For purposes of this paragraph, “air
+5
+6
+common carrier” shall also include members of an affiliated group as
+6
+7
+defined by Section 1504 of the Internal Revenue Code of 1986, as
+7
+8
+amended, 26 U.S.C., Section 1504. Beginning July 1, 2012, the
+8
+9
+exemption shall include sales of machinery, tools, supplies,
+9
+10
+equipment, and related tangible personal property and services used
+10
+11
+or consumed in the repair, remodeling, or maintenance of aircraft,
+11
+12
+aircraft engines or aircraft component parts which occur at a
+12
+13
+qualified aircraft maintenance facility;
+13
+14
+21. Sales of machinery and equipment purchased and used by
+14
+15
+persons and establishments primarily engaged in computer services
+15
+16
+and data processing:
+16
+17
+a. as defined under Industry Group Numbers 7372 and 7373
+17
+18
+of the Standard Industrial Classification (SIC)
+18
+19
+Manual, latest version, which derive at least fifty
+19
+20
+percent (50%) of their annual gross revenues from the
+20
+21
+sale of a product or service to an out-of-state buyer
+21
+22
+or consumer, and
+22
+23
+b. as defined under Industry Group Number 7374 of the SIC
+23
+24
+Manual, latest version, which derive at least eighty
+24
+Req. No. 185 Page 11
+
+1
+percent (80%) of their annual gross revenues from the
+1
+2
+sale of a product or service to an out-of-state buyer
+2
+3
+or consumer; provided, for fiscal year 2028 and
+3
+4
+subsequent fiscal years, establishments primarily
+4
+5
+engaged in data processing services shall generate at
+5
+6
+least seventy-five percent (75%) of their annual
+6
+7
+electricity consumption to be eligible for the
+7
+8
+exemption.
+8
+9
+Eligibility for the exemption set out in this paragraph shall be
+9
+10
+established, subject to review by the Tax Commission, by annually
+10
+11
+filing an affidavit with the Tax Commission stating that the
+11
+12
+facility so qualifies and such information as required by the Tax
+12
+13
+Commission. For purposes of determining whether annual gross
+13
+14
+revenues are derived from sales to out-of-state buyers or consumers,
+14
+15
+all sales to the federal government shall be considered to be to an
+15
+16
+out-of-state buyer or consumer. The Tax Commission shall provide
+16
+17
+for the reporting of the exemption provided in this paragraph as a
+17
+18
+separate line in Schedule J of the Oklahoma Sales Tax Return;
+18
+19
+22. Sales of prosthetic devices to an individual for use by
+19
+20
+such individual. For purposes of this paragraph, “prosthetic
+20
+21
+device” shall have the same meaning as provided in Section 1357.6 of
+21
+22
+this title, but shall not include corrective eye glasses, contact
+22
+23
+lenses, or hearing aids;
+23
+24
+24
+Req. No. 185 Page 12
+
+1
+23. Sales of tangible personal property or services to a motion
+1
+2
+picture or television production company to be used or consumed in
+2
+3
+connection with an eligible production. For purposes of this
+3
+4
+paragraph, “eligible production” means a documentary, special, music
+4
+5
+video or a television commercial or television program that will
+5
+6
+serve as a pilot for or be a segment of an ongoing dramatic or
+6
+7
+situation comedy series filmed or taped for network or national or
+7
+8
+regional syndication or a feature-length motion picture intended for
+8
+9
+theatrical release or for network or national or regional
+9
+10
+syndication or broadcast. The provisions of this paragraph shall
+10
+11
+apply to sales occurring on or after July 1, 1996. In order to
+11
+12
+qualify for the exemption, the motion picture or television
+12
+13
+production company shall file any documentation and information
+13
+14
+required to be submitted pursuant to rules promulgated by the Tax
+14
+15
+Commission;
+15
+16
+24. Sales of diesel fuel sold for consumption by commercial
+16
+17
+vessels, barges and other commercial watercraft;
+17
+18
+25. Sales of tangible personal property or services to tax-
+18
+19
+exempt independent nonprofit biomedical research foundations that
+19
+20
+provide educational programs for Oklahoma science students and
+20
+21
+teachers and to tax-exempt independent nonprofit community blood
+21
+22
+banks headquartered in this state;
+22
+23
+26. Effective May 6, 1992, sales of wireless telecommunications
+23
+24
+equipment to a vendor who subsequently transfers the equipment at no
+24
+Req. No. 185 Page 13
+
+1
+charge or for a discounted charge to a consumer as part of a
+1
+2
+promotional package or as an inducement to commence or continue a
+2
+3
+contract for wireless telecommunications services;
+3
+4
+27. Effective January 1, 1991, leases of rail transportation
+4
+5
+cars to haul coal to coal-fired plants located in this state which
+5
+6
+generate electric power;
+6
+7
+28. Beginning July 1, 2005, sales of aircraft engine repairs,
+7
+8
+modification, and replacement parts, sales of aircraft frame repairs
+8
+9
+and modification, aircraft interior modification, and paint, and
+9
+10
+sales of services employed in the repair, modification, and
+10
+11
+replacement of parts of aircraft engines, aircraft frame and
+11
+12
+interior repair and modification, and paint;
+12
+13
+29. Sales of materials and supplies to the owner or operator of
+13
+14
+a ship, motor vessel, or barge that is used in interstate or
+14
+15
+international commerce if the materials and supplies:
+15
+16
+a. are loaded on the ship, motor vessel, or barge and
+16
+17
+used in the maintenance and operation of the ship,
+17
+18
+motor vessel, or barge, or
+18
+19
+b. enter into and become component parts of the ship,
+19
+20
+motor vessel, or barge;
+20
+21
+30. Sales of tangible personal property made at estate sales at
+21
+22
+which such property is offered for sale on the premises of the
+22
+23
+former residence of the decedent by a person who is not required to
+23
+24
+be licensed pursuant to the Transient Merchant Licensing Act, or who
+24
+Req. No. 185 Page 14
+
+1
+is not otherwise required to obtain a sales tax permit for the sale
+1
+2
+of such property pursuant to the provisions of Section 1364 of this
+2
+3
+title; provided:
+3
+4
+a. such sale or event may not be held for a period
+4
+5
+exceeding three (3) consecutive days,
+5
+6
+b. the sale must be conducted within six (6) months of
+6
+7
+the date of death of the decedent, and
+7
+8
+c. the exemption allowed by this paragraph shall not be
+8
+9
+allowed for property that was not part of the
+9
+10
+decedent’s estate;
+10
+11
+31. Beginning January 1, 2004, sales of electricity and
+11
+12
+associated delivery and transmission services, when sold exclusively
+12
+13
+for use by an oil and gas operator for reservoir dewatering projects
+13
+14
+and associated operations commencing on or after July 1, 2003, in
+14
+15
+which the initial water-to-oil ratio is greater than or equal to
+15
+16
+five-to-one water-to-oil, and such oil and gas development projects
+16
+17
+have been classified by the Corporation Commission as a reservoir
+17
+18
+dewatering unit;
+18
+19
+32. Sales of prewritten computer software that is delivered
+19
+20
+electronically. For purposes of this paragraph, “delivered
+20
+21
+electronically” means delivered to the purchaser by means other than
+21
+22
+tangible storage media;
+22
+23
+33. Sales of modular dwelling units when built at a production
+23
+24
+facility and moved in whole or in parts, to be assembled on-site,
+24
+Req. No. 185 Page 15
+
+1
+and permanently affixed to the real property and used for
+1
+2
+residential or commercial purposes. The exemption provided by this
+2
+3
+paragraph shall equal forty-five percent (45%) of the total sales
+3
+4
+price of the modular dwelling unit. For purposes of this paragraph,
+4
+5
+“modular dwelling unit” means a structure that is not subject to the
+5
+6
+motor vehicle excise tax imposed pursuant to Section 2103 of this
+6
+7
+title;
+7
+8
+34. Sales of tangible personal property or services to:
+8
+9
+a. persons who are residents of Oklahoma and have been
+9
+10
+honorably discharged from active service in any branch
+10
+11
+of the Armed Forces of the United States or Oklahoma
+11
+12
+National Guard and who have been certified by the
+12
+13
+United States Department of Veterans Affairs or its
+13
+14
+successor to be in receipt of disability compensation
+14
+15
+at the one-hundred-percent rate and the disability
+15
+16
+shall be permanent and have been sustained through
+16
+17
+military action or accident or resulting from disease
+17
+18
+contracted while in such active service and registered
+18
+19
+with the veterans registry created by the Oklahoma
+19
+20
+Department of Veterans Affairs; provided, that if the
+20
+21
+veteran has previously received the sales tax
+21
+22
+exemption pursuant to this subparagraph, no
+22
+23
+registration with the veterans registry shall be
+23
+24
+required, or
+24
+Req. No. 185 Page 16
+
+1
+b. the surviving spouse of the person in subparagraph a
+1
+2
+of this paragraph if the person is deceased and the
+2
+3
+spouse has not remarried and the surviving spouse of a
+3
+4
+person who is determined by the United States
+4
+5
+Department of Defense or any branch of the United
+5
+6
+States military to have died while in the line of duty
+6
+7
+if the spouse has not remarried. Sales for the
+7
+8
+benefit of an eligible person to a spouse of the
+8
+9
+eligible person or to a member of the household in
+9
+10
+which the eligible person resides and who is
+10
+11
+authorized to make purchases on the person’s behalf,
+11
+12
+when such eligible person is not present at the sale,
+12
+13
+shall also be exempt for purposes of this paragraph.
+13
+14
+The Oklahoma Tax Commission shall issue a separate
+14
+15
+exemption card to a spouse of an eligible person or to
+15
+16
+a member of the household in which the eligible person
+16
+17
+resides who is authorized to make purchases on the
+17
+18
+person’s behalf, if requested by the eligible person.
+18
+19
+Sales qualifying for the exemption authorized by this
+19
+20
+paragraph shall not exceed Twenty-five Thousand
+20
+21
+Dollars ($25,000.00) per year per individual while the
+21
+22
+disabled veteran is living. Sales qualifying for the
+22
+23
+exemption authorized by this paragraph shall not
+23
+24
+exceed One Thousand Dollars ($1,000.00) per year for
+24
+Req. No. 185 Page 17
+
+1
+an unremarried surviving spouse. Upon request of the
+1
+2
+Tax Commission, a person asserting or claiming the
+2
+3
+exemption authorized by this paragraph shall provide a
+3
+4
+statement, executed under oath, that the total sales
+4
+5
+amounts for which the exemption is applicable have not
+5
+6
+exceeded Twenty-five Thousand Dollars ($25,000.00) per
+6
+7
+year per living disabled veteran or One Thousand
+7
+8
+Dollars ($1,000.00) per year for an unremarried
+8
+9
+surviving spouse. If the amount of such exempt sales
+9
+10
+exceeds such amount, the sales tax in excess of the
+10
+11
+authorized amount shall be treated as a direct sales
+11
+12
+tax liability and may be recovered by the Tax
+12
+13
+Commission in the same manner provided by law for
+13
+14
+other taxes including penalty and interest. The Tax
+14
+15
+Commission shall promulgate any rules necessary to
+15
+16
+implement the provisions of this paragraph, which
+16
+17
+shall include rules providing for the disclosure of
+17
+18
+information about persons eligible for the exemption
+18
+19
+authorized in this paragraph to the Oklahoma
+19
+20
+Department of Veterans Affairs, as authorized in
+20
+21
+Section 205 of this title. For purposes of the
+21
+22
+exemption authorized by this subparagraph, if the
+22
+23
+disability determination that would have been made
+23
+24
+while the disabled veteran was still living is not
+24
+Req. No. 185 Page 18
+
+1
+made final until after the death of the disabled
+1
+2
+veteran, the exemption authorized by this subparagraph
+2
+3
+may still be claimed by the surviving spouse;
+3
+4
+35. Sales of electricity to the operator, specifically
+4
+5
+designated by the Corporation Commission, of a spacing unit or lease
+5
+6
+from which oil is produced or attempted to be produced using
+6
+7
+enhanced recovery methods including, but not limited to, increased
+7
+8
+pressure in a producing formation through the use of water or
+8
+9
+saltwater if the electrical usage is associated with and necessary
+9
+10
+for the operation of equipment required to inject or circulate
+10
+11
+fluids in a producing formation for the purpose of forcing oil or
+11
+12
+petroleum into a wellbore for eventual recovery and production from
+12
+13
+the wellhead. In order to be eligible for the sales tax exemption
+13
+14
+authorized by this paragraph, the total content of oil recovered
+14
+15
+after the use of enhanced recovery methods shall not exceed one
+15
+16
+percent (1%) by volume. The exemption authorized by this paragraph
+16
+17
+shall be applicable only to the state sales tax rate and shall not
+17
+18
+be applicable to any county or municipal sales tax rate;
+18
+19
+36. Sales of intrastate charter and tour bus transportation.
+19
+20
+As used in this paragraph, “intrastate charter and tour bus
+20
+21
+transportation” means the transportation of persons from one
+21
+22
+location in this state to another location in this state in a motor
+22
+23
+vehicle which has been constructed in such a manner that it may
+23
+24
+lawfully carry more than eighteen persons, and which is ordinarily
+24
+Req. No. 185 Page 19
+
+1
+used or rented to carry persons for compensation. Provided, this
+1
+2
+exemption shall not apply to regularly scheduled bus transportation
+2
+3
+for the general public;
+3
+4
+37. Sales of vitamins, minerals, and dietary supplements by a
+4
+5
+licensed chiropractor to a person who is the patient of such
+5
+6
+chiropractor at the physical location where the chiropractor
+6
+7
+provides chiropractic care or services to such patient. The
+7
+8
+provisions of this paragraph shall not be applicable to any drug,
+8
+9
+medicine, or substance for which a prescription by a licensed
+9
+10
+physician is required;
+10
+11
+38. Sales of goods, wares, merchandise, tangible personal
+11
+12
+property, machinery, and equipment to a web search portal located in
+12
+13
+this state which derives at least eighty percent (80%) of its annual
+13
+14
+gross revenue from the sale of a product or service to an out-of-
+14
+15
+state buyer or consumer. For purposes of this paragraph, “web
+15
+16
+search portal” means an establishment classified under North
+16
+17
+American Industry Classification System (NAICS) code 519130 which
+17
+18
+operates websites that use a search engine to generate and maintain
+18
+19
+extensive databases of Internet addresses and content in an easily
+19
+20
+searchable format;
+20
+21
+39. Sales of tangible personal property consumed or
+21
+22
+incorporated in the construction or expansion of a facility for a
+22
+23
+corporation organized under Section 437 et seq. of Title 18 of the
+23
+24
+Oklahoma Statutes as a rural electric cooperative. For purposes of
+24
+Req. No. 185 Page 20
+
+1
+this paragraph, sales made to a contractor or subcontractor that has
+1
+2
+previously entered into a contractual relationship with a rural
+2
+3
+electric cooperative for construction or expansion of a facility
+3
+4
+shall be considered sales made to a rural electric cooperative;
+4
+5
+40. Sales of tangible personal property or services to a
+5
+6
+business primarily engaged in the repair of consumer electronic
+6
+7
+goods including, but not limited to, cell phones, compact disc
+7
+8
+players, personal computers, MP3 players, digital devices for the
+8
+9
+storage and retrieval of information through hard-wired hardwired or
+9
+10
+wireless computer or Internet connections, if the devices are sold
+10
+11
+to the business by the original manufacturer of such devices and the
+11
+12
+devices are repaired, refitted or refurbished for sale by the entity
+12
+13
+qualifying for the exemption authorized by this paragraph directly
+13
+14
+to retail consumers or if the devices are sold to another business
+14
+15
+entity for sale to retail consumers;
+15
+16
+41. On or after July 1, 2019, and prior to July 1, 2029, sales
+16
+17
+or leases of rolling stock, regardless of whether the purchaser is a
+17
+18
+public services corporation engaged in business as a common carrier
+18
+19
+of property or passengers by railway, for use or consumption by a
+19
+20
+common carrier directly in the rendition of public service. For
+20
+21
+purposes of this paragraph, “rolling stock” means locomotives,
+21
+22
+autocars, and railroad cars and “sales or leases” includes railroad
+22
+23
+car maintenance and retrofitting of railroad cars for their further
+23
+24
+use only on the railways;
+24
+Req. No. 185 Page 21
+
+1
+42. Sales of gold, silver, platinum, palladium or other bullion
+1
+2
+items such as coins and bars and legal tender of any nation, which
+2
+3
+legal tender is sold according to its value as precious metal or as
+3
+4
+an investment. As used in the this paragraph, “bullion” means any
+4
+5
+precious metal including, but not limited to, gold, silver,
+5
+6
+platinum, and palladium, that is in such a state or condition that
+6
+7
+its value depends upon its precious metal content and not its form.
+7
+8
+The exemption authorized by this paragraph shall not apply to
+8
+9
+fabricated metals that have been processed or manufactured for
+9
+10
+artistic use or as jewelry;
+10
+11
+43. Subject to the other requirements of this paragraph and the
+11
+12
+requirements of Section 1357.21 of this title, sale, lease, rental,
+12
+13
+storage, use or other consumption of qualifying broadband equipment
+13
+14
+by providers of Internet service or subsidiaries if the property is
+14
+15
+directly used or consumed by the provider or subsidiary in or during
+15
+16
+the distribution of broadband Internet service. The Legislature
+16
+17
+finds that pursuant to the provisions of subsection H of Section
+17
+18
+1357.21 of this title, the provisions of this paragraph were
+18
+19
+originally made contingent upon the enactment of an incentive award
+19
+20
+formula. Notwithstanding the failure to fulfill the condition as
+20
+21
+prescribed by subsection H of Section 1357.21 of this title, as
+21
+22
+originally enacted, the provisions of this paragraph shall be
+22
+23
+operative on and after June 2, 2023;
+23
+24
+24
+Req. No. 185 Page 22
+
+1
+44. Until January 2027, sales of commercial forestry service
+1
+2
+equipment, limited to forwarders, fellers, bunchers, track skidders,
+2
+3
+wheeled skidders, hydraulic excavators, delimbers, soil compactors
+3
+4
+and skid steer loaders, to businesses engaged in logging, timber and
+4
+5
+tree farming;
+5
+6
+45. Recovery fees on the rental charge from any item of heavy
+6
+7
+equipment property rental as provided for in Section 2807.11 of this
+7
+8
+title; and
+8
+9
+46. Sales of firearm safety devices and gun safety devices. As
+9
+10
+used in this paragraph:
+10
+11
+a. “firearm safety device” means a gun safe, gun case,
+11
+12
+gun lock box, trigger lock, barrel lock, or other
+12
+13
+device that is designed to be used to store a firearm
+13
+14
+and that is designed to be unlocked only by means of a
+14
+15
+key, combination, or other similar means, and
+15
+16
+b. “gun safety device” means any integral device to be
+16
+17
+equipped or installed on a firearm that permits a user
+17
+18
+to program the firearm to operate only for specified
+18
+19
+persons designated by the user through computerized
+19
+20
+locking devices or other means integral to and
+20
+21
+permanently part of the firearm.
+21
+22
+SECTION 2. This act shall become effective July 1, 2027.
+22
+23
+SECTION 3. It being immediately necessary for the preservation
+23
+24
+of the public peace, health or safety, an emergency is hereby
+24
+Req. No. 185 Page 23
+
+1
+declared to exist, by reason whereof this act shall take effect and
+1
+2
+be in full force from and after its passage and approval.
+2
+3
+3
+4
+61-1-185 QD 12/28/2026 6:58:10 PM
+4
+5
+5
+6
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 185 Page 24

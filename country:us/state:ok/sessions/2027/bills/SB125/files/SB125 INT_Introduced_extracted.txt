@@ -1,0 +1,1477 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 125 By: Hamilton
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to motor vehicles; amending 47 O.S.
+7
+2021, Section 1115, as last amended by Section 2,
+8
+Chapter 370, O.S.L. 2025 (47 O.S. Supp. 2026, Section
+8
+1115), which relates to vehicles required to be
+9
+registered; modifying certain penalty related to
+9
+delinquent registration fees; providing for certain
+10
+apportionment of penalty; amending 47 O.S. 2021,
+10
+Section 1132, as last amended by Section 69, Chapter
+11
+217, O.S.L. 2026 (47 O.S. Supp. 2026, Section 1132),
+11
+which relates to vehicle registration fees;
+12
+clarifying time frame for certain registration;
+12
+creating certain penalty; providing for certain
+13
+apportionment of penalty; creating the Alcoholic
+13
+Beverage Laws Enforcement Commission Vehicle
+14
+Revolving Fund; stating type of fund; stating
+14
+purpose; authorizing expenditures; creating the
+15
+Oklahoma State Bureau of Narcotics and Dangerous
+15
+Drugs Control Vehicle Revolving Fund; stating type of
+16
+fund; stating purpose; authorizing expenditures;
+16
+creating the Oklahoma State Bureau of Investigation
+17
+Vehicle Revolving Fund; stating type of fund; stating
+17
+purpose; authorizing expenditures; updating statutory
+18
+reference; updating statutory language; providing for
+18
+codification; and providing an effective date.
+19
+19
+20
+20
+21
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+21
+22
+SECTION 1. AMENDATORY 47 O.S. 2021, Section 1115, as
+22
+23
+last amended by Section 2, Chapter 370, O.S.L. 2025 (47 O.S. Supp.
+23
+24
+2026, Section 1115), is amended to read as follows:
+24
+Req. No. 747 Page 1
+
+1
+Section 1115. A. Unless provided otherwise by statute, the
+1
+2
+following vehicles shall be registered annually: manufactured
+2
+3
+homes, vehicles registered with a permanent nonexpiring license
+3
+4
+plate pursuant to Section 1113 of this title, and commercial
+4
+5
+vehicles registered pursuant to the installment plan provided in
+5
+6
+subsection H of Section 1133 of this title. The following schedule
+6
+7
+shall apply for such vehicle purchased in this state or brought into
+7
+8
+this state by residents of this state:
+8
+9
+1. Between January 1 and March 31, the payment of the full
+9
+10
+annual fee shall be required;
+10
+11
+2. Between April 1 and June 30, the payment of three-fourths
+11
+12
+(3/4) the annual fee shall be required;
+12
+13
+3. Between July 1 and September 30, the payment of one-half
+13
+14
+(1/2) the annual fee shall be required; and
+14
+15
+4. Between October 1 and November 30, one-fourth (1/4) the
+15
+16
+annual fee shall be required.
+16
+17
+License plates or decals for each year shall be made available
+17
+18
+on December 1 of each preceding year for such vehicles. Any person
+18
+19
+who purchases such vehicle or manufactured home between December 1
+19
+20
+and December 31 of any year shall register it within thirty (30)
+20
+21
+days from date of purchase and obtain a license plate or
+21
+22
+Manufactured Home License Registration Decal, as appropriate, for
+22
+23
+the following calendar year upon payment of the full annual fee.
+23
+24
+Unless provided otherwise by statute, all annual license,
+24
+Req. No. 747 Page 2
+
+1
+registration, and other fees for such vehicles shall be due and
+1
+2
+payable on January 1 of each year and if not paid by February 1
+2
+3
+shall be deemed delinquent.
+3
+4
+B. 1. All vehicles, other than those required to be registered
+4
+5
+pursuant to the provisions of subsection A of this section, shall be
+5
+6
+registered on a staggered system of registration and licensing on a
+6
+7
+monthly series basis to distribute the work of registering such
+7
+8
+vehicles as uniformly and expeditiously as practicable throughout
+8
+9
+the calendar year unless otherwise provided in this section. After
+9
+10
+the end of the month following the expiration date, the license and
+10
+11
+registration fees for the new registration period shall become
+11
+12
+delinquent. At the time of registration or renewal, the owner of
+12
+13
+the vehicle may choose either an annual or a biennial registration
+13
+14
+of the vehicle.
+14
+15
+2. All fleet vehicles registered pursuant to new applications
+15
+16
+approved pursuant to the provisions of Section 1120 of this title
+16
+17
+shall be registered on a staggered system monthly basis.
+17
+18
+3. Applicants seeking to establish Oklahoma this state as the
+18
+19
+base jurisdiction for registering apportioned fleet vehicles shall
+19
+20
+have a one-time option of registering for a period of not less than
+20
+21
+six (6) months nor greater than eighteen (18) months. Subsequent
+21
+22
+renewals for these registrants will be for twelve (12) months,
+22
+23
+expiring on the last day of the month chosen by the registrant under
+23
+24
+the one-time option as provided herein. In addition, registrants
+24
+Req. No. 747 Page 3
+
+1
+with multiple fleets may designate a different registration month of
+1
+2
+expiration for each fleet.
+2
+3
+As used in this section, “fleet” shall have the same meaning as
+3
+4
+set forth in the International Registration Plan.
+4
+5
+4. Effective January 1, 2004, all motorcycles and mopeds shall
+5
+6
+be registered on a staggered system of registration. Service
+6
+7
+Oklahoma shall notify in writing, prior to December 1, 2003, all
+7
+8
+owners of motorcycles or mopeds registered as of such date, who
+8
+9
+shall have a one-time option of registering for a period of not less
+9
+10
+than three (3) months nor greater than fifteen (15) months.
+10
+11
+Subsequent renewals for these registrants will be for twelve (12)
+11
+12
+months, expiring on the last day of the month chosen by the
+12
+13
+registrant under the one-time option as provided herein. All
+13
+14
+motorcycles and mopeds registered pursuant to new applications
+14
+15
+received on or after December 1, 2003, shall also be registered
+15
+16
+pursuant to the provisions of this paragraph.
+16
+17
+5. Any three or more commercial vehicles owned by the same
+17
+18
+person and previously registered in this state may be registered at
+18
+19
+the same time regardless of the month or months in which they were
+19
+20
+previously registered. The month in which the commercial vehicles
+20
+21
+are newly registered shall be the month in which their registration
+21
+22
+is renewed annually. If a commercial vehicle is registered pursuant
+22
+23
+to this paragraph in the same calendar year in which it was
+23
+24
+previously registered, license and registration fees shall be
+24
+Req. No. 747 Page 4
+
+1
+prorated to account for the difference between the previous renewal
+1
+2
+month and the new renewal month and those fees shall be due at the
+2
+3
+time of registration pursuant to this paragraph.
+3
+4
+C. The following penalties shall apply for delinquent
+4
+5
+registration fees:
+5
+6
+1. For fleet vehicles required to be registered pursuant to the
+6
+7
+provisions of Section 1120 of this title for which a properly
+7
+8
+completed application for registration has not been received by the
+8
+9
+Corporation Commission by the last day of the month following the
+9
+10
+registration expiration date, a penalty of thirty percent (30%) of
+10
+11
+the Oklahoma portion of the annual registration fee, or Two Hundred
+11
+12
+Dollars ($200.00), whichever is greater, shall be assessed. The
+12
+13
+license and registration cards issued by the Corporation Commission
+13
+14
+for each fleet vehicle shall be valid until two (2) months after the
+14
+15
+registration expiration date;
+15
+16
+2. For commercial vehicles registered under the provisions of
+16
+17
+subsection B of this section, except those vehicles registered
+17
+18
+pursuant to Section 1133.1 of this title, a penalty shall be
+18
+19
+assessed after the last day of the month following the registration
+19
+20
+expiration date. A penalty of twenty-five cents ($0.25) per day
+20
+21
+shall be added to the license fee of such vehicle and shall accrue
+21
+22
+for one (1) month. Thereafter, the penalty shall be thirty percent
+22
+23
+(30%) of the annual registration fee, or Two Hundred Dollars
+23
+24
+($200.00), whichever is greater;
+24
+Req. No. 747 Page 5
+
+1
+3. For new or used manufactured homes, not registered within
+1
+2
+thirty (30) days from date of purchase or date such manufactured
+2
+3
+home was brought into this state, a penalty equal to the
+3
+4
+registration fee shall be assessed; or
+4
+5
+4. For all vehicles a penalty shall be assessed after the last
+5
+6
+day of the month following the expiration date and no penalty shall
+6
+7
+be waived by Service Oklahoma or any licensed operator except as
+7
+8
+provided for in subsection H of Section 1133, subsection C of
+8
+9
+Section 1127 of this title, Section 1-133.1a of this title, or when
+9
+10
+the vehicle was stolen as certified by a police report or other
+10
+11
+documentation as required by Service Oklahoma. A The penalty to be
+11
+12
+added to the license fee of such vehicle shall consist of One Dollar
+12
+13
+($1.00) per day shall be added to the license fee of such vehicle,
+13
+14
+plus a one-time penalty of Thirty-five Dollars ($35.00), provided
+14
+15
+that the penalty shall not exceed One Hundred Dollars ($100.00) One
+15
+16
+Hundred Thirty-five Dollars ($135.00).
+16
+17
+a. Of each dollar penalty collected pursuant to this
+17
+18
+subsection paragraph:
+18
+19
+a.
+19
+20
+(1) twenty-one cents ($0.21) shall be apportioned as
+20
+21
+provided in Section 1104 of this title,
+21
+22
+b.
+22
+23
+(2) twenty-one cents ($0.21) shall be retained by the
+23
+24
+licensed operator, and
+24
+Req. No. 747 Page 6
+
+1
+c.
+1
+2
+(3) fifty-eight cents ($0.58) shall be deposited in
+2
+3
+the General Revenue Fund, and
+3
+4
+b. Of each thirty-five-dollar penalty collected pursuant
+4
+5
+to this paragraph:
+5
+6
+(1) Five Dollars ($5.00) shall be apportioned as
+6
+7
+provided in Section 1104 of this title,
+7
+8
+(2) Five Dollars ($5.00) shall be retained by the
+8
+9
+licensed operator, and
+9
+10
+(3) Twenty-five Dollars ($25.00) shall be apportioned
+10
+11
+monthly to the Department of Public Safety (DPS),
+11
+12
+the Alcoholic Beverage Laws Enforcement (ABLE)
+12
+13
+Commission, the Oklahoma State Bureau of
+13
+14
+Narcotics and Dangerous Drugs Control (OBN), and
+14
+15
+the Oklahoma State Bureau of Investigation
+15
+16
+(OSBI).
+16
+17
+Such monies shall be apportioned to the agencies
+17
+18
+on a per capita basis according to the number of
+18
+19
+full-time, salaried, commissioned peace officers
+19
+20
+employed by each agency as of July 1 of each
+20
+21
+year. The apportioned share for DPS shall be
+21
+22
+deposited in the Department of Public Safety
+22
+23
+Patrol Vehicle Revolving Fund as provided in
+23
+24
+Section 2-143 of this title. The apportioned
+24
+Req. No. 747 Page 7
+
+1
+share for the ABLE Commission shall be deposited
+1
+2
+in the Alcoholic Beverage Laws Enforcement
+2
+3
+Commission Vehicle Revolving Fund created in
+3
+4
+Section 3 of this act. The apportioned share for
+4
+5
+OBN shall be deposited in the Oklahoma State
+5
+6
+Bureau of Narcotics and Dangerous Drugs Control
+6
+7
+Vehicle Revolving Fund created in Section 4 of
+7
+8
+this act. The apportioned share for OSBI shall
+8
+9
+be deposited in the Oklahoma State Bureau of
+9
+10
+Investigation Vehicle Revolving Fund created
+10
+11
+Section 5 of this act.
+11
+12
+D. In addition to all other penalties provided in the Oklahoma
+12
+13
+Vehicle License and Registration Act, the following penalties shall
+13
+14
+be imposed and collected by any Enforcement Officer enforcement
+14
+15
+officer of the Corporation Commission upon finding any commercial
+15
+16
+vehicle being operated in violation of the provisions of the
+16
+17
+Oklahoma Vehicle License and Registration Act.
+17
+18
+The penalties shall apply to any commercial vehicle found to be
+18
+19
+operating in violation of the following provisions:
+19
+20
+1. A penalty of not less than Fifty Dollars ($50.00) shall be
+20
+21
+imposed upon any person found to be operating a commercial vehicle
+21
+22
+sixty (60) days after the end of the month in which the license
+22
+23
+plate or registration credentials expire without the current year
+23
+24
+license plate or registration credential displayed. Such penalty
+24
+Req. No. 747 Page 8
+
+1
+shall not exceed the amount established by the Corporation
+1
+2
+Commission pursuant to the provisions of subsection A of Section
+2
+3
+1167 of this title. Revenue from such penalties shall be
+3
+4
+apportioned as provided in Section 1167 of this title;
+4
+5
+2. A penalty of not less than Fifty Dollars ($50.00) shall be
+5
+6
+imposed for any person operating a commercial vehicle subject to the
+6
+7
+provisions of Section 1120 or Section 1133 of this title without the
+7
+8
+proper display of, or, carrying in such commercial vehicle, the
+8
+9
+identification credentials issued by the Corporation Commission as
+9
+10
+evidence of payment of the fee or tax as provided in Section 1120 or
+10
+11
+Section 1133 of this title. Such penalty shall not exceed the
+11
+12
+amount established by the Corporation Commission pursuant to the
+12
+13
+provisions of subsection A of Section 1167 of this title. Revenue
+13
+14
+from such penalties shall be apportioned as provided in Section 1167
+14
+15
+of this title; and
+15
+16
+3. A penalty of not less than One Hundred Dollars ($100.00)
+16
+17
+shall be imposed for any person that fails to register any
+17
+18
+commercial vehicle subject to the Oklahoma Vehicle License and
+18
+19
+Registration Act. Such penalty shall not exceed the amount
+19
+20
+established by the Corporation Commission pursuant to the provisions
+20
+21
+of subsection A of Section 1167 of this title. Revenue from such
+21
+22
+penalties shall be apportioned as provided in Section 1167 of this
+22
+23
+title.
+23
+24
+24
+Req. No. 747 Page 9
+
+1
+E. Service Oklahoma, or the Corporation Commission with respect
+1
+2
+to vehicles registered under Section 1120 or Section 1133 of this
+2
+3
+title, shall assess the registration fees and penalties for the year
+3
+4
+or years a vehicle was not registered. For vehicles not registered
+4
+5
+for two (2) or more years, the registration fees and penalties shall
+5
+6
+be due only for the current year and one (1) previous year.
+6
+7
+F. In addition to any other penalty prescribed by law, there
+7
+8
+shall be a penalty of not less than Twenty Dollars ($20.00) upon a
+8
+9
+finding by an enforcement officer that:
+9
+10
+1. The registration of a vehicle registered pursuant to Section
+10
+11
+1132 of this title is expired and it is sixty (60) or more days
+11
+12
+after the end of the month of expiration; or
+12
+13
+2. The registration fees for a vehicle that is subject to the
+13
+14
+registration fees pursuant to Section 1132 of this title have not
+14
+15
+been paid.
+15
+16
+Such penalty shall not exceed the amount established by the
+16
+17
+Corporation Commission pursuant to the provisions of subsection A of
+17
+18
+Section 1167 of this title. Revenue from such penalties shall be
+18
+19
+apportioned as provided in Section 1167 of this title.
+19
+20
+G. If a vehicle is donated to a nonprofit charitable
+20
+21
+organization, the nonprofit charitable organization shall be exempt
+21
+22
+from paying any current or past due registration fees, excise tax,
+22
+23
+transfer fees, and penalties and interest. However, after the
+23
+24
+donation, if the person donating the vehicle, or someone on behalf
+24
+Req. No. 747 Page 10
+
+1
+of such person, purchases the same vehicle back from the nonprofit
+1
+2
+charitable organization to which the vehicle was donated, such
+2
+3
+person shall be liable for all current and past-due registration
+3
+4
+fees, excise tax, title or transfer fees, and penalties and interest
+4
+5
+on such vehicle.
+5
+6
+H. Service Oklahoma shall promulgate rules and any necessary
+6
+7
+procedures to establish an option for a biennial registration for
+7
+8
+vehicles registered pursuant to paragraph 1 of subsection B of this
+8
+9
+section.
+9
+10
+1. Regardless of whether the vehicle owner elects annual or
+10
+11
+biennial registration, the vehicle is still subject to all fees,
+11
+12
+fines, and penalties provided in the Oklahoma Vehicle License and
+12
+13
+Registration Act.
+13
+14
+2. For vehicle owners who elect biennial registration, the
+14
+15
+annual registration fee shall be twice the annual registration fee
+15
+16
+provided in the Oklahoma Vehicle License and Registration Act.
+16
+17
+3. When processing biennial registrations, licensed operators
+17
+18
+shall be entitled to retain twice the amounts provided in paragraphs
+18
+19
+1 and 2 of subsection A of Section 1141.1 of this title and twice
+19
+20
+the amount provided in paragraph 14 of subsection A of Section
+20
+21
+1141.1 of this title for processing insurance verification
+21
+22
+information.
+22
+23
+23
+24
+24
+Req. No. 747 Page 11
+
+1
+SECTION 2. AMENDATORY 47 O.S. 2021, Section 1132, as
+1
+2
+last amended by Section 69, Chapter 217, O.S.L. 2026 (47 O.S. Supp.
+2
+3
+2026, Section 1132), is amended to read as follows:
+3
+4
+Section 1132. A. For all vehicles, unless otherwise
+4
+5
+specifically provided by the Oklahoma Vehicle License and
+5
+6
+Registration Act, a registration fee shall be assessed at the time
+6
+7
+of initial registration by the owner and annually thereafter, for
+7
+8
+the use of the avenues of public access within this state in the
+8
+9
+following amounts:
+9
+10
+1. For the first through the fourth year of registration in
+10
+11
+this state or any other state, Eighty-five Dollars ($85.00);
+11
+12
+2. For the fifth through the eighth year of registration in
+12
+13
+this state or any other state, Seventy-five Dollars ($75.00);
+13
+14
+3. For the ninth through the twelfth year of registration in
+14
+15
+this state or any other state, Fifty-five Dollars ($55.00);
+15
+16
+4. For the thirteenth through the sixteenth year of
+16
+17
+registration in this state or any other state, Thirty-five Dollars
+17
+18
+($35.00); and
+18
+19
+5. For the seventeenth and any following year of registration
+19
+20
+in this state or any other state, Fifteen Dollars ($15.00).
+20
+21
+The registration fee provided for in this subsection shall be in
+21
+22
+lieu of all other taxes, general or local, unless otherwise
+22
+23
+specifically provided.
+23
+24
+24
+Req. No. 747 Page 12
+
+1
+On and after January 1, 2022, if a physically disabled license
+1
+2
+plate is issued pursuant to paragraph 3 of subsection B of Section
+2
+3
+1135.1 of this title, any registration fee required for such license
+3
+4
+plate and the fee required pursuant to this subsection shall be
+4
+5
+remitted at the same time and subject to a single registration
+5
+6
+period. Upon receipt of a physically disabled license plate, the
+6
+7
+standard-issue license plate must be surrendered to Service Oklahoma
+7
+8
+or the licensed operator. The physically disabled license plate
+8
+9
+must be properly displayed as required for a standard-issue license
+9
+10
+plate and will be the sole license plate issued and assigned to the
+10
+11
+vehicle. Service Oklahoma shall determine, by rule, a method for
+11
+12
+making required fee adjustments when a physically disabled license
+12
+13
+plate is obtained during a twelve-month period for which a
+13
+14
+registration fee has already been remitted pursuant to this
+14
+15
+subsection. The combination of fees in a single remittance shall
+15
+16
+not alter the apportionment otherwise provided for by law.
+16
+17
+B. For all-terrain vehicles and motorcycles used exclusively
+17
+18
+for use off roads or highways purchased on or after July 1, 2005,
+18
+19
+and for all-terrain vehicles and motorcycles used exclusively for
+19
+20
+use off roads or highways purchased prior to July 1, 2005, which the
+20
+21
+owner chooses to register pursuant to the provisions of Section
+21
+22
+1115.3 of this title, an initial and nonrecurring registration fee
+22
+23
+of Eleven Dollars ($11.00) shall be assessed at the time of initial
+23
+24
+registration by the owner. Nine Dollars ($9.00) of the registration
+24
+Req. No. 747 Page 13
+
+1
+fee shall be deposited in the Tax Commission Reimbursement Fund
+1
+2
+through December 31, 2022, and beginning January 1, 2023, this fee
+2
+3
+shall be deposited in the Service Oklahoma Reimbursement Fund. Two
+3
+4
+Dollars ($2.00) of the registration fee shall be retained by the
+4
+5
+licensed operator. The fees required by subsection A of this
+5
+6
+section shall not be required for all-terrain vehicles or
+6
+7
+motorcycles used exclusively off roads and highways.
+7
+8
+C. For utility vehicles used exclusively for use off roads or
+8
+9
+highways purchased on or after July 1, 2008, and for utility
+9
+10
+vehicles used exclusively for use off roads or highways purchased
+10
+11
+prior to July 1, 2008, which the owner chooses to register pursuant
+11
+12
+to the provisions of Section 1115.3 of this title, an initial and
+12
+13
+nonrecurring registration fee of Eleven Dollars ($11.00) shall be
+13
+14
+assessed at the time of initial registration by the owner. Nine
+14
+15
+Dollars ($9.00) of the registration fee shall be deposited in the
+15
+16
+Tax Commission Reimbursement Fund through December 31, 2022, and
+16
+17
+beginning January 1, 2023, this fee shall be deposited in the
+17
+18
+Service Oklahoma Reimbursement Fund. Two Dollars ($2.00) of the
+18
+19
+registration fee shall be retained by the licensed operator. The
+19
+20
+fees required by subsection A of this section shall not be required
+20
+21
+for utility vehicles used exclusively off roads and highways.
+21
+22
+D. There shall be a credit allowed with respect to the fee for
+22
+23
+registration of a new vehicle which is a replacement for:
+23
+24
+24
+Req. No. 747 Page 14
+
+1
+1. A new original vehicle which is stolen from the
+1
+2
+purchaser/registrant within ninety (90) days of the date of purchase
+2
+3
+of the original vehicle as certified by a police report or other
+3
+4
+documentation as required by Service Oklahoma; or
+4
+5
+2. A defective new original vehicle returned by the
+5
+6
+purchaser/registrant to the seller within six (6) months of the date
+6
+7
+of purchase of the defective new original vehicle as certified by
+7
+8
+the manufacturer.
+8
+9
+The credit shall be in the amount of the fee for registration
+9
+10
+which was paid for the new original vehicle and shall be applied to
+10
+11
+the registration fee for the replacement vehicle. In no event will
+11
+12
+the credit be refunded.
+12
+13
+E. Upon every transfer or change of ownership of a vehicle, the
+13
+14
+new owner shall obtain title for and, except in the case of salvage
+14
+15
+vehicles and manufactured homes, register the vehicle within two (2)
+15
+16
+months sixty (60) days of change of ownership and pay a transfer fee
+16
+17
+of Fifteen Dollars ($15.00) in addition to any other fees provided
+17
+18
+for in the Oklahoma Vehicle License and Registration Act.
+18
+19
+Additionally, within two (2) business days of the date of the sale
+19
+20
+or transfer of the motor vehicle, the parties must submit the
+20
+21
+requisite documentation to Service Oklahoma or a licensed operator
+21
+22
+identifying the motor vehicle subject to the sale or transfer,
+22
+23
+purchaser information, and any associated license plate on the
+23
+24
+vehicle, pursuant to the requirements of Section 1112.2 of this
+24
+Req. No. 747 Page 15
+
+1
+title. No new decal shall be issued to the registrant for an
+1
+2
+existing license plate. Thereafter, the owner shall register the
+2
+3
+vehicle annually on the anniversary date of its initial registration
+3
+4
+in this state and shall pay the fees provided in subsection A of
+4
+5
+this section and receive a decal evidencing such payment. Provided,
+5
+6
+used motor vehicle dealers shall be exempt from the provisions of
+6
+7
+this section.
+7
+8
+F. In the event a new or used vehicle is not registered,
+8
+9
+titled, and tagged within two (2) months sixty (60) days from the
+9
+10
+date of transfer of ownership, the penalty for the failure of the
+10
+11
+owner of the vehicle to register the vehicle within two (2) months
+11
+12
+sixty (60) days shall be One Dollar ($1.00) per day, provided that
+12
+13
+in no event shall the penalty collected pursuant to this subsection
+13
+14
+exceed One Hundred Dollars ($100.00). No penalty shall be waived by
+14
+15
+Service Oklahoma or any licensed operator except as provided in
+15
+16
+subsection C of Section 1127 of this title, or when it can be shown
+16
+17
+the vehicle was stolen as certified by a police report or other
+17
+18
+documentation as required by the Oklahoma Tax Commission. Of each
+18
+19
+one-dollar penalty collected pursuant to this subsection:
+19
+20
+1. Twenty-one cents ($0.21) shall be apportioned as provided in
+20
+21
+Section 1104 of this title;
+21
+22
+2. Twenty-one cents ($0.21) shall be retained by the licensed
+22
+23
+operator; and
+23
+24
+24
+Req. No. 747 Page 16
+
+1
+3. Fifty-eight cents ($0.58) shall be deposited in the General
+1
+2
+Revenue Fund.
+2
+3
+G. In addition to the penalty in subsection F of this section,
+3
+4
+a penalty of Thirty-five Dollars ($35.00) shall be collected in the
+4
+5
+event a new or used vehicle is not registered, titled, and tagged
+5
+6
+within sixty (60) days from the date of transfer of ownership. Of
+6
+7
+the thirty-five-dollar penalty collected pursuant to this
+7
+8
+subsection:
+8
+9
+1. Five Dollars ($5.00) shall be apportioned as provided in
+9
+10
+Section 1104 of this title;
+10
+11
+2. Five Dollars ($5.00) shall be retained by the licensed
+11
+12
+operator; and
+12
+13
+3. Twenty-five Dollars ($25.00) shall be apportioned monthly to
+13
+14
+the Department of Public Safety (DPS), the Alcoholic Beverage Laws
+14
+15
+Enforcement (ABLE) Commission, the Oklahoma State Bureau of
+15
+16
+Narcotics and Dangerous Drugs Control (OBN), and the Oklahoma State
+16
+17
+Bureau of Investigation (OSBI).
+17
+18
+Such monies shall be apportioned to the agencies on a per capita
+18
+19
+basis according to the number of full-time, salaried, commissioned
+19
+20
+peace officers employed by each agency as of July 1 of each year.
+20
+21
+The apportioned share for DPS shall be deposited in the Department
+21
+22
+of Public Safety Patrol Vehicle Revolving Fund as provided in
+22
+23
+Section 2-143 of this title. The apportioned share for the ABLE
+23
+24
+Commission shall be deposited in the Alcoholic Beverage Laws
+24
+Req. No. 747 Page 17
+
+1
+Enforcement Commission Vehicle Revolving Fund created in Section 3
+1
+2
+of this act. The apportioned share for OBN shall be deposited in
+2
+3
+the Oklahoma State Bureau of Narcotics and Dangerous Drugs Control
+3
+4
+Vehicle Revolving Fund created in Section 4 of this act. The
+4
+5
+apportioned share for OSBI shall be deposited in the Oklahoma State
+5
+6
+Bureau of Investigation Vehicle Revolving Fund created in Section 5
+6
+7
+of this act.
+7
+8
+SECTION 3. NEW LAW A new section of law to be codified
+8
+9
+in the Oklahoma Statutes as Section 5-128.1 of Title 37A, unless
+9
+10
+there is created a duplication in numbering, reads as follows:
+10
+11
+There is hereby created in the State Treasury a revolving fund
+11
+12
+for the Alcoholic Beverage Laws Enforcement (ABLE) Commission, to be
+12
+13
+designated the “Alcoholic Beverage Laws Enforcement Commission
+13
+14
+Vehicle Revolving Fund”. The fund shall be a continuing fund, not
+14
+15
+subject to fiscal year limitations. All monies accruing to the
+15
+16
+credit of the fund are hereby appropriated and shall be budgeted and
+16
+17
+expended by the ABLE Commission for the purpose of purchasing,
+17
+18
+equipping, fueling, and maintaining vehicles. No monies shall
+18
+19
+otherwise be expended from this fund without express authorization
+19
+20
+by the Legislature. Expenditures from the fund shall be made upon
+20
+21
+warrants issued by the State Treasurer against claims filed as
+21
+22
+prescribed by law with the Director of the Office of Management and
+22
+23
+Enterprise Services for approval and payment.
+23
+24
+24
+Req. No. 747 Page 18
+
+1
+SECTION 4. NEW LAW A new section of law to be codified
+1
+2
+in the Oklahoma Statutes as Section 2-107c of Title 63, unless there
+2
+3
+is created a duplication in numbering, reads as follows:
+3
+4
+There is hereby created in the State Treasury a revolving fund
+4
+5
+for the Oklahoma State Bureau of Narcotics and Dangerous Drugs
+5
+6
+Control (OBN), to be designated the “Oklahoma State Bureau of
+6
+7
+Narcotics and Dangerous Drugs Control Vehicle Revolving Fund”. The
+7
+8
+fund shall be a continuing fund, not subject to fiscal year
+8
+9
+limitations. All monies accruing to the credit of the fund are
+9
+10
+hereby appropriated and shall be budgeted and expended by OBN for
+10
+11
+the purpose of purchasing, equipping, fueling, and maintaining
+11
+12
+vehicles. No monies shall otherwise be expended from this fund
+12
+13
+without express authorization by the Legislature. Expenditures from
+13
+14
+the fund shall be made upon warrants issued by the State Treasurer
+14
+15
+against claims filed as prescribed by law with the Director of the
+15
+16
+Office of Management and Enterprise Services for approval and
+16
+17
+payment.
+17
+18
+SECTION 5. NEW LAW A new section of law to be codified
+18
+19
+in the Oklahoma Statutes as Section 150.19e of Title 74, unless
+19
+20
+there is created a duplication in numbering, reads as follows:
+20
+21
+There is hereby created in the State Treasury a revolving fund
+21
+22
+for the Oklahoma State Bureau of Investigation (OSBI), to be
+22
+23
+designated the “Oklahoma State Bureau of Investigation Vehicle
+23
+24
+Revolving Fund”. The fund shall be a continuing fund, not subject
+24
+Req. No. 747 Page 19
+
+1
+to fiscal year limitations. All monies accruing to the credit of
+1
+2
+the fund are hereby appropriated and shall be budgeted and expended
+2
+3
+by OSBI for the purpose of purchasing, equipping, fueling, and
+3
+4
+maintaining vehicles. No monies shall otherwise be expended from
+4
+5
+this fund without express authorization by the Legislature.
+5
+6
+Expenditures from the fund shall be made upon warrants issued by the
+6
+7
+State Treasurer against claims filed as prescribed by law with the
+7
+8
+Director of the Office of Management and Enterprise Services for
+8
+9
+approval and payment.
+9
+10
+SECTION 6. This act shall become effective November 1, 2027.
+10
+11
+11
+12
+61-1-747 CK 12/28/2026 10:59:39 AM
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 747 Page 20

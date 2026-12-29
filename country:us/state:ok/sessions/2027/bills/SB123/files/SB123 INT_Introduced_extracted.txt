@@ -1,0 +1,289 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 123 By: Stanley
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to schools; requiring students
+7
+entering the ninth grade in certain school year to
+8
+complete certain curriculum unit or set of
+8
+competencies to graduate with certain diploma;
+9
+defining term; allowing certain unit or set of
+9
+competencies to fulfill certain units or sets of
+10
+competencies required for graduation; requiring
+10
+certain notes on certain transcripts; directing the
+11
+State Department of Education to publish and annually
+11
+update certain list; requiring courses to meet or
+12
+exceed certain standards; requiring certain unit or
+12
+set of competencies to be offered in certain
+13
+classroom environment; providing exception; exempting
+13
+certain students from the requirement; providing for
+14
+codification; providing an effective date; and
+14
+declaring an emergency.
+15
+15
+16
+16
+17
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+17
+18
+SECTION 1. NEW LAW A new section of law to be codified
+18
+19
+in the Oklahoma Statutes as Section 11-103.6q of Title 70, unless
+19
+20
+there is created a duplication in numbering, reads as follows:
+20
+21
+A. Beginning with students entering the ninth grade in the
+21
+22
+2032-2033 school year, in order to graduate from a public high
+22
+23
+school accredited by the State Board of Education with a standard
+23
+24
+diploma, students shall complete one curriculum unit or set of
+24
+Req. No. 431 Page 1
+
+1
+competencies in digital science. For the purposes of this section,
+1
+2
+“digital science” means the area of study encompassing computer
+2
+3
+science, artificial intelligence (AI) science, and data science that
+3
+4
+is grounded in ethics and responsible computing and human-centered
+4
+5
+design, which together represent the foundational sciences of the
+5
+6
+digital world.
+6
+7
+B. The curriculum unit or set of competencies in digital
+7
+8
+science required by this section may be used to fulfill one of the
+8
+9
+following units or sets of competencies required by Section 11-103.6
+9
+10
+of Title 70 of the Oklahoma Statutes:
+10
+11
+1. A unit or set of competencies of mathematics; provided,
+11
+12
+however, it shall not be used to fulfill a unit or set of
+12
+13
+competencies in Algebra I, Geometry, or Algebra II. If a student
+13
+14
+uses a unit or set of competencies in digital science to fulfill a
+14
+15
+requirement pursuant to this paragraph, the school district shall
+15
+16
+note on the student’s transcript that the unit or set of
+16
+17
+competencies qualifies as a mathematics-based, quantitative course
+17
+18
+for the purposes of admission to an institution of higher education
+18
+19
+within The Oklahoma State System of Higher Education;
+19
+20
+2. A unit or set of competencies in laboratory science;
+20
+21
+provided, however, it shall not be used to fulfill a unit or set of
+21
+22
+competencies in life science meeting the standards for Biology I,
+22
+23
+physical science meeting the standards for Physical Science,
+23
+24
+Chemistry, or Physics. If a student uses a unit or set of
+24
+Req. No. 431 Page 2
+
+1
+competencies in digital science to fulfill a requirement pursuant to
+1
+2
+this paragraph, the school district shall note on the student’s
+2
+3
+transcript that the unit or set of competencies qualifies as a
+3
+4
+science course for the purposes of admission to an institution of
+4
+5
+higher education within The Oklahoma State System of Higher
+5
+6
+Education; or
+6
+7
+3. A unit or set of competencies of elective courses.
+7
+8
+C. The State Department of Education shall publish on its
+8
+9
+website and annually update a publicly accessible list of digital
+9
+10
+science courses that meet the requirements of subsection A of this
+10
+11
+section. The courses shall meet or exceed the subject matter
+11
+12
+standards for computer science adopted by the State Board of
+12
+13
+Education pursuant to Section 11-103.6m of Title 70 of the Oklahoma
+13
+14
+Statutes.
+14
+15
+D. The unit or set of competencies in digital science required
+15
+16
+by subsection A of this section shall be offered in an in-person
+16
+17
+classroom environment. The unit or set of competencies may only be
+17
+18
+provided by virtual instruction if an in-person classroom
+18
+19
+environment is not feasible.
+19
+20
+E. A student who transfers from out of state to a high school
+20
+21
+in this state during the student’s senior year shall not be required
+21
+22
+to fulfill the requirements of this section.
+22
+23
+SECTION 2. This act shall become effective July 1, 2027.
+23
+24
+24
+Req. No. 431 Page 3
+
+1
+SECTION 3. It being immediately necessary for the preservation
+1
+2
+of the public peace, health, or safety, an emergency is hereby
+2
+3
+declared to exist, by reason whereof this act shall take effect and
+3
+4
+be in full force from and after its passage and approval.
+4
+5
+5
+6
+61-1-431 EB 12/28/2026 10:26:01 AM
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 431 Page 4

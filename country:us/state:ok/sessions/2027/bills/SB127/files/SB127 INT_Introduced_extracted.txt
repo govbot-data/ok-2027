@@ -1,0 +1,2976 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 127 By: Daniels
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to The Oklahoma Real Estate License
+7
+Code; amending 59 O.S. 2021, Sections 858-102, as
+8
+last amended by Section 1, Chapter 301, O.S.L. 2025,
+8
+858-204, 858-205, 858-206, 858-207, 858-208, as
+9
+amended by Section 3, Chapter 159, O.S.L. 2024, 858-
+9
+302, as amended by Section 5, Chapter 159, O.S.L.
+10
+2024, 858-303, as amended by Section 6, Chapter 159,
+10
+O.S.L. 2024, 858-303A, as amended by Section 7,
+11
+Chapter 159, O.S.L. 2024, 858-305, 858-306, 858-
+11
+307.2, as amended by Section 1, Chapter 417, O.S.L.
+12
+2025, 858-308, 858-312, as amended by Section 8,
+12
+Chapter 159, O.S.L. 2024, 858-313, as amended by
+13
+Section 11, Chapter 159, O.S.L. 2024, 858-351, as
+13
+amended by Section 2, Chapter 417, O.S.L. 2025, 858-
+14
+360, 858-361, 858-363, 858-401, as amended by Section
+14
+12, Chapter 159, O.S.L. 2024, 858-402, 858-515.2,
+15
+858-602, as amended by Section 13, Chapter 159,
+15
+O.S.L. 2024, and 858-605, as amended by Section 14,
+16
+Chapter 159, O.S.L. 2024 (59 O.S. Supp. 2026,
+16
+Sections 858-102, 858-208, 858-302, 858-303, 858-
+17
+303A, 858-307.2, 858-312, 858-313, 858-351, 858-401,
+17
+858-602, and 858-605), which relate to The Oklahoma
+18
+Real Estate License Code; modifying definitions;
+18
+defining term; changing title of certain position;
+19
+clarifying certain monies to be deposited in the
+19
+Oklahoma Real Estate Commission Revolving Fund;
+20
+directing deposit of certain interest or dividends in
+20
+the Oklahoma Real Estate Commission Revolving Fund;
+21
+requiring the Oklahoma Real Estate Commission to file
+21
+certain monthly report with the Office of Management
+22
+and Enterprise Services; expanding certain duty of
+22
+the Oklahoma Real Estate Commission; allowing for the
+23
+Oklahoma Real Estate Commission to employ certain
+23
+investigators; modifying period of validity for
+24
+certain licenses; requiring certain applicants to
+24
+Req. No. 86 Page 1
+
+1
+take certain examination; allowing the Oklahoma Real
+1
+Estate Commission to license certain entity as a
+2
+broker; providing for the Oklahoma Real Estate
+2
+Commission to approve education providers for certain
+3
+courses; requiring certain information to be subject
+3
+to requirements of the Oklahoma Open Records Act;
+4
+creating certain cause for the Oklahoma Real Estate
+4
+Commission to impose certain sanctions; requiring
+5
+certain investigative reports to be confidential;
+5
+clarifying certain limit on real estate brokerage
+6
+association by certain active associates; increasing
+6
+limit of certain fines; allowing for certain courses
+7
+to be established at certain technology center
+7
+schools; providing for the Oklahoma Real Estate
+8
+Commission to support development of certain
+8
+educational courses; making language gender neutral;
+9
+updating statutory language; updating statutory
+9
+references; and providing an effective date.
+10
+10
+11
+11
+12
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+12
+13
+SECTION 1. AMENDATORY 59 O.S. 2021, Section 858-102, as
+13
+14
+last amended by Section 1, Chapter 301, O.S.L. 2025 (59 O.S. Supp.
+14
+15
+2026, Section 858-102), is amended to read as follows:
+15
+16
+Section 858-102. When used in this Code, unless the context
+16
+17
+clearly indicates otherwise, the following words and terms shall be
+17
+18
+construed as having the meanings ascribed to them in this section:
+18
+19
+1. The term “real estate” shall include any interest or estate
+19
+20
+in real property, within or without the State of Oklahoma, whether
+20
+21
+vested, contingent or future, corporeal or incorporeal, freehold or
+21
+22
+nonfreehold, and including leaseholds, options and unit ownership
+22
+23
+estates to include condominiums, time-shared ownerships and
+23
+24
+cooperatives; provided, however, that the term real estate shall not
+24
+Req. No. 86 Page 2
+
+1
+include oil, gas or other mineral interests, or oil, gas or other
+1
+2
+mineral leases; and provided further, that the provisions of this
+2
+3
+Code shall not apply to any oil, gas, or mineral interest or lease
+3
+4
+or the sale, purchase, or exchange thereof;
+4
+5
+2. The term “broker” shall include any person, partnership,
+5
+6
+limited liability company, association, corporation, or business
+6
+7
+entity, foreign or domestic, who for a fee, commission, or other
+7
+8
+valuable consideration, or who with the intention or expectation of
+8
+9
+receiving or collecting a fee, commission, or other valuable
+9
+10
+consideration, performs any of the following acts:
+10
+11
+a. sells, exchanges, purchases, rents, or leases real
+11
+12
+estate,
+12
+13
+b. offers to sell, exchange, purchase, rent, or lease
+13
+14
+real estate,
+14
+15
+c. negotiates or attempts to negotiate the listing, sale,
+15
+16
+exchange, purchase, rent, or lease of real estate,
+16
+17
+d. lists or offers, attempts, or agrees to list real
+17
+18
+estate for sale, exchange, rent, or lease,
+18
+19
+e. auctions or offers, attempts, or agrees to auction
+19
+20
+real estate,
+20
+21
+f. controls the acceptance or deposit of rent from a
+21
+22
+resident of a single-family residential real property
+22
+23
+unit,
+23
+24
+g. solicits listings of places for rent or lease,
+24
+Req. No. 86 Page 3
+
+1
+h. solicits for prospective tenants, purchasers, or
+1
+2
+sellers, or
+2
+3
+i. advertises or holds himself or herself out as engaged
+3
+4
+in such activities;
+4
+5
+3. The term “broker associate” shall include any person who has
+5
+6
+qualified for a license as a broker associate, and who is employed
+6
+7
+or engaged by, associated as an independent contractor with, or on
+7
+8
+behalf of and with the permission of a broker to perform any act set
+8
+9
+out in the definition of a broker;
+9
+10
+4. The term “business day” means any calendar day except for
+10
+11
+Saturday, Sunday, or any public holiday recognized by state or
+11
+12
+federal law;
+12
+13
+5. The term “contract” means any agreement or arrangement,
+13
+14
+including power of attorney, for the purchase, sale, or assignment
+14
+15
+of real estate;
+15
+16
+6. The term “homeowner” means any individual, entity, trust, or
+16
+17
+partnership holding title to residential property;
+17
+18
+7. The term “real estate sales associate” shall include any
+18
+19
+person having a renewable license and employed or engaged by, or
+19
+20
+associated as an independent contractor with, or on behalf of, a
+20
+21
+broker to do or deal in any act, acts or transactions set out in the
+21
+22
+definition of a broker;
+22
+23
+8. “Provisional sales associate” shall include any person who
+23
+24
+has been licensed after June 30, 1993, employed or engaged by, or
+24
+Req. No. 86 Page 4
+
+1
+associated as an independent contractor with, or on behalf of, a
+1
+2
+broker to do or deal in any act, acts or transactions set out in the
+2
+3
+definition of a broker and subject to an additional forty-five-
+3
+4
+clock-hour postlicensing educational requirement to be completed
+4
+5
+within the first twelve-month license term. However, the Oklahoma
+5
+6
+Real Estate Commission shall promulgate rules for those persons
+6
+7
+called into active military service for purposes of satisfying the
+7
+8
+postlicensing educational requirement. The license of a provisional
+8
+9
+sales associate shall be nonrenewable unless the postlicensing
+9
+10
+requirement is satisfied prior to the expiration date of the
+10
+11
+license. Further, the terms sales associate and provisional sales
+11
+12
+associate shall be synonymous in meaning except where specific
+12
+13
+exceptions are addressed in the The Oklahoma Real Estate License
+13
+14
+Code;
+14
+15
+9. The term “successful completion” shall include prelicense,
+15
+16
+postlicense, and distance education courses in which an approved
+16
+17
+public or private school entity has examined the individual, to the
+17
+18
+satisfaction of the entity and standards as established by the
+18
+19
+Commission, in relation to the course material presented during the
+19
+20
+offering;
+20
+21
+10. The term “renewable license” shall refer to a broker,
+21
+22
+broker associate or sales associate who is a holder of such license
+22
+23
+or to a provisional sales associate who has completed the
+23
+24
+24
+Req. No. 86 Page 5
+
+1
+educational requirements within the required time period as stated
+1
+2
+in the Code;
+2
+3
+11. The term “nonrenewable license” shall refer to a
+3
+4
+provisional sales associate who is the holder of such license and
+4
+5
+who has not completed the postlicense educational requirement within
+5
+6
+the required time period as stated in the Code;
+6
+7
+12. The term “surrendered license” shall refer to a real estate
+7
+8
+license which is surrendered, upon the request of the licensee, due
+8
+9
+to a pending investigation or disciplinary proceedings;
+9
+10
+13. The term “canceled license” shall refer to a real estate
+10
+11
+license which is canceled, upon the request of the licensee and
+11
+12
+approval of the Commission, due to a personal reason or conflict;
+12
+13
+14. The term “publicly market” shall include all advertisements
+13
+14
+and marketing conducted in a public or open manner or place;
+14
+15
+15. “Licensee” shall include any person who performs any act,
+15
+16
+acts or transactions set out in the definition of a broker and
+16
+17
+licensed under the The Oklahoma Real Estate License Code;
+17
+18
+16. The word “Commission” shall mean the Oklahoma Real Estate
+18
+19
+Commission;
+19
+20
+17. The word “person” shall include and mean every individual,
+20
+21
+partnership, association, limited liability company, or corporation,
+21
+22
+foreign or domestic;
+22
+23
+18. Masculine words shall include the feminine and neuter, and
+23
+24
+the singular includes the plural;
+24
+Req. No. 86 Page 6
+
+1
+19. The word “associate” shall mean a broker associate, sales
+1
+2
+associate, or provisional sales associate; and
+2
+3
+20. The term “wholesaler” means any individual or entity
+3
+4
+engaging in the business of securing, negotiating, or facilitating
+4
+5
+the sale of residential real estate for the primary purpose of
+5
+6
+transferring, assigning, novating, or selling their equitable
+6
+7
+interest in the property, directly or indirectly, for financial
+7
+8
+profit. This includes any person or entity that:
+8
+9
+a. enters into a contract to purchase residential real
+9
+10
+estate with the intent of assigning, novating, or
+10
+11
+selling the contractual rights to another party before
+11
+12
+taking possession or legal ownership of such
+12
+13
+residential real estate, and
+13
+14
+b. engages in double closing. As used in this paragraph,
+14
+15
+“double closing” means the wholesaler simultaneously
+15
+16
+closes two separate transactions on the same property,
+16
+17
+one with the original seller and one with the end
+17
+18
+buyer, without the intent to reside in or otherwise
+18
+19
+materially improve such residential real estate; and
+19
+20
+21. The term “licensed activities” shall refer to real estate
+20
+21
+activities that require a license, as listed in paragraph 2 of this
+21
+22
+section.
+22
+23
+SECTION 2. AMENDATORY 59 O.S. 2021, Section 858-204, is
+23
+24
+amended to read as follows:
+24
+Req. No. 86 Page 7
+
+1
+Section 858-204. A. The members of the Oklahoma Real Estate
+1
+2
+Commission, within thirty (30) days after their appointment, shall
+2
+3
+organize and elect a chairman chair and vice-chairman vice chair.
+3
+4
+Annually thereafter the offices of chairman chair and vice-chairman
+4
+5
+vice chair shall be attained through election by Commission members.
+5
+6
+B. The Commission, as soon after the election of the chairman
+6
+7
+chair and vice-chairman vice chair as practicable, shall employ a
+7
+8
+secretary-treasurer an Executive Director and such clerks and
+8
+9
+assistants as shall be deemed necessary to discharge the duties
+9
+10
+imposed by the provisions of this Code, and shall determine their
+10
+11
+duties and fix their compensation subject to the general laws of
+11
+12
+this state.
+12
+13
+C. The chairman chair of the Commission, and in his or her
+13
+14
+absence the vice-chairman vice chair, shall preside at all meetings
+14
+15
+of the Commission and shall execute such duties as the Commission,
+15
+16
+by its rules, shall prescribe.
+16
+17
+D. The secretary-treasurer Executive Director shall keep a
+17
+18
+complete and permanent record of all proceedings of the Commission
+18
+19
+and perform such other duties as the Commission shall prescribe.
+19
+20
+SECTION 3. AMENDATORY 59 O.S. 2021, Section 858-205, is
+20
+21
+amended to read as follows:
+21
+22
+Section 858-205. A. There is hereby created in the State
+22
+23
+Treasury a revolving fund for the Oklahoma Real Estate Commission,
+23
+24
+to be designated the “Oklahoma Real Estate Commission Revolving
+24
+Req. No. 86 Page 8
+
+1
+Fund”. The fund shall consist of all monies received by the
+1
+2
+Oklahoma Real Estate Commission other than the Oklahoma Real Estate
+2
+3
+Education and Recovery Fund fees or appropriated funds, including,
+3
+4
+but not limited to, reimbursements, earnings, proceeds, registration
+4
+5
+fees, fees from educational programs and publications, donations,
+5
+6
+bequests, and other lawful contributions. The revolving fund shall
+6
+7
+be a continuing fund not subject to fiscal year limitations and
+7
+8
+shall be under the control and management of the Oklahoma Real
+8
+9
+Estate Commission.
+9
+10
+B. The Oklahoma Real Estate Commission may invest all or part
+10
+11
+of the monies of the fund in securities offered through the
+11
+12
+“Oklahoma State Treasurer’s Cash Management Program”. Any interest
+12
+13
+or dividends accruing from the securities and any monies generated
+13
+14
+at the time of redemption of the securities shall be deposited in
+14
+15
+the General Operating Fund of the Oklahoma Real Estate Commission
+15
+16
+Revolving Fund. All monies accruing to the credit of the fund are
+16
+17
+hereby appropriated and may be budgeted and expended by the Oklahoma
+17
+18
+Real Estate Commission.
+18
+19
+C. Expenditures from this fund shall be made pursuant to the
+19
+20
+purposes of this Code and without legislative appropriation.
+20
+21
+Warrants for expenditures shall be drawn by the State Treasurer
+21
+22
+based on claims signed by an authorized employee or employees of the
+22
+23
+Oklahoma Real Estate Commission and approved for payment by the
+23
+24
+Director of the Office of Management and Enterprise Services.
+24
+Req. No. 86 Page 9
+
+1
+SECTION 4. AMENDATORY 59 O.S. 2021, Section 858-206, is
+1
+2
+amended to read as follows:
+2
+3
+Section 858-206. A. The Oklahoma Real Estate Commission may
+3
+4
+sue and be sued in its official name, and service of summons upon
+4
+5
+the secretary-treasurer Executive Director of the Commission shall
+5
+6
+constitute lawful service upon the Commission.
+6
+7
+B. The Commission shall have a seal which shall be affixed to
+7
+8
+all licenses, certified copies of records and papers on file, and to
+8
+9
+such other instruments as the Commission may direct, and all courts
+9
+10
+shall take judicial notice of such seal.
+10
+11
+C. Copies of records and proceedings of the Commission and all
+11
+12
+papers on file in the office, certified under the seal, shall be
+12
+13
+received as evidence in all courts of record.
+13
+14
+D. The office of the Commission shall be at Oklahoma City,
+14
+15
+Oklahoma.
+15
+16
+SECTION 5. AMENDATORY 59 O.S. 2021, Section 858-207, is
+16
+17
+amended to read as follows:
+17
+18
+Section 858-207. The Oklahoma Real Estate Commission shall at
+18
+19
+the close of each fiscal year month file with the Governor and State
+19
+20
+Auditor and Inspector Office of Management and Enterprise Services a
+20
+21
+true and correct report of all fees charged, collected, and received
+21
+22
+during the previous fiscal year month, and shall pay into the
+22
+23
+General Revenue Fund of the State Treasury ten percent (10%) of the
+23
+24
+license fees collected and received during the fiscal year month.
+24
+Req. No. 86 Page 10
+
+1
+SECTION 6. AMENDATORY 59 O.S. 2021, Section 858-208, as
+1
+2
+amended by Section 3, Chapter 159, O.S.L. 2024 (59 O.S. Supp. 2026,
+2
+3
+Section 858-208), is amended to read as follows:
+3
+4
+Section 858-208. The Oklahoma Real Estate Commission shall have
+4
+5
+the following powers and duties:
+5
+6
+1. To promulgate rules, prescribe administrative fees by rule,
+6
+7
+and make orders as it may deem necessary or expedient in the
+7
+8
+performance of its duties;
+8
+9
+2. To administer or cause to be administered examinations to
+9
+10
+persons who apply for the issuance of licenses;
+10
+11
+3. To sell to other entities or governmental bodies, not
+11
+12
+limited to the State of Oklahoma, computer testing and license
+12
+13
+applications to recover expended research and development costs;
+13
+14
+4. To issue licenses in the form the Commission may prescribe
+14
+15
+to persons who have passed examinations or who otherwise are
+15
+16
+entitled to such licenses;
+16
+17
+5. To issue licenses to and regulate the activities of real
+17
+18
+estate brokers, provisional sales associates, sales associates,
+18
+19
+branch offices, nonresidents, associations, limited liability
+19
+20
+companies, corporations, and partnerships;
+20
+21
+6. Upon showing good cause as provided for in The Oklahoma Real
+21
+22
+Estate License Code, to discipline licensees, instructors, and real
+22
+23
+estate school entities by:
+23
+24
+a. reprimand,
+24
+Req. No. 86 Page 11
+
+1
+b. probation for a specified period of time,
+1
+2
+c. requiring education in addition to the educational
+2
+3
+requirements provided by Section 858-307.2 of this
+3
+4
+title,
+4
+5
+d. suspending real estate licenses and approvals for
+5
+6
+specified periods of time,
+6
+7
+e. revoking real estate licenses and approvals,
+7
+8
+f. imposing administrative fines pursuant to Section 858-
+8
+9
+402 of this title, or
+9
+10
+g. any combination of discipline as provided by
+10
+11
+subparagraphs a through f of this paragraph;
+11
+12
+7. Upon showing good cause, to modify any sanction imposed
+12
+13
+pursuant to the provisions of this section and to reinstate
+13
+14
+licenses;
+14
+15
+8. To conduct, for cause, disciplinary proceedings;
+15
+16
+9. To prescribe penalties as it may deem proper to be assessed
+16
+17
+against licensees for the failure to pay the license renewal fees as
+17
+18
+provided for in this Code;
+18
+19
+10. To initiate the prosecution of any person who violates any
+19
+20
+of the provisions of this Code;
+20
+21
+11. To approve instructors and organizations offering courses
+21
+22
+of study in real estate and to further require them to meet
+22
+23
+standards to remain qualified as is necessary for the administration
+23
+24
+of this Code;
+24
+Req. No. 86 Page 12
+
+1
+12. To contract with attorneys and other professionals to carry
+1
+2
+out the functions and purposes of this Code;
+2
+3
+13. To apply for injunctions and restraining orders to enforce
+3
+4
+the provisions of applicable laws, rules, and regulations for
+4
+5
+violations of the Code or the rules of the Commission;
+5
+6
+14. To create an Oklahoma Real Estate Contract Form Committee
+6
+7
+by rule that will be required to draft and revise real estate
+7
+8
+purchase and/or or lease contracts, or both, and any related addenda
+8
+9
+for voluntary use by real estate licensees;
+9
+10
+15. To enter into contracts and agreements for the payment of
+10
+11
+food and other reasonable expenses as authorized in the State Travel
+11
+12
+Reimbursement Act necessary to host, conduct, or participate in
+12
+13
+meetings or training sessions as is reasonable for the
+13
+14
+administration of this Code;
+14
+15
+16. To conduct an annual performance review of the Executive
+15
+16
+Director and submit the report to the Legislature;
+16
+17
+17. To enter into reciprocal agreements with other real estate
+17
+18
+licensing regulatory jurisdictions with equivalent licensing,
+18
+19
+education, and examination requirements;
+19
+20
+18. To issue cease and desist orders to any person or business
+20
+21
+entity that is in violation of any provision of the The Oklahoma
+21
+22
+Real Estate License Code or administrative rule; and
+22
+23
+19. To contract with debt collection attorneys or debt
+23
+24
+collection entities to recover unpaid administrative fines; and
+24
+Req. No. 86 Page 13
+
+1
+20. To employ investigators who may be commissioned as peace
+1
+2
+officers pursuant to Section 3311 of Title 70 of the Oklahoma
+2
+3
+Statutes. Any investigator certified as a peace officer by the
+3
+4
+Council on Law Enforcement Education and Training shall have
+4
+5
+statewide jurisdiction to perform the duties authorized by this
+5
+6
+section and shall have the powers now or hereinafter vested by law
+6
+7
+in peace officers.
+7
+8
+SECTION 7. AMENDATORY 59 O.S. 2021, Section 858-302, as
+8
+9
+amended by Section 5, Chapter 159, O.S.L. 2024 (59 O.S. Supp. 2026,
+9
+10
+Section 858-302), is amended to read as follows:
+10
+11
+Section 858-302. A. Any person eighteen (18) years of age or
+11
+12
+older who shall submit to the Oklahoma Real Estate Commission
+12
+13
+evidence of successful completion of ninety (90) clock hours or its
+13
+14
+equivalent as determined by the Commission of basic real estate
+14
+15
+instruction in a course of study approved by the Commission, may
+15
+16
+apply to the Commission to take an examination for the purpose of
+16
+17
+securing a license as a provisional sales associate. The education
+17
+18
+required in this subsection shall only be valid for a period of
+18
+19
+three (3) years one (1) year from the date the school certified
+19
+20
+successful completion of the course; thereafter, the applicant shall
+20
+21
+be required to successfully complete an additional ninety (90) clock
+21
+22
+hours or its equivalent in basic real estate instruction.
+22
+23
+B. Application shall be made upon forms prescribed by the
+23
+24
+Commission and shall be accompanied by an application fee as
+24
+Req. No. 86 Page 14
+
+1
+provided for in this Code and all information and documents the
+1
+2
+Commission may require.
+2
+3
+C. The applicant shall appear in person before the Commission
+3
+4
+for an examination which shall be in the form and inquire into the
+4
+5
+subjects take an examination as prescribed by the Commission shall
+5
+6
+prescribe.
+6
+7
+D. If it shall be determined that the applicant shall have
+7
+8
+passed the examination, received final approval of the application,
+8
+9
+and paid the appropriate license fee provided for in this Code along
+9
+10
+with the Oklahoma Real Estate Education and Recovery Fund fee, the
+10
+11
+Commission shall issue to the applicant a provisional sales
+11
+12
+associate license.
+12
+13
+E. Following the issuance of a provisional sales associate
+13
+14
+license, the licensee shall then submit to the Commission, prior to
+14
+15
+the expiration of the provisional license, evidence of successful
+15
+16
+completion of forty-five (45) clock hours or its equivalent as
+16
+17
+determined by the Commission of postlicense education real estate
+17
+18
+instruction in a course(s) of study approved by the Commission. A
+18
+19
+provisional sales associate who fails to submit evidence of
+19
+20
+compliance with the postlicense education requirement pursuant to
+20
+21
+this section, prior to the first expiration date of the provisional
+21
+22
+sales associate license, shall not be entitled to renew such license
+22
+23
+for another license term. However, the Commission shall promulgate
+23
+24
+24
+Req. No. 86 Page 15
+
+1
+rules for those persons called into active military service for
+1
+2
+purposes of satisfying the postlicense education requirement.
+2
+3
+SECTION 8. AMENDATORY 59 O.S. 2021, Section 858-303, as
+3
+4
+amended by Section 6, Chapter 159, O.S.L. 2024 (59 O.S. Supp. 2026,
+4
+5
+Section 858-303), is amended to read as follows:
+5
+6
+Section 858-303. A. Applicants for a managing broker, broker
+6
+7
+proprietor, or branch broker license who hold a sales associate
+7
+8
+license or are not currently licensed shall meet the following
+8
+9
+requirements:
+9
+10
+1. Have two (2) years’ of active licensure, not inclusive of
+10
+11
+time licensed as a provisional sales associate, within the previous
+11
+12
+five (5) years three (3) years or its equivalent;
+12
+13
+2. Submit to the Oklahoma Real Estate Commission evidence of
+13
+14
+successful completion of ninety (90) clock hours or its equivalent
+14
+15
+as determined by the Commission of advanced real estate instruction
+15
+16
+in a course of study approved by the Commission and completion of
+16
+17
+the Broker in Charge course as defined in the Code rules of the
+17
+18
+Commission. The education required in this subsection shall only be
+18
+19
+valid for a period of three (3) years one (1) year from the date the
+19
+20
+school certified successful completion of the course; thereafter,
+20
+21
+the applicant shall be required to successfully complete an
+21
+22
+additional ninety (90) clock hours or its equivalent in advanced
+22
+23
+real estate instruction;
+23
+24
+24
+Req. No. 86 Page 16
+
+1
+3. Provide documentation verifying ten real estate transactions
+1
+2
+within the past five (5) years three (3) years or the equivalent as
+2
+3
+determined by the Commission. For the purposes of this subsection
+3
+4
+only, transaction “transaction” shall be defined as the completed
+4
+5
+sale, exchange, purchase, or lease of real estate and shall be
+5
+6
+demonstrated on forms developed by the Commission; and
+6
+7
+4. Apply to the Commission to take an examination for the
+7
+8
+purpose of securing a license as a broker.
+8
+9
+B. Application shall be made upon forms prescribed by the
+9
+10
+Commission and shall be accompanied by fees as provided for in this
+10
+11
+Code and all information and documents the Commission may require.
+11
+12
+C. If the applicant has passed the examination, received final
+12
+13
+approval of the application, and paid the appropriate fees provided
+13
+14
+for in this Code along with the Oklahoma Real Estate Education and
+14
+15
+Recovery Fund fee, the Commission shall issue to the applicant a
+15
+16
+broker license.
+16
+17
+D. Applicants for a managing broker, broker proprietor, or
+17
+18
+branch broker license who hold a broker associate license shall meet
+18
+19
+the following requirements:
+19
+20
+1. Have two (2) years’ active licensure within the previous
+20
+21
+five (5) years three (3) years, or its equivalent;
+21
+22
+2. Submit to the Commission evidence of successful completion
+22
+23
+of the Broker in Charge course as defined in the Code rules of the
+23
+24
+Commission; and
+24
+Req. No. 86 Page 17
+
+1
+3. Provide documentation verifying ten real estate transactions
+1
+2
+within the past five (5) years three (3) years or the equivalent as
+2
+3
+determined by the Commission. For the purposes of this subsection
+3
+4
+only, transaction “transaction” shall be defined as the completed
+4
+5
+sale, exchange, purchase, or lease of real estate and shall be
+5
+6
+demonstrated on forms developed by the Commission.
+6
+7
+E. Application shall be made upon forms prescribed by the
+7
+8
+Commission and shall be accompanied by fees as provided for in this
+8
+9
+Code and all information and documents the Commission may require.
+9
+10
+F. If the applicant has received final approval of the
+10
+11
+application, and paid the appropriate fee provided for in this Code
+11
+12
+along with the Oklahoma Real Estate Education and Recovery Fund fee,
+12
+13
+the Commission shall issue to the applicant a broker license.
+13
+14
+SECTION 9. AMENDATORY 59 O.S. 2021, Section 858-303A, as
+14
+15
+amended by Section 7, Chapter 159, O.S.L. 2024 (59 O.S. Supp. 2026,
+15
+16
+Section 858-303A), is amended to read as follows:
+16
+17
+Section 858-303A. A. Applicants for a broker associate license
+17
+18
+shall meet the following requirements:
+18
+19
+1. Hold a renewable broker associate or sales associate license
+19
+20
+and have two (2) years’ active licensure, inclusive of time licensed
+20
+21
+as a provisional sales associate, within the previous five (5) years
+21
+22
+as a sales associate or provisional sales associate, or its
+22
+23
+equivalent;
+23
+24
+24
+Req. No. 86 Page 18
+
+1
+2. Submit to the Oklahoma Real Estate Commission evidence of
+1
+2
+successful completion of ninety (90) clock hours, or its equivalent
+2
+3
+as determined by the Commission, of advanced real estate instruction
+3
+4
+in a course of study approved by the Commission. The education
+4
+5
+required in this subsection shall only be valid for a period of
+5
+6
+three (3) years one (1) year from the date the school certified
+6
+7
+successful completion of the course; thereafter, the applicant shall
+7
+8
+be required to successfully complete an additional ninety (90) clock
+8
+9
+hours or its equivalent in advanced real estate instruction; and
+9
+10
+3. Apply to the Commission to take an examination for the
+10
+11
+purpose of securing a license as a broker associate.
+11
+12
+B. Application shall be made upon forms prescribed by the
+12
+13
+Commission and shall be accompanied by fees as provided for in this
+13
+14
+Code and all information and documents the Commission may require.
+14
+15
+C. The applicant shall appear in person for an examination
+15
+16
+which shall be prescribed by take an examination as prescribed by
+16
+17
+the Commission.
+17
+18
+D. If the applicant has passed the examination, received final
+18
+19
+approval of the application, and paid the appropriate fees provided
+19
+20
+for in this Code along with the Oklahoma Real Estate Education and
+20
+21
+Recovery Fund fee, the Commission shall issue to the applicant a
+21
+22
+broker associate license.
+22
+23
+SECTION 10. AMENDATORY 59 O.S. 2021, Section 858-305, is
+23
+24
+amended to read as follows:
+24
+Req. No. 86 Page 19
+
+1
+Section 858-305. A. The Oklahoma Real Estate Commission may
+1
+2
+license as a broker any association, limited liability company, or
+2
+3
+corporation in which the managing member or managing officer holds a
+3
+4
+license as a real estate broker, as defined in this Code, and in
+4
+5
+which every member, manager, officer, or employee who acts as a real
+5
+6
+estate broker or real estate sales associate holds a license for
+6
+7
+that purpose, as defined in this Code. The Commission may license
+7
+8
+as a real estate broker any partnership in which each partner holds
+8
+9
+a license as a real estate broker, as defined in this Code.
+9
+10
+B. The Oklahoma Real Estate Commission shall require the
+10
+11
+registration of all teams affiliated under a brokerage for the
+11
+12
+purpose of allowing the Commission to better align and track the
+12
+13
+teams within each brokerage. For the purposes of this section, a
+13
+14
+team shall mean any two or more licensees who work under the
+14
+15
+supervision of the same broker, work together on real estate
+15
+16
+transactions to provide brokerage services, represent themselves to
+16
+17
+the public as being part of a team, and are designated by a team
+17
+18
+name. Such registration shall occur before a team performs any
+18
+19
+licensed activities, and the broker shall notify the Commission when
+19
+20
+any team name is no longer being used. The Commission may charge a
+20
+21
+registration fee for each team not to exceed the administrative
+21
+22
+costs of the registration process.
+22
+23
+23
+24
+24
+Req. No. 86 Page 20
+
+1
+C. Application for licenses and registrations described in this
+1
+2
+section shall be made on forms prescribed by the Commission and
+2
+3
+shall be issued pursuant to rules promulgated by the Commission.
+3
+4
+SECTION 11. AMENDATORY 59 O.S. 2021, Section 858-306, is
+4
+5
+amended to read as follows:
+5
+6
+Section 858-306. A. Any person who desires to perform licensed
+6
+7
+activities in Oklahoma but maintains a place of business outside of
+7
+8
+Oklahoma may obtain an Oklahoma nonresident license by complying
+8
+9
+with all applicable provisions of this Code including the successful
+9
+10
+completion of the applicable Oklahoma state portion of the real
+10
+11
+estate examination.
+11
+12
+B. The nonresident shall give written consent that actions and
+12
+13
+suits at law may be commenced against the nonresident licensee in
+13
+14
+any county in this state wherein any cause of action may arise or be
+14
+15
+claimed to have arisen out of any transaction occurring in the
+15
+16
+county because of any transactions commenced or conducted by the
+16
+17
+nonresident or the nonresident’s associates or employees in such
+17
+18
+county. The nonresident shall may further, in writing, appoint the
+18
+19
+secretary-treasurer Executive Director of said the Oklahoma Real
+19
+20
+Estate Commission as service agent to receive service of summons for
+20
+21
+the nonresident in all of such actions and service upon the
+21
+22
+secretary-treasurer Executive Director of such Commission shall be
+22
+23
+held to be sufficient to give the court jurisdiction over the
+23
+24
+nonresident in all such actions.
+24
+Req. No. 86 Page 21
+
+1
+C. A broker who is duly licensed in another state and who has
+1
+2
+not obtained an Oklahoma nonresident license may enter a cooperative
+2
+3
+brokerage agreement with a licensed real estate broker in this
+3
+4
+state. If, however, the broker desires to perform licensed
+4
+5
+activities in this state, the broker must shall obtain an Oklahoma
+5
+6
+nonresident license.
+6
+7
+SECTION 12. AMENDATORY 59 O.S. 2021, Section 858-307.2,
+7
+8
+as amended by Section 1, Chapter 417, O.S.L. 2025 (59 O.S. Supp.
+8
+9
+2026, Section 858-307.2), is amended to read as follows:
+9
+10
+Section 858-307.2. A. Beginning November 1, 2004, as As a
+10
+11
+condition of renewal or reactivation of a real estate license, each
+11
+12
+licensee with the exception of those exempt as set out in this
+12
+13
+section shall submit to the Oklahoma Real Estate Commission evidence
+13
+14
+of completion of a specified number of hours of continuing education
+14
+15
+courses approved by the Commission, within the thirty-six (36)
+15
+16
+months immediately preceding the term for which the license is to be
+16
+17
+issued. The number of hours, or its equivalent, required for each
+17
+18
+licensed term shall be determined by the Commission and promulgated
+18
+19
+by rule. Each licensee shall be required to complete and include as
+19
+20
+part of such continuing education a certain number of required
+20
+21
+subjects as prescribed by rule.
+21
+22
+B. The continuing education courses required by this section
+22
+23
+shall be satisfied by courses approved by the Commission and offered
+23
+24
+by:
+24
+Req. No. 86 Page 22
+
+1
+1. The Commission;
+1
+2
+2. A technology center school;
+2
+3
+3. A college or university;
+3
+4
+4. A private school;
+4
+5
+5. The Oklahoma Association of Realtors, the National
+5
+6
+Association of Realtors, or any affiliate thereof;
+6
+7
+6. The Oklahoma Bar Association, American Bar Association, or
+7
+8
+any affiliate thereof; or
+8
+9
+7. An education provider an education provider approved by the
+9
+10
+Commission.
+10
+11
+C. The Commission shall maintain a list of courses which are
+11
+12
+approved by the Commission.
+12
+13
+D. The Commission shall not issue an active renewal license or
+13
+14
+reactivate a license unless the continuing education requirement set
+14
+15
+forth in this section is satisfied within the prescribed time
+15
+16
+period.
+16
+17
+E. The provisions of this section do not apply:
+17
+18
+1. During the period a license is on inactive status;
+18
+19
+2. To a licensee who holds a provisional sales associate
+19
+20
+license;
+20
+21
+3. To a nonresident licensee licensed in this state if the
+21
+22
+licensee maintains a current license in another state or states and
+22
+23
+has satisfied the continuing education requirement for license
+23
+24
+renewal in that state or states. If the nonresident licensee is
+24
+Req. No. 86 Page 23
+
+1
+exempt from the continuing education requirements in all states
+1
+2
+where the nonresident holds a license, the nonresident licensee
+2
+3
+shall successfully complete this state’s continuing education
+3
+4
+requirement for license renewal or reactivation; or
+4
+5
+4. To a corporation, association, partnership, or branch
+5
+6
+office.
+6
+7
+F. The Commission shall require each licensee to receive a
+7
+8
+specified number of hours of continuing education courses on deed
+8
+9
+theft, as defined in Section 858-351 of this title. Each licensee
+9
+10
+shall be required to complete such continuing education on or before
+10
+11
+November 1, 2028.
+11
+12
+SECTION 13. AMENDATORY 59 O.S. 2021, Section 858-308, is
+12
+13
+amended to read as follows:
+13
+14
+Section 858-308. In the interest of the public, the Oklahoma
+14
+15
+Real Estate Commission shall keep a current list of the names and
+15
+16
+addresses of all licensees, and of all persons whose licenses have
+16
+17
+been suspended or revoked, together with such other information
+17
+18
+relative to the enforcement of the provisions of this Code as it may
+18
+19
+deem advisable and desirable. Such listings and information shall
+19
+20
+be a matter of public record held and distributed in accordance with
+20
+21
+the provisions of the Oklahoma Open Records Act.
+21
+22
+SECTION 14. AMENDATORY 59 O.S. 2021, Section 858-312, as
+22
+23
+amended by Section 8, Chapter 159, O.S.L. 2024 (59 O.S. Supp. 2026,
+23
+24
+Section 858-312), is amended to read as follows:
+24
+Req. No. 86 Page 24
+
+1
+Section 858-312. The Oklahoma Real Estate Commission may, upon
+1
+2
+its own motion, and shall, upon written complaint filed by any
+2
+3
+person, investigate the business transactions of any real estate
+3
+4
+licensee, and may, upon showing good cause, impose sanctions as
+4
+5
+provided for in Section 858-208 of this title. Cause shall be
+5
+6
+established upon the showing that any licensee has performed, is
+6
+7
+performing, has attempted to perform, or is attempting to perform
+7
+8
+any of the following acts:
+8
+9
+1. Making a materially false or fraudulent statement in an
+9
+10
+application for a license;
+10
+11
+2. Making substantial misrepresentations or false promises in
+11
+12
+the conduct of business, or through real estate licensees, or
+12
+13
+advertising, which are intended to influence, persuade, or induce
+13
+14
+others;
+14
+15
+3. Failing to comply with the requirements of Sections 858-351
+15
+16
+through 858-363 858-364 of this title;
+16
+17
+4. Accepting a commission or other valuable consideration as a
+17
+18
+real estate associate for the performance of any acts as an
+18
+19
+associate, except from the real estate broker with whom the
+19
+20
+associate is associated;
+20
+21
+5. Representing or attempting to represent a real estate broker
+21
+22
+other than the broker with whom the associate is associated without
+22
+23
+the express knowledge and consent of the broker with whom the
+23
+24
+associate is associated;
+24
+Req. No. 86 Page 25
+
+1
+6. Failing, within a reasonable time, to account for or to
+1
+2
+remit any monies, documents, or other property coming into
+2
+3
+possession of the licensee which belong to others;
+3
+4
+7. Paying a commission or valuable consideration to any person
+4
+5
+for acts or services performed in violation of the The Oklahoma Real
+5
+6
+Estate License Code;
+6
+7
+8. Any other conduct which constitutes untrustworthy, improper,
+7
+8
+fraudulent, or dishonest dealings;
+8
+9
+9. Disregarding or violating any provision of the The Oklahoma
+9
+10
+Real Estate License Code or rules promulgated by the Commission;
+10
+11
+10. Guaranteeing or having authorized or permitted any real
+11
+12
+estate licensee to guarantee future profits which may result from
+12
+13
+the resale of real estate;
+13
+14
+11. Advertising or offering for sale, rent or lease any real
+14
+15
+estate, or placing a sign on any real estate offering it for sale,
+15
+16
+rent, or lease without the consent of the owner or the owner’s
+16
+17
+authorized representative;
+17
+18
+12. Using prizes, money, gifts or other valuable consideration
+18
+19
+as an inducement to secure customers or clients to purchase specific
+19
+20
+property; however, licensees may use prizes, money, gifts or other
+20
+21
+valuable consideration for marketing purposes provided they are not
+21
+22
+contingent or limited to individuals making an offer or purchasing a
+22
+23
+specific property;
+23
+24
+24
+Req. No. 86 Page 26
+
+1
+13. Accepting employment or compensation for appraising real
+1
+2
+estate contingent upon the reporting of a predetermined value or
+2
+3
+issuing any appraisal report on real estate in which the licensee
+3
+4
+has an interest unless the licensee’s interest is disclosed in the
+4
+5
+report. All appraisals shall be in compliance with the Oklahoma
+5
+6
+real estate appraisal law, and the person performing the appraisal
+6
+7
+or report shall disclose in writing to the employer whether the
+7
+8
+person performing the appraisal or report is licensed or certified
+8
+9
+by the Oklahoma Real Estate Appraiser Board;
+9
+10
+14. Paying a commission or any other valuable consideration to
+10
+11
+any person for performing the services of a real estate licensee as
+11
+12
+defined in the The Oklahoma Real Estate License Code who has not
+12
+13
+first secured a real estate license pursuant to the The Oklahoma
+13
+14
+Real Estate License Code;
+14
+15
+15. Unworthiness to act as a real estate licensee, whether of
+15
+16
+the same or of a different character as specified in this section,
+16
+17
+or because the real estate licensee has been convicted of, or
+17
+18
+pleaded guilty or nolo contendere to, a crime involving moral
+18
+19
+turpitude;
+19
+20
+16. Commingling with the licensee’s own money or property the
+20
+21
+money or property of others which is received and held by the
+21
+22
+licensee, unless the money or property of others is received by the
+22
+23
+licensee and held in an escrow account that contains only money or
+23
+24
+property of others;
+24
+Req. No. 86 Page 27
+
+1
+17. Conviction in a court of competent jurisdiction of having
+1
+2
+violated any provision of the federal fair housing laws, 42 U.S.C.,
+2
+3
+Section 3601 et seq.;
+3
+4
+18. Failure by a real estate broker, after the receipt of a
+4
+5
+commission, to render an accounting to and pay to a real estate
+5
+6
+licensee the licensee’s earned share of the commission received;
+6
+7
+19. Conviction in a court of competent jurisdiction in this or
+7
+8
+any other state of the crime of forgery, embezzlement, obtaining
+8
+9
+money under false pretenses, extortion, conspiracy to defraud,
+9
+10
+fraud, or any similar offense or offenses, or pleading guilty or
+10
+11
+nolo contendere to any such offense or offenses;
+11
+12
+20. Advertising to buy, sell, rent, or exchange any real estate
+12
+13
+without disclosing in writing that the licensee is a real estate
+13
+14
+licensee;
+14
+15
+21. Paying any part of a fee, commission, or other valuable
+15
+16
+consideration received by a real estate licensee to any person not
+16
+17
+licensed;
+17
+18
+22. Offering, loaning, paying, or making to appear to have been
+18
+19
+paid, a down payment or earnest money deposit for a purchaser or
+19
+20
+seller in connection with a real estate transaction;
+20
+21
+23. Violation of the Residential Property Condition Disclosure
+21
+22
+Act;
+22
+23
+24. Placing or causing to be placed upon the public records of
+23
+24
+any county any contract, assignment, affidavit, or other writing,
+24
+Req. No. 86 Page 28
+
+1
+which purports to affect title of or encumber any real property for
+1
+2
+the purpose of collection of a commission, or to coerce the payment
+2
+3
+of money to the individual or entity. Nothing in this paragraph
+3
+4
+shall be construed to prohibit a licensee from recording a judgment;
+4
+5
+25. Being unworthy or incompetent to act as a real estate
+5
+6
+broker in a manner as to endanger the interest of the public;
+6
+7
+26. Failure to provide an adequate written response to the
+7
+8
+Commission within fifteen (15) days after receiving written notice
+8
+9
+of a complaint or investigation;
+9
+10
+27. Failure to notify the Commission in writing of the
+10
+11
+conviction or plea of guilty or nolo contendere to any felony
+11
+12
+offense within thirty (30) days after the plea is taken and also
+12
+13
+within thirty (30) days of the entering of the judgment and
+13
+14
+sentencing as required by Section 858-301.2 of Title 59 in the
+14
+15
+Oklahoma Statutes this title; and
+15
+16
+28. Soliciting, selling, or offering for sale real property by
+16
+17
+means of a deceptive practice; and
+17
+18
+29. Failure to notify the Commission within thirty (30) days of
+18
+19
+issuance of any disciplinary action against a real estate license
+19
+20
+held in another jurisdiction, including, but not limited to,
+20
+21
+suspension, revocation, probation, or issuance of an administrative
+21
+22
+fine.
+22
+23
+23
+24
+24
+Req. No. 86 Page 29
+
+1
+SECTION 15. AMENDATORY 59 O.S. 2021, Section 858-313, as
+1
+2
+amended by Section 11, Chapter 159, O.S.L. 2024 (59 O.S. Supp. 2026,
+2
+3
+Section 858-313), is amended to read as follows:
+3
+4
+Section 858-313. The following materials of the Oklahoma Real
+4
+5
+Estate Commission are confidential and not public records:
+5
+6
+1. Examinations conducted by the Commission and materials
+6
+7
+related to the examinations;
+7
+8
+2. Educational materials submitted to the Commission by a
+8
+9
+person or entity seeking approval and/or or acceptance of a course
+9
+10
+of study; and
+10
+11
+3. Brokerage and school records resulting from an audit
+11
+12
+performed by the Commission; and
+12
+13
+4. Investigative reports related to disciplinary matters
+13
+14
+arising from a motion of the Commission or a request for an
+14
+15
+investigation, and any information identifying the location or
+15
+16
+destination of investigator travel undertaken in connection with an
+16
+17
+investigation. All other records and materials related to an
+17
+18
+ongoing investigation shall be confidential until the completion of
+18
+19
+the investigation.
+19
+20
+SECTION 16. AMENDATORY 59 O.S. 2021, Section 858-351, as
+20
+21
+amended by Section 2, Chapter 417, O.S.L. 2025 (59 O.S. Supp. 2026,
+21
+22
+Section 858-351), is amended to read as follows:
+22
+23
+Section 858-351. Unless the context clearly indicates
+23
+24
+otherwise, as used in Sections 858-351 through 858-363 858-364 of
+24
+Req. No. 86 Page 30
+
+1
+The Oklahoma Real Estate License Code and Section 3 of this act this
+1
+2
+title:
+2
+3
+1. “Broker” means a real estate broker, an associated broker
+3
+4
+associate, sales associate, or provisional sales associate
+4
+5
+authorized by a real estate broker to provide brokerage services;
+5
+6
+2. “Brokerage services” means those services provided by a
+6
+7
+broker to a party in a transaction;
+7
+8
+3. “Deed theft” means to:
+8
+9
+a. intentionally alter, falsify, forge, or misrepresent a
+9
+10
+document relating to real property with the intent to
+10
+11
+deceive, defraud, or unlawfully transfer or encumber
+11
+12
+the ownership rights of the owner of the real
+12
+13
+property,
+13
+14
+b. misrepresent oneself as the owner or authorized
+14
+15
+representative of the owner of real property in order
+15
+16
+to obtain ownership or possession of such real
+16
+17
+property, or
+17
+18
+c. with intent to defraud, take, obtain, steal, or
+18
+19
+transfer title or ownership of real property by fraud,
+19
+20
+forgery, larceny, or any other fraudulent or deceptive
+20
+21
+practice;
+21
+22
+4. “Firm” means a sole proprietor, corporation, association, or
+22
+23
+partnership;
+23
+24
+24
+Req. No. 86 Page 31
+
+1
+5. “Party” means a person who is a seller, buyer, landlord, or
+1
+2
+tenant or a person who is involved in an option or exchange; and
+2
+3
+6. “Transaction” means an activity or process to buy, sell,
+3
+4
+lease, rent, option, or exchange real estate. Such activities or
+4
+5
+processes may include, without limitation, soliciting, advertising,
+5
+6
+showing, or viewing real property, presenting offers or
+6
+7
+counteroffers, entering into agreements, and closing such
+7
+8
+agreements.
+8
+9
+SECTION 17. AMENDATORY 59 O.S. 2021, Section 858-360, is
+9
+10
+amended to read as follows:
+10
+11
+Section 858-360. A. The duties and responsibilities of a
+11
+12
+broker specified in Sections 858-351 through 858-363 858-364 of The
+12
+13
+Oklahoma Real Estate License Code this title shall replace and
+13
+14
+abrogate the fiduciary or other duties of a broker to a party based
+14
+15
+on common law principles of agency. The remedies at law and equity
+15
+16
+supplement the provisions of Sections 858-351 through 858-363 858-
+16
+17
+364 of The Oklahoma Real Estate License Code this title.
+17
+18
+B. A broker may cooperate with other brokers in a transaction.
+18
+19
+Pursuant to Sections 858-351 through 858-363 858-364 of The Oklahoma
+19
+20
+Real Estate License Code this title, a broker shall not be an agent,
+20
+21
+subagent, or dual agent and an offer of subagency shall not be made
+21
+22
+to other brokers.
+22
+23
+C. Nothing in this act section shall prohibit a broker from
+23
+24
+entering into an agreement for brokerage services not enumerated
+24
+Req. No. 86 Page 32
+
+1
+herein so long as the agreement is in compliance with this act, the
+1
+2
+The Oklahoma Real Estate License Code, and the administrative rules
+2
+3
+of the Oklahoma Real Estate Commission Administration Rules.
+3
+4
+SECTION 18. AMENDATORY 59 O.S. 2021, Section 858-361, is
+4
+5
+amended to read as follows:
+5
+6
+Section 858-361. A real estate broker and the associates of a
+6
+7
+real estate broker are permitted under the provisions of Sections
+7
+8
+858-351 through 858-363 858-364 of this title to use the word
+8
+9
+“agent” in a trade name and as a general reference for designating
+9
+10
+themselves as real estate licensees.
+10
+11
+SECTION 19. AMENDATORY 59 O.S. 2021, Section 858-363, is
+11
+12
+amended to read as follows:
+12
+13
+Section 858-363. Each active broker associate, sales associate,
+13
+14
+and provisional sales associate shall be associated with a one real
+14
+15
+estate broker brokerage at a time. Associates shall not enter into
+15
+16
+a brokerage agreement with a party in the associate’s name and shall
+16
+17
+only be allowed to enter into the agreement in the name of the
+17
+18
+broker. A real estate broker may authorize associates to provide
+18
+19
+brokerage services in the name of the real estate broker as
+19
+20
+permitted under The Oklahoma Real Estate License Code, which may
+20
+21
+include the execution of written agreements.
+21
+22
+SECTION 20. AMENDATORY 59 O.S. 2021, Section 858-401, as
+22
+23
+amended by Section 12, Chapter 159, O.S.L. 2024 (59 O.S. Supp. 2026,
+23
+24
+Section 858-401), is amended to read as follows:
+24
+Req. No. 86 Page 33
+
+1
+Section 858-401. A. In addition to any other penalties
+1
+2
+provided by law, any person unlicensed pursuant to The Oklahoma Real
+2
+3
+Estate License Code who shall willingly, knowingly, or negligently
+3
+4
+violate any provision of this Code, upon conviction, shall be guilty
+4
+5
+of a misdemeanor punishable by a fine of not more than Five Thousand
+5
+6
+Dollars ($5,000.00), or by imprisonment in the county jail for not
+6
+7
+more than six (6) months, or by both such fine and imprisonment.
+7
+8
+B. In addition to any civil or criminal actions authorized by
+8
+9
+law, whenever, in the judgment of the Oklahoma Real Estate
+9
+10
+Commission, any unlicensed person has engaged in any acts or
+10
+11
+practices which constitute a violation of the The Oklahoma Real
+11
+12
+Estate License Code, the Commission may:
+12
+13
+1. After notice and hearing, and upon finding a violation of
+13
+14
+the Code, impose a fine of not more than Five Thousand Dollars
+14
+15
+($5,000.00) Seven Thousand Five Hundred Dollars ($7,500.00) or the
+15
+16
+amount of the commission or commissions earned, whichever is
+16
+17
+greater, for each violation of the Code for unlicensed activity by
+17
+18
+an unlicensed person or entity;
+18
+19
+2. Make application to the appropriate court for an order
+19
+20
+enjoining such acts or practices, and upon a showing by the
+20
+21
+Commission that such person has engaged in any such acts or
+21
+22
+practices, an injunction, restraining order, or such other order as
+22
+23
+may be appropriate shall be granted by such court, without bond; or
+23
+24
+24
+Req. No. 86 Page 34
+
+1
+3. Impose administrative fines pursuant to this subsection
+1
+2
+which shall be enforceable in the district courts of this state.
+2
+3
+The order of the Commission shall become final and binding on all
+3
+4
+parties unless appealed to the district court as provided in the
+4
+5
+Administrative Procedures Act. If an appeal is not made, such order
+5
+6
+may be entered on the judgment docket of the district court in a
+6
+7
+county in which the debtor has property and thereafter enforced in
+7
+8
+the same manner as an order of the district court for collection
+8
+9
+actions.
+9
+10
+C. Notices and hearings required by this section and any
+10
+11
+appeals from orders entered pursuant to this section shall be in
+11
+12
+accordance with the Administrative Procedures Act.
+12
+13
+D. Such funds as collected pursuant to this section shall be
+13
+14
+deposited in the Oklahoma Real Estate Education and Recovery Fund.
+14
+15
+SECTION 21. AMENDATORY 59 O.S. 2021, Section 858-402, is
+15
+16
+amended to read as follows:
+16
+17
+Section 858-402. A. The Oklahoma Real Estate Commission may
+17
+18
+impose administrative fines on any licensee licensed pursuant to The
+18
+19
+Oklahoma Real Estate License Code as follows:
+19
+20
+1. Any administrative fine imposed as a result of a violation
+20
+21
+of this Code or the rules of the Commission shall not:
+21
+22
+a. be less than One Hundred Dollars ($100.00) and shall
+22
+23
+not exceed Two Thousand Dollars ($2,000.00) for each
+23
+24
+24
+Req. No. 86 Page 35
+
+1
+violation of this Code or the rules of the Commission,
+1
+2
+or
+2
+3
+b. exceed Five Thousand Dollars ($5,000.00) Seven
+3
+4
+Thousand Five Hundred Dollars ($7,500.00) for all
+4
+5
+violations resulting from a single incident or
+5
+6
+transaction;
+6
+7
+2. All administrative fines shall be paid within thirty (30)
+7
+8
+days of notification of the licensee by the Commission of the order
+8
+9
+of the Commission imposing the administrative fine;
+9
+10
+3. The license may be suspended until any fine imposed upon the
+10
+11
+licensee by the Commission is paid;
+11
+12
+4. If fines are not paid in full by the licensee within thirty
+12
+13
+(30) days of the notification by the Commission of the order, the
+13
+14
+fines shall double and the licensee shall have an additional thirty-
+14
+15
+day period. If the doubled fine is not paid within the additional
+15
+16
+thirty-day period, the license shall automatically be revoked; and
+16
+17
+5. All monies received by the Commission as a result of the
+17
+18
+imposition of the administrative fine provided for in this section
+18
+19
+shall be deposited in the Oklahoma Real Estate Education and
+19
+20
+Recovery Fund, created pursuant to Section 858-601 of this title.
+20
+21
+B. The administrative fines authorized by this section may be
+21
+22
+in addition to any other criminal penalties or civil actions
+22
+23
+provided for by law.
+23
+24
+24
+Req. No. 86 Page 36
+
+1
+SECTION 22. AMENDATORY 59 O.S. 2021, Section 858-515.2,
+1
+2
+is amended to read as follows:
+2
+3
+Section 858-515.2. A. If a real estate licensee has provided
+3
+4
+any third-party information, as defined in paragraph 2 of subsection
+4
+5
+B of Section 1 of this act Section 858-515.1 of this title, to any
+5
+6
+party to a real estate transaction concerning size or area of the
+6
+7
+subject real property, a party to the real estate transaction may
+7
+8
+recover damages from the licensee in a civil action only when a
+8
+9
+licensee knowingly violates the duty to disclose the source of the
+9
+10
+information, as required in paragraph 1 of subsection B of Section 1
+10
+11
+of this act Section 858-515.1 of this title.
+11
+12
+B. The sole and exclusive civil remedy at common law or
+12
+13
+otherwise for a violation of paragraph 1 of subsection B of Section
+13
+14
+1 of this act Section 858-515.1 of this title by a real estate
+14
+15
+licensee shall be an action for actual damages suffered by the party
+15
+16
+as a result of such violation and shall not include exemplary or
+16
+17
+punitive damages.
+17
+18
+C. For any real estate transaction commenced after the
+18
+19
+effective date of this act August 26, 2011, any civil action brought
+19
+20
+pursuant to this section shall be commenced within two (2) years
+20
+21
+after the date of transfer of the subject real property.
+21
+22
+D. In any civil action brought pursuant to this section, the
+22
+23
+prevailing party shall be allowed court costs and reasonable
+23
+24
+24
+Req. No. 86 Page 37
+
+1
+attorney fees to be set by the court and collected as costs of the
+1
+2
+action.
+2
+3
+E. A transfer of a possessory interest in real property subject
+3
+4
+to the provisions of this act section and Section 858-515.1 of this
+4
+5
+title may not be invalidated solely because of the failure of any
+5
+6
+person to comply with the provisions of this act section and Section
+6
+7
+858-515.1 of this title.
+7
+8
+F. The provisions of this act section and Section 858-515.1 of
+8
+9
+this title shall apply to, regulate and determine the rights,
+9
+10
+duties, obligations and remedies, at common law or otherwise, of the
+10
+11
+seller marketing his or her real property for sale through a real
+11
+12
+estate licensee, and of the purchaser of real property offered for
+12
+13
+sale through a real estate licensee, with respect to disclosure of
+13
+14
+third-party information concerning the subject real property’s size
+14
+15
+or area, in square footage or otherwise, and this act section and
+15
+16
+Section 858-515.1 of this title hereby supplants and abrogates all
+16
+17
+common law liability, rights, duties, obligations and remedies of
+17
+18
+all parties therefor.
+18
+19
+SECTION 23. AMENDATORY 59 O.S. 2021, Section 858-602, as
+19
+20
+amended by Section 13, Chapter 159, O.S.L. 2024 (59 O.S. Supp. 2026,
+20
+21
+Section 858-602), is amended to read as follows:
+21
+22
+Section 858-602. A. An additional, nonrefundable fee as
+22
+23
+promulgated by rule by the Oklahoma Real Estate Commission shall be
+23
+24
+added to and payable with the license fee for both new licenses and
+24
+Req. No. 86 Page 38
+
+1
+renewals of licenses for each licensee as provided in Section 858-
+1
+2
+307.1 of this title. Such additional fee shall be deposited in the
+2
+3
+Oklahoma Real Estate Education and Recovery Fund.
+3
+4
+B. At the close of each fiscal year, the Commission may
+4
+5
+transfer into the Oklahoma Real Estate Commission Revolving Fund any
+5
+6
+money in excess of that amount required to be retained in the
+6
+7
+Oklahoma Real Estate Education and Recovery Fund and that amount
+7
+8
+authorized to be expended as provided within this Code that is
+8
+9
+remaining in the Oklahoma Real Estate Education and Recovery Fund
+9
+10
+and unexpended.
+10
+11
+SECTION 24. AMENDATORY 59 O.S. 2021, Section 858-605, as
+11
+12
+amended by Section 14, Chapter 159, O.S.L. 2024 (59 O.S. Supp. 2026,
+12
+13
+Section 858-605), is amended to read as follows:
+13
+14
+Section 858-605. At any time when the total amount of monies
+14
+15
+deposited in the Oklahoma Real Estate Education and Recovery Fund
+15
+16
+exceeds Two Hundred Fifty Thousand Dollars ($250,000.00), the
+16
+17
+Oklahoma Real Estate Commission in its discretion may expend such
+17
+18
+excess funds each fiscal year for the following purposes:
+18
+19
+1. To promote the advancement of education in the field of real
+19
+20
+estate for the benefit of the general public;
+20
+21
+2. To promote the advancement of education in the field of real
+21
+22
+estate for the benefit of those licensed under the The Oklahoma Real
+22
+23
+Estate License Code; provided, such promotion shall not be construed
+23
+24
+to allow advertising of this profession;
+24
+Req. No. 86 Page 39
+
+1
+3. To underwrite educational seminars and other forms of
+1
+2
+educational projects for the benefit of real estate licensees;
+2
+3
+4. To establish real estate courses at institutions of higher
+3
+4
+learning located in the state and accredited by the Oklahoma State
+4
+5
+Regents for Higher Education, and at technology center schools
+5
+6
+accredited by the State Board of Career and Technology Education,
+6
+7
+for the purpose of making such courses available to licensees and
+7
+8
+the general public;
+8
+9
+5. To contract for a particular educational project in the
+9
+10
+field of real estate to further the purposes of the The Oklahoma
+10
+11
+Real Estate License Code;
+11
+12
+6. To implement and maintain a public registry for the benefit
+12
+13
+of real estate licensees and the general public;
+13
+14
+7. To produce and distribute an agency newsletter available to
+14
+15
+the general public and real estate licensees; and
+15
+16
+8. To provide education grants to institutions of higher
+16
+17
+learning located in this state and accredited by the Oklahoma State
+17
+18
+Regents for Higher Education for courses on financial management and
+18
+19
+homeownership underwrite and support the development and
+19
+20
+implementation of continuing education course material for the
+20
+21
+benefit of Oklahoma licensees.
+21
+22
+SECTION 25. This act shall become effective November 1, 2027.
+22
+23
+23
+24
+61-1-86 MSBB 12/28/2026 2:11:51 PM
+24
+Req. No. 86 Page 40
