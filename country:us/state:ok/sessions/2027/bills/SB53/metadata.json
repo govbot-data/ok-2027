@@ -88,8 +88,9 @@
     "logs_latest_update": "2026-12-16T16:16:49Z",
     "text_extraction_unavailable": {
       "reason": "download_failed",
-      "checked_at": "2026-12-16T16:17:33.168768Z",
-      "from_logs_update": "2026-12-16T16:16:49Z"
+      "checked_at": "2026-12-31T19:24:29.190302Z",
+      "from_logs_update": "2026-12-16T16:16:49Z",
+      "from_content_update": ""
     }
   }
 }
