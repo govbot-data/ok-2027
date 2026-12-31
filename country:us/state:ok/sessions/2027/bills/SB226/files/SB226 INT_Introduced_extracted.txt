@@ -1,0 +1,293 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 226 By: Mann
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to indigent medical care; creating
+7
+the Statewide Indigent Care Revolving Fund;
+8
+specifying type of fund and source of monies; stating
+8
+allowable use of monies; providing for expenditure of
+9
+funds; specifying qualifications for receipt of
+9
+certain funds by hospitals; providing for
+10
+application; limiting reimbursements; directing
+10
+establishment of certain procedures; providing for
+11
+certain proportional distribution under specified
+11
+condition; providing for codification; providing an
+12
+effective date; and declaring an emergency.
+12
+13
+13
+14
+14
+15
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+15
+16
+SECTION 1. NEW LAW A new section of law to be codified
+16
+17
+in the Oklahoma Statutes as Section 67.1 of Title 56, unless there
+17
+18
+is created a duplication in numbering, reads as follows:
+18
+19
+There is hereby created in the State Treasury a revolving fund
+19
+20
+for the Oklahoma Health Care Authority to be designated the
+20
+21
+“Statewide Indigent Care Revolving Fund”. The fund shall be a
+21
+22
+continuing fund, not subject to fiscal year limitations, and shall
+22
+23
+consist of all monies received by the Authority from appropriations
+23
+24
+provided for the purpose of reimbursing hospitals located within
+24
+Req. No. 676 Page 1
+
+1
+this state for the actual costs incurred in providing medically
+1
+2
+necessary health care services to indigent persons as provided in
+2
+3
+Section 2 of this act. All monies accruing to the credit of the
+3
+4
+fund are hereby appropriated and may be budgeted and expended by the
+4
+5
+Authority for the purpose provided for in this section.
+5
+6
+Expenditures from the fund shall be made upon warrants issued by the
+6
+7
+State Treasurer against claims filed as prescribed by law with the
+7
+8
+Director of the Office of Management and Enterprise Services for
+8
+9
+approval and payment.
+9
+10
+SECTION 2. NEW LAW A new section of law to be codified
+10
+11
+in the Oklahoma Statutes as Section 67.2 of Title 56, unless there
+11
+12
+is created a duplication in numbering, reads as follows:
+12
+13
+A. 1. Monies deposited into the Statewide Indigent Care
+13
+14
+Revolving Fund created in Section 1 of this act shall be available
+14
+15
+to any hospital as defined in Section 1-701 of Title 63 of the
+15
+16
+Oklahoma Statutes that is located within this state.
+16
+17
+2. No otherwise qualifying hospital within this state shall be
+17
+18
+excluded from receipt of funds solely because of its geographic
+18
+19
+location, ownership structure, or designation as a rural, urban,
+19
+20
+public, or private hospital.
+20
+21
+B. 1. Any qualifying hospital providing medically necessary
+21
+22
+health care services to an indigent person, as defined in Section 58
+22
+23
+of Title 56 of the Oklahoma Statutes, shall be eligible to apply for
+23
+24
+reimbursement from the Statewide Indigent Care Revolving Fund.
+24
+Req. No. 676 Page 2
+
+1
+2. A qualifying hospital may submit an application for
+1
+2
+reimbursement of the actual costs incurred in providing such
+2
+3
+services in the form and manner prescribed by the Oklahoma Health
+3
+4
+Care Authority.
+4
+5
+3. Reimbursement shall be limited to the actual, documented
+5
+6
+costs of providing medically necessary services and shall not exceed
+6
+7
+the amount of such costs remaining unpaid after application of any
+7
+8
+available public or private third-party payments.
+8
+9
+C. The Authority shall administer the Statewide Indigent Care
+9
+10
+Revolving Fund and shall establish procedures for:
+10
+11
+1. Submission of applications for reimbursement by qualifying
+11
+12
+hospitals;
+12
+13
+2. Verification of patient eligibility under the definition of
+13
+14
+“indigent” provided in Section 58 of Title 56 of the Oklahoma
+14
+15
+Statutes;
+15
+16
+3. Documentation and determination of actual costs incurred by
+16
+17
+hospitals;
+17
+18
+4. Prevention of duplicate reimbursement for services otherwise
+18
+19
+compensated through federal, state, or private payment sources; and
+19
+20
+5. Timely distribution of available monies to qualifying
+20
+21
+hospitals.
+21
+22
+The Authority shall establish reasonable procedures to ensure
+22
+23
+equitable access to reimbursement by qualifying hospitals throughout
+23
+24
+the state.
+24
+Req. No. 676 Page 3
+
+1
+D. In the event that the total amount of approved claims for
+1
+2
+reimbursement exceeds the monies available in the Statewide Indigent
+2
+3
+Care Revolving Fund, the Authority shall distribute available monies
+3
+4
+to qualifying hospitals on a proportional basis according to the
+4
+5
+amount of each hospital’s approved unreimbursed costs.
+5
+6
+SECTION 3. This act shall become effective July 1, 2027.
+6
+7
+SECTION 4. It being immediately necessary for the preservation
+7
+8
+of the public peace, health or safety, an emergency is hereby
+8
+9
+declared to exist, by reason whereof this act shall take effect and
+9
+10
+be in full force from and after its passage and approval.
+10
+11
+11
+12
+61-1-676 DC 12/30/2026 4:43:56 PM
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 676 Page 4

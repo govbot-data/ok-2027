@@ -1,0 +1,679 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 164 By: Rader
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to pretrial procedures; authorizing
+7
+the Supreme Court to establish the Pretrial
+8
+Procedures Program; stating purpose; requiring the
+8
+Supreme Court to administer the program upon
+9
+availability of funds; requiring certain
+9
+implementation of program; requiring certain judges
+10
+to submit certain proposal and budget; authorizing
+10
+the Administrative Office of the Courts to take
+11
+certain action regarding proposal; providing
+11
+requirements for courts; providing procedures for
+12
+certain offenses; providing burdens of proof;
+12
+requiring courts to impose least restrictive
+13
+conditions for certain offenses; requiring certain
+13
+detainees to register for certain reminders;
+14
+requiring certain report to be electronically
+14
+submitted to the Administrative Office of the Courts;
+15
+requiring certain information to be displayed on
+15
+certain website; creating the Pretrial Procedures
+16
+Assistance Revolving Fund; stating type of fund;
+16
+stating purpose; providing for expenditures;
+17
+providing for codification; and providing an
+17
+effective date.
+18
+18
+19
+19
+20
+20
+21
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+21
+22
+SECTION 1. NEW LAW A new section of law to be codified
+22
+23
+in the Oklahoma Statutes as Section 251.1 of Title 22, unless there
+23
+24
+is created a duplication in numbering, reads as follows:
+24
+Req. No. 832 Page 1
+
+1
+A. The Supreme Court is hereby authorized to establish a
+1
+2
+Pretrial Procedures Program to facilitate district courts of this
+2
+3
+state in conducting individualized pretrial detention hearings for
+3
+4
+detainees on criminal charges to determine whether a detainee should
+4
+5
+be held or released pending trial and to set applicable release
+5
+6
+conditions. From funds appropriated or otherwise available to
+6
+7
+implement the program, the Supreme Court shall ensure that counsel
+7
+8
+and personnel necessary to aid district courts in making
+8
+9
+individualized pretrial detention decisions are provided.
+9
+10
+B. The Supreme Court shall ensure that the entire state is
+10
+11
+served by a Pretrial Procedures Program as funds become available.
+11
+12
+Programs shall be phased in by judicial district. Beginning January
+12
+13
+1, 2028, the program shall be implemented in three judicial
+13
+14
+districts:
+14
+15
+1. One district with a population of seven hundred fifty
+15
+16
+thousand (750,000) or more, according to the latest Federal
+16
+17
+Decennial Census, and served by an office of public defender; and
+17
+18
+2. Two districts served and selected by the Oklahoma Indigent
+18
+19
+Defense System. After consultation with the local district attorney
+19
+20
+and public defender or the Oklahoma Indigent Defense System, the
+20
+21
+chief judge of each selected judicial district shall submit a
+21
+22
+proposal and proposed budget for meeting the objectives of the
+22
+23
+program. The Administrative Office of the Courts may approve such
+23
+24
+proposal, amend and approve it, or return it for revision.
+24
+Req. No. 832 Page 2
+
+1
+C. The program shall require the following for participating
+1
+2
+district courts:
+2
+3
+1. For detainees not already or otherwise released, conduct an
+3
+4
+initial pretrial detention hearing as promptly as possible after
+4
+5
+arrest, and no later than forty-eight (48) hours after a detainee is
+5
+6
+placed in custody of a jail or detention facility to determine
+6
+7
+whether the detainee will be held or released pending trial and, if
+7
+8
+released, under what conditions. This requirement shall not apply
+8
+9
+to detainees released prior to the first possible pretrial detention
+9
+10
+hearing after arrest under a bond schedule or other provision of
+10
+11
+statutory, administrative, or local law or rule;
+11
+12
+2. Rules for the admissibility of evidence shall not apply at
+12
+13
+pretrial detention hearings;
+13
+14
+3. At the time of booking into detention, provide notification
+14
+15
+to a detainee of the upcoming pretrial detention hearing and of his
+15
+16
+or her rights at the hearing, including:
+16
+17
+a. the right to a hearing within forty-eight (48) hours
+17
+18
+of booking to decide whether he or she will remain in
+18
+19
+detention pending trial,
+19
+20
+b. the right to representation by counsel at the hearing,
+20
+21
+and to consult with counsel privately before and
+21
+22
+during the hearing,
+22
+23
+c. the right to testify and provide other information to
+23
+24
+the court, including witness testimony, the amount of
+24
+Req. No. 832 Page 3
+
+1
+bail he or she can afford, whether his or her release
+1
+2
+will endanger the community, and whether he or she
+2
+3
+will appear in court if released, and
+3
+4
+d. the right not to be detained on an unaffordable bond,
+4
+5
+unless the court determines that pretrial detention is
+5
+6
+necessary to reasonably assure community safety or the
+6
+7
+detainee’s appearance in court; and
+7
+8
+4. In order to facilitate the initial pretrial detention
+8
+9
+hearing, the court shall:
+9
+10
+a. provide defense counsel unless the detainee has
+10
+11
+retained counsel. Notwithstanding any other provision
+11
+12
+of law, proof of indigency shall not be required to
+12
+13
+appoint Oklahoma Indigent Defense System or public
+13
+14
+defender counsel solely for the pretrial detention
+14
+15
+hearing,
+15
+16
+b. provide adequate time and space, including access to
+16
+17
+detention facilities, for a private, confidential
+17
+18
+meeting between the detainee and defense counsel, for
+18
+19
+the purpose of preparing for the pretrial detention
+19
+20
+hearing,
+20
+21
+c. present the detainee in person in open court or, if a
+21
+22
+timely in-person appearance is not possible, arrange
+22
+23
+an audiovisual appearance that allows all parties to
+23
+24
+see and hear one another and the detainee to confer
+24
+Req. No. 832 Page 4
+
+1
+privately with counsel during the pretrial detention
+1
+2
+hearing,
+2
+3
+d. make all documents relevant to the determination of
+3
+4
+detention or release available to both parties,
+4
+5
+including, but not limited to, pretrial services
+5
+6
+reports, criminal history reports, and affidavits of
+6
+7
+probable cause,
+7
+8
+e. make specific findings on the record as to the
+8
+9
+detainee’s dangerousness to the community and flight
+9
+10
+risk,
+10
+11
+f. where the court finds the detainee eligible for
+11
+12
+release on a secured bond, afford the parties the
+12
+13
+opportunity to submit, examine, and challenge evidence
+13
+14
+relevant to the financial ability of the detainee to
+14
+15
+pay the secured bond presented to or considered by the
+15
+16
+court,
+16
+17
+g. make specific findings on the record as to financial
+17
+18
+ability of the detainee to pay a secured bond.
+18
+19
+Specific findings as to financial ability may include
+19
+20
+the detainee’s financial assets, whether the detainee
+20
+21
+receives public assistance, and the detainee’s monthly
+21
+22
+salary, if gainfully employed. Any secured or
+22
+23
+partially secured bond condition shall be presumed to
+23
+24
+be an order denying bail and ordering pretrial
+24
+Req. No. 832 Page 5
+
+1
+detention unless the court finds the defendant has the
+1
+2
+present ability to pay the secured portion of the
+2
+3
+bond, and
+3
+4
+h. make a record by court reporter or audio recording of
+4
+5
+pretrial release hearings, findings, and orders
+5
+6
+without the necessity of a request from the detainee
+6
+7
+or his or her counsel, retained as official records
+7
+8
+available for review purposes, whether transcribed,
+8
+9
+with equipment and in a format which will enable the
+9
+10
+preparation of a transcript.
+10
+11
+D. In cases where bail may be denied as provided in Section 8
+11
+12
+of Article II of the Oklahoma Constitution, the court shall make an
+12
+13
+individualized determination of whether pretrial detention is
+13
+14
+necessary to ensure the safety of the community or the detainee’s
+14
+15
+return to court based on a meaningful consideration, with the burden
+15
+16
+on the state to prove that detention is necessary, including:
+16
+17
+1. The seriousness of the crime charged against the detainee,
+17
+18
+the apparent likelihood of conviction, and the extent of the
+18
+19
+punishment prescribed by law;
+19
+20
+2. The detainee’s criminal record, if any, and previous record
+20
+21
+on bail, if any;
+21
+22
+3. His or her reputation and mental condition;
+22
+23
+4. The length of his or her residence in the community;
+23
+24
+5. His or her family ties and relationships;
+24
+Req. No. 832 Page 6
+
+1
+6. His or her employment status, record of employment, and his
+1
+2
+or her financial condition;
+2
+3
+7. The identity of responsible members of the community who
+3
+4
+would vouch for the detainee’s reliability; and
+4
+5
+8. Any other factors indicating the detainee’s mode of life,
+5
+6
+ties to the community, or bearing on the risk of failure to appear.
+6
+7
+E. For offenses under Section 8 of Article II of the Oklahoma
+7
+8
+Constitution, the burden of proof is clear and convincing evidence.
+8
+9
+As to paragraph 1 of Section 8 of Article II of the Oklahoma
+9
+10
+Constitution, the court shall determine by clear and convincing
+10
+11
+evidence if the proof of guilt is evident, or the presumption
+11
+12
+thereof is great. As to paragraphs 2 through 5 of Section 8 of
+12
+13
+Article II of the Oklahoma Constitution, in addition to the court’s
+13
+14
+determination that the proof of guilt is evident, or the presumption
+14
+15
+thereof is great, the facts the judge uses to support a finding that
+15
+16
+no condition or combination of conditions will reasonably assure the
+16
+17
+safety of any other person and the community shall be supported by
+17
+18
+clear and convincing evidence.
+18
+19
+F. In all other cases, after making an individualized
+19
+20
+determination based on a meaningful consideration of the factors
+20
+21
+listed in subsection D of this section, the court shall impose the
+21
+22
+least restrictive condition or set of conditions, such as release on
+22
+23
+the detainee’s own recognizance, location monitoring, noncontact
+23
+24
+orders, or other protective conditions, necessary to reasonably
+24
+Req. No. 832 Page 7
+
+1
+prevent the risk of nonappearance and any threat of physical harm to
+1
+2
+one or more members of the public.
+2
+3
+G. For detainees who are released by the court, the court shall
+3
+4
+advise the detainee to register for the text messaging service
+4
+5
+provided by the Supreme Court to receive text reminders before each
+5
+6
+scheduled court appearance and shall provide written instructions
+6
+7
+for doing so.
+7
+8
+H. Each of the first two (2) years of the program, initially
+8
+9
+and as the program is phased in to additional judicial districts,
+9
+10
+shall be evaluated by a qualified and independent third party to be
+10
+11
+selected by agreement of the Administrative Office of the Courts,
+11
+12
+the District Attorneys Council, the office of public defender in the
+12
+13
+selected districts, and the Oklahoma Indigent Defense System to
+13
+14
+determine compliance with program goals. A written report,
+14
+15
+utilizing the centralized filing system provided for in Section 600
+15
+16
+of Title 75 of the Oklahoma Statutes, shall be submitted to the
+16
+17
+Administrative Office of the Courts and the Legislature.
+17
+18
+I. The program shall upload quarterly to the Administrative
+18
+19
+Office of the Court’s official website the:
+19
+20
+1. Total number of pretrial detention hearings held;
+20
+21
+2. Total number of people released and detained;
+21
+22
+3. Average length of time from booking into detention to
+22
+23
+hearing;
+23
+24
+4. Average length of detention; and
+24
+Req. No. 832 Page 8
+
+1
+5. Percentage of detainees returned to custody for failure to
+1
+2
+appear, violation of conditions, a new offense, or other reasons.
+2
+3
+The data shall be compiled annually by the Administrative Office
+3
+4
+of the Courts and included in the report to be displayed on the
+4
+5
+official website of the Administrative Office of the Courts.
+5
+6
+J. The “Pretrial Procedures Assistance Revolving Fund” is
+6
+7
+hereby created in the State Treasury for the Administrative Office
+7
+8
+of the Courts. The fund shall be a continuing fund, not subject to
+8
+9
+fiscal year limitations, and shall consist of all monies
+9
+10
+appropriated to or otherwise received by the Administrative Office
+10
+11
+of the Courts for the Pretrial Procedures Program from funds
+11
+12
+appropriated to the fund, federal funds, gifts, donations, and
+12
+13
+grants. All monies accruing to the credit of the fund are hereby
+13
+14
+appropriated and may be budgeted and expended by the Administrative
+14
+15
+Office of the Courts for the purpose of contracting with district
+15
+16
+courts to provide a Pretrial Procedures Program. Expenditures from
+16
+17
+the fund shall be made upon warrants issued by the State Treasurer
+17
+18
+against claims filed as prescribed by law with the Director of the
+18
+19
+Office of Management and Enterprise Services for approval and
+19
+20
+payment.
+20
+21
+SECTION 2. This act shall become effective November 1, 2027.
+21
+22
+22
+23
+61-1-832 BLB 12/30/2026 10:54:16 AM
+23
+24
+24
+Req. No. 832 Page 9

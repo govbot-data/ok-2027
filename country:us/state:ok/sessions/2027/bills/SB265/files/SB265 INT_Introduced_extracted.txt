@@ -1,0 +1,1463 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 265 By: Rader
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to taxation; amending 36 O.S. 2021,
+7
+Sections 624, as last amended by Section 1, Chapter
+8
+427, O.S.L. 2025, 625.1, and 2204 (36 O.S. Supp.
+8
+2026, Section 624), which relate to taxes on premiums
+9
+and considerations; modifying rate for certain fiscal
+9
+years; limiting certain credit to certain fiscal
+10
+years; updating statutory language; updating
+10
+statutory references; providing an effective date;
+11
+and declaring an emergency.
+11
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. AMENDATORY 36 O.S. 2021, Section 624, as last
+15
+16
+amended by Section 1, Chapter 427, O.S.L. 2025 (36 O.S. Supp. 2026,
+16
+17
+Section 624), is amended to read as follows:
+17
+18
+Section 624. A. Every insurance company, copartnership,
+18
+19
+insurance association, interinsurance exchange, person, insurer,
+19
+20
+nonprofit hospital service and medical indemnity corporation, or
+20
+21
+health maintenance organization doing business in this state in the
+21
+22
+execution or exchange of contracts of insurance, indemnity or health
+22
+23
+maintenance services, or as an insurance company of any nature or
+23
+24
+character whatsoever, hereinafter referred to in this article as an
+24
+Req. No. 342 Page 1
+
+1
+insurance company or company, shall annually, on or before the first
+1
+2
+day of March, report under oath of the president or secretary or
+2
+3
+other chief officer of such company to the Insurance Commissioner
+3
+4
+the total amount of direct written premiums, membership,
+4
+5
+application, policy and/or registration fees charged during the
+5
+6
+preceding calendar year, or since the last return of such direct
+6
+7
+written premiums, membership, application, policy and/or
+7
+8
+registration fees was made by such company, from insurance of every
+8
+9
+kind upon persons or on the lives of persons resident in this state,
+9
+10
+or upon real and personal property located within this state, and/or
+10
+11
+upon any other risks insured within this state; provided, that with
+11
+12
+respect to the tax payable annually, considerations received for
+12
+13
+annuity contracts and payments received by a health maintenance
+13
+14
+organization from the United States Secretary of Health and Human
+14
+15
+Services pursuant to a contract issued under the provisions of 42
+15
+16
+U.S.C., Section 1395mm(g) shall no longer be deemed to be premiums
+16
+17
+for insurance and shall no longer be subject to the tax imposed by
+17
+18
+this section. Every such company shall, at the same time, pay to
+18
+19
+the Insurance Commissioner:
+19
+20
+1. An annual license fee as prescribed by Section 321 of this
+20
+21
+title; and
+21
+22
+2. An annual tax on all of the direct written premiums after
+22
+23
+all returned premiums are deducted, and on all membership,
+23
+24
+application, policy and/or registration fees, installment and/or
+24
+Req. No. 342 Page 2
+
+1
+finance fees or charges collected thereby, for the privileges of
+1
+2
+having written, continued and/or serviced insurance on lives,
+2
+3
+property and/or other risks in this state and of having made and
+3
+4
+serviced investments therein during the then expiring license year
+4
+5
+except premiums or fees paid by any county, city, town or school
+5
+6
+district funds or by their duly constituted authorities performing a
+6
+7
+public service organized pursuant to Sections 1001 through 1008 of
+7
+8
+Title 74 of the Oklahoma Statutes, or Sections 176 through 180.4 of
+8
+9
+Title 60 of the Oklahoma Statutes. Provided, no deduction shall be
+9
+10
+made from premiums for dividends paid to policyholders. Except as
+10
+11
+set forth in this paragraph, the rate of taxation for all entities
+11
+12
+subject to the tax shall be two and twenty-five one-hundredths
+12
+13
+percent (2.25%) until June 30, 2027, and two and sixteen one-
+13
+14
+hundredths percent (2.16%) beginning July 1, 2027. If any insurance
+14
+15
+company or other entity liable for the taxes levied pursuant to the
+15
+16
+provisions of this section fails to remit such taxes in a timely
+16
+17
+manner, it shall remain liable therefor together with interest
+17
+18
+thereon at an annual rate equal to the average United States
+18
+19
+Treasury Bill rate of the preceding calendar year as certified by
+19
+20
+the State Treasurer on the first regular business day in January of
+20
+21
+each year, plus four (4) percentage points.
+21
+22
+a. The rate of taxation for all life insurance policies
+22
+23
+insuring the life of an employee or director for the
+23
+24
+benefit of the employer or a trust sponsored by the
+24
+Req. No. 342 Page 3
+
+1
+employer, which is purchased by the employer or trust
+1
+2
+sponsored by the employer for the benefit of its
+2
+3
+employees, shall be computed for each policy at the
+3
+4
+rate of:
+4
+5
+(1) until June 30, 2027, two and twenty-five one-
+5
+6
+hundredths percent (2.25%) of policy year premium
+6
+7
+up to One Hundred Thousand Dollars ($100,000.00),
+7
+8
+and
+8
+9
+(2) beginning July 1, 2027, two and sixteen one-
+9
+10
+hundredths percent (2.16%) of policy year premium
+10
+11
+up to One Hundred Thousand Dollars ($100,000.00),
+11
+12
+and
+12
+13
+(3) one-tenth of one percent (1/10 of 1%) of policy
+13
+14
+year premium exceeding One Hundred Thousand
+14
+15
+Dollars ($100,000.00).
+15
+16
+b. Premiums on which taxes are paid under division (2)
+16
+17
+(3) of subparagraph a of this paragraph are not
+17
+18
+subject to Section 628 of this title. The
+18
+19
+Commissioner shall promulgate rules regarding the sale
+19
+20
+of life insurance policies subject to division (2) (3)
+20
+21
+of subparagraph a of this paragraph.
+21
+22
+c. Proceeds from the premium tax collected under this
+22
+23
+paragraph from contracted entities under the Ensuring
+23
+24
+Access to Medicaid Act shall be deposited in the
+24
+Req. No. 342 Page 4
+
+1
+Medicaid Health Improvement Revolving Fund created in
+1
+2
+Section 1010.8A of Title 56 of the Oklahoma Statutes.
+2
+3
+Notwithstanding any other provision of law to the
+3
+4
+contrary, the premium taxes to be deposited in the
+4
+5
+Medicaid Health Improvement Revolving Fund for the
+5
+6
+calendar year ending December 31, 2024, and for each
+6
+7
+calendar year thereafter, shall not be subject to the
+7
+8
+apportionments provided in Section 312.1 of this
+8
+9
+title.
+9
+10
+B. For all insurance companies or other entities taxed pursuant
+10
+11
+to this section, the annual license fee and tax and all required
+11
+12
+membership, application, policy, registration, and agent appointment
+12
+13
+fees shall be in lieu of all other state taxes or fees, except those
+13
+14
+taxes and fees provided for in the Oklahoma Insurance Code, and the
+14
+15
+taxes and fees of any subdivision or municipality of the state,
+15
+16
+except ad valorem taxes and the tax required to be paid pursuant to
+16
+17
+Section 50001 of Title 68 of the Oklahoma Statutes. Provided, such
+17
+18
+license fee, tax and membership, application, policy, registration,
+18
+19
+and appointment fees shall be in lieu of any and all ad valorem
+19
+20
+taxes levied on intangible personal property. Any company, except
+20
+21
+health maintenance organizations, failing to make such returns and
+21
+22
+payments promptly and correctly shall forfeit and pay to the
+22
+23
+Insurance Commissioner, in addition to the amount of the taxes and
+23
+24
+fees and interest, the sum of Five Hundred Dollars ($500.00) or an
+24
+Req. No. 342 Page 5
+
+1
+amount equal to one percent (1%) of the unpaid amount, whichever is
+1
+2
+greater; and the company so failing or neglecting for sixty (60)
+2
+3
+days shall thereafter be debarred from transacting any business of
+3
+4
+insurance in this state until the taxes, fees and penalties are
+4
+5
+fully paid, and the Insurance Commissioner shall revoke the license
+5
+6
+or certificate of authority granted to the agent or agents of that
+6
+7
+company to transact business in this state. Provided, that when any
+7
+8
+such insurance company, copartnership, insurance association,
+8
+9
+interinsurance exchange, person, insurer, or nonprofit hospital
+9
+10
+service and indemnity corporation applies for the first time for a
+10
+11
+license to do business in this state, it shall, at the time of
+11
+12
+making such application, pay a license fee as prescribed by Section
+12
+13
+1435.23 of this title, and, on or before the first day of the
+13
+14
+following March, following, pay the premium tax, membership,
+14
+15
+application, policy, registration, and agent appointment fees, as
+15
+16
+hereinbefore provided. Such license fee, tax and membership,
+16
+17
+application, policy, registration, and appointment fees shall be in
+17
+18
+lieu of all other state taxes or fees, except those taxes and fees
+18
+19
+provided for in the Oklahoma Insurance Code, and the taxes and fees
+19
+20
+of any subdivision or municipality of the state, except ad valorem
+20
+21
+taxes and the tax required to be paid pursuant to Section 50001 of
+21
+22
+Title 68 of the Oklahoma Statutes.
+22
+23
+C. Any health maintenance organization failing to file premium
+23
+24
+tax returns and payments promptly and correctly shall forfeit and
+24
+Req. No. 342 Page 6
+
+1
+pay to the Insurance Commissioner, in addition to the amount of the
+1
+2
+taxes, the sum of Five Hundred Dollars ($500.00) or an amount equal
+2
+3
+to one percent (1%) of the unpaid amount, whichever is greater. Any
+3
+4
+health maintenance organization failing or neglecting to pay the tax
+4
+5
+and penalty shall be debarred from operating in this state and the
+5
+6
+Insurance Commissioner shall revoke the license of the health
+6
+7
+maintenance organization, until such taxes and penalties are fully
+7
+8
+paid.
+8
+9
+SECTION 2. AMENDATORY 36 O.S. 2021, Section 625.1, is
+9
+10
+amended to read as follows:
+10
+11
+Section 625.1. A. A Until June 30, 2027, a foreign or alien
+11
+12
+insurer which is subject to the tax imposed by Section 624 of this
+12
+13
+title shall be entitled to a credit against said such tax actually
+13
+14
+paid to and placed in the General Revenue Fund of the state, not
+14
+15
+including any of said such tax monies placed in pension funds and
+15
+16
+not including any of said such tax monies placed in escrow, if,
+16
+17
+during the year for which the tax is being assessed, the insurer or
+17
+18
+its affiliate maintained a regional home office in this state in a
+18
+19
+building owned or leased by the insurer. To receive a credit
+19
+20
+against the tax imposed for the year in which the regional home
+20
+21
+office was established, said the office must have been maintained
+21
+22
+continuously from on or before August 1 of that year through the
+22
+23
+last day of the calendar year. For succeeding years, an insurer or
+23
+24
+its affiliate shall have maintained the regional home office
+24
+Req. No. 342 Page 7
+
+1
+continuously from the first day of the calendar year for which the
+1
+2
+tax is imposed through the last day of that calendar year. The Home
+2
+3
+Office Credit shall be calculated as follows:
+3
+4
+1. Until June 30, 2010, the credit shall be equal to the
+4
+5
+following percentages of the amount due after the credits authorized
+5
+6
+by Sections 624.1 and 625 of this title have been deducted:
+6
+7
+a. fifteen percent (15%), if there are more than two
+7
+8
+hundred full-time, year-round Oklahoma employees, but
+8
+9
+less than three hundred full-time, year-round Oklahoma
+9
+10
+employees,
+10
+11
+b. twenty-five percent (25%), if there are more than
+11
+12
+three hundred full-time, year-round Oklahoma
+12
+13
+employees, but less than four hundred full-time, year-
+13
+14
+round Oklahoma employees,
+14
+15
+c. thirty-five percent (35%), if there are more than four
+15
+16
+hundred full-time, year-round Oklahoma employees, but
+16
+17
+less than five hundred full-time, year-round Oklahoma
+17
+18
+employees, or
+18
+19
+d. fifty percent (50%), if there are five hundred or more
+19
+20
+full-time, year-round Oklahoma employees; and
+20
+21
+2. Beginning July 1, 2010, through June 30, 2027, in the
+21
+22
+calculation of the credit, the amount to be apportioned to the
+22
+23
+Oklahoma Firefighters Pension and Retirement Fund, the Oklahoma
+23
+24
+Police Pension and Retirement System Fund and the Oklahoma Law
+24
+Req. No. 342 Page 8
+
+1
+Enforcement Retirement Fund shall be applied prior to the
+1
+2
+calculation of the credit. The amount of the credit shall be
+2
+3
+derived from amounts remaining after the apportionment to the
+3
+4
+Oklahoma Firefighters Pension and Retirement Fund, the Oklahoma
+4
+5
+Police Pension and Retirement System Fund and the Oklahoma Law
+5
+6
+Enforcement Retirement Fund. The credit shall be calculated by
+6
+7
+first applying a “Home Office Credit Allotment Rate” of forty-seven
+7
+8
+percent (47%) to the gross premium tax owed by the insurer and then
+8
+9
+determining the allowable credit by applying the following
+9
+10
+percentages of the amount due after the credits authorized by
+10
+11
+Sections 624.1 and 625 of this title have been deducted:
+11
+12
+a. fifteen percent (15%), if there are more than two
+12
+13
+hundred full-time, year-round Oklahoma employees, but
+13
+14
+less than three hundred full-time, year-round Oklahoma
+14
+15
+employees,
+15
+16
+b. twenty-five percent (25%), if there are more than
+16
+17
+three hundred full-time, year-round Oklahoma
+17
+18
+employees, but less than four hundred full-time, year-
+18
+19
+round Oklahoma employees,
+19
+20
+c. thirty-five percent (35%), if there are more than four
+20
+21
+hundred full-time, year-round Oklahoma employees, but
+21
+22
+less than five hundred full-time, year-round Oklahoma
+22
+23
+employees, or
+23
+24
+24
+Req. No. 342 Page 9
+
+1
+d. fifty percent (50%), if there are five hundred or more
+1
+2
+full-time, year-round Oklahoma employees.
+2
+3
+B. A Until June 30, 2027, a domestic insurer with four hundred
+3
+4
+or more full-time, year-round Oklahoma employees which is subject to
+4
+5
+the tax imposed by Section 624 of this title shall be entitled to a
+5
+6
+credit against said such tax actually paid to and placed in the
+6
+7
+General Revenue Fund of the state, not including any of said such
+7
+8
+tax monies placed in pension funds and not including any of said
+8
+9
+such tax monies placed in escrow, if, during the year previous to
+9
+10
+the year for which the tax is being assessed, the insurer or its
+10
+11
+affiliate maintained a regional home office in this state in a
+11
+12
+building owned or leased by the insurer and during the year for
+12
+13
+which the tax is being assessed, the insurer establishes its home
+13
+14
+office in this state in a building owned or leased by the insurer.
+14
+15
+To receive a credit against the tax imposed for the year in which
+15
+16
+the home office was established, said the office must have been
+16
+17
+maintained continuously from on or before August 1 of that year
+17
+18
+through the last day of the calendar year. For succeeding years, an
+18
+19
+insurer shall have maintained the home office continuously from the
+19
+20
+first day of the calendar year for which the tax is imposed through
+20
+21
+the last day of that calendar year. Insurers who take action before
+21
+22
+August 1, 2000, to establish their home office in this state shall
+22
+23
+be entitled to a credit against the tax imposed on or after January
+23
+24
+1, 2001, which shall be in addition to the credit the insurer is
+24
+Req. No. 342 Page 10
+
+1
+entitled to for that year. The Home Office Credit shall be
+1
+2
+calculated as follows:
+2
+3
+1. Until June 30, 2010, the credit shall be equal to the
+3
+4
+following percentages of the amount due after the credits authorized
+4
+5
+by Sections 624.1 and 625 of this title have been deducted:
+5
+6
+a. thirty-five percent (35%), if there are more than four
+6
+7
+hundred full-time, year-round Oklahoma employees, but
+7
+8
+less than five hundred full-time, year-round Oklahoma
+8
+9
+employees, or
+9
+10
+b. fifty percent (50%), if there are five hundred or more
+10
+11
+full-time, year-round Oklahoma employees; and
+11
+12
+2. Beginning July 1, 2010, through June 30, 2027, in the
+12
+13
+calculation of the credit, the amount to be apportioned to the
+13
+14
+Oklahoma Firefighters Pension and Retirement Fund, the Oklahoma
+14
+15
+Police Pension and Retirement System Fund and the Oklahoma Law
+15
+16
+Enforcement Retirement Fund shall be applied prior to the
+16
+17
+calculation of the credit. The amount of the credit shall be
+17
+18
+derived from amounts remaining after the apportionment to the
+18
+19
+Oklahoma Firefighters Pension and Retirement Fund, the Oklahoma
+19
+20
+Police Pension and Retirement System Fund and the Oklahoma Law
+20
+21
+Enforcement Retirement Fund. The credit shall be calculated by
+21
+22
+first applying a “Home Office Credit Allotment Rate” of forty-seven
+22
+23
+percent (47%) to the gross premium tax owed by the insurer and then
+23
+24
+determining the allowable credit by applying the following
+24
+Req. No. 342 Page 11
+
+1
+percentages of the amount due after the credits authorized by
+1
+2
+Sections 624.1 and 625 of this title have been deducted:
+2
+3
+a. thirty-five percent (35%), if there are more than four
+3
+4
+hundred full-time, year-round Oklahoma employees, but
+4
+5
+less than five hundred full-time, year-round Oklahoma
+5
+6
+employees, or
+6
+7
+b. fifty percent (50%), if there are five hundred or more
+7
+8
+full-time, year-round Oklahoma employees.
+8
+9
+C. A Until June 30, 2027, a domestic insurer which is subject
+9
+10
+to the tax imposed by Section 624 of this title shall be entitled to
+10
+11
+a credit against said such tax actually paid to and placed in the
+11
+12
+General Revenue Fund of the state, not including any of said such
+12
+13
+tax monies placed in pension funds and not including any of said
+13
+14
+such tax monies placed in escrow, if, during the year for which the
+14
+15
+tax is being assessed, the insurer maintained a regional home office
+15
+16
+in at least five or more counties in this state in buildings owned
+16
+17
+or leased by the insurer. To receive a credit against the tax
+17
+18
+imposed for the year in which the regional home offices were
+18
+19
+established, said the offices must have been maintained continuously
+19
+20
+from on or before August 1 of that year through the last day of the
+20
+21
+calendar year. For succeeding years, an insurer shall have
+21
+22
+maintained the regional home offices continuously from the first day
+22
+23
+of the calendar year for which the tax is imposed through the last
+23
+24
+24
+Req. No. 342 Page 12
+
+1
+day of that calendar year. The Home Office Credit shall be
+1
+2
+calculated as follows:
+2
+3
+1. Until June 30, 2010, the credit shall be equal to the
+3
+4
+percentage of the amount due after the credits authorized by
+4
+5
+Sections 624.1 and 625 of this title have been deducted as
+5
+6
+established in subsection A of this section; and
+6
+7
+2. Beginning July 1, 2010, through June 30, 2027, in the
+7
+8
+calculation of the credit, the amount to be apportioned to the
+8
+9
+Oklahoma Firefighters Pension and Retirement Fund, the Oklahoma
+9
+10
+Police Pension and Retirement System Fund and the Oklahoma Law
+10
+11
+Enforcement Retirement Fund shall be applied prior to the
+11
+12
+calculation of the credit. The amount of the credit shall be
+12
+13
+derived from amounts remaining after the apportionment to the
+13
+14
+Oklahoma Firefighters Pension and Retirement Fund, the Oklahoma
+14
+15
+Police Pension and Retirement System Fund and the Oklahoma Law
+15
+16
+Enforcement Retirement Fund. The credit shall be calculated by
+16
+17
+first applying a “Home Office Credit Allotment Rate” of forty-seven
+17
+18
+percent (47%) to the gross premium tax owed by the insurer and then
+18
+19
+determining the allowable credit by applying the percentage of the
+19
+20
+amount due after the credits authorized by Sections 624.1 and 625 of
+20
+21
+this title have been deducted as established in subsection A of this
+21
+22
+section.
+22
+23
+D. Proof that an insurer qualifies for the credit authorized by
+23
+24
+this section shall be on forms prescribed by the Insurance
+24
+Req. No. 342 Page 13
+
+1
+Commissioner and shall be submitted to the Commissioner annually
+1
+2
+with the report which is filed pursuant to Section 624 of the
+2
+3
+Oklahoma Insurance Code.
+3
+4
+E. The credit provided for in subsections A, B and C of this
+4
+5
+section shall be based on the total number of Oklahoma employees in
+5
+6
+the regional or home office when a group of insurers which are under
+6
+7
+common management and control maintain a regional home office or
+7
+8
+home office in this state in a building owned or leased by the group
+8
+9
+of insurers. The credit provided for in subsections A, B and C of
+9
+10
+this section may be allocated among the insurance company and the
+10
+11
+insurance company affiliates at the discretion of the insurance
+11
+12
+company on a per-insurance-company basis.
+12
+13
+F. As used in this section:
+13
+14
+1. “Regional home office” means an office transacting
+14
+15
+insurance, as defined in Section 105 of this title, and performing
+15
+16
+insurance company operations, which is defined as one or more or any
+16
+17
+combination of the following functions and services performed in
+17
+18
+connection with the development, sale, and administration of
+18
+19
+products giving rise to receipts subject to a premium tax on
+19
+20
+domestic and foreign insurance companies, or domestic or foreign
+20
+21
+health care insurance corporations: actuarial, medical, legal,
+21
+22
+investments, accounting, auditing, underwriting, policy issuance,
+22
+23
+information, policyholder services, premium collection, claims,
+23
+24
+advertising and publications, public relations, human resources,
+24
+Req. No. 342 Page 14
+
+1
+marketing, sales office staff, training of sales and service
+1
+2
+personnel, and clerical, managerial, and other support for any such
+2
+3
+functions or services;
+3
+4
+2. “Common management and control” means the possession, direct
+4
+5
+or indirect, of the power to direct or cause the direction of the
+5
+6
+management and policies of an insurer, whether through the ownership
+6
+7
+of voting securities, by contract, or otherwise, unless the power is
+7
+8
+executed by a person acting in an official capacity, performing
+8
+9
+duties imposed and exercising authority granted because of the
+9
+10
+person’s position as an officer or employee of the insurer. Control
+10
+11
+shall be presumed to exist if any person, directly or indirectly,
+11
+12
+owns, controls, holds with the power to vote, or holds proxies
+12
+13
+representing twenty-five percent (25%) or more of the voting
+13
+14
+securities of the insurer;
+14
+15
+3. “Oklahoma employees” means persons who are employed in
+15
+16
+Oklahoma after January 1, 2000, and who are common law employees of
+16
+17
+an insurance company or its affiliate. Oklahoma employees do not
+17
+18
+include independent contractors or any persons to the extent that
+18
+19
+the compensation of that person is based on commissions;
+19
+20
+4. “Insurance company” means any entity subject to a premium
+20
+21
+tax on domestic and foreign insurance companies, or domestic or
+21
+22
+foreign health care insurance corporations, including the attorney-
+22
+23
+in-fact authorized by and acting for the subscribers of a reciprocal
+23
+24
+insurer or inter-insurance interinsurance exchange under powers of
+24
+Req. No. 342 Page 15
+
+1
+attorney. A reciprocal insurer and its attorney-in-fact shall be a
+1
+2
+single entity; and
+2
+3
+5. “Home office” means the executive offices of an insurance
+3
+4
+company which is domiciled in this state.
+4
+5
+G. Each insurer or insurance group requesting a credit under
+5
+6
+this section shall certify by affidavit, approved as to form by the
+6
+7
+Commissioner, that the insurer has met all of the qualifications
+7
+8
+required by this section and is authorized to a credit against the
+8
+9
+premium tax which actually shall be paid to, and placed in the
+9
+10
+General Revenue Fund of, the state, exclusive of any amounts of the
+10
+11
+tax which shall be credited to pension funds pursuant to law and
+11
+12
+exclusive of any amounts which shall be placed into escrow. The
+12
+13
+Commissioner may do an examination for the sole purpose of
+13
+14
+certifying that all requirements of this section are being met by
+14
+15
+the insurer requesting to obtain any credits against premium tax.
+15
+16
+H. For the fiscal year beginning July 1, 2006, and for each
+16
+17
+fiscal year thereafter years 2007 through 2027, and notwithstanding
+17
+18
+any other provisions of Title 36 of the Oklahoma Statutes this title
+18
+19
+or any other provision of law governing the order in which the
+19
+20
+credit authorized by this section is to be deducted from the
+20
+21
+liability of the company claiming such credit to the contrary, the
+21
+22
+credit authorized by this section shall be deducted from the
+22
+23
+insurance premium tax liability of the company claiming such credit
+23
+24
+24
+Req. No. 342 Page 16
+
+1
+prior to the deduction of any other credits that may be claimed
+1
+2
+against such liability.
+2
+3
+SECTION 3. AMENDATORY 36 O.S. 2021, Section 2204, is
+3
+4
+amended to read as follows:
+4
+5
+Section 2204. A. A medical professional liability trust shall
+5
+6
+file the following items with the Insurance Commissioner:
+6
+7
+1. Within forty-five (45) days after the end of each of the
+7
+8
+first three (3) quarterly periods of each fiscal year, a statement
+8
+9
+of the assets and liabilities of the trust as of the end of the
+9
+10
+quarterly period, a statement of the revenue and expenditures of the
+10
+11
+trust, and a statement of the changes in corpus of the trust for the
+11
+12
+period, in each case accompanied by a certificate to the effect that
+12
+13
+the statements were prepared from the official books and records of
+13
+14
+the trust;
+14
+15
+2. Within ninety (90) days after the end of each fiscal year, a
+15
+16
+statement of the assets and liabilities of the trust as of the end
+16
+17
+of that year, a statement of the revenue and expenditures of the
+17
+18
+trust, and a statement of the changes in corpus of the trust for
+18
+19
+that year, in each case accompanied by a certificate signed by a
+19
+20
+firm of independent certified public accountants indicating that the
+20
+21
+firm has conducted an audit of those statements in accordance with
+21
+22
+generally accepted auditing standards and indicating the results of
+22
+23
+the audit;
+23
+24
+24
+Req. No. 342 Page 17
+
+1
+3. The independently audited annual financial statement of the
+1
+2
+trust by June 1 of each year;
+2
+3
+4. The closed claim reports as are required pursuant to
+3
+4
+Sections 6810 through 6816 6820 of Title 36 of the Oklahoma Statutes
+4
+5
+this title;
+5
+6
+5. Rates and forms within thirty (30) days after issuance of
+6
+7
+the first policy and within thirty (30) days after any changes to
+7
+8
+the previously filed rates and forms; and
+8
+9
+6. Any amendment to the trust instrument within thirty (30)
+9
+10
+days of making the amendment.
+10
+11
+B. A trust shall, annually, on or before the first day of
+11
+12
+March, report under oath to the Insurance Commissioner, the total
+12
+13
+amount of direct written consideration received from the membership
+13
+14
+during the preceding calendar year, or since the last return of such
+14
+15
+considerations was made by such trust.
+15
+16
+1. A trust shall pay to the Insurance Department, on or before
+16
+17
+March 1, an annual tax on all direct written considerations, after
+17
+18
+all returned considerations are deducted for the privileges of
+18
+19
+having written, continued and/or serviced contracts of indemnity
+19
+20
+except considerations paid by any governmental agency or
+20
+21
+instrumentality. The rate of taxation shall be two and twenty-five
+21
+22
+one-hundredths percent (2.25%) until June 30, 2027, and two and
+22
+23
+sixteen one-hundredths percent (2.16%) beginning July 1, 2027. If
+23
+24
+any trust fails to remit such taxes in a timely manner, it shall
+24
+Req. No. 342 Page 18
+
+1
+remain liable therefor together with interest thereon at an annual
+1
+2
+rate equal to the average United States Treasury Bill rate of the
+2
+3
+preceding calendar year as certified by the State Treasurer on the
+3
+4
+first regular business day in January of each year, plus four (4)
+4
+5
+percentage points.
+5
+6
+2. For any trust taxed pursuant to this section, the annual tax
+6
+7
+shall be in lieu of all other state taxes or fees, except the taxes
+7
+8
+and fees of any subdivision or municipality of the state and except
+8
+9
+ad valorem taxes. Any trust failing to make such returns and
+9
+10
+payments promptly and correctly shall forfeit and pay to the
+10
+11
+Commissioner, in addition to the amount of said such taxes and fees
+11
+12
+and interest, the sum of Five Hundred Dollars ($500.00) or an amount
+12
+13
+equal to one percent (1%) of the unpaid amount, whichever is
+13
+14
+greater; and the trust so failing or neglecting for sixty (60) days
+14
+15
+shall thereafter be debarred from transacting any business in this
+15
+16
+state until said such taxes, fees and penalties are fully paid.
+16
+17
+3. All taxes, fees and penalties collected under this section
+17
+18
+shall be reported and disbursed by the Commissioner and appropriated
+18
+19
+pursuant to the provisions of Section 312.1 of Title 36 of the
+19
+20
+Oklahoma Statutes this title.
+20
+21
+SECTION 4. This act shall become effective July 1, 2027.
+21
+22
+SECTION 5. It being immediately necessary for the preservation
+22
+23
+of the public peace, health or safety, an emergency is hereby
+23
+24
+24
+Req. No. 342 Page 19
+
+1
+declared to exist, by reason whereof this act shall take effect and
+1
+2
+be in full force from and after its passage and approval.
+2
+3
+3
+4
+61-1-342 QD 12/31/2026 4:01:06 AM
+4
+5
+5
+6
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 342 Page 20

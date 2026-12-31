@@ -1,0 +1,371 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 222 By: Nice
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to higher education; amending 70 O.S.
+7
+2021, Section 3230, which relates to an undergraduate
+8
+resident tuition waiver for individuals who have been
+8
+in certain custody for certain time period; removing
+9
+outdated language regarding certain cooperative
+9
+agreements; removing age limit for eligibility;
+10
+expanding waiver to include mandatory fees; providing
+10
+eligibility for individuals who have been in certain
+11
+custody; removing eligibility requirement for
+11
+individual to have spent certain amount of time in
+12
+custody; removing requirement for individual to have
+12
+graduated from certain school within certain time
+13
+period; clarifying that eligible individual is not
+13
+required to maintain enrollment at certain
+14
+institution of higher education; removing certain
+14
+legislative intent; requiring certain institutions of
+15
+higher education to provide certain counseling to
+15
+certain students; providing eligibility for a waiver
+16
+of certain tuition and fees at a graduate program;
+16
+updating statutory language; updating statutory
+17
+reference; providing an effective date; and declaring
+17
+an emergency.
+18
+18
+19
+19
+20
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+20
+21
+SECTION 1. AMENDATORY 70 O.S. 2021, Section 3230, is
+21
+22
+amended to read as follows:
+22
+23
+Section 3230. A. Students A student who are is pursuing
+23
+24
+studies in this state leading to an associate or baccalaureate
+24
+Req. No. 1146 Page 1
+
+1
+degree or who are pursuing studies in a postsecondary vocational-
+1
+2
+technical program or course offered pursuant to a duly approved
+2
+3
+cooperative agreement between an area vocational-technical school
+3
+4
+and at an institution of higher education within The Oklahoma State
+4
+5
+System of Higher Education, and who are in good academic standing in
+5
+6
+the institution of higher education or vocational-technical school
+6
+7
+in which enrolled, shall be eligible for a waiver of:
+7
+8
+1. Undergraduate undergraduate resident tuition and mandatory
+8
+9
+fees at institutions of higher education within The Oklahoma State
+9
+10
+System of Higher Education. Students shall be eligible for such
+10
+11
+waivers up to the age of twenty-six (26) years or until completion
+11
+12
+of the requirements for a baccalaureate degree, whichever comes
+12
+13
+first; and
+13
+14
+2. Resident tuition for enrollment in postsecondary programs of
+14
+15
+the area vocational-technical districts. Students shall be eligible
+15
+16
+for such waivers up to the age of twenty-six (26) years or earn a
+16
+17
+program certificate, whichever comes first.
+17
+18
+B. To be eligible for a waiver of undergraduate resident
+18
+19
+tuition for the first semester or other academic unit of
+19
+20
+postsecondary enrollment and mandatory fees, a student shall:
+20
+21
+1. Be an individual who, within the past three (3) years, has
+21
+22
+been in the custody of the Department of Human Services, in the
+22
+23
+court-ordered custody of a licensed private nonprofit child-placing
+23
+24
+agency, or in the custody of a federally recognized Indian tribe, as
+24
+Req. No. 1146 Page 2
+
+1
+defined by the federal Indian Child Welfare Act of 1978, for any
+1
+2
+nine (9) of the twenty-four (24) months period of time after the
+2
+3
+individual’s sixteenth birthday and before the individual’s
+3
+4
+eighteenth birthday;
+4
+5
+2. Be a resident of this state;
+5
+6
+3. Have graduated within the previous three (3) years from a
+6
+7
+high school accredited by the State Board of Education, the Oklahoma
+7
+8
+School of Science and Mathematics, or upon approval of the Oklahoma
+8
+9
+State Regents for Higher Education, a public high school in a state
+9
+10
+bordering Oklahoma in which the student enrolled that serves
+10
+11
+students who reside in both this state and an adjacent state
+11
+12
+pursuant to a contract as authorized by Section 5-117.1 of this
+12
+13
+title with approval of the State Board of Education as provided in
+13
+14
+Section 8-103 of Title 70 of the Oklahoma Statutes or have completed
+14
+15
+General Educational Development (GED) requirements;
+15
+16
+4. Have satisfied admission standards as determined by the
+16
+17
+Oklahoma State Regents for Higher Education for first-time-entering
+17
+18
+students for the appropriate type of institution; and
+18
+19
+5. Have secured admission to, and enrolled in, an institution
+19
+20
+which is a member of The Oklahoma State System of Higher Education
+20
+21
+or a postsecondary vocational-technical program offered pursuant to
+21
+22
+a duly approved cooperative agreement between an area vocational-
+22
+23
+technical school and an institution of The Oklahoma State System of
+23
+24
+Higher Education.
+24
+Req. No. 1146 Page 3
+
+1
+C. To retain eligibility for a waiver of undergraduate resident
+1
+2
+tuition while pursuing the program of higher learning in which
+2
+3
+enrolled and mandatory fees, the student shall:
+3
+4
+1. Maintain good academic standing and satisfactory academic
+4
+5
+progress according to standards of established by the Oklahoma State
+5
+6
+Regents for Higher Education; and
+6
+7
+2. Comply with the standards related to maintenance of
+7
+8
+eligibility as established by rules promulgated by the Oklahoma
+8
+9
+State Regents for Higher Education. Maintenance of eligibility
+9
+10
+shall not require that a student maintain enrollment in the same
+10
+11
+institution of higher education.
+11
+12
+D. It is the intent of the Legislature that students in the
+12
+13
+12th grade for the 1999-2000 school year who are determined to be
+13
+14
+eligible pursuant to this section shall be the first students
+14
+15
+eligible for the tuition waiver An institution of higher education
+15
+16
+within The Oklahoma State System of Higher Education shall provide a
+16
+17
+student who qualifies for a waiver of undergraduate resident tuition
+17
+18
+and mandatory fees pursuant to the provisions of this section with
+18
+19
+pre-enrollment academic counseling.
+19
+20
+E. An individual who qualifies for a waiver of undergraduate
+20
+21
+resident tuition and mandatory fees pursuant to the provisions of
+21
+22
+this section and completes the requirements for a baccalaureate
+22
+23
+degree shall be eligible for a waiver of resident tuition and
+23
+24
+mandatory fees at a graduate program offered by an institution of
+24
+Req. No. 1146 Page 4
+
+1
+higher education within The Oklahoma State System of Higher
+1
+2
+Education. An individual shall be eligible for such waiver until
+2
+3
+completion of the requirements for a master’s degree.
+3
+4
+SECTION 2. This act shall become effective July 1, 2027.
+4
+5
+SECTION 3. It being immediately necessary for the preservation
+5
+6
+of the public peace, health, or safety, an emergency is hereby
+6
+7
+declared to exist, by reason whereof this act shall take effect and
+7
+8
+be in full force from and after its passage and approval.
+8
+9
+9
+10
+61-1-1146 EB 12/30/2026 3:58:46 PM
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1146 Page 5

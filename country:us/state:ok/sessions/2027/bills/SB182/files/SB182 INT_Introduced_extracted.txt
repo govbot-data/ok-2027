@@ -1,0 +1,144 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 182 By: Nice
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to the Indigent Defense Act; amending
+7
+22 O.S. 2021, Section 1355.13, which relates to death
+8
+penalty cases; modifying compensation for certain
+8
+court-appointed attorneys; updating statutory
+9
+references; updating statutory language; and
+9
+providing an effective date.
+10
+10
+11
+11
+12
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+12
+13
+SECTION 1. AMENDATORY 22 O.S. 2021, Section 1355.13, is
+13
+14
+amended to read as follows:
+14
+15
+Section 1355.13. A. In every case in which the defendant is
+15
+16
+subject to the death penalty and an attorney or attorneys other than
+16
+17
+an attorney or attorneys employed by the Oklahoma Indigent Defense
+17
+18
+System are assigned to the case by the System to provide
+18
+19
+representation, an attorney must shall submit a claim in accordance
+19
+20
+with the provisions of the Indigent Defense Act in such detail as
+20
+21
+required by the System. Except as provided in subsection B of this
+21
+22
+section, total compensation for non-System attorneys who serve as
+22
+23
+lead counsel in capital cases shall not exceed Twenty Thousand
+23
+24
+Dollars ($20,000.00) Ninety Thousand Dollars ($90,000.00) per case.
+24
+Req. No. 1199 Page 1
+
+1
+Total compensation for a non-System attorney who is co-counsel with
+1
+2
+a System or non-System attorney in a capital case shall not exceed
+2
+3
+Five Thousand Dollars ($5,000.00) Forty Thousand Dollars
+3
+4
+($40,000.00) per case.
+4
+5
+B. The maximum statutory fee established in this section may be
+5
+6
+exceeded only upon a determination made by the Executive Director of
+6
+7
+the Oklahoma Indigent Defense System and approved by the Oklahoma
+7
+8
+Indigent Defense System Board that the case is an exceptional one
+8
+9
+which requires an extraordinary amount of time to litigate, and that
+9
+10
+the request for extraordinary attorney fees is reasonable.
+10
+11
+SECTION 2. This act shall become effective November 1, 2027.
+11
+12
+12
+13
+61-1-1199 BLB 12/30/2026 12:26:01 PM
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1199 Page 2

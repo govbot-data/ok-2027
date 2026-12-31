@@ -1,0 +1,286 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 236 By: Mann
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to income tax; amending 68 O.S. 2021,
+7
+Sections 2357.303, as last amended by Section 2,
+8
+Chapter 402, O.S.L. 2025, and 2357.304, as last
+8
+amended by Section 3, Chapter 402, O.S.L. 2025 (68
+9
+O.S. Supp. 2026, Sections 2357.303 and 2357.304),
+9
+which relate to the tax credit for a qualified
+10
+employer and employee in the aerospace sector;
+10
+modifying amount of credit for certain tax years; and
+11
+providing an effective date.
+11
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 2357.303, as
+15
+16
+last amended by Section 2, Chapter 402, O.S.L. 2025 (68 O.S. Supp.
+16
+17
+2026, Section 2357.303), is amended to read as follows:
+17
+18
+Section 2357.303. A. Except as provided in subsection F of
+18
+19
+this section, for tax years 2009 through 2031, a qualified employer
+19
+20
+shall be allowed a credit against the tax imposed pursuant to
+20
+21
+Section 2355 of this title for compensation paid to a qualified
+21
+22
+employee.
+22
+23
+B. The credit authorized by subsection A of this section shall
+23
+24
+be in the amount of:
+24
+Req. No. 1642 Page 1
+
+1
+1. Ten percent (10%) of the compensation paid for the first
+1
+2
+through fifth years of employment in the aerospace sector if the
+2
+3
+qualified employee graduated from an institution located in this
+3
+4
+state; or
+4
+5
+2. Five percent (5%) of the compensation paid for the first
+5
+6
+through fifth years of employment in the aerospace sector if the
+6
+7
+qualified employee graduated from an institution located outside
+7
+8
+this state.
+8
+9
+C. The credit authorized by this section shall not exceed
+9
+10
+Twelve Thousand Five Hundred Dollars ($12,500.00) for tax years 2009
+10
+11
+through 2027, and Fifteen Thousand Dollars ($15,000.00) for tax
+11
+12
+years 2028 through 2031, for each qualified employee annually.
+12
+13
+D. The credit authorized by this section shall not be used to
+13
+14
+reduce the tax liability of the qualified employer to less than zero
+14
+15
+(0).
+15
+16
+E. No credit authorized pursuant to this section shall be
+16
+17
+claimed after the fifth year of employment.
+17
+18
+F. No credit otherwise authorized by the provisions of this
+18
+19
+section may be claimed for any event, transaction, investment,
+19
+20
+expenditure, or other act occurring on or after July 1, 2010, for
+20
+21
+which the credit would otherwise be allowable. The provisions of
+21
+22
+this subsection shall cease to be operative on July 1, 2011.
+22
+23
+Beginning July 1, 2011, the credit authorized by this section may be
+23
+24
+claimed for any event, transaction, investment, expenditure, or
+24
+Req. No. 1642 Page 2
+
+1
+other act occurring on or after July 1, 2011, according to the
+1
+2
+provisions of this section.
+2
+3
+SECTION 2. AMENDATORY 68 O.S. 2021, Section 2357.304, as
+3
+4
+last amended by Section 3, Chapter 402, O.S.L. 2025 (68 O.S. Supp.
+4
+5
+2026, Section 2357.304), is amended to read as follows:
+5
+6
+Section 2357.304. A. Except as provided in subsection D of
+6
+7
+this section, for tax years 2009 through 2031, a qualified employee
+7
+8
+shall be allowed a credit against the tax imposed pursuant to
+8
+9
+Section 2355 of this title of up to Five Thousand Dollars
+9
+10
+($5,000.00) per tax year for tax years 2009 through 2027, and Ten
+10
+11
+Thousand Dollars ($10,000.00) per tax year for tax years 2028
+11
+12
+through 2031, for a period of time not to exceed five (5) years
+12
+13
+during the lifetime of the qualified employee. This credit may be
+13
+14
+claimed in nonconsecutive tax years.
+14
+15
+B. The credit authorized by this section shall not be used to
+15
+16
+reduce the tax liability of the taxpayer to less than zero (0).
+16
+17
+C. Any credit claimed, but not used, may be carried over, in
+17
+18
+order, to each of the five (5) subsequent taxable years.
+18
+19
+D. No credit otherwise authorized by the provisions of this
+19
+20
+section may be claimed for any event, transaction, investment,
+20
+21
+expenditure, or other act occurring on or after July 1, 2010, for
+21
+22
+which the credit would otherwise be allowable. The provisions of
+22
+23
+this subsection shall cease to be operative on July 1, 2011.
+23
+24
+Beginning July 1, 2011, the credit authorized by this section may be
+24
+Req. No. 1642 Page 3
+
+1
+claimed for any event, transaction, investment, expenditure, or
+1
+2
+other act occurring on or after July 1, 2011, according to the
+2
+3
+provisions of this section.
+3
+4
+SECTION 3. This act shall become effective November 1, 2027.
+4
+5
+5
+6
+61-1-1642 QD 12/31/2026 12:58:28 AM
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1642 Page 4

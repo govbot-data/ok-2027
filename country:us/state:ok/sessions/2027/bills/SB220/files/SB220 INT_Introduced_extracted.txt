@@ -1,0 +1,3537 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 220 By: Hicks
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to license plates; amending 47 O.S.
+7
+2021, Sections 1113, as last amended by Section 67,
+8
+Chapter 217, O.S.L. 2026, and 1135.2, as last amended
+8
+by Section 49, Chapter 171, O.S.L. 2025 (47 O.S.
+9
+Supp. 2026, Sections 1113 and 1135.2), which relate
+9
+to license plates; providing certain exception;
+10
+allowing for certain issuance of additional license
+10
+plate to certain individuals; allowing for certain
+11
+display of certain license plates; prohibiting proof-
+11
+of-threat requirement for certain issuance of
+12
+additional license plate; allowing Service Oklahoma
+12
+to charge certain fee; providing for the promulgation
+13
+of rules; updating statutory language; updating
+13
+statutory references; and declaring an emergency.
+14
+14
+15
+15
+16
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+16
+17
+SECTION 1. AMENDATORY 47 O.S. 2021, Section 1113, as
+17
+18
+last amended by Section 67, Chapter 217, O.S.L. 2026 (47 O.S. Supp.
+18
+19
+2026, Section 1113), is amended to read as follows:
+19
+20
+Section 1113. A. 1. Except for all-terrain vehicles, utility
+20
+21
+vehicles, and motorcycles used exclusively off roads and highways,
+21
+22
+upon the filing of a registration application and the payment of the
+22
+23
+fees provided for in the Oklahoma Vehicle License and Registration
+23
+24
+Act, Service Oklahoma or the Corporation Commission, as applicable,
+24
+Req. No. 98 Page 1
+
+1
+shall assign to the vehicle described in the application a
+1
+2
+distinctive number, and issue to the owner of the vehicle a
+2
+3
+certificate of registration, one license plate, and a yearly decal,
+3
+4
+unless otherwise previously issued pursuant to the Oklahoma Vehicle
+4
+5
+License and Registration Act or as provided for in Section 1135.2 of
+5
+6
+this title. Service Oklahoma shall assign an all-terrain vehicle,
+6
+7
+utility vehicle, or motorcycle used exclusively off roads and
+7
+8
+highways a distinctive number and issue to the owner a certificate
+8
+9
+of registration and a decal but not a license plate. For each
+9
+10
+subsequent registration year, Service Oklahoma shall issue a yearly
+10
+11
+decal to be affixed to the license plate, except for an all-terrain
+11
+12
+vehicle, utility vehicle, or motorcycle used exclusively off roads
+12
+13
+and highways. The initial decal for an all-terrain vehicle, utility
+13
+14
+vehicle, or motorcycle shall be attached to the front of the vehicle
+14
+15
+and shall be in clear view. The decal shall be on the front or on
+15
+16
+the front fork of the motorcycle used exclusively off roads and
+16
+17
+highways and the decal shall be in clear view. The yearly decal
+17
+18
+shall have an identification number and the last two numbers of the
+18
+19
+registration year for which it shall expire. Except as provided by
+19
+20
+Section 1113A of this title, the license plate shall be affixed to
+20
+21
+the exterior of the vehicle until a replacement license plate is
+21
+22
+applied for. As provided for in subsection D of Section 1135.2 of
+22
+23
+this title, a registrant may remove either plate to affix the other
+23
+24
+plate to the same vehicle without applying for a replacement plate.
+24
+Req. No. 98 Page 2
+
+1
+Only one of the two plates shall be displayed at a time. If the
+1
+2
+owner applies for a replacement license plate, Service Oklahoma
+2
+3
+shall charge the fee provided for in Section 1114 of this title.
+3
+4
+The yearly decal will validate the license plate for each
+4
+5
+registration period other than the year the license plate is issued.
+5
+6
+The license plate and decal shall be of such size, color, design,
+6
+7
+and numbering as Service Oklahoma may direct. However, yearly
+7
+8
+decals issued to the owner of a vehicle who has filed an affidavit
+8
+9
+with the appropriate licensed operator in accordance with Section 7-
+9
+10
+607 of this title shall be a separate and distinct color from all
+10
+11
+other decals issued under this section.
+11
+12
+2. a. The operation of a street-legal utility vehicle on the
+12
+13
+streets and highways of this state requires the
+13
+14
+vehicle be issued a certificate of registration and
+14
+15
+license plate to be renewed annually. Upon the filing
+15
+16
+of a registration application and the payment of the
+16
+17
+fees provided for in the Oklahoma Vehicle License and
+17
+18
+Registration Act, Service Oklahoma or the Corporation
+18
+19
+Commission, as applicable, shall assign to the vehicle
+19
+20
+described in the application a distinctive number, and
+20
+21
+issue to the owner of the vehicle a certificate of
+21
+22
+registration, one license plate and a yearly decal.
+22
+23
+For each subsequent registration year, Service
+23
+24
+Oklahoma shall issue a yearly decal to be affixed to
+24
+Req. No. 98 Page 3
+
+1
+the license plate. The initial decal for a street-
+1
+2
+legal utility vehicle shall be attached to the front
+2
+3
+of the vehicle and shall be in clear view. The yearly
+3
+4
+decal shall have an identification number and the last
+4
+5
+two numbers of the registration year for which it
+5
+6
+shall expire. Except as provided by Section 1113A of
+6
+7
+this title, the license plate shall be affixed to the
+7
+8
+exterior of the vehicle until a replacement license
+8
+9
+plate is issued. If the owner applies for a
+9
+10
+replacement license plate, Service Oklahoma shall
+10
+11
+charge the fee provided for in Section 1114 of this
+11
+12
+title. The yearly decal will validate the license
+12
+13
+plate for each registration period other than the year
+13
+14
+the license plate is issued. The license plate and
+14
+15
+decal shall be of such size, color, design, and
+15
+16
+numbering as Service Oklahoma may direct. However,
+16
+17
+yearly decals issued to the owner of a vehicle who has
+17
+18
+filed an affidavit with the appropriate licensed
+18
+19
+operator in accordance with Section 7-607 of this
+19
+20
+title shall be a separate and distinct color from all
+20
+21
+other decals issued under this section.
+21
+22
+b. Service Oklahoma shall design and issue a temporary
+22
+23
+tag to out-of-state owners of street-legal utility
+23
+24
+vehicles. The temporary tag shall be recognized in
+24
+Req. No. 98 Page 4
+
+1
+lieu of registration in this state. The temporary tag
+1
+2
+shall clearly indicate the date of issuance and the
+2
+3
+date of expiration, which shall be five (5) days,
+3
+4
+including the day of issuance. Upon application for a
+4
+5
+temporary tag, the out-of-state owner shall show proof
+5
+6
+of insurance coverage that satisfies the requirements
+6
+7
+of the Compulsory Insurance Law pursuant to Section 7-
+7
+8
+600 et seq. of this title. Service Oklahoma is
+8
+9
+authorized to promulgate rules and procedures to
+9
+10
+implement the provisions of this paragraph.
+10
+11
+3. a. The operation of a military surplus vehicle, as
+11
+12
+defined by Section 1-133.1a of this title, on the
+12
+13
+streets and highways of this state requires that the
+13
+14
+vehicle be issued a certificate of registration and
+14
+15
+license plate to be renewed annually. Upon the filing
+15
+16
+of a registration application and the payment of the
+16
+17
+fees provided for in the Oklahoma Vehicle License and
+17
+18
+Registration Act, Service Oklahoma or the Corporation
+18
+19
+Commission, as applicable, shall design and assign
+19
+20
+license plates of a distinctive design in lieu of the
+20
+21
+usual license plates that shall show, in addition to
+21
+22
+the identification number, that the vehicle meets the
+22
+23
+qualifications of a military surplus vehicle, as the
+23
+24
+case may be, owned by an Oklahoma military surplus
+24
+Req. No. 98 Page 5
+
+1
+vehicle collector. The registration shall be valid
+1
+2
+for one (1) year and may be renewed by payment of such
+2
+3
+annual fee. The yearly decal shall have an
+3
+4
+identification number and the last two numbers of the
+4
+5
+registration year for which it shall expire. Except
+5
+6
+as provided by Section 1113A of this title, the
+6
+7
+license plate shall be affixed to the exterior of the
+7
+8
+vehicle until a replacement license plate is issued.
+8
+9
+If the owner applies for a replacement license plate,
+9
+10
+Service Oklahoma shall charge the fee provided for in
+10
+11
+Section 1114 of this title. The yearly decal will
+11
+12
+validate the license plate for each registration
+12
+13
+period other than the year the license plate is
+13
+14
+issued. The license plate and decal shall be of such
+14
+15
+size, color, design, and numbering as Service Oklahoma
+15
+16
+may direct. However, yearly decals issued to the
+16
+17
+owner of a vehicle who has filed an affidavit with the
+17
+18
+appropriate licensed operator in accordance with
+18
+19
+Section 7-607 of this title shall be a separate and
+19
+20
+distinct color from all other decals issued under this
+20
+21
+section.
+21
+22
+b. Each military surplus vehicle collector, as defined by
+22
+23
+Section 1-133.1b of this title, who applies for
+23
+24
+military surplus vehicle license plates will be issued
+24
+Req. No. 98 Page 6
+
+1
+a military surplus collector’s identification number
+1
+2
+that will appear on each license plate. Second and
+2
+3
+all subsequent registrations under this section by the
+3
+4
+same collector will bear the same collector’s
+4
+5
+identification number followed by a suffix letter for
+5
+6
+vehicle identification.
+6
+7
+c. A military surplus vehicle collector must own and have
+7
+8
+registered one or more vehicles with regular Oklahoma
+8
+9
+license plates that are used for regular
+9
+10
+transportation.
+10
+11
+d. There shall be a one-time processing fee of Twenty
+11
+12
+Dollars ($20.00) to defray the cost of issuing the
+12
+13
+original military surplus vehicle collector’s military
+13
+14
+surplus vehicle designation license plates to ensure
+14
+15
+that each collector will be issued only one
+15
+16
+collector’s identification number.
+16
+17
+4. The license plate shall be securely attached to the rear of
+17
+18
+the vehicle, except truck-tractor plates which shall be attached to
+18
+19
+the front of the vehicle. Service Oklahoma may, with the
+19
+20
+concurrence of the Department of Public Safety, by Joint Rule,
+20
+21
+change and direct the manner, place, and location of display of any
+21
+22
+vehicle license plate when such action is deemed in the public
+22
+23
+interest. The license plate, decal, and all letters and numbers
+23
+24
+shall be clearly visible at all times. The operation of a vehicle
+24
+Req. No. 98 Page 7
+
+1
+in this state, regardless of where such vehicle is registered, upon
+1
+2
+which the license plate is covered, overlaid, or otherwise screened
+2
+3
+with any material, whether such material be clear, translucent,
+3
+4
+tinted, or opaque, shall be a violation of this paragraph.
+4
+5
+5. Upon payment of the annual registration fee provided in
+5
+6
+Section 1133 of this title, Service Oklahoma or the Corporation
+6
+7
+Commission, as applicable, or a licensed operator may issue a
+7
+8
+permanent nonexpiring non-expiring license plate to an owner of one
+8
+9
+hundred or more commercial motor vehicles and for vehicles
+9
+10
+registered under the provisions of Section 1120 of this title. Upon
+10
+11
+payment of the annual registration fee, Service Oklahoma or the
+11
+12
+Corporation Commission shall issue a certificate of registration
+12
+13
+that shall be carried at all times in the vehicle for which it is
+13
+14
+issued. Provided, if the registrant submits its application through
+14
+15
+electronic means, such qualified owners of one hundred or more
+15
+16
+commercial motor vehicles, properly registered pursuant to the
+16
+17
+provisions of Section 1133 of this title, may elect to receive a
+17
+18
+permanent certificate of registration that shall be carried at all
+18
+19
+times in the vehicle for which it is issued.
+19
+20
+6. Every vehicle owned by an agency of this state shall be
+20
+21
+exempt from the payment of registration fees required by this title.
+21
+22
+Provided, such vehicle shall be registered and shall otherwise
+22
+23
+comply with the provisions of the Oklahoma Vehicle License and
+23
+24
+Registration Act.
+24
+Req. No. 98 Page 8
+
+1
+B. The license plates required under the provisions of this
+1
+2
+title shall conform to the requirements and specifications listed
+2
+3
+hereinafter:
+3
+4
+1. Each license plate shall have a space for the placement of
+4
+5
+the yearly decals for each succeeding year of registration after the
+5
+6
+initial issue;
+6
+7
+2. The provisions of the Oklahoma Vehicle License and
+7
+8
+Registration Act regarding the issuance of yearly decals shall not
+8
+9
+apply to the issuance of apportioned license plates, including
+9
+10
+license plates for state vehicles, and exempt plates for
+10
+11
+governmental entities and fire departments organized pursuant to
+11
+12
+Section 592 of Title 18 of the Oklahoma Statutes;
+12
+13
+3. All license plates and decals shall be made with
+13
+14
+reflectorized material as a background to the letters, numbers and
+14
+15
+characters displayed thereon. The reflectorized material shall be
+15
+16
+of such a nature as to provide effective and dependable brightness
+16
+17
+during the service period for which the license plate or decal is
+17
+18
+issued;
+18
+19
+4. Except as otherwise provided in this subsection, Service
+19
+20
+Oklahoma shall design appropriate official license plates for all
+20
+21
+state vehicles. Such license plates shall be permanent in nature
+21
+22
+and designed in such manner as to remain with the vehicle for the
+22
+23
+duration of the vehicle’s life span or until the title is
+23
+24
+transferred to a nongovernmental owner;
+24
+Req. No. 98 Page 9
+
+1
+5. Within the limits prescribed in this section, Service
+1
+2
+Oklahoma shall design appropriate official license plates for
+2
+3
+vehicles of the Oklahoma Highway Patrol. The license plates shall
+3
+4
+have the legend “Oklahoma OK” and shall contain the letters “OHP”
+4
+5
+followed by the state seal and the badge number of the Highway
+5
+6
+Patrol officer to whom the vehicle is assigned. The words “Oklahoma
+6
+7
+Highway Patrol” shall also be included on such license plates;
+7
+8
+6. Within the limits prescribed in this section, Service
+8
+9
+Oklahoma shall design appropriate official license plates for
+9
+10
+vehicles of the Military Department of the State of Oklahoma. Such
+10
+11
+license plates shall have the legend “Oklahoma OK” and shall contain
+11
+12
+the letters “OMD” followed by the state seal and three numbers or
+12
+13
+letters as designated by the Adjutant General. The words “Oklahoma
+13
+14
+Military Department” shall also be included on such license plates;
+14
+15
+7. Within the limits prescribed in this section, Service
+15
+16
+Oklahoma shall design appropriate official license plates for
+16
+17
+vehicles of the Department of Corrections. Such license plates
+17
+18
+shall contain the letters “DOC” followed by the Department of
+18
+19
+Corrections badge and three numbers or letters or combination of
+19
+20
+both as designated by the Director of the agency. The words
+20
+21
+“Department of Corrections” shall also be included on such license
+21
+22
+plates; and
+22
+23
+8. Within the limits prescribed in this section, the Oklahoma
+23
+24
+Tourism and Recreation Department shall design any license plates
+24
+Req. No. 98 Page 10
+
+1
+required by the initiation of a license plate reissuance by Service
+1
+2
+Oklahoma at the request of the Department of Public Safety pursuant
+2
+3
+to the provisions of Section 1113.2 of this title. Any such new
+3
+4
+designs shall be submitted by the Oklahoma Tourism and Recreation
+4
+5
+Department to the Department of Public Safety for its approval prior
+5
+6
+to being issued by Service Oklahoma.
+6
+7
+C. Where the applicant has satisfactorily shown that the
+7
+8
+applicant owns the vehicle sought to be registered but is unable to
+8
+9
+produce documentary evidence of the ownership, a license plate may
+9
+10
+be issued upon approval by Service Oklahoma or the Corporation
+10
+11
+Commission, as applicable. In such instances the reason for not
+11
+12
+issuing a certificate of title shall be indicated on the receipt
+12
+13
+given to the applicant. It shall still be the duty of the applicant
+13
+14
+to immediately take all necessary steps to obtain the Oklahoma
+14
+15
+certificate of title and it shall be unlawful for the applicant to
+15
+16
+sell the vehicle until the certificate has been obtained in the
+16
+17
+applicant’s name.
+17
+18
+D. The certificate of registration provided for in this section
+18
+19
+shall be in convenient form, and the certificate of registration, or
+19
+20
+a certified copy or photostatic copy thereof, duly authenticated by
+20
+21
+Service Oklahoma or the Corporation Commission, as applicable, shall
+21
+22
+be carried at all times in or upon all vehicles so registered, in
+22
+23
+such manner as to permit a ready examination thereof upon demand by
+23
+24
+any peace officer of the state or duly authorized employee of the
+24
+Req. No. 98 Page 11
+
+1
+Department of Public Safety. Any such officer or agent may seize
+1
+2
+and hold such vehicle when the operator of the same does not have
+2
+3
+the registration certificate in the operator’s possession or when
+3
+4
+any such officer or agent determines that the registration
+4
+5
+certificate has been obtained by misrepresentation of any essential
+5
+6
+or material fact or when any number or identifying information
+6
+7
+appearing on such certificate has been changed, altered, obliterated
+7
+8
+or concealed in any way, until the proper registration or
+8
+9
+identification of such vehicle has been made or produced by the
+9
+10
+owner thereof.
+10
+11
+E. The purchaser of a new or used manufactured home shall,
+11
+12
+within thirty (30) days of the date of purchase, register the home
+12
+13
+with Service Oklahoma or a licensed operator pursuant to the
+13
+14
+provisions of Section 1117 of this title. For a new manufactured
+14
+15
+home, it shall be the responsibility of the dealer selling the home
+15
+16
+to place a temporary license plate on the home in the same manner as
+16
+17
+provided in Section 1128 of this title for other new motor vehicles.
+17
+18
+For the first year that any manufactured home is registered in this
+18
+19
+state, Service Oklahoma shall issue a metal license plate which
+19
+20
+shall be affixed to the manufactured home. The temporary dealer
+20
+21
+license plate or the metal license plate shall be displayed on the
+21
+22
+manufactured home at all times when upon a public roadway; provided,
+22
+23
+a repossession affidavit issued pursuant to Sections 1110 and 1126
+23
+24
+of this title shall be permissible in lieu of a current license
+24
+Req. No. 98 Page 12
+
+1
+plate and decal for the purposes of removing a repossessed
+1
+2
+manufactured home to a secure location. Manufactured homes
+2
+3
+previously registered and subject to ad valorem taxation as provided
+3
+4
+by law shall have a decal affixed at the time ad valorem taxes are
+4
+5
+paid for such manufactured home; provided, for a manufactured home
+5
+6
+permanently affixed to real estate, no decal or license plate shall
+6
+7
+be required to be affixed and the owner thereof shall be given a
+7
+8
+receipt upon payment of ad valorem taxes due on the home. Service
+8
+9
+Oklahoma shall make sufficient plates and decals available to the
+9
+10
+various licensed operators of the state in order for an owner of a
+10
+11
+manufactured home to acquire the plate or decal. A one-dollar fee
+11
+12
+shall be charged for issuance of any plate or decal. The fee shall
+12
+13
+be apportioned each month to the General Revenue Fund of the State
+13
+14
+Treasury.
+14
+15
+F. The decal shall be easily visible for purposes of
+15
+16
+verification by a county assessor that the manufactured home is
+16
+17
+properly assessed for ad valorem taxation. In the first year of
+17
+18
+registration, a decal shall be issued for placement on the license
+18
+19
+plate indicating payment of applicable registration fees and excise
+19
+20
+taxes. A duplicate manufactured home registration decal shall be
+20
+21
+affixed inside the window nearest the front door of the manufactured
+21
+22
+home. In the second and all subsequent years for which the
+22
+23
+manufactured home is subject to ad valorem taxation, an annual decal
+23
+24
+shall be affixed inside the window nearest the front door as
+24
+Req. No. 98 Page 13
+
+1
+evidence of payment of ad valorem taxes. Service Oklahoma shall
+1
+2
+issue decals to the various county treasurers of the state in order
+2
+3
+for a manufactured home owner to obtain such decal each year. Upon
+3
+4
+presentation of a valid ad valorem tax receipt, the manufactured
+4
+5
+home owner shall be issued the annual decal.
+5
+6
+G. Upon the registration of a manufactured home in this state
+6
+7
+for the first time or upon discovery of a manufactured home
+7
+8
+previously registered within this state for which the information
+8
+9
+required by this subsection is not known, Service Oklahoma shall
+9
+10
+obtain:
+10
+11
+1. The name of the owner of the manufactured home;
+11
+12
+2. The serial number or identification number of the
+12
+13
+manufactured home;
+13
+14
+3. A legal description or address of the location for the home;
+14
+15
+4. The actual retail selling price of the manufactured home
+15
+16
+excluding Oklahoma taxes;
+16
+17
+5. The certificate of title number for the home; and
+17
+18
+6. Any other information which Service Oklahoma deems to be
+18
+19
+necessary.
+19
+20
+The application for registration shall also include the school
+20
+21
+district in which the manufactured home is located or is to be
+21
+22
+located. The information shall be entered into a computer data
+22
+23
+system which shall be used by Service Oklahoma to provide
+23
+24
+information to county assessors upon request by the assessor. The
+24
+Req. No. 98 Page 14
+
+1
+assessor may request any information from the system in order to
+1
+2
+properly assess a manufactured home for ad valorem taxation.
+2
+3
+SECTION 2. AMENDATORY 47 O.S. 2021, Section 1135.2, as
+3
+4
+last amended by Section 49, Chapter 171, O.S.L. 2025 (47 O.S. Supp.
+4
+5
+2026, Section 1135.2), is amended to read as follows:
+5
+6
+Section 1135.2. A. Service Oklahoma is hereby authorized to
+6
+7
+design and issue appropriate official special license plates to
+7
+8
+persons in recognition of their service or awards as provided by
+8
+9
+this section.
+9
+10
+Special license plates shall not be transferred to any other
+10
+11
+person but shall be removed from the vehicle upon transfer of
+11
+12
+ownership and retained. The special license plate may then be used
+12
+13
+on another vehicle but only after such other vehicle has been
+13
+14
+registered for the current year.
+14
+15
+Special license plates shall be renewed each year by Service
+15
+16
+Oklahoma or a licensed operator. Service Oklahoma shall annually
+16
+17
+notify all persons issued special license plates. Service Oklahoma
+17
+18
+shall send the notifications to the electronic mail address provided
+18
+19
+by the person. If a person does not provide an electronic mail
+19
+20
+address, Service Oklahoma shall notify the person by mail. The
+20
+21
+notice shall contain all necessary information and shall contain
+21
+22
+instructions for the renewal procedure upon presentation to a
+22
+23
+licensed operator or Service Oklahoma. The license plates shall be
+23
+24
+24
+Req. No. 98 Page 15
+
+1
+issued on a staggered system except for legislative plates and
+1
+2
+amateur radio operator license plates.
+2
+3
+On and after January 1, 2022, if a special license plate is
+3
+4
+issued pursuant to this section, any registration fee required for
+4
+5
+such plate pursuant to this section and the fee required pursuant to
+5
+6
+Section 1132 of this title shall be remitted at the same time and
+6
+7
+subject to a single registration period. Service Oklahoma shall
+7
+8
+determine, by rule, a method for making required fee and
+8
+9
+registration period adjustments if a special license plate is
+9
+10
+obtained during a twelve-month period for which a registration fee
+10
+11
+has already been remitted pursuant to Section 1132 of this title.
+11
+12
+The combination of fees in a single remittance shall not alter the
+12
+13
+apportionment otherwise provided for in this section.
+13
+14
+Service Oklahoma is hereby directed to develop and implement a
+14
+15
+system whereby licensed operators are permitted to accept
+15
+16
+applications for special license plates authorized under this
+16
+17
+section. The licensed operator shall confirm the applicant’s
+17
+18
+eligibility, if applicable, collect and deposit any amount
+18
+19
+specifically authorized by law, accept and process the necessary
+19
+20
+information directly into such system, and generate a receipt
+20
+21
+accordingly. For performance of these duties, licensed operators
+21
+22
+shall retain the fee provided in Section 1141.1 of this title for
+22
+23
+registration of a motor vehicle. Until December 31, 2022, the
+23
+24
+licensed operator fees for acceptance of applications and renewals
+24
+Req. No. 98 Page 16
+
+1
+shall be paid out of the Oklahoma Tax Commission Reimbursement Fund.
+1
+2
+Beginning January 1, 2023, the licensed operator fees for acceptance
+2
+3
+of applications and renewals shall be paid out of the Service
+3
+4
+Oklahoma Reimbursement Fund.
+4
+5
+B. The special license plates provided by this section are as
+5
+6
+follows:
+6
+7
+1. Prisoner of War License Plates - such plates shall be
+7
+8
+designed for honorably discharged or present members of the United
+8
+9
+States Armed Forces and civilians who were former prisoners of war
+9
+10
+held by a foreign country and who can provide proper certification
+10
+11
+of that status. Such persons may apply for a prisoner of war
+11
+12
+license plate for no more than two vehicles with each vehicle having
+12
+13
+a rated carrying capacity of one (1) ton or less. The surviving
+13
+14
+spouse of any deceased former prisoner of war, if the spouse has not
+14
+15
+since remarried, or if remarried, the remarriage is terminated by
+15
+16
+death, divorce, or annulment, may apply for a prisoner of war
+16
+17
+license plate for one vehicle with a rated carrying capacity of one
+17
+18
+(1) ton or less. The fee provided by this section for the special
+18
+19
+license plate authorized by this paragraph shall be in addition to
+19
+20
+all other registration fees provided by law, except the registration
+20
+21
+fees levied by Section 1132 of this title;
+21
+22
+2. National Guard License Plates - such plates shall be
+22
+23
+designed for active or retired members of the Oklahoma National
+23
+24
+Guard. Retirees who are eligible for such plates shall provide
+24
+Req. No. 98 Page 17
+
+1
+proof of eligibility upon initial application, but shall not be
+1
+2
+required to provide proof of eligibility annually;
+2
+3
+3. Air National Guard License Plates - such plates shall be
+3
+4
+designed for active or retired members of the Oklahoma Air National
+4
+5
+Guard. Retirees who are eligible for such plates shall provide
+5
+6
+proof of eligibility upon initial application, but shall not be
+6
+7
+required to provide proof of eligibility annually;
+7
+8
+4. United States Armed Forces License Plates - such plates
+8
+9
+shall be designed for active, retired, former or reserve members of
+9
+10
+the United States Armed Forces, and shall identify which branch of
+10
+11
+service, and carry the emblem and name of either the Army, Navy, Air
+11
+12
+Force, Marines or Coast Guard, according to the branch of service to
+12
+13
+which the member belongs or did belong. Former members who have
+13
+14
+been dishonorably discharged shall not be eligible for such plates.
+14
+15
+Persons applying for such license plate must shall show proof of
+15
+16
+present or past military service by presenting a valid Uniformed
+16
+17
+Services Identity Card or the United States Department of Defense
+17
+18
+form DD 214. Retired or former members who are eligible for such
+18
+19
+plates shall provide proof of eligibility upon initial application,
+19
+20
+but shall not be required to provide proof of eligibility annually;
+20
+21
+5. Congressional Medal of Honor Recipient License Plates - such
+21
+22
+plates shall be designed for any resident of this state who has been
+22
+23
+awarded the Congressional Medal of Honor. Such persons may apply
+23
+24
+for a Congressional Medal of Honor recipient license plate for each
+24
+Req. No. 98 Page 18
+
+1
+vehicle with a rated carrying capacity of one (1) ton or less.
+1
+2
+There shall be no registration fee for the issuance of this plate;
+2
+3
+6. Missing In Action License Plates - such plates shall be
+3
+4
+designed to honor members of the United States Armed Forces who are
+4
+5
+missing in action. The spouse of such missing person, if the spouse
+5
+6
+has not since remarried, or if remarried, the remarriage is
+6
+7
+terminated by death, divorce, or annulment, and each parent of the
+7
+8
+missing person may apply for a missing in action license plate upon
+8
+9
+presenting proper certification that the person is missing in action
+9
+10
+and that the person making the application is the qualifying spouse
+10
+11
+or the parent of the missing person. The qualifying spouse and each
+11
+12
+parent of the missing person may each apply for the missing in
+12
+13
+action license plate for each vehicle with a rated carrying capacity
+13
+14
+of one (1) ton or less;
+14
+15
+7. Purple Heart Recipient License Plates - such plates shall be
+15
+16
+designed for any resident of this state presenting proper
+16
+17
+certification from the United States Department of Veterans Affairs
+17
+18
+or the Armed Forces of the United States certifying that such
+18
+19
+resident has been awarded the Purple Heart military decoration.
+19
+20
+Such persons may apply for a Purple Heart recipient license plate
+20
+21
+for vehicles having a rated carrying capacity of one (1) ton or
+21
+22
+less. The surviving spouse of any deceased veteran who has been
+22
+23
+awarded the Purple Heart military decoration, if such spouse has not
+23
+24
+since remarried, or if remarried, the remarriage has been terminated
+24
+Req. No. 98 Page 19
+
+1
+by death, divorce or annulment, may apply for such plate for one
+1
+2
+vehicle with a rated carrying capacity of one (1) ton or less. The
+2
+3
+license plate created by this paragraph shall be exempt from the fee
+3
+4
+provided by this section for special license plates;
+4
+5
+8. Pearl Harbor Survivor License Plates - such plates shall be
+5
+6
+designed for any resident of this state who can be verified by the
+6
+7
+United States Department of Veterans Affairs or the Armed Forces of
+7
+8
+the United States as being:
+8
+9
+a. a member of the United States Armed Forces on December
+9
+10
+7, 1941,
+10
+11
+b. stationed on December 7, 1941, during the hours of
+11
+12
+7:55 a.m. to 9:45 a.m. Hawaii time at Pearl Harbor,
+12
+13
+the island of Oahu, or offshore at a distance not to
+13
+14
+exceed three (3) miles, and
+14
+15
+c. a recipient of an honorable discharge from the United
+15
+16
+States Armed Forces.
+16
+17
+Such person may apply for a Pearl Harbor Survivor license plate
+17
+18
+for each vehicle with a rated carrying capacity of one (1) ton or
+18
+19
+less;
+19
+20
+9. Iwo Jima License Plates - such plates shall be designed for
+20
+21
+any resident of this state who can be verified by the United States
+21
+22
+Department of Veterans Affairs or the Armed Forces of the United
+22
+23
+States as being:
+23
+24
+24
+Req. No. 98 Page 20
+
+1
+a. a member of the United States Armed Forces in February
+1
+2
+of 1945,
+2
+3
+b. stationed in February of 1945 on or in the immediate
+3
+4
+vicinity of the island of Iwo Jima, and
+4
+5
+c. a recipient of an honorable discharge from the United
+5
+6
+States Armed Forces.
+6
+7
+Such person may apply for an Iwo Jima license plate for each
+7
+8
+vehicle with a rated carrying capacity of one (1) ton or less.
+8
+9
+Such license plate shall have the legend “Oklahoma OK” and shall
+9
+10
+contain three letters and three numbers. Between the letters and
+10
+11
+numbers shall be a logo of the flag-raising at Iwo Jima. Below the
+11
+12
+letters, logo and numbers, the plate shall contain the words “FEB.”
+12
+13
+at the left, “Iwo Jima” in the center and “1945” at the right. Such
+13
+14
+plates shall not be subject to the design requirements of any other
+14
+15
+license plates prescribed by law other than the space for the
+15
+16
+placement of the yearly decals for each succeeding year of
+16
+17
+registration after the initial issue;
+17
+18
+10. D-Day Survivor License Plates - such plates shall be
+18
+19
+designed for any resident of this state who can be verified by the
+19
+20
+United States Department of Veterans Affairs or the Armed Forces of
+20
+21
+the United States as being:
+21
+22
+a. a member of the United States Armed Forces on June 6,
+22
+23
+1944,
+23
+24
+24
+Req. No. 98 Page 21
+
+1
+b. a participant in the Allied invasion of the coast of
+1
+2
+Normandy on June 6, 1944; provided, if such
+2
+3
+participation cannot be verified by the United States
+3
+4
+Department of Veterans Affairs or the Armed Forces of
+4
+5
+the United States, Service Oklahoma may, in its
+5
+6
+discretion, accept evidence of such participation from
+6
+7
+the person applying for the license plate, and
+7
+8
+c. a recipient of an honorable discharge from the United
+8
+9
+States Armed Forces.
+9
+10
+Such person may apply for a D-Day Survivor license plate for
+10
+11
+each vehicle with a rated carrying capacity of one (1) ton or less;
+11
+12
+11. Killed in Action License Plates - such plates shall be
+12
+13
+designed to honor members of the United States Armed Forces who were
+13
+14
+killed in action. The spouse of the deceased person, if the spouse
+14
+15
+has not remarried, or if remarried, the remarriage is terminated by
+15
+16
+death, divorce, or annulment, may apply for a killed in action
+16
+17
+license plate upon presenting proper certification that the person
+17
+18
+was killed in action and that the person making the application is
+18
+19
+the qualifying spouse of the deceased person. The qualifying spouse
+19
+20
+may apply for a killed in action license plate for no more than two
+20
+21
+vehicles with each vehicle with a rated carrying capacity of one (1)
+21
+22
+ton or less. The fee provided by this section for the special
+22
+23
+license plate authorized by this paragraph shall be in addition to
+23
+24
+all other registration fees provided by law, except the registration
+24
+Req. No. 98 Page 22
+
+1
+fees levied by Section 1132 of this title. Beginning November 1,
+1
+2
+2021, the killed in action license plate shall be designed to honor
+2
+3
+members of the United States Armed Forces who were killed in action
+3
+4
+while engaged in combat with a hostile force. The parents,
+4
+5
+siblings, half-siblings, grandparents or spouse of the deceased
+5
+6
+person, if the spouse has not remarried, or if remarried, the
+6
+7
+remarriage is terminated by death, divorce or annulment, may apply
+7
+8
+for a killed in action license plate upon presenting proper
+8
+9
+certification that the person was killed in action and that the
+9
+10
+person making the application is the qualifying spouse or family
+10
+11
+member of the deceased person. The qualifying spouse or family
+11
+12
+member may apply for a killed in action license plate for no more
+12
+13
+than two vehicles with each vehicle with a rated carrying capacity
+13
+14
+of one (1) ton or less. The license plate shall have a white
+14
+15
+background and the legend “Killed in Action” and shall contain any
+15
+16
+combination of numbers and letters from one to a maximum of seven in
+16
+17
+black, as for personalized license plates. To the left of the
+17
+18
+numbers and letters shall be the Battlefield Cross in gold. The
+18
+19
+killed in action license plate shall be exempt from any minimum
+19
+20
+issuance criteria related to license plate applications;
+20
+21
+12. Gold Star Families License Plates - such plates shall be
+21
+22
+designed to honor members of the United States Armed Forces who were
+22
+23
+killed while on active duty. The parents, siblings, half-siblings
+23
+24
+or grandparents of the deceased person may apply for a gold star
+24
+Req. No. 98 Page 23
+
+1
+license plate upon presenting proper certification that the person
+1
+2
+was killed while on active duty and that the person making the
+2
+3
+application is the parent, sibling, half-sibling or grandparent of
+3
+4
+the deceased person. The family member may apply for a gold star
+4
+5
+families license plate for no more than two vehicles with each
+5
+6
+vehicle having a rated carrying capacity of one (1) ton or less.
+6
+7
+The fee provided by this section for the special license plate
+7
+8
+authorized by this paragraph shall be in addition to all other
+8
+9
+registration fees provided by law, except the registration fees
+9
+10
+levied by Section 1132 of this title;
+10
+11
+13. Military Decoration License Plates - such plates shall be
+11
+12
+designed for any resident of this state who has been awarded the
+12
+13
+Distinguished Service Medal, the Distinguished Service Cross, the
+13
+14
+Distinguished Flying Cross, the Bronze Star military decoration or
+14
+15
+the Silver Star military decoration. Such persons may apply for a
+15
+16
+military decoration license plate for each vehicle with a rated
+16
+17
+carrying capacity of one (1) ton or less;
+17
+18
+14. Vietnam Veteran License Plates - such plates shall be
+18
+19
+designed for honorably discharged or present members of the United
+19
+20
+States Armed Forces who served in the Vietnam Conflict. Such
+20
+21
+persons may apply for a Vietnam veteran license plate for each
+21
+22
+vehicle with a rated carrying capacity of one (1) ton or less;
+22
+23
+15. Police Officer License Plates - such plates shall be
+23
+24
+designed for any currently employed, reserve or retired municipal
+24
+Req. No. 98 Page 24
+
+1
+police officer or full-time, reserve or retired university police
+1
+2
+officer certified by the Council on Law Enforcement Education and
+2
+3
+Training or common education police officer certified by the Council
+3
+4
+on Law Enforcement Education and Training. Police officers may
+4
+5
+apply for police officer license plates for vehicles with a rated
+5
+6
+capacity of one (1) ton or less or for a motorcycle upon proof of
+6
+7
+employment by or retirement from a municipal, university or common
+7
+8
+education police department by either an identification card or
+8
+9
+letter from the chief of the police department or the Oklahoma
+9
+10
+Police Pension and Retirement Board. Retirees who are eligible for
+10
+11
+such plates shall provide proof of eligibility upon initial
+11
+12
+application but shall not be required to provide proof of
+12
+13
+eligibility annually. The license plates shall be designed in
+13
+14
+consultation with municipal police departments of this state;
+14
+15
+provided, the license plate for motorcycles may be of similar design
+15
+16
+to the license plate for motor vehicles or may be a new design in
+16
+17
+order to meet space requirements for a motorcycle license plate;
+17
+18
+16. World War II Veteran License Plates - such plates shall be
+18
+19
+designed to honor honorably discharged former members of the United
+19
+20
+States Armed Forces who are residents of this state and who can be
+20
+21
+verified by the Military Department of the State of Oklahoma, the
+21
+22
+Department of Veterans Affairs or the Armed Forces of the United
+22
+23
+States as having served on federal active duty anytime during the
+23
+24
+period from September 16, 1940, to December 7, 1945. The former
+24
+Req. No. 98 Page 25
+
+1
+members may apply for a World War II Veteran license plate for
+1
+2
+vehicles with a rated carrying capacity of one (1) ton or less.
+2
+3
+The license plate shall have the legend “Oklahoma” and shall
+3
+4
+contain, in the center of the plate, either the Thunderbird Insignia
+4
+5
+of the 45th Infantry Division in the prescribed red and gold
+5
+6
+coloring or the emblem of the Army, Navy, U.S. Army Air Corps,
+6
+7
+Marines or Coast Guard according to the branch of service to which
+7
+8
+the member belonged. For the purpose of license plate
+8
+9
+identification, the plate shall contain four digits, two digits at
+9
+10
+the left and two digits at the right of the insignia or emblem.
+10
+11
+Centered on the bottom of the license plate shall be the words
+11
+12
+“WORLD WAR II”;
+12
+13
+17. Korean War Veteran License Plates - such plates shall be
+13
+14
+designed to honor honorably discharged former members of the United
+14
+15
+States Armed Forces who are residents of this state and who can be
+15
+16
+verified by the Military Department of the State of Oklahoma, the
+16
+17
+Department of Veterans Affairs or the Armed Forces of the United
+17
+18
+States as having served on federal active duty anytime during the
+18
+19
+period from June 27, 1950, to January 31, 1955, both dates
+19
+20
+inclusive. The former members may apply for a Korean War Veteran
+20
+21
+license plate for vehicles with a rated carrying capacity of one (1)
+21
+22
+ton or less.
+22
+23
+The license plate shall have the legend “OKLAHOMA” and shall
+23
+24
+contain, in the center of the plate, either the Thunderbird Insignia
+24
+Req. No. 98 Page 26
+
+1
+of the 45th Infantry Division in the prescribed red and gold
+1
+2
+coloring or the emblem of the Army, Navy, Air Force, Marines or
+2
+3
+Coast Guard according to the branch of service to which the member
+3
+4
+belonged. For the purpose of license plate identification, the
+4
+5
+plate shall contain four digits, two digits at the left and two
+5
+6
+digits at the right of the insignia or emblem. Centered on the
+6
+7
+bottom of the license plate shall be the word “KOREA”;
+7
+8
+18. Municipal Official License Plates - such plates shall be
+8
+9
+designed for persons elected to a municipal office in this state and
+9
+10
+shall designate the name of the municipality and the district or
+10
+11
+ward in which the municipal official serves. The plates shall only
+11
+12
+be produced upon application;
+12
+13
+19. Red Cross Volunteer License Plates - such plates shall be
+13
+14
+designed to honor American Red Cross volunteers and staff who are
+14
+15
+residents of this state. Such persons must shall present an
+15
+16
+identification card issued by the American Red Cross and bearing a
+16
+17
+photograph of the person. The license plate shall be designed with
+17
+18
+the assistance of the American Red Cross and shall have the legend
+18
+19
+“Oklahoma OK!” in the color Pantone 186C Red. Below the legend, the
+19
+20
+symbol of the American Red Cross and no more than three letters and
+20
+21
+three numbers shall be in the color Pantone 186C Red. Below the
+21
+22
+symbol and letters and numbers shall be the words “American Red
+22
+23
+Cross” in black. The plates shall not be subject to the design
+23
+24
+requirements of any other license plates prescribed by law other
+24
+Req. No. 98 Page 27
+
+1
+than the space for the placement of the yearly decals for each
+1
+2
+succeeding year of registration after the initial issue;
+2
+3
+20. Desert Storm License Plates - such plates shall be designed
+3
+4
+and issued to any honorably discharged or present member of the
+4
+5
+United States Armed Forces who served in the Persian Gulf Crisis and
+5
+6
+the Desert Storm operation. Such persons may apply for a Desert
+6
+7
+Storm license plate for each vehicle with a rated carrying capacity
+7
+8
+of one (1) ton or less;
+8
+9
+21. Military Reserve Unit License Plates - such plates shall be
+9
+10
+designed and issued to any honorably discharged or present member of
+10
+11
+a reserve unit of the United States Armed Forces. Such persons may
+11
+12
+apply for a Military Reserve Unit license plate for each vehicle
+12
+13
+with a rated carrying capacity of one (1) ton or less;
+13
+14
+22. Oklahoma City Bombing Victims and Survivors License Plates
+14
+15
+- such plates shall be designed and issued to any victim or survivor
+15
+16
+of the bombing attack on the Alfred P. Murrah Federal Building in
+16
+17
+downtown Oklahoma City on April 19, 1995;
+17
+18
+23. Civil Air Patrol License Plates - such plates shall be
+18
+19
+designed and issued to any person who is a member of the Civil Air
+19
+20
+Patrol. Such persons may apply for a Civil Air Patrol license plate
+20
+21
+for each vehicle with a rated carrying capacity of one (1) ton or
+21
+22
+less upon proof of membership in the Civil Air Patrol. The license
+22
+23
+plate shall be designed in consultation with the Civil Air Patrol;
+23
+24
+24
+Req. No. 98 Page 28
+
+1
+24. Ninety-Nines License Plates - such plates shall be designed
+1
+2
+and issued to members of the Ninety-Nines. Persons applying for
+2
+3
+such license plate must shall show proof of membership in the
+3
+4
+Ninety-Nines. The license plates shall be designed in consultation
+4
+5
+with the Ninety-Nines;
+5
+6
+25. Combat Infantryman Badge License Plates – such plates shall
+6
+7
+be designed to honor recipients of the Combat Infantryman Badge.
+7
+8
+The plate shall have the legend “Oklahoma OK”. Below the legend
+8
+9
+shall be the Combat Infantryman Badge and three numbers. Below the
+9
+10
+badge and the numbers shall be the words “Combat Infantryman Badge”.
+10
+11
+Such persons may apply for a Combat Infantryman Badge license plate
+11
+12
+for each vehicle with a rated carrying capacity of one (1) ton or
+12
+13
+less;
+13
+14
+26. Somalia Combat Veterans License Plates – such plates shall
+14
+15
+be designed and issued to any honorably discharged or present member
+15
+16
+of the United States Armed Forces who saw combat in the United
+16
+17
+Nations relief effort. Such persons may apply for a Somalia Combat
+17
+18
+Veteran Veterans license plate for each vehicle with a rated
+18
+19
+carrying capacity of one (1) ton or less;
+19
+20
+27. Police Chaplain License Plates – such plates shall be
+20
+21
+designed and issued to members of the International Conference of
+21
+22
+Police Chaplains (ICPC) who have completed the ICPC requirements for
+22
+23
+basic certification as a police chaplain. The license plates shall
+23
+24
+be designed in consultation with the ICPC;
+24
+Req. No. 98 Page 29
+
+1
+28. Joint Service Commendation Medal License Plates – such
+1
+2
+plates shall be designed and issued to any resident of this state
+2
+3
+who has been awarded the Joint Service Commendation Medal by the
+3
+4
+United States Secretary of Defense;
+4
+5
+29. Merchant Marine License Plates - such plates shall be
+5
+6
+designed, subject to criteria to be presented to Service Oklahoma by
+6
+7
+the Oklahoma Department of Veterans Affairs, and issued to any
+7
+8
+person who during combat was a member of the Merchant Marines Marine
+8
+9
+as certified by the Oklahoma Department of Veterans Affairs. Such
+9
+10
+license plate may be issued for each vehicle with a rated carrying
+10
+11
+capacity of one (1) ton or less;
+11
+12
+30. Legislative License Plates - such plates shall be designed
+12
+13
+for persons elected to the Oklahoma Legislature and shall designate
+13
+14
+the house of the Legislature in which the legislator serves and the
+14
+15
+district number;
+15
+16
+31. Disabled Veterans License Plates - such plates shall be
+16
+17
+designed for persons presenting proper certification from the United
+17
+18
+States Department of Veterans Affairs or the Armed Forces of the
+18
+19
+United States certifying such veteran has a service-connected
+19
+20
+disability rating of fifty percent (50%) or more, regardless of
+20
+21
+which agency pays the disability benefits, or that such veteran has
+21
+22
+been awarded a vehicle by the United States government or receives a
+22
+23
+grant from the United States Department of Veterans Affairs for the
+23
+24
+purchase of an automobile due to a service-connected disability
+24
+Req. No. 98 Page 30
+
+1
+rating or due to the loss of use of a limb or an eye. Such persons
+1
+2
+may apply to Service Oklahoma for a disabled veterans license plate
+2
+3
+or to a licensed operator for a regular license plate for no more
+3
+4
+than two vehicles with each vehicle having a rated carrying capacity
+4
+5
+of one (1) ton or less. The surviving spouse of any deceased
+5
+6
+disabled veteran, if the spouse has not since remarried, or if
+6
+7
+remarried, the remarriage is terminated by death, divorce, or
+7
+8
+annulment, or a surviving spouse in receipt of Dependency and
+8
+9
+Indemnity Compensation from the United States Department of Veterans
+9
+10
+Affairs, may apply for a disabled veterans license plate for one
+10
+11
+vehicle with a rated carrying capacity of one (1) ton or less. The
+11
+12
+fee provided by this section for the special license plate
+12
+13
+authorized by this paragraph shall be in addition to all other
+13
+14
+registration fees provided by law, except the registration fees
+14
+15
+levied by Section 1132 of this title. The total expense of this
+15
+16
+license plate shall not exceed Five Dollars ($5.00).
+16
+17
+If the person qualifies for a disabled veterans license plate
+17
+18
+and is also eligible for a physically disabled placard under the
+18
+19
+provisions of Section 15-112 of this title, the person shall be
+19
+20
+eligible to receive a disabled veterans license plate that also
+20
+21
+displays the international accessibility symbol, which is a stylized
+21
+22
+human figure in a wheelchair. Upon the death of the disabled
+22
+23
+veteran with a disabled veterans license plate with the
+23
+24
+24
+Req. No. 98 Page 31
+
+1
+international accessibility symbol, the plate shall be returned to
+1
+2
+Service Oklahoma;
+2
+3
+32. United States Air Force Association License Plates - such
+3
+4
+plates shall be designed for members of the United States Air Force
+4
+5
+and Space Forces Association. Persons applying for such license
+5
+6
+plate must shall show proof of membership in the Association. The
+6
+7
+license plates shall be designed in consultation with the
+7
+8
+Association;
+8
+9
+33. Oklahoma Military Academy Alumni License Plates - such
+9
+10
+plates shall be designed and issued to any resident of this state
+10
+11
+who is an alumnus of the Oklahoma Military Academy. Such persons
+11
+12
+may apply for an Oklahoma Military Academy Alumnus Alumni license
+12
+13
+plate for each vehicle with a rated carrying capacity of one (1) ton
+13
+14
+or less. The license plates shall be designed in consultation with
+14
+15
+the Oklahoma Military Academy and shall contain the shield of the
+15
+16
+Academy;
+16
+17
+34. Amateur Radio Operator License Plates – such plates shall
+17
+18
+be designed and issued to any person, holding a valid operator’s
+18
+19
+license, technician class or better, issued by the Federal
+19
+20
+Communications Commission, and who is also the owner of a motor
+20
+21
+vehicle currently registered in Oklahoma, in which has been
+21
+22
+installed amateur mobile transmitting and receiving equipment.
+22
+23
+Eligible persons shall be entitled to two special vehicle
+23
+24
+identification plates as herein provided. Application for such
+24
+Req. No. 98 Page 32
+
+1
+identification plates shall be on a form prescribed by Service
+1
+2
+Oklahoma and the plates issued to such applicant shall have stamped
+2
+3
+thereon the word “Oklahoma” and bear the official call letters of
+3
+4
+the radio station assigned by the Federal Communications Commission
+4
+5
+to the individual amateur operator thereof. All applications for
+5
+6
+such plates must shall be made to Service Oklahoma on or before the
+6
+7
+first day of October of any year for such plates for the following
+7
+8
+calendar year and must shall be accompanied by the fee required in
+8
+9
+this section together with a certificate, or such other evidence as
+9
+10
+Service Oklahoma may require, of proof that applicant has a valid
+10
+11
+technician class or better amateur operator’s license and proof of
+11
+12
+applicant’s ownership of a vehicle in which radio receiving and
+12
+13
+transmitting equipment is installed. Applicants shall only be
+13
+14
+entitled to one set of special identification plates in any one (1)
+14
+15
+year, and such calendar year shall be stamped thereon. The right to
+15
+16
+such special identification plates herein provided for shall
+16
+17
+continue until the amateur radio operator’s license of the person to
+17
+18
+whom such plates are issued expires or is revoked;
+18
+19
+35. American Legion License Plates - such plates shall be
+19
+20
+designed for members of the American Legion. Persons applying for
+20
+21
+such license plate must shall show proof of membership. The license
+21
+22
+plates shall be designed in consultation with the American Legion
+22
+23
+Department of Oklahoma;
+23
+24
+24
+Req. No. 98 Page 33
+
+1
+36. Deputy Sheriff License Plates - such plates shall be
+1
+2
+designed for any currently employed or retired county sheriff or
+2
+3
+deputy sheriff. County sheriffs or deputy sheriffs may apply for
+3
+4
+such plates for vehicles with a rated capacity of one (1) ton or
+4
+5
+less upon proof of employment by or retirement from a county
+5
+6
+sheriff’s office by either an identification card or letter from the
+6
+7
+county sheriff or a government-sponsored retirement board from which
+7
+8
+the county sheriff or deputy sheriff may be receiving a pension.
+8
+9
+Retirees who are eligible for such plates shall provide proof of
+9
+10
+eligibility upon initial application but shall not be required to
+10
+11
+provide proof of eligibility annually. The license plates shall be
+11
+12
+designed in consultation with the county sheriff offices of this
+12
+13
+state;
+13
+14
+37. Gold Star Surviving Spouse License Plates – such plates
+14
+15
+shall be designed to honor the surviving spouses and children of
+15
+16
+qualified veterans. As used in this paragraph, “qualified veteran”
+16
+17
+shall mean:
+17
+18
+a. any person honorably discharged from any branch of the
+18
+19
+United States Armed Forces or as a member of the
+19
+20
+Oklahoma National Guard, who died as a direct result
+20
+21
+of the performance of duties for any branch of the
+21
+22
+United States Armed Forces or Oklahoma National Guard
+22
+23
+while on active military duty, or
+23
+24
+24
+Req. No. 98 Page 34
+
+1
+b. any person honorably discharged from any branch of the
+1
+2
+United States Armed Forces or as a member of the
+2
+3
+Oklahoma National Guard, who died as a result of
+3
+4
+injury, illness or disease caused by the performance
+4
+5
+of such duties while on active duty, whether the death
+5
+6
+occurred while on active duty or after the honorable
+6
+7
+discharge of such person.
+7
+8
+The fee provided by this section for the special license plate
+8
+9
+authorized by this paragraph shall be in addition to all other
+9
+10
+registration fees provided by law, except the registration fees
+10
+11
+levied by Section 1132 of this title;
+11
+12
+38. Korea Defense Service Medal License Plates – such plates
+12
+13
+shall be designed and issued to any resident of this state who has
+13
+14
+been awarded the Korea Defense Service Medal by the United States
+14
+15
+Secretary of Defense. Such persons may apply for a Korea Defense
+15
+16
+Service Medal license plate for each vehicle with a rated carrying
+16
+17
+capacity of one (1) ton or less;
+17
+18
+39. 180th Infantry License Plates – such plates shall be
+18
+19
+designed for members and prior members of the 180th Infantry.
+19
+20
+Persons applying for such license plate must shall obtain and
+20
+21
+provide proof of their membership from the 180th Infantry
+21
+22
+Association. The license plates shall be designed in consultation
+22
+23
+with the 180th Infantry;
+23
+24
+24
+Req. No. 98 Page 35
+
+1
+40. Operation Iraqi Freedom Veteran License Plates – such
+1
+2
+plates shall be designed and issued to any honorably discharged or
+2
+3
+present member of the United States Armed Forces who served in
+3
+4
+Operation Iraqi Freedom. Such person may apply for an Operation
+4
+5
+Iraqi Freedom Veteran license plate for each vehicle with a rated
+5
+6
+carrying capacity of one (1) ton or less, or for a motorcycle;
+6
+7
+provided, the license plate for motorcycles may be of similar design
+7
+8
+to the license plate for motor vehicles or may be a new design in
+8
+9
+order to meet space requirements for a motorcycle license plate;
+9
+10
+41. United States Air Force Academy Alumni License Plates -
+10
+11
+such plates shall be designed and issued to any resident of this
+11
+12
+state who is an alumnus of the United States Air Force Academy.
+12
+13
+Such persons may apply for a United States Air Force Academy Alumnus
+13
+14
+Alumni license plate for each vehicle with a rated carrying capacity
+14
+15
+of one (1) ton or less;
+15
+16
+42. Operation Enduring Freedom Veteran License Plate – such
+16
+17
+plates shall be designed and issued to any honorably discharged or
+17
+18
+present member of the United States Armed Forces who served in
+18
+19
+Operation Enduring Freedom on or after September 11, 2001. The
+19
+20
+license plate shall be designed in consultation with the Military
+20
+21
+Department of the State of Oklahoma. Such person may apply for an
+21
+22
+Operation Enduring Freedom Veteran license plate for each vehicle
+22
+23
+with a rated carrying capacity of one (1) ton or less, or for a
+23
+24
+motorcycle; provided, the license plate for motorcycles may be of
+24
+Req. No. 98 Page 36
+
+1
+similar design to the license plate for motor vehicles or may be a
+1
+2
+new design in order to meet space requirements for a motorcycle
+2
+3
+license plate;
+3
+4
+43. Military Multi-Decoration License Plate – such plates shall
+4
+5
+be designed and issued to any honorably discharged or present member
+5
+6
+of the United States Armed Forces who qualifies for more than one
+6
+7
+military decoration license plate pursuant to the provisions of this
+7
+8
+section. Service Oklahoma shall develop and implement a system
+8
+9
+whereby the designs of the eligible license plates can be included
+9
+10
+together on a single license plate. Such person may apply for a
+10
+11
+Military Multi-Decoration license plate for each vehicle with a
+11
+12
+rated carrying capacity of one (1) ton or less;
+12
+13
+44. Global War on Terror Expeditionary License Plate – such
+13
+14
+plates shall be designed and issued to any honorably discharged or
+14
+15
+present member of the United States Armed Forces who has earned a
+15
+16
+Global War on Terror Expeditionary decoration Medal. The license
+16
+17
+plate shall be designed in consultation with the United States
+17
+18
+Institute of Heraldry and the Military Department of the State of
+18
+19
+Oklahoma. Such person may apply for a Global War on Terror
+19
+20
+Expeditionary license plate for each vehicle with a rated carrying
+20
+21
+capacity of one (1) ton or less;
+21
+22
+45. Legion of Merit Medal Recipient License Plates - such
+22
+23
+plates shall be designed for any resident of this state presenting
+23
+24
+proper certification from the United States Department of Veterans
+24
+Req. No. 98 Page 37
+
+1
+Affairs or the Armed Forces of the United States certifying that
+1
+2
+such resident has been awarded the Legion of Merit military
+2
+3
+decoration. Such persons may apply for a Legion of Merit recipient
+3
+4
+license plate for vehicles having a rated carrying capacity of one
+4
+5
+(1) ton or less. The license plate shall be designed in
+5
+6
+consultation with the Military Department of the State of Oklahoma;
+6
+7
+46. 1-179th License Plates - such plates shall be designed for
+7
+8
+members, prior members, and members of the household of a member or
+8
+9
+former member of the 1-179th Infantry. Persons applying for such
+9
+10
+license plate must shall obtain and provide proof of their
+10
+11
+membership association with the 1-179th Infantry Association. The
+11
+12
+license plate shall be designed in consultation with the 1-179th
+12
+13
+Infantry;
+13
+14
+47. 2-179th License Plates - such plates shall be designed for
+14
+15
+members, prior members, and members of the household of a member or
+15
+16
+former member of the 2-179th Infantry. Persons applying for such
+16
+17
+license plate must shall obtain and provide proof of their
+17
+18
+membership association with the 2-179th Infantry Association. The
+18
+19
+license plate shall be designed in consultation with the 2-179th
+19
+20
+Infantry;
+20
+21
+48. Combat Action Ribbon Recipient License Plates - such plates
+21
+22
+shall be designed to honor recipients of the Combat Action Ribbon
+22
+23
+who present proper certification from the United States Department
+23
+24
+of the Navy. The license plate shall include the Combat Action
+24
+Req. No. 98 Page 38
+
+1
+Ribbon earned by the recipient. Such persons may apply for a Combat
+1
+2
+Action Ribbon Recipient license plate for vehicles having a rated
+2
+3
+carrying capacity of one (1) ton or less;
+3
+4
+49. Oklahoma Submarine Veterans License Plate – such plates
+4
+5
+shall be designed for any resident of this state who is a United
+5
+6
+States submarine veteran and presents either a Department of Defense
+6
+7
+form 214 or other documentation certifying such service. Such
+7
+8
+persons may apply for an Oklahoma Submarine Veterans license plate
+8
+9
+for vehicles having a rated capacity of one (1) ton or less. The
+9
+10
+license plate design shall include both gold and silver dolphins to
+10
+11
+represent both officer and enlisted service members;
+11
+12
+50. United States Navy Seabees and Civil Engineer Corps License
+12
+13
+Plate – such plates shall be designed and issued to any honorably
+13
+14
+discharged or present member of the United States Navy Seabees or
+14
+15
+Civil Engineer Corps. Such persons may apply for a United States
+15
+16
+Navy Seabees and Civil Engineer Corps license plate for vehicles
+16
+17
+having a rated carrying capacity of one (1) ton or less. The
+17
+18
+license plate shall be designed in consultation with the Military
+18
+19
+Department of the State of Oklahoma;
+19
+20
+51. Combat Action Badge Recipient License Plate - such plates
+20
+21
+shall be designed to honor recipients of the Combat Action Badge who
+21
+22
+present proper certification from the United States Army. The
+22
+23
+license plate shall include the Combat Action Badge earned by the
+23
+24
+recipient. Such persons may apply for a Combat Action Badge
+24
+Req. No. 98 Page 39
+
+1
+Recipient license plate for vehicles having a rated carrying
+1
+2
+capacity of one (1) ton or less, or for a motorcycle; provided, the
+2
+3
+license plate for motorcycles may be of similar design to the
+3
+4
+license plate for motor vehicles or may be a new design in order to
+4
+5
+meet space requirements for a motorcycle license plate;
+5
+6
+52. Iraq Combat Veteran License Plate – such plates shall be
+6
+7
+designed and issued to any honorably discharged or present member of
+7
+8
+the United States Armed Forces who saw combat in Operation Iraqi
+8
+9
+Freedom. Such persons may apply for an Iraq Combat Veteran license
+9
+10
+plate for each vehicle with a rated carrying capacity of one (1) ton
+10
+11
+or less, or for a motorcycle; provided, the license plate for
+11
+12
+motorcycles may be of similar design to the license plate for motor
+12
+13
+vehicles or may be a new design in order to meet space requirements
+13
+14
+for a motorcycle license plate;
+14
+15
+53. Afghanistan Combat Veteran License Plate – such plates
+15
+16
+shall be designed and issued to any honorably discharged or present
+16
+17
+member of the United States Armed Forces who saw combat in Operation
+17
+18
+Enduring Freedom. Such persons may apply for an Afghanistan Combat
+18
+19
+Veteran license plate for each vehicle with a rated carrying
+19
+20
+capacity of one (1) ton or less, or for a motorcycle; provided, the
+20
+21
+license plate for motorcycles may be of similar design to the
+21
+22
+license plate for motor vehicles or may be a new design in order to
+22
+23
+meet space requirements for a motorcycle license plate;
+23
+24
+24
+Req. No. 98 Page 40
+
+1
+54. Special Forces Association License Plates – such plates
+1
+2
+shall be designed and issued to any honorably discharged or present
+2
+3
+member of the United States Army Special Forces qualified and
+3
+4
+authorized to wear upon the person’s United States military uniform
+4
+5
+the Army Special Forces Tab. Persons applying for the Special
+5
+6
+Forces Association license plate must shall provide a copy of the
+6
+7
+orders awarding the Special Forces Tab or authorizing its wear upon
+7
+8
+a United States military uniform. The license plate shall be
+8
+9
+designed in consultation with the Special Forces Association,
+9
+10
+Chapter 32-50. Service Oklahoma shall produce up to two distinct
+10
+11
+designs for the Special Forces Association license plate. Qualified
+11
+12
+persons may select one design at the time of application. The
+12
+13
+plates shall be issued to any qualified person in any combination of
+13
+14
+numbers and letters from one to a maximum of seven, as for
+14
+15
+personalized license plates;
+15
+16
+55. Veterans of the United States Armed Forces License Plates –
+16
+17
+such plates shall be designed for veterans of the United States
+17
+18
+Armed Forces, and shall identify the branch of service, carry the
+18
+19
+emblem and name of either the Army, Navy, Air Force, Marines or
+19
+20
+Coast Guard, according to the branch of service to which the member
+20
+21
+belonged, and shall reflect veteran status. Former members who have
+21
+22
+been dishonorably discharged shall not be eligible for such plates.
+22
+23
+Persons applying for such license plates must shall show proof of
+23
+24
+past military service by presenting a valid United States Department
+24
+Req. No. 98 Page 41
+
+1
+of Defense Form (DD)214 upon initial application but shall not be
+1
+2
+required to provide proof of eligibility annually;
+2
+3
+56. Navy Chief License Plates - such plates shall be designed
+3
+4
+and issued to any resident of this state who has achieved the rank
+4
+5
+of E7 through E9 in the United States Navy and presents proper
+5
+6
+certification that the resident has achieved such rank and was
+6
+7
+either honorably discharged or is an active or retired member of the
+7
+8
+United States Navy. Such persons may apply for a Navy Chief license
+8
+9
+plate for vehicles having a rated carrying capacity of one (1) ton
+9
+10
+or less, or for a motorcycle; provided, the license plate for
+10
+11
+motorcycles may be of similar design to the license plate for motor
+11
+12
+vehicles or may be a new design in order to meet space requirements
+12
+13
+for a motorcycle license plate;
+13
+14
+57. Air Medal License Plate – such plates shall be designed and
+14
+15
+issued to any resident of this state who has earned the Air Medal
+15
+16
+and presents proper certification that the resident has been awarded
+16
+17
+such medal. The license plate shall include an image of the Air
+17
+18
+Medal earned by the recipient. Such persons may apply for an Air
+18
+19
+Medal license plate for vehicles having a rated carrying capacity of
+19
+20
+one (1) ton or less, or for a motorcycle; provided, the license
+20
+21
+plate for motorcycles may be of similar design to the license plate
+21
+22
+for motor vehicles or may be a new design in order to meet space
+22
+23
+requirements for a motorcycle license plate;
+23
+24
+24
+Req. No. 98 Page 42
+
+1
+58. a. U.S. Army Ranger License Plate – such plates shall be
+1
+2
+designed and issued to any resident of this state who
+2
+3
+is an active, retired, or honorably discharged member
+3
+4
+of a U.S. Army Ranger unit, or who is a graduate of
+4
+5
+the U.S. Army Ranger School. Persons applying for the
+5
+6
+U.S. Army Ranger License Plate shall provide military
+6
+7
+orders or official documentation proving the
+7
+8
+applicant’s eligibility, including:
+8
+9
+(1) military orders detailing a past or current
+9
+10
+assignment to a U.S. Army Ranger unit,
+10
+11
+(2) military orders awarding the Ranger Tab
+11
+12
+authorized by the U.S. Army,
+12
+13
+(3) certificate of release or discharge from active
+13
+14
+duty, DD Form 214, or report of separation and
+14
+15
+record of service, NGB form 22, indicating the
+15
+16
+awarding of the Ranger Tab, or
+16
+17
+(4) diploma issued to the applicant from the U.S.
+17
+18
+Army Ranger School.
+18
+19
+b. In addition to the documentation listed above, an
+19
+20
+active military member shall present a valid military
+20
+21
+identification card or a document that shows
+21
+22
+sufficient proof that the applicant is an active
+22
+23
+member of the military. A retired or honorably
+23
+24
+discharged member of the military shall present:
+24
+Req. No. 98 Page 43
+
+1
+(1) a certified copy of the member’s release or
+1
+2
+discharge from active duty, DD Form 214,
+2
+3
+honorable discharge certificate, United States
+3
+4
+Department of Defense Form 256, or report of
+4
+5
+separation and record of service, NGB form 22,
+5
+6
+which has an honorable discharge
+6
+7
+characterization, or
+7
+8
+(2) a valid form DD2 (retired) military
+8
+9
+identification card. Such persons may apply for
+9
+10
+a U.S. Army Ranger License Plate for vehicles
+10
+11
+having a rated carrying capacity of one (1) ton
+11
+12
+or less, or for a motorcycle; provided, the
+12
+13
+license plate for motorcycles may be of similar
+13
+14
+design to the license plate for motor vehicles or
+14
+15
+may be a new design in order to meet space
+15
+16
+requirements for a motorcycle license plate. The
+16
+17
+license plate shall be designed in consultation
+17
+18
+with the Military Department of the State of
+18
+19
+Oklahoma;
+19
+20
+59. 45th Infantry Brigade Combat Team License Plate - such
+20
+21
+plates shall be designed for members, former members, and members of
+21
+22
+the household of a member or former member of the 45th Infantry
+22
+23
+Brigade Combat Team. Persons applying for such license plate shall
+23
+24
+obtain and provide suitable proof of their membership association
+24
+Req. No. 98 Page 44
+
+1
+with the 45th Infantry Brigade Combat Team. Such persons may apply
+1
+2
+for a 45th Infantry Brigade Combat Team License Plate for vehicles
+2
+3
+having a rated carrying capacity of one (1) ton or less, or for a
+3
+4
+motorcycle; provided, the license plate for motorcycles may be of
+4
+5
+similar design to the license plate for motor vehicles or may be a
+5
+6
+new design in order to meet space requirements for a motorcycle
+6
+7
+license plate. The license plate shall be designed in consultation
+7
+8
+with the Military Department of the State of Oklahoma; and
+8
+9
+60. Meritorious Service Medal License Plate - such plates shall
+9
+10
+be designed and issued to any resident of this state who has earned
+10
+11
+the Meritorious Service Medal and presents proper certification that
+11
+12
+the resident has been awarded such medal. The license plate shall
+12
+13
+include an image of the Meritorious Service Medal earned by the
+13
+14
+recipient. Such persons may apply for a Meritorious Service Medal
+14
+15
+license plate for vehicles having a rated carrying capacity of one
+15
+16
+(1) ton or less, or for a motorcycle; provided, the license plate
+16
+17
+for motorcycles may be of similar design to the license plate for
+17
+18
+motor vehicles or may be a new design in order to meet space
+18
+19
+requirements for a motorcycle license plate.
+19
+20
+C. Unless otherwise provided by this section, the fee for such
+20
+21
+plates shall be Eight Dollars ($8.00) and shall be in addition to
+21
+22
+all other registration fees provided by the Oklahoma Vehicle License
+22
+23
+and Registration Act. Until December 31, 2022, such fees shall be
+23
+24
+deposited in the Oklahoma Tax Commission Reimbursement Fund to be
+24
+Req. No. 98 Page 45
+
+1
+used for the administration of the Oklahoma Vehicle License and
+1
+2
+Registration Act. Beginning January 1, 2023, such fees shall be
+2
+3
+deposited by Service Oklahoma in the Service Oklahoma Reimbursement
+3
+4
+Fund to be used for the administration of the Oklahoma Vehicle
+4
+5
+License and Registration Act.
+5
+6
+D. 1. Any individual issued at least one of the special
+6
+7
+license plates provided for in paragraphs 1, 2, 3, 4, 5, 6, 7, 8, 9,
+7
+8
+10, 11, 12, 13, 14, 16, 17, 20, 21, 23, 25, 26, 28, 31, 32, 33, 35,
+8
+9
+37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53,
+9
+10
+54, 55, 56, 57, 58, 59, and 60 of subsection B of this section, and
+10
+11
+in paragraphs 19 and 39 of subsection B of Section 1135.3 of this
+11
+12
+title, may obtain and maintain an additional standard license plate
+12
+13
+for a motor vehicle bearing such special license plate. Both plates
+13
+14
+issued to the individual shall be considered valid and current, and
+14
+15
+a registrant possessing both plates may choose to display either the
+15
+16
+special license plate or standard license plate on the motor vehicle
+16
+17
+at any time. No individual shall be required to demonstrate,
+17
+18
+document, or establish the existence of a specific threat to
+18
+19
+personal safety as a condition for obtaining, maintaining, or
+19
+20
+displaying either license plate authorized by this subsection.
+20
+21
+Display of either plate on the vehicle shall be considered valid,
+21
+22
+provided that such display conforms to the requirements of Section
+22
+23
+1113 of this title. Service Oklahoma shall electronically associate
+23
+24
+both license plates with the same vehicle identification number and
+24
+Req. No. 98 Page 46
+
+1
+registration record. While both plates are valid and current,
+1
+2
+Service Oklahoma shall identify each plate as valid and current for
+2
+3
+that vehicle in registration records provided to law enforcement
+3
+4
+agencies. The additional standard license plate shall not be
+4
+5
+transferred to any other person but shall be removed from the
+5
+6
+vehicle upon transfer of ownership and retained. The additional
+6
+7
+standard license plate may then be used on another vehicle but only
+7
+8
+after such other vehicle has been registered for the current year
+8
+9
+and the individual has notified Service Oklahoma that he or she
+9
+10
+intends to maintain a special license plate and additional standard
+10
+11
+license plate for such other vehicle.
+11
+12
+2. Service Oklahoma shall charge a one-time administrative fee
+12
+13
+for the initial issuance of the additional standard license plate.
+13
+14
+The fee shall not exceed the lesser of the actual cost of
+14
+15
+manufacturing, issuing, and administering the additional plate or
+15
+16
+Fifteen Dollars ($15.00). No additional annual motor vehicle
+16
+17
+registration fee shall be charged for the additional plate.
+17
+18
+3. Service Oklahoma shall charge any individual requesting an
+18
+19
+additional standard license plate, as provided in paragraph 1 of
+19
+20
+this subsection, an administrative fee to cover the cost of
+20
+21
+manufacturing, issuing, and administering the additional standard
+21
+22
+license plate. This shall not be construed as authorizing Service
+22
+23
+Oklahoma to charge an individual requesting such for an additional
+23
+24
+annual motor vehicle registration fee.
+24
+Req. No. 98 Page 47
+
+1
+4. Service Oklahoma shall have the authority to promulgate
+1
+2
+rules to effectuate the provisions of this subsection.
+2
+3
+SECTION 3. It being immediately necessary for the preservation
+3
+4
+of the public peace, health or safety, an emergency is hereby
+4
+5
+declared to exist, by reason whereof this act shall take effect and
+5
+6
+be in full force from and after its passage and approval.
+6
+7
+7
+8
+61-1-98 MSBB 12/30/2026 3:31:40 PM
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 98 Page 48

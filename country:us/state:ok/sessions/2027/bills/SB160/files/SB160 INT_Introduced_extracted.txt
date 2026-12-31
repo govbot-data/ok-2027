@@ -1,0 +1,133 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 160 By: Hicks
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to the state Medicaid program;
+7
+prohibiting certain condition of prior authorization
+8
+approval; requiring the Oklahoma Health Care
+8
+Authority to seek certain federal approval; directing
+9
+promulgation of rules; providing for codification;
+9
+and providing an effective date.
+10
+10
+11
+11
+12
+12
+13
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+13
+14
+SECTION 1. NEW LAW A new section of law to be codified
+14
+15
+in the Oklahoma Statutes as Section 5009.6A of Title 63, unless
+15
+16
+there is created a duplication in numbering, reads as follows:
+16
+17
+A. The Oklahoma Health Care Authority or a contracted entity
+17
+18
+shall not require insulin therapy as a condition of prior
+18
+19
+authorization approval for continuous glucose monitoring for a
+19
+20
+Medicaid member with gestational diabetes.
+20
+21
+B. The Authority shall seek any federal approval necessary to
+21
+22
+implement subsection A of this section.
+22
+23
+C. The Oklahoma Health Care Authority Board shall promulgate
+23
+24
+rules as necessary to implement subsection A of this section.
+24
+Req. No. 1310 Page 1
+
+1
+SECTION 2. This act shall become effective November 1, 2027.
+1
+2
+2
+3
+61-1-1310 DC 12/30/2026 10:40:06 AM
+3
+4
+4
+5
+5
+6
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1310 Page 2

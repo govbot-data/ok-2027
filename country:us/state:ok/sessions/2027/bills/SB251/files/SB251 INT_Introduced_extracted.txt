@@ -1,0 +1,358 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 251 By: Thompson
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to rebate incentives; amending
+7
+Section 1, Chapter 348, O.S.L. 2025, as amended by
+8
+Section 1, Chapter 33, O.S.L. 2026 (74 O.S. Supp.
+8
+2026, Section 5091), which relates to the research
+9
+and development rebate program; requiring all income
+9
+and interest derived from deposits to the Oklahoma
+10
+Research and Development Rebate Fund be credited to
+10
+the fund; making an appropriation to the Oklahoma
+11
+Department of Commerce for deposit to the Oklahoma
+11
+Research and Development Rebate Fund; providing an
+12
+effective date; and declaring an emergency.
+12
+13
+13
+14
+14
+15
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+15
+16
+SECTION 1. AMENDATORY Section 1, Chapter 348, O.S.L.
+16
+17
+2025, as amended by Section 1, Chapter 33, O.S.L. 2026 (74 O.S.
+17
+18
+Supp. 2026, Section 5091), is amended to read as follows:
+18
+19
+Section 5091. A. As used in this section:
+19
+20
+1. “Qualified research expenditures” means research and
+20
+21
+development expenses occurring in the state that follow generally
+21
+22
+accepted accounting principles established by the Financial
+22
+23
+Accounting Standards Board; and
+23
+24
+24
+Req. No. 334 Page 1
+
+1
+2. “Research and development” has the same meaning as defined
+1
+2
+by the Financial Accounting Standards Board in the Accounting
+2
+3
+Standards Codification. Research and development does not include:
+3
+4
+a. routine product testing or quality control,
+4
+5
+b. management or market research,
+5
+6
+c. literary or artistic projects including films or
+6
+7
+publications,
+7
+8
+d. exploration for natural resources,
+8
+9
+e. software or computer systems integration, or
+9
+10
+f. application of existing knowledge and processes to
+10
+11
+architectural or civil engineering projects.
+11
+12
+B. There is hereby created in the State Treasury a revolving
+12
+13
+fund for the Oklahoma Department of Commerce to be designated the
+13
+14
+“Oklahoma Research and Development Rebate Fund”. The fund shall be
+14
+15
+a continuing fund, not subject to fiscal year limitations, and shall
+15
+16
+consist of all monies appropriated to the Department that are
+16
+17
+designated for deposit in the fund. Monies appropriated to this
+17
+18
+fund shall be expended to reimburse qualifying establishments for
+18
+19
+qualified research expenditures. All interest and income derived
+19
+20
+from deposits to this fund shall be credited to the fund.
+20
+21
+C. There is hereby created a research and development rebate
+21
+22
+program for the cost of qualified research expenditures by
+22
+23
+establishments.
+23
+24
+24
+Req. No. 334 Page 2
+
+1
+D. The investment rebate program shall be administered by the
+1
+2
+Oklahoma Department of Commerce.
+2
+3
+E. To be eligible for consideration for a research and
+3
+4
+development rebate payment awarded under the provisions of this
+4
+5
+section, the establishment shall:
+5
+6
+1. Submit an application and documentation to the Department,
+6
+7
+as required by the Department;
+7
+8
+2. Provide documentation as required by the Department to
+8
+9
+determine that the research and development expenditures occurred
+9
+10
+within this state; and
+10
+11
+3. Have filed all Oklahoma tax returns as required by law.
+11
+12
+F. Claims for rebate approved by the Department shall be equal
+12
+13
+to five percent (5%) of qualified research expenditures of the
+13
+14
+establishment. A rebate amount may increase by two percent (2%)
+14
+15
+when the establishment partners with an institution of higher
+15
+16
+education in the state.
+16
+17
+G. Claims for rebate approved by the Department shall be paid
+17
+18
+in the order that they are received. Total claims approved for
+18
+19
+rebate shall not exceed the balance of the Oklahoma Research and
+19
+20
+Development Rebate Fund. In no event shall claims approved for
+20
+21
+rebate exceed Twenty Million Dollars ($20,000,000.00) in any fiscal
+21
+22
+year.
+22
+23
+H. If the amount of a claim exceeds the amount available in the
+23
+24
+Oklahoma Research and Development Rebate Fund or the fiscal year
+24
+Req. No. 334 Page 3
+
+1
+limitation provided in subsection G of this section, the payment may
+1
+2
+be made in a prorated amount. Claims for rebate not approved by the
+2
+3
+Department due to the limitations provided in subsection G of this
+3
+4
+section may be approved and paid in subsequent fiscal years.
+4
+5
+I. The Oklahoma Department of Commerce shall promulgate rules
+5
+6
+to effectuate the provisions of this section, including an annual
+6
+7
+application process.
+7
+8
+J. The Department shall be the determiner for qualification of
+8
+9
+expenses and activities associated with the research and development
+9
+10
+rebate.
+10
+11
+K. The Department shall annually publish on its website
+11
+12
+information detailing the return on investment of this rebate to the
+12
+13
+state, including, but not limited to, establishments receiving the
+13
+14
+rebate, the project, the industry of the establishment, and
+14
+15
+institution of higher education information partnered with the
+15
+16
+establishment if applicable.
+16
+17
+SECTION 2. There is hereby appropriated to the Oklahoma
+17
+18
+Department of Commerce from any monies not otherwise appropriated
+18
+19
+from the General Revenue Fund of the State Treasury for the fiscal
+19
+20
+year ending June 30, 2026, the sum of Ninety-five Million Dollars
+20
+21
+($95,000,000.00) for deposit in the Oklahoma Research and
+21
+22
+Development Rebate Fund.
+22
+23
+SECTION 3. This act shall become effective July 1, 2027.
+23
+24
+24
+Req. No. 334 Page 4
+
+1
+SECTION 4. It being immediately necessary for the preservation
+1
+2
+of the public peace, health or safety, an emergency is hereby
+2
+3
+declared to exist, by reason whereof this act shall take effect and
+3
+4
+be in full force from and after its passage and approval.
+4
+5
+5
+6
+61-1-334 QD 12/31/2026 3:22:20 AM
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 334 Page 5

@@ -1,0 +1,359 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 211 By: Nice
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to voter registration; amending 26
+7
+O.S. 2021, Sections 4-101, as last amended by Section
+8
+1, Chapter 331, O.S.L. 2026, 4-103.1, as amended by
+8
+Section 14, Chapter 282, O.S.L. 2022, and 4-119 (26
+9
+O.S. Supp. 2026, Sections 4-101 and 4-103.1), which
+9
+relate to voter registration; permitting qualified
+10
+electors to register to vote up to and including on
+10
+the day of an election; updating statutory
+11
+references; repealing 26 O.S. 2021, Section 4-110.1,
+11
+as amended by Section 17, Chapter 282, O.S.L. 2022
+12
+(26 O.S. Supp. 2026, Section 4-110.1), which relates
+12
+to voter registration applications; and providing an
+13
+effective date.
+13
+14
+14
+15
+15
+16
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+16
+17
+SECTION 1. AMENDATORY 26 O.S. 2021, Section 4-101, as
+17
+18
+last amended by Section 1, Chapter 331, O.S.L. 2026 (26 O.S. Supp.
+18
+19
+2026, Section 4-101), is amended to read as follows:
+19
+20
+Section 4-101. Every person who is a qualified elector as
+20
+21
+defined by Section 1 of Article III of the Oklahoma Constitution
+21
+22
+shall be entitled to become a registered voter in the precinct of
+22
+23
+his or her residence, and shall be entitled to register in person up
+23
+24
+24
+Req. No. 1186 Page 1
+
+1
+to and including on the day of the election at a polling place, with
+1
+2
+the following conditions:
+2
+3
+1. Persons convicted of a felony shall be eligible to register
+3
+4
+to vote when:
+4
+5
+a. they have completed any term of incarceration, parole
+5
+6
+or supervision, or completed any period of probation
+6
+7
+ordered by any court for the felony conviction,
+7
+8
+b. they are not currently on parole, supervision, or
+8
+9
+probation for the felony conviction, and
+9
+10
+c. they are not currently incarcerated, on parole, on
+10
+11
+supervision, or on probation for any other felony
+11
+12
+conviction;
+12
+13
+2. Any person convicted of a felony who has received a
+13
+14
+commutation or pardon for the felony offense shall be eligible to
+14
+15
+vote if he or she is not currently incarcerated, on parole, on
+15
+16
+supervision, or on probation for another felony conviction; and
+16
+17
+3. Any person who has been adjudged to be an incapacitated
+17
+18
+person as such term is defined by Section 1-111 of Title 30 of the
+18
+19
+Oklahoma Statutes shall be ineligible to register to vote. When
+19
+20
+such incapacitated person has been adjudged to be no longer
+20
+21
+incapacitated, such person shall be eligible to become a registered
+21
+22
+voter. The provisions of this paragraph shall not prohibit any
+22
+23
+person adjudged to be a partially incapacitated person as such term
+23
+24
+is defined by Section 1-111 of Title 30 of the Oklahoma Statutes
+24
+Req. No. 1186 Page 2
+
+1
+from being eligible to register to vote unless the order adjudging
+1
+2
+the person to be partially incapacitated restricts such person from
+2
+3
+being eligible to register to vote.
+3
+4
+SECTION 2. AMENDATORY 26 O.S. 2021, Section 4-103.1, as
+4
+5
+amended by Section 14, Chapter 282, O.S.L. 2022 (26 O.S. Supp. 2026,
+5
+6
+Section 4-103.1), is amended to read as follows:
+6
+7
+Section 4-103.1. A. A qualified elector may apply to register
+7
+8
+to vote or update a registration to vote by:
+8
+9
+1. Delivering by mail or otherwise a completed voter
+9
+10
+registration application to the State Election Board or any county
+10
+11
+election board;
+11
+12
+2. Completing a voter registration application in person with
+12
+13
+any official of an agency described in Section 4-109.2 of this
+13
+14
+title;
+14
+15
+3. Completing a voter registration application in person as
+15
+16
+part of an application for issuance, renewal or change of address
+16
+17
+for a driver license or issuance of a state identification card
+17
+18
+issued pursuant to Section Sections 6-105 and 6-105.3 of Title 47 of
+18
+19
+the Oklahoma Statutes with a designated representative of Service
+19
+20
+Oklahoma; or
+20
+21
+4. Completing a voter registration application electronically
+21
+22
+as provided in Section 4-109.4 of this title; or
+22
+23
+23
+24
+24
+Req. No. 1186 Page 3
+
+1
+5. Completing a voter registration application in person at a
+1
+2
+polling place in the precinct of his or her residence up to and
+2
+3
+including on the day of an election.
+3
+4
+B. The secretary of the county election board for the county of
+4
+5
+the applicant’s residence shall send to each applicant by
+5
+6
+nonforwardable, first-class United States mail a notice of the
+6
+7
+disposition of the application. Notice mailing costs shall be paid
+7
+8
+by the county. Provided, the Secretary of the State Election Board
+8
+9
+may authorize such notices to be sent by electronic means for voter
+9
+10
+registration applications submitted electronically, or on the day of
+10
+11
+an election.
+11
+12
+SECTION 3. AMENDATORY 26 O.S. 2021, Section 4-119, is
+12
+13
+amended to read as follows:
+13
+14
+Section 4-119. Any registered voter may make application under
+14
+15
+oath to change political affiliation by executing a form prescribed
+15
+16
+by the Secretary of the State Election Board at any time. The
+16
+17
+county election board secretary in the applicant’s county of
+17
+18
+residence shall process and approve any such application for
+18
+19
+political affiliation change upon receipt, except as provided in
+19
+20
+Section 4-110.1 of this title and except during the period from
+20
+21
+April 1 through August 31, inclusive, in any even-numbered year.
+21
+22
+The secretary shall process and approve such applications for change
+22
+23
+of political affiliation received or postmarked from April 1 through
+23
+24
+August 31 in any even-numbered year after August 31.
+24
+Req. No. 1186 Page 4
+
+1
+SECTION 4. REPEALER 26 O.S. 2021, Section 4-110.1, as
+1
+2
+amended by Section 17, Chapter 282, O.S.L. 2022 (26 O.S. Supp. 2026,
+2
+3
+Section 4-110.1), is hereby repealed.
+3
+4
+SECTION 5. This act shall become effective November 1, 2027.
+4
+5
+5
+6
+61-1-1186 BRC 12/30/2026 3:09:22 PM
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1186 Page 5

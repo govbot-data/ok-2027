@@ -1,0 +1,433 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 203 By: Stanley
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to employee leave; defining terms;
+7
+requiring employers with certain number of employees
+8
+provide neonatal intensive care unit (NICU) leave;
+8
+permitting employers to require certain verification;
+9
+prohibiting employers from requiring employees to use
+9
+certain leave; providing permissible uses of NICU
+10
+leave; requiring employer maintain certain employee
+10
+benefits during NICU leave; directing employer to
+11
+take certain actions upon employee completion of NICU
+11
+leave; allowing the Department of Labor to promulgate
+12
+rules for the enforcement of this act; establishing
+12
+certain forms of relief; providing for codification;
+13
+and providing an effective date.
+13
+14
+14
+15
+15
+16
+16
+17
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+17
+18
+SECTION 1. NEW LAW A new section of law to be codified
+18
+19
+in the Oklahoma Statutes as Section 160.1 of Title 40, unless there
+19
+20
+is created a duplication in numbering, reads as follows:
+20
+21
+A. As used in this act:
+21
+22
+1. “Child” means a biological, adopted, or foster child,
+22
+23
+stepchild, legal ward, or a child of a person serving as a legal
+23
+24
+guardian;
+24
+Req. No. 307 Page 1
+
+1
+2. “Department” means the Department of Labor;
+1
+2
+3. “Employee” means any person employed by an employer;
+2
+3
+4. “Employer” means any individual, partnership, association,
+3
+4
+corporation, business trust, or any person or group of persons
+4
+5
+hiring fewer than fifty full-time employees in this state, but shall
+5
+6
+not include the United States government;
+6
+7
+5. “Neonatal intensive care unit” or “NICU” means a hospital
+7
+8
+unit providing specialized medical treatment and care to premature,
+8
+9
+critically ill, or medically fragile newborn infants; and
+9
+10
+6. “NICU leave” means unpaid, job-protected leave provided
+10
+11
+pursuant to this act.
+11
+12
+B. An employer operating in this state with fewer than fifty
+12
+13
+employees shall provide at least ten (10) workdays of unpaid NICU
+13
+14
+leave to their employees. Leave may be taken continuously or
+14
+15
+intermittently at the election of the employee. An employer may
+15
+16
+require intermittent leave to be taken in minimum increments of not
+16
+17
+more than two (2) hours.
+17
+18
+C. An employer may require reasonable verification that:
+18
+19
+1. The employee’s child was admitted to a neonatal intensive
+19
+20
+care unit; and
+20
+21
+2. The duration of the child’s NICU stay supports the amount of
+21
+22
+leave requested pursuant to the provisions of this section.
+22
+23
+An employer shall not require disclosure of a diagnosis,
+23
+24
+treatment information, medical records, or other confidential
+24
+Req. No. 307 Page 2
+
+1
+medical information beyond that reasonably necessary to verify
+1
+2
+eligibility for leave under this act. Documentation obtained
+2
+3
+pursuant to this subsection shall be maintained as confidential and
+3
+4
+shall not be disclosed except as required by law.
+4
+5
+D. NICU leave provided pursuant to subsection B of this section
+5
+6
+is a separate leave entitlement and shall be in addition to leave
+6
+7
+otherwise available to an employee under federal or state law, a
+7
+8
+collective bargaining agreement, or an employer benefit program or
+8
+9
+policy. An employee may use any NICU leave available under
+9
+10
+subsection B of this section after completion of leave provided
+10
+11
+under the federal Family and Medical Leave Act of 1993.
+11
+12
+E. An employer shall not require an employee to use or exhaust
+12
+13
+accrued vacation leave, sick leave, paid time off, parental leave,
+13
+14
+family leave, medical leave, personal leave, or any other paid or
+14
+15
+unpaid leave before the employee may use NICU leave. An employee
+15
+16
+may elect to use other available paid or unpaid leave before
+16
+17
+beginning NICU leave. Leave used before NICU leave shall not reduce
+17
+18
+the employee’s entitlement to NICU leave.
+18
+19
+F. If a child is no longer a patient in a neonatal intensive
+19
+20
+care unit, an employer shall not prohibit an employee from using
+20
+21
+NICU leave otherwise available under this act if:
+21
+22
+1. The leave is requested as a result of that child’s NICU
+22
+23
+admission; and
+23
+24
+24
+Req. No. 307 Page 3
+
+1
+2. The employee delayed commencement of NICU leave because the
+1
+2
+employee opted to use leave made available under federal or state
+2
+3
+law, a collective bargaining agreement, or an employer policy or
+3
+4
+benefit plan.
+4
+5
+G. Nothing in this act shall be construed to reduce, limit, or
+5
+6
+supersede any greater leave right or employment protection available
+6
+7
+to an employee under federal or state law, a collective bargaining
+7
+8
+agreement, or an employer policy or benefit plan.
+8
+9
+H. Nothing in this act shall prohibit an employer from adopting
+9
+10
+or maintaining a NICU leave policy that provides greater benefits or
+10
+11
+protections than those required by this act.
+11
+12
+SECTION 2. NEW LAW A new section of law to be codified
+12
+13
+in the Oklahoma Statutes as Section 160.2 of Title 40, unless there
+13
+14
+is created a duplication in numbering, reads as follows:
+14
+15
+A. An employee shall not lose employment benefits accrued
+15
+16
+before the commencement of neonatal intensive care unit (NICU)
+16
+17
+leave.
+17
+18
+B. During NICU leave, an employer shall maintain health
+18
+19
+insurance coverage for the employee under the same terms and
+19
+20
+conditions that would have applied had the employee continued
+20
+21
+working. Nothing in this subsection shall require an employer to
+21
+22
+pay an employee contribution toward health insurance that the
+22
+23
+employee would otherwise have been responsible for paying.
+23
+24
+24
+Req. No. 307 Page 4
+
+1
+C. An employer shall not require an employee taking NICU leave
+1
+2
+to locate or provide a replacement worker as a condition of taking
+2
+3
+leave.
+3
+4
+D. Upon completion of leave taken pursuant to Section 1 of this
+4
+5
+act, an employee shall be restored to:
+5
+6
+1. The position held by the employee when leave began; or
+6
+7
+2. A substantially equivalent position of equivalent pay,
+7
+8
+benefits, seniority, and other terms and conditions of employment.
+8
+9
+SECTION 3. NEW LAW A new section of law to be codified
+9
+10
+in the Oklahoma Statutes as Section 160.3 of Title 40, unless there
+10
+11
+is created a duplication in numbering, reads as follows:
+11
+12
+A. The Department of Labor shall promulgate rules to administer
+12
+13
+and enforce the provisions of this act.
+13
+14
+B. The Department shall receive and investigate complaints
+14
+15
+alleging violations of this act and may seek appropriate relief on
+15
+16
+behalf of an affected employee. The Department may order
+16
+17
+appropriate relief that shall include, but not be limited to:
+17
+18
+1. Reinstatement of a terminated employee;
+18
+19
+2. Restoration of lost employment benefits;
+19
+20
+3. Payment of lost wages; and
+20
+21
+4. A civil penalty not to exceed Five Thousand Dollars
+21
+22
+($5,000.00) for each violation.
+22
+23
+C. Each continuous period associated with a single neonatal
+23
+24
+intensive care unit (NICU) admission during which an employer
+24
+Req. No. 307 Page 5
+
+1
+violates an employee’s rights under this act shall constitute one
+1
+2
+violation for purposes of assessing a civil penalty, pursuant to
+2
+3
+subsection B of this section.
+3
+4
+SECTION 4. This act shall become effective November 1, 2027.
+4
+5
+5
+6
+61-1-307 BRC 12/30/2026 2:19:02 PM
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 307 Page 6

@@ -1,0 +1,586 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 212 By: Alvord
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to medical marijuana; amending 63
+7
+O.S. 2021, Section 427.8, as amended by Section 1,
+8
+Chapter 20, O.S.L. 2026 (63 O.S. Supp. 2026, Section
+8
+427.8), which relates to rights and restrictions
+9
+related to medical marijuana use and possession;
+9
+defining term; updating statutory references;
+10
+updating statutory language; and providing an
+10
+effective date.
+11
+11
+12
+12
+13
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+13
+14
+SECTION 1. AMENDATORY 63 O.S. 2021, Section 427.8, as
+14
+15
+amended by Section 1, Chapter 20, O.S.L. 2026 (63 O.S. Supp. 2026,
+15
+16
+Section 427.8), is amended to read as follows:
+16
+17
+Section 427.8. A. The rights to possess the marijuana products
+17
+18
+set forth in Section 420 of this title are cumulative and a duly
+18
+19
+licensed individual may possess at any one time the totality of the
+19
+20
+items listed therein and not be in violation of this act the
+20
+21
+Oklahoma Medical Marijuana and Patient Protection Act so long as the
+21
+22
+individual holds a valid patient license or caregiver license.
+22
+23
+B. Municipal and county governing bodies may shall not enact
+23
+24
+medical marijuana guidelines which restrict or interfere with the
+24
+Req. No. 1412 Page 1
+
+1
+rights of a licensed patient or caregiver to possess, purchase,
+1
+2
+cultivate or transport medical marijuana within the legal limits set
+2
+3
+forth in this act the Oklahoma Medical Marijuana and Patient
+3
+4
+Protection Act or Section 420 et seq. of this title or require
+4
+5
+patients or caregivers to obtain permits or licenses in addition to
+5
+6
+the state-required licenses provided herein.
+6
+7
+C. Nothing in this act the Oklahoma Medical Marijuana and
+7
+8
+Patient Protection Act or Section 420 et seq. of this title shall
+8
+9
+prohibit a residential or commercial property or business owner from
+9
+10
+prohibiting the consumption of medical marijuana or medical
+10
+11
+marijuana product by smoke or vaporization on the premises, within
+11
+12
+the structures of the premises or within ten (10) feet of the
+12
+13
+entryway to the premises. However, a medical marijuana patient
+13
+14
+shall not be denied the right to consume or use other medical
+14
+15
+marijuana products which are otherwise legal and do not involve the
+15
+16
+smoking or vaporization of cannabis when lawfully recommended
+16
+17
+pursuant to Section 420 of this title.
+17
+18
+D. A medical marijuana patient or caregiver licensee shall not
+18
+19
+be denied eligibility in public assistance programs including, but
+19
+20
+not limited to, Medicaid, Supplemental Nutrition Assistance Program
+20
+21
+(SNAP), Women, Infants, and Children Nutrition Program (WIC),
+21
+22
+Temporary Assistance for Needy Families (TANF), or other such public
+22
+23
+assistance programs based solely on his or her status as a medical
+23
+24
+24
+Req. No. 1412 Page 2
+
+1
+marijuana patient or caregiver licensee, unless required by federal
+1
+2
+law.
+2
+3
+E. A medical marijuana patient or caregiver licensee shall not
+3
+4
+be denied the right to own, purchase, or possess a firearm,
+4
+5
+ammunition, or firearm accessories based solely on his or her status
+5
+6
+as a medical marijuana patient or caregiver licensee. No state or
+6
+7
+local agency, municipal, or county governing authority shall
+7
+8
+restrict, revoke, suspend, or otherwise infringe upon the right of a
+8
+9
+person to own, purchase, or possess a firearm, ammunition, or
+9
+10
+firearm accessories or any related firearms license or certification
+10
+11
+based solely on his or her status as a medical marijuana patient or
+11
+12
+caregiver licensee.
+12
+13
+F. A medical marijuana patient or caregiver in actual
+13
+14
+possession of a medical marijuana license shall not be subject to
+14
+15
+arrest, prosecution or penalty in any manner or denied any right,
+15
+16
+privilege or public assistance, under state law or municipal or
+16
+17
+county ordinance or resolution including without limitation a civil
+17
+18
+penalty or disciplinary action by a business, occupational, or
+18
+19
+professional licensing board or bureau, for the medical use of
+19
+20
+marijuana in accordance with this act the Oklahoma Medical Marijuana
+20
+21
+and Patient Protection Act.
+21
+22
+G. A government medical assistance program shall not be
+22
+23
+required to reimburse a person for costs associated with the medical
+23
+24
+use of marijuana unless federal law requires reimbursement.
+24
+Req. No. 1412 Page 3
+
+1
+H. Unless otherwise required by federal law or required to
+1
+2
+obtain federal funding:
+2
+3
+1. No employer may refuse to hire, discipline, discharge, or
+3
+4
+otherwise penalize an applicant or employee solely on the basis of
+4
+5
+such applicant’s or employee’s status as a medical marijuana
+5
+6
+licensee; and
+6
+7
+2. No employer may refuse to hire, discipline, discharge, or
+7
+8
+otherwise penalize an applicant or employee solely on the basis of a
+8
+9
+positive test for marijuana components or metabolites, unless:
+9
+10
+a. the applicant or employee is not in possession of a
+10
+11
+valid medical marijuana license,
+11
+12
+b. the licensee possesses, consumes, or is under the
+12
+13
+influence of medical marijuana or medical marijuana
+13
+14
+product while at the place of employment or during the
+14
+15
+fulfillment of employment obligations, or
+15
+16
+c. such action is taken pursuant to a written drug and
+16
+17
+alcohol testing policy adopted and enforced in
+17
+18
+accordance with the Standards for Workplace Drug and
+18
+19
+Alcohol Testing Act, Section 551 et seq. of Title 40
+19
+20
+of the Oklahoma Statutes.
+20
+21
+Notwithstanding any other provision of this section, an
+21
+22
+applicant or employee employed in a safety-sensitive position, as
+22
+23
+defined in subsection K of this section shall be subject to a zero-
+23
+24
+tolerance drug and alcohol standard. This requirement shall apply
+24
+Req. No. 1412 Page 4
+
+1
+regardless of any employer policy permitting impairment-based
+1
+2
+testing or alternative standards for positions not designated as
+2
+3
+safety-sensitive.
+3
+4
+I. Nothing in this act the Oklahoma Medical Marijuana and
+4
+5
+Patient Protection Act or Section 420 et seq. of this title shall:
+5
+6
+1. Require an employer to permit or accommodate the use,
+6
+7
+possession, sale, transfer, or being under the influence of medical
+7
+8
+marijuana on the property or premises of any place of employment or
+8
+9
+workplace or while performing job duties;
+9
+10
+2. Require an employer, a government medical assistance
+10
+11
+program, private health insurer, workers’ compensation carrier or
+11
+12
+self-insured employer providing workers’ compensation benefits to
+12
+13
+reimburse a person for costs associated with the use of medical
+13
+14
+marijuana; or
+14
+15
+3. Limit an employer’s ability to implement and enforce written
+15
+16
+drug and alcohol testing policies, including policies that prohibit
+16
+17
+the use of marijuana in the workplace or while performing job
+17
+18
+duties, in accordance with the Standards for Workplace Drug and
+18
+19
+Alcohol Testing Act, Section 551 et seq. of Title 40 of the Oklahoma
+19
+20
+Statutes.
+20
+21
+J. Any applicant or employee aggrieved by a willful violation
+21
+22
+of this section shall have, as his or her exclusive remedy, the same
+22
+23
+remedies as provided for in the Oklahoma Standards for Workplace
+23
+24
+24
+Req. No. 1412 Page 5
+
+1
+Drug and Alcohol Testing Act set forth in Section 563 of Title 40 of
+1
+2
+the Oklahoma Statutes.
+2
+3
+K. As used in this section:
+3
+4
+1. “Safety-sensitive position” means any position in which the
+4
+5
+employee performs one or more of the following duties, including,
+5
+6
+but not limited to:
+6
+7
+a. the handling, packaging, processing, storage,
+7
+8
+disposal, or transport of hazardous materials,
+8
+9
+b. the operation of a motor vehicle, other vehicle,
+9
+10
+equipment, machinery, or power tools,
+10
+11
+c. repairing, maintaining, or monitoring the performance
+11
+12
+or operation of any equipment, machinery, or
+12
+13
+manufacturing process, the malfunction or disruption
+13
+14
+of which could result in injury or property damage,
+14
+15
+d. performing firefighting duties,
+15
+16
+e. the operation, maintenance, or oversight of critical
+16
+17
+services and infrastructure including, but not limited
+17
+18
+to, electric, gas, and water utilities, power
+18
+19
+generation, or distribution,
+19
+20
+f. the extraction, compression, processing,
+20
+21
+manufacturing, handling, packaging, storage, disposal,
+21
+22
+treatment, or transport of potentially volatile,
+22
+23
+flammable, combustible materials, elements, chemicals,
+23
+24
+or any other highly regulated component,
+24
+Req. No. 1412 Page 6
+
+1
+g. dispensing pharmaceuticals,
+1
+2
+h. carrying a firearm, or
+2
+3
+i. direct patient care or direct child care; and
+3
+4
+2. A “positive test for marijuana components or metabolites”
+4
+5
+means a result that is at or above the cutoff concentration level
+5
+6
+established by the United States Department of Transportation or
+6
+7
+Oklahoma law regarding being under the influence, whichever is
+7
+8
+lower; and
+8
+9
+3. “Zero-tolerance drug and alcohol standard” means a standard
+9
+10
+under which an employer may take adverse employment action against
+10
+11
+an applicant or employee in a safety-sensitive position, up to and
+11
+12
+including refusal to hire or termination, upon either a:
+12
+13
+a. confirmed positive test result for marijuana, or any
+13
+14
+other drug or alcohol, at or above the cutoff levels
+14
+15
+established by rule of the State Board of Health
+15
+16
+pursuant to the Standards for Workplace Drug and
+16
+17
+Alcohol Testing Act, or
+17
+18
+b. refusal to submit to testing, or adulteration or
+18
+19
+substitution of a specimen, in accordance with the
+19
+20
+written policy of the employer,
+20
+21
+without regard to the intent, job performance, or history of the
+21
+22
+applicant or employee. An employer that has adopted a written
+22
+23
+policy in compliance with the provisions of the Standards for
+23
+24
+Workplace Drug and Alcohol Testing Act is not required to establish
+24
+Req. No. 1412 Page 7
+
+1
+impairment, and an adverse action taken consistent with that policy
+1
+2
+shall not give rise to a cause of action for wrongful discharge or
+2
+3
+discrimination under the provisions of this section or Section 425
+3
+4
+of this title.
+4
+5
+L. All smokable, vaporized, vapable, and e-cigarette medical
+5
+6
+marijuana product inhaled through vaporization or smoked by a
+6
+7
+medical marijuana licensee are subject to the same restrictions for
+7
+8
+tobacco under Section 1-1521 of this title, commonly referred to as
+8
+9
+the “Smoking in Public Places and Indoor Workplaces Act”.
+9
+10
+SECTION 2. This act shall become effective November 1, 2027.
+10
+11
+11
+12
+61-1-1412 MSBB 12/30/2026 3:10:25 PM
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1412 Page 8

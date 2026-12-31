@@ -1,0 +1,1496 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 219 By: Mann
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to community violence prevention;
+6
+creating the Oklahoma Community Violence Intervention
+7
+Act; providing short title; defining terms; creating
+7
+the Community Violence Intervention Pilot Program;
+8
+providing for selection of a large-county pilot area
+8
+and a mid-size-county pilot area; establishing
+9
+duration of pilot program; establishing certain
+9
+duties of the State Department of Health; providing
+10
+for certification of a community violence
+10
+intervention program; directing Department to require
+11
+criminal history background checks for certain
+11
+individuals; providing for revocation of certain
+12
+certification; excluding hospitals from certain
+12
+certification; creating the Community Violence
+13
+Intervention Revolving Fund; providing for sources of
+13
+monies for fund; stating purpose of fund;
+14
+establishing permissible uses of monies in fund;
+14
+establishing procedures for expenditures from fund;
+15
+requiring Department account separately by pilot
+15
+area; providing for grants in each pilot area;
+16
+specifying grant amounts; providing certain
+16
+eligibility requirements for grants; establishing
+17
+certain local presence requirements; directing the
+17
+Department to create certain grant review panel;
+18
+providing composition of certain grant review panel;
+18
+directing the Department to publish certain scoring
+19
+criteria; requiring the Department to award grants
+19
+based on certain recommendations; providing certain
+20
+permissible uses of grants made using monies from
+20
+certain fund; requiring grant recipients submit
+21
+certain financial audit to the Department; directing
+21
+the Department to conduct certain independent
+22
+evaluations; requiring certain reports; granting
+22
+rulemaking authority to the Department; making
+23
+certain appropriations; providing for codification;
+23
+and providing an effective date.
+24
+24
+Req. No. 1072 Page 1
+
+1
+1
+2
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+2
+3
+SECTION 1. NEW LAW A new section of law to be codified
+3
+4
+in the Oklahoma Statutes as Section 1-251.1 of Title 63, unless
+4
+5
+there is created a duplication in numbering, reads as follows:
+5
+6
+This act shall be known and may be cited as the “Oklahoma
+6
+7
+Community Violence Intervention Act”.
+7
+8
+SECTION 2. NEW LAW A new section of law to be codified
+8
+9
+in the Oklahoma Statutes as Section 1-251.2 of Title 63, unless
+9
+10
+there is created a duplication in numbering, reads as follows:
+10
+11
+A. As used in the Oklahoma Community Violence Intervention Act:
+11
+12
+1. “Certified community violence intervention program” or
+12
+13
+“certified program” means an entity certified by the Department
+13
+14
+pursuant to Section 4 of this act;
+14
+15
+2. “Commissioner” means the State Commissioner of Health;
+15
+16
+3. “Community violence” means intentional acts of interpersonal
+16
+17
+violence, including violence involving firearms, committed in public
+17
+18
+or community settings by individuals who are not family or household
+18
+19
+members or intimate partners of the victim. The term does not
+19
+20
+include domestic abuse as defined in Section 60.1 of Title 22 of the
+20
+21
+Oklahoma Statutes;
+21
+22
+4. “Community violence intervention” means evidence-based or
+22
+23
+evidence-informed services delivered directly to individuals at
+23
+24
+highest risk of committing or being victimized by community
+24
+Req. No. 1072 Page 2
+
+1
+violence, for the purpose of reducing shootings, homicides, and
+1
+2
+retaliatory violence. Community violence intervention includes, but
+2
+3
+is not limited to:
+3
+4
+a. street outreach and violence interruption,
+4
+5
+b. conflict mediation and retaliation prevention,
+5
+6
+c. hospital-based violence intervention delivered to
+6
+7
+individuals treated for violent injury,
+7
+8
+d. intensive case management, mentorship by credible
+8
+9
+messengers, and referrals for individuals at highest
+9
+10
+risk, and
+10
+11
+e. group violence intervention strategies;
+11
+12
+5. “Department” means the State Department of Health;
+12
+13
+6. “Fund” means the Community Violence Intervention Revolving
+13
+14
+Fund created in Section 5 of this act;
+14
+15
+7. “Individual at highest risk” means an individual who, based
+15
+16
+on documented criteria established by a program and consistent with
+16
+17
+rules of the Department, has been recently shot or violently
+17
+18
+injured, is at elevated risk of retaliation, or has a documented
+18
+19
+history of involvement in community violence as a victim or
+19
+20
+perpetrator;
+20
+21
+8. “Pilot area” means the large-county pilot area or the mid-
+21
+22
+size-county pilot area selected pursuant to Section 3 of this act;
+22
+23
+9. “Pilot program” means the Community Violence Intervention
+23
+24
+Pilot Program created in Section 3 of this act;
+24
+Req. No. 1072 Page 3
+
+1
+10. “Pilot year” means a fiscal year of the pilot program. The
+1
+2
+first pilot year shall be the fiscal year beginning July 1, 2028,
+2
+3
+the second pilot year shall be the fiscal year beginning July 1,
+3
+4
+2029, and the third pilot year shall be the fiscal year beginning
+4
+5
+July 1, 2030;
+5
+6
+11. “Provisionally certified program” means an entity
+6
+7
+provisionally certified by the Department pursuant to subsection G
+7
+8
+of Section 4 of this act;
+8
+9
+12. “Technical assistance provider” means a certified program,
+9
+10
+other than a provisionally certified program, or an entity that has
+10
+11
+provided community violence intervention services in any state for
+11
+12
+not less than three (3) years, that contracts to provide training,
+12
+13
+coaching, and quality assurance to a provisionally certified
+13
+14
+program; and
+14
+15
+13. “Violence intervention professional” means an individual
+15
+16
+employed by or contracted with a community violence intervention
+16
+17
+program who provides community violence intervention services
+17
+18
+directly to individuals at highest risk.
+18
+19
+B. General youth development, recreation, athletic, tutoring,
+19
+20
+mentoring, or faith-based outreach activities may be components of a
+20
+21
+community violence intervention program but shall not, by
+21
+22
+themselves, constitute community violence intervention unless
+22
+23
+delivered as part of a structured intervention directed at
+23
+24
+individuals at highest risk.
+24
+Req. No. 1072 Page 4
+
+1
+SECTION 3. NEW LAW A new section of law to be codified
+1
+2
+in the Oklahoma Statutes as Section 1-251.3 of Title 63, unless
+2
+3
+there is created a duplication in numbering, reads as follows:
+3
+4
+A. There is hereby created within the State Department of
+4
+5
+Health the Community Violence Intervention Pilot Program. The pilot
+5
+6
+program shall be conducted in two pilot areas selected by the
+6
+7
+Department pursuant to this section.
+7
+8
+B. The Department shall select:
+8
+9
+1. One large-county pilot area, located within a county having
+9
+10
+a population of five hundred thousand (500,000) or more; and
+10
+11
+2. One mid-size-county pilot area, located within a county
+11
+12
+having a population of one hundred thousand (100,000) or more but
+12
+13
+less than five hundred thousand (500,000), in which no certified
+13
+14
+program has provided community violence intervention services during
+14
+15
+the three (3) years preceding selection.
+15
+16
+Population shall be determined by the most recent Federal
+16
+17
+Decennial Census at the time of selection.
+17
+18
+C. Each pilot area shall be selected from areas proposed in
+18
+19
+grant applications submitted pursuant to Section 6 of this act.
+19
+20
+Each proposed pilot area shall consist of contiguous ZIP Codes or
+20
+21
+census tracts within a single municipality. In selecting each pilot
+21
+22
+area, the Department shall give priority to the proposed area with
+22
+23
+the highest average annual rate of firearm homicides and non-fatal
+23
+24
+firearm assault injuries per one hundred thousand (100,000)
+24
+Req. No. 1072 Page 5
+
+1
+residents over the most recent five (5) years for which data are
+1
+2
+available from the Oklahoma Violent Death Reporting System, hospital
+2
+3
+discharge and trauma data, and law enforcement agencies. The
+3
+4
+Department shall publish the data on which each selection is based.
+4
+5
+D. The pilot program shall operate for three (3) pilot years.
+5
+6
+The pilot program shall terminate on June 30, 2031, unless extended
+6
+7
+by the Legislature. After that date, the Department may expend
+7
+8
+monies from the fund only to close out grants, complete the
+8
+9
+evaluation required by Section 8 of this act, and submit the final
+9
+10
+report required by Section 8 of this act.
+10
+11
+E. The Department shall:
+11
+12
+1. Certify community violence intervention programs pursuant to
+12
+13
+Section 4 of this act;
+13
+14
+2. Administer the Community Violence Intervention Revolving
+14
+15
+Fund and award grants for services in each pilot area pursuant to
+15
+16
+Sections 5 and 6 of this act;
+16
+17
+3. Collect baseline and ongoing data on firearm injury and
+17
+18
+community violence in each pilot area, using data from the Oklahoma
+18
+19
+Violent Death Reporting System, hospital discharge and trauma data,
+19
+20
+and other reliable sources;
+20
+21
+4. Provide training and technical assistance to certified
+21
+22
+programs;
+22
+23
+5. Provide for the independent evaluation of the pilot program
+23
+24
+pursuant to Section 8 of this act; and
+24
+Req. No. 1072 Page 6
+
+1
+6. Coordinate with the Attorney General, the Oklahoma Health
+1
+2
+Care Authority, the District Attorneys Council, and other state
+2
+3
+agencies to identify additional state and federal funding for
+3
+4
+community violence intervention.
+4
+5
+SECTION 4. NEW LAW A new section of law to be codified
+5
+6
+in the Oklahoma Statutes as Section 1-251.4 of Title 63, unless
+6
+7
+there is created a duplication in numbering, reads as follows:
+7
+8
+A. To be certified as a community violence intervention
+8
+9
+program, an applicant shall demonstrate to the Department that it:
+9
+10
+1. Is a nonprofit organization exempt from taxation under
+10
+11
+Section 501(c)(3) of the Internal Revenue Code, incorporated under
+11
+12
+the laws of this state, in good standing with the Oklahoma Secretary
+12
+13
+of State, having its principal office in this state, having a
+13
+14
+majority of the voting members of its governing board residing in
+14
+15
+this state, and having community violence intervention as its
+15
+16
+primary purpose as provided in subsection F of this section;
+16
+17
+2. Has provided community violence intervention services in
+17
+18
+this state continuously for not less than three (3) years
+18
+19
+immediately preceding the application, as documented by service
+19
+20
+records, client caseload data, and annual reports;
+20
+21
+3. Directs not less than seventy-five percent (75%) of its
+21
+22
+community violence intervention services to individuals at highest
+22
+23
+risk, identified according to written criteria maintained by the
+23
+24
+applicant;
+24
+Req. No. 1072 Page 7
+
+1
+4. Employs or contracts with not fewer than three violence
+1
+2
+intervention professionals, each of whom has completed:
+2
+3
+a. not less than thirty-five (35) hours of training
+3
+4
+through a curriculum approved by the Department,
+4
+5
+including:
+5
+6
+(1) trauma-informed care,
+6
+7
+(2) conflict mediation,
+7
+8
+(3) retaliation prevention,
+8
+9
+(4) case management, and
+9
+10
+(5) client confidentiality, and
+10
+11
+b. not less than six (6) hours of continuing education
+11
+12
+each year;
+12
+13
+5. Maintains a written intervention model describing its
+13
+14
+services, its criteria for identifying individuals at highest risk,
+14
+15
+and its methods for measuring outcomes;
+15
+16
+6. Maintains a data collection system capable of reporting the
+16
+17
+information required by Section 7 of this act;
+17
+18
+7. Has obtained an independent financial audit for its most
+18
+19
+recently completed fiscal year;
+19
+20
+8. Has not, within the five (5) years preceding the
+20
+21
+application, been found by any state or federal agency to have
+21
+22
+misused grant funds or been debarred from receiving public funds;
+22
+23
+and
+23
+24
+24
+Req. No. 1072 Page 8
+
+1
+9. Maintains at least one written referral or partnership
+1
+2
+agreement with a hospital, law enforcement agency, school district,
+2
+3
+district attorney, or community mental health center.
+3
+4
+B. The Department shall require criminal history background
+4
+5
+checks for violence intervention professionals who provide services
+5
+6
+to minors. The Department shall not deny certification or
+6
+7
+disqualify a violence intervention professional solely on the basis
+7
+8
+of a prior criminal conviction, except for offenses specified by
+8
+9
+rule that relate to the safety of minors.
+9
+10
+C. Certification shall be valid for two (2) years and may be
+10
+11
+renewed upon a showing of continued compliance with this section.
+11
+12
+D. The Department may deny, suspend, or revoke certification
+12
+13
+for:
+13
+14
+1. Failure to meet the requirements of this section;
+14
+15
+2. Noncompliance with the requirements of Section 7 of this
+15
+16
+act; or
+16
+17
+3. Submission of false or misleading information.
+17
+18
+An applicant or program that knowingly submits false or
+18
+19
+misleading information shall be ineligible for certification for
+19
+20
+five (5) years. Any denial, suspension, or revocation shall be
+20
+21
+conducted as an individual proceeding pursuant to Article II of the
+21
+22
+Administrative Procedures Act.
+22
+23
+E. A hospital, or any entity owned or controlled by a hospital
+23
+24
+or health system, shall not be eligible for certification or for a
+24
+Req. No. 1072 Page 9
+
+1
+grant from the fund. A certified program may provide hospital-based
+1
+2
+violence intervention services within a hospital pursuant to a
+2
+3
+written agreement with the hospital. Grant monies for those
+3
+4
+services shall be paid only to the certified program.
+4
+5
+F. An applicant has community violence intervention as its
+5
+6
+primary purpose only if:
+6
+7
+1. Its articles of incorporation, bylaws, or other governing
+7
+8
+documents state that community violence intervention or the
+8
+9
+reduction of community violence is a primary purpose of the
+9
+10
+organization; and
+10
+11
+2. More than fifty percent (50%) of its total program service
+11
+12
+expenses for its most recently completed fiscal year were for
+12
+13
+community violence intervention, as shown in its independent
+13
+14
+financial audit or in a schedule of program service expenses
+14
+15
+attested to by its independent auditor.
+15
+16
+G. The Department may provisionally certify an applicant to
+16
+17
+provide community violence intervention services in the mid-size-
+17
+18
+county pilot area if the applicant:
+18
+19
+1. Meets the requirements of paragraphs 1, 5, 6, 8, and 9 of
+19
+20
+subsection A of this section, except that the requirement of having
+20
+21
+community violence intervention as its primary purpose shall not
+21
+22
+apply if the applicant operates its community violence intervention
+22
+23
+services as a separately budgeted and accounted program with
+23
+24
+dedicated staff;
+24
+Req. No. 1072 Page 10
+
+1
+2. Has its principal office, or has maintained a permanent,
+1
+2
+staffed operating location for not less than one (1) year, in the
+2
+3
+county in which the mid-size-county pilot area is located;
+3
+4
+3. Has entered into a written contract with a technical
+4
+5
+assistance provider for the full term of the pilot program, under
+5
+6
+which the technical assistance provider will train the applicant’s
+6
+7
+staff, provide ongoing coaching and quality assurance, and assist
+7
+8
+the applicant in meeting all requirements of subsection A of this
+8
+9
+section;
+9
+10
+4. Has obtained an independent financial audit or review for
+10
+11
+its most recently completed fiscal year, or agrees to obtain an
+11
+12
+independent financial audit for its first fiscal year as a grantee;
+12
+13
+and
+13
+14
+5. Submits a written plan to meet, within eighteen (18) months
+14
+15
+after provisional certification, the requirements of paragraphs 3,
+15
+16
+4, and 7 of subsection A of this section.
+16
+17
+Provisional certification shall be valid only for services in
+17
+18
+the mid-size-county pilot area and only for the duration of the
+18
+19
+pilot program. The Department shall revoke provisional
+19
+20
+certification if the provisionally certified program fails to meet
+20
+21
+the requirements of its written plan or its technical assistance
+21
+22
+contract ends and is not replaced within sixty (60) days. A
+22
+23
+provisionally certified program that meets all requirements of
+23
+24
+subsection A of this section, other than the operating history
+24
+Req. No. 1072 Page 11
+
+1
+required by paragraph 2 of subsection A, may count its service as a
+1
+2
+provisionally certified program toward that operating history.
+2
+3
+SECTION 5. NEW LAW A new section of law to be codified
+3
+4
+in the Oklahoma Statutes as Section 1-251.5 of Title 63, unless
+4
+5
+there is created a duplication in numbering, reads as follows:
+5
+6
+A. There is hereby created in the State Treasury a revolving
+6
+7
+fund for the State Department of Health to be designated the
+7
+8
+“Community Violence Intervention Revolving Fund”. The fund shall be
+8
+9
+a continuing fund, not subject to fiscal year limitations, and shall
+9
+10
+consist of all monies appropriated to the fund by the Legislature,
+10
+11
+all monies received by the Department from grants, gifts, donations,
+11
+12
+and other sources for the purpose of administering the provisions of
+12
+13
+the Oklahoma Community Violence Intervention Act, and all grant
+13
+14
+monies returned pursuant to Section 7 of this act.
+14
+15
+B. All monies accruing to the credit of the fund are hereby
+15
+16
+appropriated and may be budgeted and expended by the Department only
+16
+17
+for grants to certified community violence intervention programs and
+17
+18
+for the administrative, training, technical assistance, and
+18
+19
+evaluation costs authorized by this section. In addition to the
+19
+20
+grant amounts provided in subsection B of Section 6 of this act, the
+20
+21
+Department may expend from the fund for administrative, training,
+21
+22
+technical assistance, and evaluation costs, including the
+22
+23
+independent evaluation required by Section 8 of this act, an amount
+23
+24
+not to exceed five percent (5%) of the total grant amounts provided
+24
+Req. No. 1072 Page 12
+
+1
+for that pilot year. Those costs shall not be deducted from the
+1
+2
+grant amounts provided in subsection B of Section 6 of this act.
+2
+3
+C. Expenditures from the fund shall be made upon warrants
+3
+4
+issued by the State Treasurer against claims filed as prescribed by
+4
+5
+law with the Director of the Office of Management and Enterprise
+5
+6
+Services for approval and payment.
+6
+7
+D. The Department shall account separately for monies awarded
+7
+8
+for services in each pilot area. Monies awarded for services in one
+8
+9
+pilot area shall not be used for services in the other pilot area.
+9
+10
+SECTION 6. NEW LAW A new section of law to be codified
+10
+11
+in the Oklahoma Statutes as Section 1-251.6 of Title 63, unless
+11
+12
+there is created a duplication in numbering, reads as follows:
+12
+13
+A. Only certified programs, and, for the mid-size-county pilot
+13
+14
+area, provisionally certified programs, shall be eligible to receive
+14
+15
+grants from the Community Violence Intervention Revolving Fund. The
+15
+16
+Department shall award grants on a competitive basis, separately for
+16
+17
+each pilot area. Grants for a pilot area may be awarded to one or
+17
+18
+more eligible programs for a term of up to three (3) pilot years,
+18
+19
+subject to annual review of each grantee’s compliance with Section 7
+19
+20
+of this act and to the availability of monies in the fund.
+20
+21
+B. Subject to the availability of monies in the fund, the
+21
+22
+Department shall award grants for services in each pilot area in the
+22
+23
+following total amounts:
+23
+24
+24
+Req. No. 1072 Page 13
+
+1
+1. For the first pilot year, One Million Dollars
+1
+2
+($1,000,000.00) for each pilot area;
+2
+3
+2. For the second pilot year, Two Million Dollars
+3
+4
+($2,000,000.00) for each pilot area; and
+4
+5
+3. For the third pilot year, Three Million Dollars
+5
+6
+($3,000,000.00) for each pilot area.
+6
+7
+C. A certified program shall be eligible to receive a grant for
+7
+8
+services in the large-county pilot area only if, for not less than
+8
+9
+three (3) years immediately preceding the application, the program
+9
+10
+has continuously:
+10
+11
+1. Maintained within the county in which the proposed pilot
+11
+12
+area is located either its principal office or a permanent, staffed
+12
+13
+operating location at which at least one full-time violence
+13
+14
+intervention professional is based; and
+14
+15
+2. Provided community violence intervention services to
+15
+16
+individuals residing in that county.
+16
+17
+D. A certified program or provisionally certified program shall
+17
+18
+be eligible to receive a grant for services in the mid-size-county
+18
+19
+pilot area only if it has its principal office, or a permanent,
+19
+20
+staffed operating location, in the county in which the pilot area is
+20
+21
+located. A grantee for the mid-size-county pilot area shall:
+21
+22
+1. Maintain, for each of the three (3) pilot years, a written
+22
+23
+contract with a technical assistance provider, under which the
+23
+24
+provider supplies training, coaching, and quality assurance to the
+24
+Req. No. 1072 Page 14
+
+1
+grantee’s staff and program. The grantee shall submit the contract
+1
+2
+with its application and shall notify the Department within thirty
+2
+3
+(30) days if the contract ends. Grant monies may be used to pay for
+3
+4
+the contract;
+4
+5
+2. Make good-faith efforts to hire violence intervention
+5
+6
+professionals who reside in the pilot area; and
+6
+7
+3. Describe in its application how it will build partnerships
+7
+8
+with hospitals, schools, faith and community organizations, and
+8
+9
+other entities in the pilot area.
+9
+10
+E. The Department shall establish a Community Violence
+10
+11
+Intervention Grant Review Panel to score applications and recommend
+11
+12
+awards. The Panel shall consist of:
+12
+13
+1. The Commissioner or a designee, who shall serve as a
+13
+14
+nonvoting chair;
+14
+15
+2. One member appointed by the Attorney General;
+15
+16
+3. One physician or nurse practicing trauma care at a hospital
+16
+17
+in this state, appointed by the Commissioner;
+17
+18
+4. One faculty member of an institution within The Oklahoma
+18
+19
+State System of Higher Education with expertise in public health,
+19
+20
+criminology, or program evaluation, appointed by the Commissioner;
+20
+21
+and
+21
+22
+5. Two individuals with professional experience in community
+22
+23
+violence intervention, who may reside outside this state, appointed
+23
+24
+by the Commissioner.
+24
+Req. No. 1072 Page 15
+
+1
+F. No member of the Panel shall score or vote on an application
+1
+2
+from an applicant if the member, or a member of the member’s
+2
+3
+immediate family, is or within the preceding two (2) years has been
+3
+4
+an employee, officer, director, contractor, or volunteer of the
+4
+5
+applicant or of a competing applicant, or has a financial interest
+5
+6
+in the applicant. A member with such a conflict shall disclose it
+6
+7
+in writing and recuse himself or herself.
+7
+8
+G. Before each application period, the Department shall publish
+8
+9
+the scoring criteria and their relative weights. Scoring criteria
+9
+10
+shall give priority to:
+10
+11
+1. The applicant’s documented outcomes, including reductions in
+11
+12
+shootings, retaliatory incidents, and reinjury among individuals
+12
+13
+served;
+13
+14
+2. The applicant’s capacity to serve individuals at highest
+14
+15
+risk in the pilot area;
+15
+16
+3. The applicant’s plan for serving the pilot area, including
+16
+17
+its staffing, the individuals and neighborhoods to be served, and
+17
+18
+the outcomes to be measured; and
+18
+19
+4. Partnerships with hospitals and other entities that refer
+19
+20
+individuals at highest risk.
+20
+21
+H. The Department shall award grants based on the Panel’s
+21
+22
+recommendations. If the Department departs from a recommendation,
+22
+23
+it shall state its reasons in writing and include them in the report
+23
+24
+required by Section 8 of this act.
+24
+Req. No. 1072 Page 16
+
+1
+I. The Department may advance up to twenty-five percent (25%)
+1
+2
+of a grant award at the beginning of each pilot year. The remainder
+2
+3
+shall be paid as provided in the grant agreement.
+3
+4
+SECTION 7. NEW LAW A new section of law to be codified
+4
+5
+in the Oklahoma Statutes as Section 1-251.7 of Title 63, unless
+5
+6
+there is created a duplication in numbering, reads as follows:
+6
+7
+A. A certified program or provisionally certified program
+7
+8
+receiving a grant from the fund shall:
+8
+9
+1. Use grant monies only for community violence intervention
+9
+10
+services, and use not more than fifteen percent (15%) of an award
+10
+11
+for indirect administrative costs;
+11
+12
+2. Use grant monies to supplement, and not supplant, other
+12
+13
+funding for community violence intervention;
+13
+14
+3. Report to the Department at least quarterly, in a form
+14
+15
+prescribed by the Department, the number of individuals served, the
+15
+16
+services provided, and outcomes including shootings, retaliatory
+16
+17
+incidents, and reinjury among individuals served;
+17
+18
+4. Submit an annual independent financial audit to the
+18
+19
+Department; and
+19
+20
+5. Return to the fund any grant monies not expended within the
+20
+21
+grant term.
+21
+22
+B. Data reported pursuant to this section shall not identify
+22
+23
+any individual served. Information identifying an individual served
+23
+24
+24
+Req. No. 1072 Page 17
+
+1
+by a certified program shall be confidential and shall not be
+1
+2
+subject to the Oklahoma Open Records Act.
+2
+3
+C. A certified program or provisionally certified program shall
+3
+4
+not be required, as a condition of certification or a grant, to
+4
+5
+collect evidence for, participate in, or assist in law enforcement
+5
+6
+investigations or prosecutions. Nothing in this subsection shall be
+6
+7
+construed to limit any mandatory reporting obligation imposed by
+7
+8
+law.
+8
+9
+SECTION 8. NEW LAW A new section of law to be codified
+9
+10
+in the Oklahoma Statutes as Section 1-251.8 of Title 63, unless
+10
+11
+there is created a duplication in numbering, reads as follows:
+11
+12
+A. The Department shall contract with an institution within The
+12
+13
+Oklahoma State System of Higher Education to conduct an independent
+13
+14
+evaluation of the pilot program in each pilot area. The evaluator
+14
+15
+shall not be affiliated with any grantee. The evaluation shall
+15
+16
+measure, at a minimum:
+16
+17
+1. Changes in shootings, firearm injuries, homicides, and
+17
+18
+retaliatory violence in each pilot area, compared with baseline data
+18
+19
+and with comparable areas of this state that did not receive grants;
+19
+20
+2. Reinjury, retaliation, and involvement in community violence
+20
+21
+among individuals served;
+21
+22
+3. The number of individuals served and the services provided;
+22
+23
+and
+23
+24
+4. The cost of the pilot program per individual served.
+24
+Req. No. 1072 Page 18
+
+1
+B. On or before January 15 of each year during the pilot
+1
+2
+program, the Department shall, utilizing the centralized filing
+2
+3
+system provided for in Section 600 of Title 75 of the Oklahoma
+3
+4
+Statutes, electronically submit a report to the President Pro
+4
+5
+Tempore of the Senate, the Speaker of the House of Representatives,
+5
+6
+and the Governor. The report shall include, for each pilot area:
+6
+7
+1. Each certified program and the date of its certification;
+7
+8
+2. Each grant awarded, its amount, and its purpose;
+8
+9
+3. Any departure from the recommendations of the Grant Review
+9
+10
+Panel and the reasons for it;
+10
+11
+4. Aggregate outcome data reported by grantees and any interim
+11
+12
+findings of the evaluation; and
+12
+13
+5. Recommendations for improving the pilot program.
+13
+14
+C. On or before January 15, 2031, the Department shall,
+14
+15
+utilizing the centralized filing system provided for in Section 600
+15
+16
+of Title 75 of the Oklahoma Statutes, electronically submit a final
+16
+17
+report to the President Pro Tempore of the Senate, the Speaker of
+17
+18
+the House of Representatives, and the Governor. The final report
+18
+19
+shall include the findings of the independent evaluation and a
+19
+20
+recommendation on whether the pilot program should be continued,
+20
+21
+expanded to other areas of this state, modified, or ended.
+21
+22
+SECTION 9. NEW LAW A new section of law to be codified
+22
+23
+in the Oklahoma Statutes as Section 1-251.9 of Title 63, unless
+23
+24
+there is created a duplication in numbering, reads as follows:
+24
+Req. No. 1072 Page 19
+
+1
+The Department shall promulgate rules to implement the Oklahoma
+1
+2
+Community Violence Intervention Act, including application
+2
+3
+procedures, approval of training curricula, and grant agreement
+3
+4
+terms. Rules shall not reduce or waive any requirement for
+4
+5
+certification established in Section 4 of this act.
+5
+6
+SECTION 10. NEW LAW A new section of law to be codified
+6
+7
+in the Oklahoma Statutes as Section 1-251.10 of Title 63, unless
+7
+8
+there is created a duplication in numbering, reads as follows:
+8
+9
+The Legislature shall appropriate to the Community Violence
+9
+10
+Intervention Revolving Fund, for each pilot year, the grant amounts
+10
+11
+provided in subsection B of Section 6 of this act, together with an
+11
+12
+additional amount equal to five percent (5%) of those grant amounts
+12
+13
+for the costs authorized by subsection B of Section 5 of this act,
+13
+14
+being Two Million One Hundred Thousand Dollars ($2,100,000.00) for
+14
+15
+the first pilot year, Four Million Two Hundred Thousand Dollars
+15
+16
+($4,200,000.00) for the second pilot year, and Six Million Three
+16
+17
+Hundred Thousand Dollars ($6,300,000.00) for the third pilot year.
+17
+18
+SECTION 11. This act shall become effective November 1, 2027.
+18
+19
+19
+20
+61-1-1072 BRC 12/30/2026 3:30:38 PM
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1072 Page 20

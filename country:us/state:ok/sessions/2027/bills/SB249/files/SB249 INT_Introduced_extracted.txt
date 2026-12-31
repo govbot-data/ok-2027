@@ -1,0 +1,1920 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 249 By: Daniels
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to income tax credit; amending 68
+7
+O.S. 2021, Section 2357.206, as last amended by
+8
+Section 1, Chapter 177, O.S.L. 2026 (68 O.S. Supp.
+8
+2026, Section 2357.206), which relates to the
+9
+Oklahoma Equal Opportunity Education Scholarship Act;
+9
+modifying credit amount for certain tax years;
+10
+updating statutory references; updating statutory
+10
+language; and providing an effective date.
+11
+11
+12
+12
+13
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+13
+14
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 2357.206, as
+14
+15
+last amended by Section 1, Chapter 177, O.S.L. 2026 (68 O.S. Supp.
+15
+16
+2026, Section 2357.206), is amended to read as follows:
+16
+17
+Section 2357.206. A. This act shall be known and may be cited
+17
+18
+as the “Oklahoma Equal Opportunity Education Scholarship Act”.
+18
+19
+B. 1. Except as provided in subsection G of this section,
+19
+20
+after August 26, 2011, there shall be allowed a credit for any
+20
+21
+taxpayer who makes a contribution to an eligible scholarship-
+21
+22
+granting organization.
+22
+23
+The credit shall be equal to fifty percent (50%) of the total
+23
+24
+amount of contributions made during a taxable year for tax years
+24
+Req. No. 975 Page 1
+
+1
+2013 through 2027, and seventy-five percent (75%) of the total
+1
+2
+contribution made during a taxable year for tax year 2028 and
+2
+3
+subsequent tax years, not to exceed One Thousand Dollars ($1,000.00)
+3
+4
+for single individuals, Two Thousand Dollars ($2,000.00) for married
+4
+5
+individuals filing jointly, or One Hundred Thousand Dollars
+5
+6
+($100,000.00) for any taxpayer which is a legal business entity
+6
+7
+including limited and general partnerships, corporations, subchapter
+7
+8
+S corporations and limited liability companies, plus any suspended
+8
+9
+credits pursuant to subparagraph d of paragraph 2 of subsection I of
+9
+10
+this section; provided, if total credits claimed pursuant to this
+10
+11
+paragraph exceed the cap amount established pursuant to paragraphs 1
+11
+12
+and 2 of subsection E of this section, the credit shall be equal to
+12
+13
+the taxpayer’s proportionate share of the cap for the taxable year,
+13
+14
+as determined pursuant to subsection I of this section.
+14
+15
+2. For any taxpayer who makes a contribution to an eligible
+15
+16
+scholarship-granting organization and makes a written commitment to
+16
+17
+contribute the same amount for an additional year, the credit for
+17
+18
+the first year and the additional year shall be equal to seventy-
+18
+19
+five percent (75%) of the total amount of the contribution made
+19
+20
+during a taxable year for tax years 2016 through 2027, and one
+20
+21
+hundred percent (100%) of the total contribution made during a
+21
+22
+taxable year for tax year 2028 and subsequent tax years, not to
+22
+23
+exceed the amounts established in paragraph 1 of this subsection for
+23
+24
+the taxable year in which the credit provided in this subsection is
+24
+Req. No. 975 Page 2
+
+1
+claimed. The taxpayer shall provide evidence of the written
+1
+2
+commitment to the Oklahoma Tax Commission at the time of filing the
+2
+3
+refund claim.
+3
+4
+3. The credits authorized pursuant to the provisions of this
+4
+5
+subsection shall be allocable to the partners, shareholders,
+5
+6
+members, or other equity owners of a taxpayer that is authorized to
+6
+7
+be treated as a partnership for purposes of federal income tax
+7
+8
+reporting for the taxable year for which the tax credits authorized
+8
+9
+by this subsection are claimed on the applicable return, together
+9
+10
+with required schedules, forms or reports of the partners,
+10
+11
+shareholders, members, or other equity owners of the taxpayer. Tax
+11
+12
+credits which are allocated to such equity owners shall only be
+12
+13
+limited in amount for the income tax return of a natural person or
+13
+14
+persons based upon the limitation of the total credit amount to the
+14
+15
+entity from which the tax credits have been allocated and shall not
+15
+16
+be limited to One Thousand Dollars ($1,000.00) for single
+16
+17
+individuals or limited to Two Thousand Dollars ($2,000.00) for
+17
+18
+married persons filing a joint return.
+18
+19
+4. On or before December 31, 2029, and once every four (4)
+19
+20
+years thereafter, such scholarship-granting organization and
+20
+21
+educational improvement grant organization shall electronically
+21
+22
+submit to the Oklahoma Tax Commission, the Governor, President Pro
+22
+23
+Tempore of the Senate, the Speaker of the House of Representatives,
+23
+24
+and the chairs and vice chairs of the education committees of the
+24
+Req. No. 975 Page 3
+
+1
+Senate and House of Representatives an audited financial statement
+1
+2
+for the organization along with information detailing the benefits,
+2
+3
+successes, or failures of the program, and make publicly available
+3
+4
+on its website the financial statement and information submitted
+4
+5
+pursuant to this paragraph.
+5
+6
+C. 1. Except as provided in subsection G of this section,
+6
+7
+after August 26, 2011, there shall be allowed a credit for any
+7
+8
+taxpayer who makes a contribution to an eligible educational
+8
+9
+improvement grant organization. Except as otherwise provided by
+9
+10
+paragraph 2 of this subsection, the credit shall be equal to fifty
+10
+11
+percent (50%) of the total amount of contributions made during a
+11
+12
+taxable year, not to exceed One Thousand Dollars ($1,000.00) for
+12
+13
+single individuals, Two Thousand Dollars ($2,000.00) for married
+13
+14
+individuals filing jointly, or One Hundred Thousand Dollars
+14
+15
+($100,000.00) for any taxpayer which is a legal business entity
+15
+16
+including limited and general partnerships, corporations, subchapter
+16
+17
+S corporations and limited liability companies, plus any suspended
+17
+18
+credits pursuant to subparagraph d of paragraph 2 of subsection I of
+18
+19
+this section; provided, if total credits claimed pursuant to this
+19
+20
+paragraph exceed the cap amount established pursuant to paragraphs 3
+20
+21
+and 4 of subsection E of this section, the credit shall be equal to
+21
+22
+the taxpayer’s proportionate share of the cap for the taxable year,
+22
+23
+as determined pursuant to subsection I of this section.
+23
+24
+24
+Req. No. 975 Page 4
+
+1
+2. For any taxpayer who makes a contribution to an eligible
+1
+2
+educational improvement grant organization and makes a written
+2
+3
+commitment to contribute the same amount for an additional year, the
+3
+4
+credit for the first year and the additional year shall be equal to
+4
+5
+seventy-five percent (75%) of the total amount of the contribution
+5
+6
+made during a taxable year, not to exceed the cap amount established
+6
+7
+in paragraphs 3 and 4 of subsection E of this section for the
+7
+8
+taxable year in which the credit provided in this paragraph is
+8
+9
+claimed; provided, if total credits claimed pursuant to this
+9
+10
+paragraph exceed the cap established pursuant to paragraphs 3 and 4
+10
+11
+of subsection E of this section, the credit shall be equal to the
+11
+12
+taxpayer’s proportionate share of the cap for the taxable year, as
+12
+13
+determined pursuant to subsection I of this section. The taxpayer
+13
+14
+shall provide evidence of the written commitment to the Oklahoma Tax
+14
+15
+Commission at the time of filing the refund claim.
+15
+16
+3. The credits authorized pursuant to the provisions of this
+16
+17
+subsection shall be allocable to the partners, shareholders,
+17
+18
+members, or other equity owners of a taxpayer that is authorized to
+18
+19
+be treated as a partnership for purposes of federal income tax
+19
+20
+reporting for the taxable year for which the tax credits authorized
+20
+21
+by this subsection are claimed on the applicable return, together
+21
+22
+with required schedules, forms, or reports of the partners,
+22
+23
+shareholders, members, or other equity owners of the taxpayer. Tax
+23
+24
+credits which are allocated to such equity owners shall only be
+24
+Req. No. 975 Page 5
+
+1
+limited in amount for the income tax return of a natural person or
+1
+2
+persons based upon the limitation of the total credit amount to the
+2
+3
+entity from which the tax credits have been allocated and shall not
+3
+4
+be limited to One Thousand Dollars ($1,000.00) for single
+4
+5
+individuals or limited to Two Thousand Dollars ($2,000.00) for
+5
+6
+married persons filing a joint return.
+6
+7
+D. 1. For contributions made on or after January 1, 2022,
+7
+8
+there shall be allowed a credit for any taxpayer who makes a
+8
+9
+contribution to an eligible public school foundation or public
+9
+10
+school district. Except as otherwise provided by paragraph 2 of
+10
+11
+this subsection, the credit shall be equal to fifty percent (50%) of
+11
+12
+the total amount of contributions made during a taxable year, not to
+12
+13
+exceed One Thousand Dollars ($1,000.00) for single individuals, Two
+13
+14
+Thousand Dollars ($2,000.00) for married individuals filing jointly,
+14
+15
+or One Hundred Thousand Dollars ($100,000.00) for any taxpayer which
+15
+16
+is a legal business entity including limited and general
+16
+17
+partnerships, corporations, subchapter S corporations and limited
+17
+18
+liability companies; provided, if total credits claimed pursuant to
+18
+19
+this paragraph exceed the cap amount established pursuant to
+19
+20
+paragraph 4 of subsection E of this section, the credit shall be
+20
+21
+equal to the taxpayer’s proportionate share of the cap for the
+21
+22
+taxable year, as determined pursuant to subsection I of this
+22
+23
+section.
+23
+24
+24
+Req. No. 975 Page 6
+
+1
+2. Except as otherwise provided by paragraph 1 of this
+1
+2
+subsection, for any taxpayer who makes a contribution to an eligible
+2
+3
+public school foundation or public school district and makes a
+3
+4
+written commitment to contribute the same amount for an additional
+4
+5
+year, the credit for the first year and the additional year shall be
+5
+6
+equal to seventy-five percent (75%) of the total amount of the
+6
+7
+contribution made during a taxable year, not to exceed the cap
+7
+8
+amount established in paragraph 4 of subsection E of this section
+8
+9
+for the taxable year in which the credit provided in this paragraph
+9
+10
+is claimed. The taxpayer shall provide evidence of the written
+10
+11
+commitment to the Oklahoma Tax Commission at the time of filing the
+11
+12
+refund claim; provided, if total credits claimed pursuant to this
+12
+13
+paragraph exceed the cap amount established pursuant to paragraph 4
+13
+14
+of subsection E of this section, the credit shall be equal to the
+14
+15
+taxpayer’s proportionate share of the cap for the taxable year, as
+15
+16
+determined pursuant to subsection I of this section.
+16
+17
+3. The credits authorized pursuant to the provisions of this
+17
+18
+subsection shall be allocable to the partners, shareholders,
+18
+19
+members, or other equity owners of a taxpayer that is authorized to
+19
+20
+be treated as a partnership for purposes of federal income tax
+20
+21
+reporting for the taxable year for which the tax credits authorized
+21
+22
+by this subsection are claimed on the applicable return, together
+22
+23
+with required schedules, forms, or reports of the partners,
+23
+24
+shareholders, members, or other equity owners of the taxpayer. Tax
+24
+Req. No. 975 Page 7
+
+1
+credits which are allocated to such equity owners shall only be
+1
+2
+limited in amount for the income tax return of a natural person or
+2
+3
+persons based upon the limitation of the total credit amount to the
+3
+4
+entity from which the tax credits have been allocated and shall not
+4
+5
+be limited to One Thousand Dollars ($1,000.00) for single
+5
+6
+individuals or limited to Two Thousand Dollars ($2,000.00) for
+6
+7
+married persons filing a joint return.
+7
+8
+4. On or before December 31, 2029, and once every four (4)
+8
+9
+years thereafter, such eligible public school foundation and public
+9
+10
+school district shall submit to the Oklahoma Tax Commission, the
+10
+11
+Governor, President Pro Tempore of the Senate, and the Speaker of
+11
+12
+the House of Representatives an audited financial statement for the
+12
+13
+organization along with information detailing the benefits,
+13
+14
+successes, or failures of the programs.
+14
+15
+E. Except as otherwise provided pursuant to subsection I of
+15
+16
+this section:
+16
+17
+1. The total credits authorized pursuant to subsection B of
+17
+18
+this section for all taxpayers for tax years 2017 through 2021 shall
+18
+19
+not exceed Three Million Five Hundred Thousand Dollars
+19
+20
+($3,500,000.00) annually;
+20
+21
+2. The total credits authorized pursuant to subsection B of
+21
+22
+this section for all taxpayers for tax years 2022 and subsequent tax
+22
+23
+years shall not exceed Twenty-five Million Dollars ($25,000,000.00)
+23
+24
+annually;
+24
+Req. No. 975 Page 8
+
+1
+3. The total credits authorized pursuant to subsection C of
+1
+2
+this section for all taxpayers for tax years 2017 through 2021 shall
+2
+3
+not exceed One Million Five Hundred Thousand Dollars ($1,500,000.00)
+3
+4
+annually;
+4
+5
+4. The total credits authorized pursuant to subsections C and D
+5
+6
+of this section for all taxpayers for tax year 2022 and subsequent
+6
+7
+tax years shall not exceed Twenty-five Million Dollars
+7
+8
+($25,000,000.00) annually. In addition to the cap amount prescribed
+8
+9
+by this paragraph, the credit amount shall also be limited to Two
+9
+10
+Hundred Thousand Dollars ($200,000.00) of credits per public school
+10
+11
+district annually; and
+11
+12
+5. The cap on total credits provided for in this subsection
+12
+13
+shall be allocated by the Tax Commission as provided in subsection I
+13
+14
+of this section.
+14
+15
+F. For credits claimed for eligible contributions made during
+15
+16
+tax year 2014 and thereafter, a credit shall not be allowed by the
+16
+17
+Oklahoma Tax Commission for contributions made to a scholarship-
+17
+18
+granting organization or an educational improvement grant
+18
+19
+organization if that organization’s percentage of funds actually
+19
+20
+awarded is less than ninety percent (90%). For purposes of this
+20
+21
+section, the “percentage of funds actually awarded” shall be
+21
+22
+determined by dividing the total amount of funds actually awarded as
+22
+23
+educational scholarships or educational improvement grants over the
+23
+24
+most recent twenty-four (24) months by the total amount available to
+24
+Req. No. 975 Page 9
+
+1
+award as educational scholarships or educational improvement grants
+1
+2
+over the most recent twenty-four (24) months.
+2
+3
+G. Any tax credits which are earned by a taxpayer pursuant to
+3
+4
+this section during the time period beginning August 26, 2011,
+4
+5
+through December 31, 2012, may not be claimed for any period prior
+5
+6
+to the taxable year beginning January 1, 2013. No credits which
+6
+7
+accrue during the time period beginning August 26, 2011, through
+7
+8
+December 31, 2012, may be used to file an amended tax return for any
+8
+9
+taxable year prior to the taxable year beginning January 1, 2013.
+9
+10
+H. As used in this section:
+10
+11
+1. “Eligible student” means a child of school age who is
+11
+12
+lawfully present in the United States and who is a member of a
+12
+13
+household in which the total annual verified household adjusted
+13
+14
+gross income during the preceding tax year does not exceed an amount
+14
+15
+equal to five hundred fifty-five percent (555%) of the federal
+15
+16
+poverty level, as published annually by the United States Department
+16
+17
+of Health and Human Services or who, during the immediately
+17
+18
+preceding school year, attended or, by virtue of the location of
+18
+19
+such student’s place of residence, was eligible to attend a public
+19
+20
+school in this state which has been identified as having a letter
+20
+21
+grade of “C”, “D”, or “F” as determined by the State Board of
+21
+22
+Education pursuant to Section 1210.545 of Title 70 of the Oklahoma
+22
+23
+Statutes. Once a student has received an educational scholarship,
+23
+24
+as defined in paragraph 3 of this subsection, the student and any
+24
+Req. No. 975 Page 10
+
+1
+siblings who are members of the same household shall remain eligible
+1
+2
+until they graduate from high school or reach twenty-one (21) years
+2
+3
+of age, whichever occurs first;
+3
+4
+2. “Eligible special needs student” means a child who has been
+4
+5
+provided services under an Individualized Family Service Plan
+5
+6
+individualized family service plan through the SoonerStart program
+6
+7
+and during transition was evaluated and determined to be eligible
+7
+8
+for school district services, a child of school age who has attended
+8
+9
+public school in our state with an individualized education program
+9
+10
+pursuant to the Individuals With Disabilities Education Act, 20
+10
+11
+U.S.C.A., Section 1400 et seq., or a child who has been diagnosed by
+11
+12
+a clinical professional as having a significant disability that will
+12
+13
+affect learning and who has been approved by the board of a
+13
+14
+scholarship-granting organization;
+14
+15
+3. “Educational scholarships” means:
+15
+16
+a. scholarships to an eligible student of up to Five
+16
+17
+Thousand Dollars ($5,000.00) or eighty percent (80%)
+17
+18
+of the statewide annual average per-pupil expenditure
+18
+19
+as determined by the National Center for Education
+19
+20
+Statistics, U.S. United States Department of
+20
+21
+Education, whichever is greater, to cover all or part
+21
+22
+of the tuition, fees, and transportation costs of a
+22
+23
+qualified school which is accredited by the State
+23
+24
+Board of Education or an accrediting association
+24
+Req. No. 975 Page 11
+
+1
+approved by the Board pursuant to Section 3-104 of
+1
+2
+Title 70 of the Oklahoma Statutes,
+2
+3
+b. scholarships to an eligible student of up to Five
+3
+4
+Thousand Dollars ($5,000.00) or eighty percent (80%)
+4
+5
+of the statewide annual average per-pupil expenditure
+5
+6
+as determined by the National Center for Education
+6
+7
+Statistics, U.S. United States Department of
+7
+8
+Education, whichever is greater, to cover the
+8
+9
+educational costs of a qualified school which does not
+9
+10
+charge tuition, which enrolls special populations of
+10
+11
+students, and which is accredited by the State Board
+11
+12
+of Education or an accrediting association approved by
+12
+13
+the Board pursuant to Section 3-104 of Title 70 of the
+13
+14
+Oklahoma Statutes, or
+14
+15
+c. scholarships to an eligible special needs student of
+15
+16
+up to Twenty-five Thousand Dollars ($25,000.00) to
+16
+17
+cover all or part of the tuition, fees, and
+17
+18
+transportation costs of a qualified school for
+18
+19
+eligible special needs students which is accredited by
+19
+20
+the State Board of Education or an accrediting
+20
+21
+association approved by the Board pursuant to Section
+21
+22
+3-104 of Title 70 of the Oklahoma Statutes;
+22
+23
+4. “Low-income eligible student” means an eligible student or
+23
+24
+eligible special needs student who is a member of a household with a
+24
+Req. No. 975 Page 12
+
+1
+verified household adjusted gross income that does not exceed one
+1
+2
+hundred eighty-five percent (185%) of the federal poverty level, as
+2
+3
+published annually by the United States Department of Health and
+3
+4
+Human Services;
+4
+5
+5. “Qualified school” means an early childhood, elementary, or
+5
+6
+secondary private school in this state including schools which
+6
+7
+provide special educational programs for three-year-olds or
+7
+8
+prekindergarten educational programs for four-year-olds, which:
+8
+9
+a. is accredited by the State Board of Education or an
+9
+10
+accrediting association approved by the Board pursuant
+10
+11
+to Section 3-104 of Title 70 of the Oklahoma Statutes,
+11
+12
+b. is in compliance with all applicable health and safety
+12
+13
+laws and codes,
+13
+14
+c. has a stated policy against discrimination in
+14
+15
+admissions on the basis of race, color, national
+15
+16
+origin, or disability, and
+16
+17
+d. ensures academic accountability to parents and
+17
+18
+guardians of students through regular progress
+18
+19
+reports;
+19
+20
+6. “Qualified school for eligible special needs students” means
+20
+21
+an early childhood, elementary, or secondary private school in a
+21
+22
+county in this state including schools which provide special
+22
+23
+educational programs for three-year-olds or prekindergarten
+23
+24
+educational programs for four-year-olds;
+24
+Req. No. 975 Page 13
+
+1
+7. “Scholarship-granting organization” means an organization
+1
+2
+which:
+2
+3
+a. is a nonprofit entity exempt from taxation pursuant to
+3
+4
+the provisions of the Internal Revenue Code of 1986,
+4
+5
+as amended, 26 U.S.C., Section 501(c)(3),
+5
+6
+b. distributes periodic scholarship payments as checks
+6
+7
+made out to an eligible student’s or eligible special
+7
+8
+needs student’s parent or guardian and mailed to the
+8
+9
+qualified school where the student is enrolled or by
+9
+10
+secure electronic funds transfer, including, but not
+10
+11
+limited to, automated clearinghouse transfer, to an
+11
+12
+account of the qualified school designated to receive
+12
+13
+scholarship payments on behalf of the eligible
+13
+14
+student,
+14
+15
+c. spends no more than ten percent (10%) of its annual
+15
+16
+revenue on expenditures other than educational
+16
+17
+scholarships as defined in paragraph 3 of this
+17
+18
+subsection,
+18
+19
+d. spends each year a portion of its expenditures on
+19
+20
+educational scholarships for low-income eligible
+20
+21
+students, as defined in paragraph 4 of this
+21
+22
+subsection, in an amount equal to or greater than the
+22
+23
+percentage of students in the state whose household
+23
+24
+adjusted gross income does not exceed one hundred
+24
+Req. No. 975 Page 14
+
+1
+eighty-five percent (185%) of the federal poverty
+1
+2
+level,
+2
+3
+e. ensures that scholarships are portable during the
+3
+4
+school year and can be used at any qualified school
+4
+5
+that accepts the eligible student or at any qualified
+5
+6
+school for eligible special needs students that
+6
+7
+accepts the eligible special needs student,
+7
+8
+f. registers with the Oklahoma Tax Commission as a
+8
+9
+scholarship-granting organization, and
+9
+10
+g. has policies in place to:
+10
+11
+(1) carry out criminal background checks on all
+11
+12
+employees and board members to ensure that no
+12
+13
+individual is involved with the organization who
+13
+14
+might reasonably pose a risk to the appropriate
+14
+15
+use of contributed funds, and
+15
+16
+(2) maintain full and accurate records with respect
+16
+17
+to the receipt of contributions and expenditures
+17
+18
+of those contributions and supply such records
+18
+19
+and any other documentation required by the Tax
+19
+20
+Commission to demonstrate financial
+20
+21
+accountability;
+21
+22
+8. “Annual revenue” means the total amount or value of
+22
+23
+contributions received by an organization from taxpayers awarded
+23
+24
+credits during the organization’s fiscal year and all amounts earned
+24
+Req. No. 975 Page 15
+
+1
+from interest or investments. For purposes of determining
+1
+2
+compliance with the limitations on administrative expenditures, only
+2
+3
+contributions for which a tax credit is allowed pursuant to this
+3
+4
+section and received during the applicable fiscal year shall be
+4
+5
+included in the calculation, and any interest, dividends, or other
+5
+6
+investment earnings or income derived from such contributions shall
+6
+7
+be excluded;
+7
+8
+9. “Public school” means public schools as defined in Section
+8
+9
+1-106 of Title 70 of the Oklahoma Statutes;
+9
+10
+10. “Eligible public “Public school district” means any public
+10
+11
+school;
+11
+12
+11. “Early childhood education program” means a special
+12
+13
+educational program for eligible special needs students who are
+13
+14
+three (3) years of age or a prekindergarten educational program
+14
+15
+provided to children who are at least four (4) years of age but not
+15
+16
+more than five (5) years of age on or before September 1;
+16
+17
+12. “Innovative educational program” means an advanced academic
+17
+18
+or academic improvement program that is not part of the regular
+18
+19
+coursework of a public school but that enhances the curriculum or
+19
+20
+academic program of the school or provides early childhood education
+20
+21
+programs to students;
+21
+22
+13. “Educational improvement grant” means a grant to an
+22
+23
+eligible public school to implement an innovative educational
+23
+24
+program for students including the ability for multiple public
+24
+Req. No. 975 Page 16
+
+1
+schools to make an application and be awarded a grant to jointly
+1
+2
+provide an innovative educational program;
+2
+3
+14. “Educational improvement grant organization” means an
+3
+4
+organization which:
+4
+5
+a. is a nonprofit entity exempt from taxation pursuant to
+5
+6
+the provisions of the Internal Revenue Code of 1986,
+6
+7
+as amended, 26 U.S.C., Section 501(c)(3), and
+7
+8
+b. contributes at least ninety percent (90%) of its
+8
+9
+annual receipts as grants to eligible schools for
+9
+10
+innovative educational programs. For purposes of this
+10
+11
+subparagraph, an educational improvement grant
+11
+12
+organization contributes its annual cash receipts when
+12
+13
+it expends or otherwise irrevocably encumbers those
+13
+14
+funds for expenditure during the then current fiscal
+14
+15
+year of the organization or during the next succeeding
+15
+16
+fiscal year of the organization; and
+16
+17
+15. “Eligible public school foundation” means a nonprofit
+17
+18
+entity formed pursuant to the laws of this state and is exempt from
+18
+19
+federal income taxation pursuant to either Section 501(c)(3) or
+19
+20
+Section 509(a) of the Internal Revenue Code of 1986, as amended.
+20
+21
+Each public school foundation must be approved by the local board of
+21
+22
+education prior to accepting qualifying donations.
+22
+23
+I. Total credits authorized by this section shall be allocated
+23
+24
+as follows:
+24
+Req. No. 975 Page 17
+
+1
+1. By January 10 of the year immediately following each
+1
+2
+calendar year, a scholarship-granting organization, an educational
+2
+3
+improvement grant organization, an eligible public school
+3
+4
+foundation, or a public school district which accepts contributions
+4
+5
+pursuant to this section shall provide electronically to the Tax
+5
+6
+Commission information on each contribution accepted during such
+6
+7
+taxable year. At least once each taxable year, the entity making
+7
+8
+the report shall notify each contributor that Oklahoma law provides
+8
+9
+for a total, statewide cap on the amount of income tax credits
+9
+10
+allowed annually;
+10
+11
+2. a. If the Tax Commission determines the total combined
+11
+12
+credits claimed for contributions made to scholarship-
+12
+13
+granting organizations during the most recently
+13
+14
+completed calendar year by all taxpayers are in excess
+14
+15
+of the statewide cap amount provided in paragraphs 1
+15
+16
+and 2 of subsection E of this section, the Tax
+16
+17
+Commission shall first allocate any amount of credits
+17
+18
+not claimed for contributions made to organizations
+18
+19
+authorized pursuant to subsections C and D of this
+19
+20
+section, then shall determine the percentage of the
+20
+21
+contribution which establishes the proportionate share
+21
+22
+of the credit which may be claimed by any taxpayer so
+22
+23
+that the total maximum credits authorized by this
+23
+24
+section are not exceeded.
+24
+Req. No. 975 Page 18
+
+1
+b. If the Tax Commission determines the total combined
+1
+2
+credits claimed for contributions made to
+2
+3
+organizations authorized pursuant to subsections C and
+3
+4
+D of this section during the most recently completed
+4
+5
+calendar year by all taxpayers are in excess of the
+5
+6
+statewide cap amount provided in paragraphs 3 and 4 of
+6
+7
+subsection E of this section, the Tax Commission shall
+7
+8
+first allocate any amount of credits not claimed for
+8
+9
+contributions made to scholarship-granting
+9
+10
+organizations, then shall determine the percentage of
+10
+11
+the contribution which establishes the proportionate
+11
+12
+share of the credit which may be claimed by any
+12
+13
+taxpayer so that the maximum credits authorized by
+13
+14
+this section are not exceeded.
+14
+15
+c. If the Tax Commission determines the total combined
+15
+16
+credits claimed for contributions made to
+16
+17
+organizations authorized pursuant to subsections C and
+17
+18
+D of this section during the most recently completed
+18
+19
+calendar year by all taxpayers are in excess of the
+19
+20
+per public school district cap pursuant to paragraph 4
+20
+21
+of subsection E of this section, the Tax Commission
+21
+22
+shall first allocate any amount of credits not claimed
+22
+23
+for contributions made to other organizations
+23
+24
+authorized pursuant to subsections C and D of this
+24
+Req. No. 975 Page 19
+
+1
+section, then shall determine the percentage of the
+1
+2
+contribution which establishes the proportionate share
+2
+3
+of the credit which may be claimed by any taxpayer so
+3
+4
+that the maximum credits authorized by this section
+4
+5
+are not exceeded.
+5
+6
+d. Beginning for tax year 2016, credits earned, but not
+6
+7
+allowed due to the application of statewide caps
+7
+8
+provided in subsection E of this section will be
+8
+9
+considered suspended and authorized to be used in the
+9
+10
+next immediate tax year and applied to the next year’s
+10
+11
+statewide cap; and
+11
+12
+3. The Tax Commission shall publish the percentage of the
+12
+13
+contribution which may be claimed as a credit by contributors for
+13
+14
+the most recently completed calendar year on the Tax Commission
+14
+15
+website no later than February 15 of each calendar year for
+15
+16
+contributions made the previous year. Each organization authorized
+16
+17
+pursuant to subsections B, C, and D of this section shall notify
+17
+18
+contributors of that amount annually.
+18
+19
+J. No tax credits authorized by this section shall be used to
+19
+20
+reduce the tax liability of the taxpayer to less than zero (0).
+20
+21
+K. Any credits authorized by this section allowed but not used
+21
+22
+in any tax year may be carried over, in order, to each of the three
+22
+23
+(3) years following the year of qualification.
+23
+24
+24
+Req. No. 975 Page 20
+
+1
+L. 1. In order to qualify under this section, each
+1
+2
+organization authorized pursuant to subsections C and D of this
+2
+3
+section shall submit an application with information to the Oklahoma
+3
+4
+Tax Commission on a form prescribed by the Tax Commission that:
+4
+5
+a. enables the Tax Commission to confirm that the
+5
+6
+organization is a nonprofit entity exempt from
+6
+7
+taxation pursuant to the provisions of the Internal
+7
+8
+Revenue Code of 1986, as amended, 26 U.S.C., Section
+8
+9
+501(c)(3) or Section 509(a), and
+9
+10
+b. describes the proposed innovative educational program
+10
+11
+or programs supported by the organization.
+11
+12
+2. The Tax Commission shall review and approve or disapprove
+12
+13
+the application, in consultation with the State Department of
+13
+14
+Education.
+14
+15
+3. In order to maintain eligibility under this section, an
+15
+16
+organization authorized pursuant to subsections C and D of this
+16
+17
+section shall annually report the following information to the Tax
+17
+18
+Commission and publish on its website by September 1 of each year:
+18
+19
+a. the name of the innovative educational program or
+19
+20
+programs and the total amount of the grant or grants
+20
+21
+made to those programs during the immediately
+21
+22
+preceding school year,
+22
+23
+b. a description of how each grant was utilized during
+23
+24
+the immediately preceding school year and a
+24
+Req. No. 975 Page 21
+
+1
+description of any demonstrated or expected innovative
+1
+2
+educational improvements,
+2
+3
+c. the names of the public school and school districts
+3
+4
+where innovative educational programs that received
+4
+5
+grants during the immediately preceding school year
+5
+6
+were implemented,
+6
+7
+d. where the organization collects information on a
+7
+8
+county-by-county basis, and
+8
+9
+e. the total number and total amount of grants made
+9
+10
+during the immediately preceding school year for
+10
+11
+innovative educational programs at public school by
+11
+12
+each county in which the organization made grants.
+12
+13
+4. The information required under paragraph 3 of this
+13
+14
+subsection shall be submitted on a form provided by the Tax
+14
+15
+Commission. No later than May 1 of each year, the Tax Commission
+15
+16
+shall annually distribute sample forms together with the forms on
+16
+17
+which the reports are required to be made to each approved
+17
+18
+organization.
+18
+19
+5. The Tax Commission shall not require any other information
+19
+20
+be provided by an organization, except as expressly authorized in
+20
+21
+this section.
+21
+22
+M. 1. Beginning in 2023 for the 2022-2023 academic year, in
+22
+23
+order to maintain registration, a scholarship-granting organization
+23
+24
+shall annually report to the Tax Commission by September 1 of each
+24
+Req. No. 975 Page 22
+
+1
+year the following information regarding the educational
+1
+2
+scholarships funded by the organization in the previous academic
+2
+3
+year:
+3
+4
+a. the name and address of the scholarship-granting
+4
+5
+organization,
+5
+6
+b. the names of the qualifying schools that received
+6
+7
+funding for educational scholarships, the total amount
+7
+8
+of funds paid to each qualifying school, and the total
+8
+9
+number of scholarship recipients enrolled in each
+9
+10
+qualifying school,
+10
+11
+c. the total number and total dollar amount of
+11
+12
+contributions received during the previous academic
+12
+13
+year,
+13
+14
+d. the total number and total dollar amount of
+14
+15
+educational scholarships awarded and funded during the
+15
+16
+previous academic year,
+16
+17
+e. the total number, total dollar amount, and percentage
+17
+18
+of educational scholarships awarded and funded during
+18
+19
+the previous academic year disaggregated into the
+19
+20
+following categories:
+20
+21
+(1) eligible students, as determined by verified
+21
+22
+household adjusted gross income of five hundred
+22
+23
+fifty-five percent (555%) of the federal poverty
+23
+24
+24
+Req. No. 975 Page 23
+
+1
+level, as published by the United States
+1
+2
+Department of Health and Human Services,
+2
+3
+(2) students who during the immediately preceding
+3
+4
+school year attended or who were eligible by
+4
+5
+virtue of the residence of the student to attend
+5
+6
+a public school in the state which was identified
+6
+7
+as having a letter grade of “C”, “D”, or “F” by
+7
+8
+the State Board of Education pursuant to Section
+8
+9
+1210.545 of Title 70 of the Oklahoma Statutes,
+9
+10
+(3) eligible special needs students, and
+10
+11
+(4) students who were first-time recipients of a
+11
+12
+scholarship including information about the type
+12
+13
+of public or private school the student was
+13
+14
+enrolled in during the entire previous academic
+14
+15
+year,
+15
+16
+f. the percentage of annual revenue received by the
+16
+17
+organization from donations which qualify for tax
+17
+18
+credits pursuant to this section which was not
+18
+19
+expended on scholarships,
+19
+20
+g. disaggregated data reported under this subsection
+20
+21
+shall be redacted if reporting would allow for
+21
+22
+identification of specific children, and shall be
+22
+23
+reported in accordance with the Student Data
+23
+24
+Accessibility, Transparency and Accountability Act of
+24
+Req. No. 975 Page 24
+
+1
+2013, subparagraph b of paragraph 2 of subsection C of
+1
+2
+Section 3-168 of Title 70 of the Oklahoma Statutes,
+2
+3
+and the Family Educational Rights and Privacy Act of
+3
+4
+1974 (FERPA), 20 U.S.C., Section 1232g, and
+4
+5
+h. the percentage of the total amount of education
+5
+6
+scholarship expenditures spent on low-income eligible
+6
+7
+students, as determined by verified household adjusted
+7
+8
+gross income band as less than or equal to one hundred
+8
+9
+eighty-five percent (185%) of the federal poverty
+9
+10
+level.
+10
+11
+2. The Tax Commission shall make available on its website:
+11
+12
+a. the information submitted by the scholarship-granting
+12
+13
+organization pursuant to paragraph 1 of this
+13
+14
+subsection,
+14
+15
+b. a list of participating schools, and
+15
+16
+c. all other application information submitted to the Tax
+16
+17
+Commission by a scholarship-granting organization,
+17
+18
+except that information which would violate the
+18
+19
+privacy of an individual.
+19
+20
+3. A scholarship-granting organization shall annually submit
+20
+21
+verification to the Tax Commission that the organization still meets
+21
+22
+the criteria set forth in paragraph 7 of subsection H of this
+22
+23
+section.
+23
+24
+24
+Req. No. 975 Page 25
+
+1
+N. Contributions made pursuant to subsections B, C, and D of
+1
+2
+this section shall not be used by the Legislature to reduce the
+2
+3
+amount appropriated for the financial support of public schools.
+3
+4
+O. In consultation with the State Department of Education, the
+4
+5
+Tax Commission shall promulgate rules necessary to implement the
+5
+6
+Oklahoma Equal Opportunity Education Scholarship Act. The rules
+6
+7
+shall include procedures for the registration of a scholarship-
+7
+8
+granting organization, an educational improvement grant
+8
+9
+organization, a public school foundation, or public school district
+9
+10
+for purposes of determining if the organization meets the
+10
+11
+requirements of the Oklahoma Equal Opportunity Education Scholarship
+11
+12
+Act or for the revocation of the registration of an organization, if
+12
+13
+applicable, and for notice as required in subsection I of this
+13
+14
+section.
+14
+15
+SECTION 2. This act shall become effective November 1, 2027.
+15
+16
+16
+17
+61-1-975 QD 12/31/2026 3:15:12 AM
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 975 Page 26

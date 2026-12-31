@@ -1,0 +1,227 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 198 By: Stanley
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to the state Medicaid program;
+7
+defining terms; requiring certain coverage and
+8
+reimbursement of cognitive assessment and care
+8
+planning services; authorizing certain coverage
+9
+limit; requiring certain actions by the Oklahoma
+9
+Health Care Authority; directing promulgation of
+10
+rules; providing for codification; and providing an
+10
+effective date.
+11
+11
+12
+12
+13
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+13
+14
+SECTION 1. NEW LAW A new section of law to be codified
+14
+15
+in the Oklahoma Statutes as Section 1013 of Title 56, unless there
+15
+16
+is created a duplication in numbering, reads as follows:
+16
+17
+A. As used in this section:
+17
+18
+1. “Cognitive assessment and care planning services” means a
+18
+19
+comprehensive clinical visit, furnished in person or by telehealth,
+19
+20
+for a member of the state Medicaid program who exhibits signs or
+20
+21
+symptoms of cognitive impairment, that includes:
+21
+22
+a. a cognition-focused history and examination, including
+22
+23
+information from an independent historian,
+23
+24
+24
+Req. No. 313 Page 1
+
+1
+b. an assessment of the member’s ability to perform basic
+1
+2
+and instrumental activities of daily living, including
+2
+3
+decision-making capacity,
+3
+4
+c. use of standardized instruments to determine the stage
+4
+5
+of dementia, when applicable,
+5
+6
+d. medication reconciliation and review for high-risk
+6
+7
+medications,
+7
+8
+e. screening for neuropsychiatric and behavioral
+8
+9
+symptoms, including depression and anxiety, using
+9
+10
+standardized instruments,
+10
+11
+f. an evaluation of safety in the home and in the
+11
+12
+operation of a motor vehicle,
+12
+13
+g. identification of caregivers and social supports,
+13
+14
+including caregiver knowledge, needs, and willingness
+14
+15
+to provide care,
+15
+16
+h. advance care planning and consideration of palliative
+16
+17
+care needs, and
+17
+18
+i. creation of a written care plan, shared with the
+18
+19
+member or caregiver with initial education and
+19
+20
+support, that addresses neuropsychiatric symptoms,
+20
+21
+neurocognitive symptoms, functional limitations, and
+21
+22
+referral to community resources as needed;
+22
+23
+2. “Contracted entity” shall have the same meaning as provided
+23
+24
+by Section 4002.2 of Title 56 of the Oklahoma Statutes;
+24
+Req. No. 313 Page 2
+
+1
+3. “Health care provider” means a licensed physician, physician
+1
+2
+assistant, or Advanced Practice Registered Nurse recognized by the
+2
+3
+Oklahoma Board of Nursing as a Certified Nurse Practitioner or
+3
+4
+Clinical Nurse Specialist; and
+4
+5
+4. “Independent historian” means a parent, spouse, guardian,
+5
+6
+caregiver, or other individual who can provide history that the
+6
+7
+member may be unable to provide completely or reliably.
+7
+8
+B. The state Medicaid program, including any contracted entity,
+8
+9
+shall provide coverage of and reimbursement for cognitive assessment
+9
+10
+and care planning services delivered by a health care provider to a
+10
+11
+member. A prior diagnosis of dementia shall not be required as a
+11
+12
+condition of coverage or reimbursement.
+12
+13
+C. The Oklahoma Health Care Authority may limit coverage to one
+13
+14
+visit per member every one hundred eighty (180) days.
+14
+15
+D. The Authority shall designate the billing code or codes for
+15
+16
+cognitive assessment and care planning services and shall seek any
+16
+17
+federal approval necessary to implement this section.
+17
+18
+E. The Oklahoma Health Care Authority Board shall promulgate
+18
+19
+rules as necessary to implement this section.
+19
+20
+SECTION 2. This act shall become effective November 1, 2027.
+20
+21
+21
+22
+61-1-313 DC 12/30/2026 1:43:38 PM
+22
+23
+23
+24
+24
+Req. No. 313 Page 3

@@ -1,0 +1,590 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 148 By: Daniels
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to labor; defining terms; creating
+7
+the Oklahoma Apprenticeship Opportunity Grant
+8
+Program; directing the Oklahoma Workforce Commission
+8
+to administer certain program; providing certain
+9
+eligibility requirements to receive certain payment;
+9
+requiring the Commission to establish a payment
+10
+schedule based on certain verified milestones;
+10
+allowing the Commission to create certain limitations
+11
+on certain payment; authorizing certain uses of
+11
+certain payment; directing the Commission to
+12
+establish verification procedures to verify the
+12
+achievement of milestones; requiring the Commission
+13
+to verify milestones using data from certain sources;
+13
+authorizing the Commission to enter into data-sharing
+14
+agreements with certain entities; requiring certain
+14
+report; creating the Oklahoma Apprenticeship
+15
+Opportunity Grant Program Revolving Fund; stating
+15
+purpose of fund; establishing procedures for
+16
+expenditures from fund; providing for sources of
+16
+monies for certain fund; providing for termination of
+17
+certain provisions; providing for codification; and
+17
+providing an effective date.
+18
+18
+19
+19
+20
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+20
+21
+SECTION 1. NEW LAW A new section of law to be codified
+21
+22
+in the Oklahoma Statutes as Section 921 of Title 40, unless there is
+22
+23
+created a duplication in numbering, reads as follows:
+23
+24
+As used in this act:
+24
+Req. No. 836 Page 1
+
+1
+1. “Apprentice” means an individual employed as a W-2 employee
+1
+2
+of a sponsor or participating employer and enrolled in a registered
+2
+3
+apprenticeship program;
+3
+4
+2. “Commission” means the Oklahoma Workforce Commission;
+4
+5
+3. “Fund” means the Oklahoma Apprenticeship Opportunity Grant
+5
+6
+Program Revolving Fund created in Section 4 of this act;
+6
+7
+4. “High-demand, high-wage occupation” means an occupation
+7
+8
+that:
+8
+9
+a. is identified on the state’s 100 Critical Occupations
+9
+10
+list or a successor workforce-priority framework, and
+10
+11
+b. has a median wage at or above the statewide median
+11
+12
+wage, as determined by the Commission in consultation
+12
+13
+with the Oklahoma Employment Security Commission;
+13
+14
+5. “Milestone payment” means a payment from the fund to an
+14
+15
+eligible sponsor upon verification by the Oklahoma Workforce
+15
+16
+Commission that an apprentice has achieved a milestone established
+16
+17
+pursuant to Section 2 of this act;
+17
+18
+6. “Program” means the Oklahoma Apprenticeship Opportunity
+18
+19
+Grant Program;
+19
+20
+7. “Registered apprenticeship program” shall have the same
+20
+21
+meaning as established in 29 U.S.C., Section 50c; and
+21
+22
+8. “Sponsor” means an individual employer, a group of
+22
+23
+employers, or an association or organization operating a registered
+23
+24
+apprenticeship program and in whose name the program is registered.
+24
+Req. No. 836 Page 2
+
+1
+SECTION 2. NEW LAW A new section of law to be codified
+1
+2
+in the Oklahoma Statutes as Section 922 of Title 40, unless there is
+2
+3
+created a duplication in numbering, reads as follows:
+3
+4
+A. The Oklahoma Workforce Commission shall establish and
+4
+5
+administer the Oklahoma Apprenticeship Opportunity Grant Program.
+5
+6
+The program shall be a milestone-based payment program for eligible
+6
+7
+sponsors of registered apprenticeship programs serving in high-
+7
+8
+demand, high-wage occupations.
+8
+9
+B. To be eligible for a milestone payment, a sponsor shall:
+9
+10
+1. Operate a registered apprenticeship program in this state;
+10
+11
+2. Enroll apprentices in one or more high-demand, high-wage
+11
+12
+occupations;
+12
+13
+3. Maintain apprenticeship standards approved by the United
+13
+14
+States Department of Labor, including a progressively increasing
+14
+15
+schedule of wages to be paid to the apprentice consistent with the
+15
+16
+skill acquired; and
+16
+17
+4. Submit apprentice enrollment, retention, wage, completion,
+17
+18
+credential, and employment information to the Commission in the form
+18
+19
+and manner required by the Commission.
+19
+20
+C. The Commission shall establish a schedule of milestone
+20
+21
+payments that includes two or more of the following verified
+21
+22
+milestones:
+22
+23
+23
+24
+24
+Req. No. 836 Page 3
+
+1
+1. Retention of the apprentice in the registered apprenticeship
+1
+2
+program for a period established by the Commission of no fewer than
+2
+3
+ninety (90) days;
+3
+4
+2. A documented increase in the apprentice’s wage, pursuant to
+4
+5
+requirements established in 29 C.F.R., Section 29.5;
+5
+6
+3. Completion of the registered apprenticeship program or
+6
+7
+attainment of a certificate of completion of apprenticeship,
+7
+8
+journeyworker credential, or other credential identified in the
+8
+9
+program standards; and
+9
+10
+4. Post-completion employment or earnings outcomes, to the
+10
+11
+extent such outcomes can be verified using available administrative
+11
+12
+data.
+12
+13
+D. The earliest milestone in the schedule shall require that
+13
+14
+the apprentice has been employed and enrolled in the registered
+14
+15
+apprenticeship program for no fewer than ninety (90) days. Not more
+15
+16
+than one-half (1/2) of the total amount available for an individual
+16
+17
+apprentice shall be payable at that milestone.
+17
+18
+E. The Commission may:
+18
+19
+1. Establish minimum wage requirements for apprentices whose
+19
+20
+sponsors seek milestone payments;
+20
+21
+2. Vary milestone payment amounts by occupation, region,
+21
+22
+program length, sponsor type, milestone, or whether the apprentice
+22
+23
+enrolled while a student in grades nine through twelve; and
+23
+24
+24
+Req. No. 836 Page 4
+
+1
+3. Limit milestone payments to apprentices above a sponsor’s
+1
+2
+baseline recent apprenticeship completions.
+2
+3
+Any requirement or limitation set by the Commission shall be
+3
+4
+published not less than sixty (60) days before the beginning of each
+4
+5
+application or payment period.
+5
+6
+F. Time completed in a CareerTech apprenticeship that is
+6
+7
+transferred into a registered apprenticeship program under a written
+7
+8
+agreement approved by the Commission shall count toward the
+8
+9
+retention milestone provided for in paragraph 1 of subsection C of
+9
+10
+this section.
+10
+11
+G. A sponsor may use a milestone payment for costs necessary to
+11
+12
+organize, operate, expand, or sustain a registered apprenticeship
+12
+13
+program, including apprenticeship recruitment, instruction,
+13
+14
+mentoring, supervision, program administration, employer
+14
+15
+coordination, supportive services, and data reporting. A sponsor
+15
+16
+may pass such funds to participating employers, technology centers,
+16
+17
+and other related instruction providers, or other partners carrying
+17
+18
+out such activities.
+18
+19
+H. The Commission shall establish procedures for a sponsor to
+19
+20
+apply for a milestone payment and for the Commission to verify that
+20
+21
+a milestone has been achieved before a payment is made. The
+21
+22
+Commission shall verify milestones using the following:
+22
+23
+1. Apprenticeship registration, enrollment, and completion
+23
+24
+records provided by the United States Department of Labor;
+24
+Req. No. 836 Page 5
+
+1
+2. Wage records provided by the Oklahoma Employment Security
+1
+2
+Commission; and
+2
+3
+3. Data obtained pursuant to subsection I of this section.
+3
+4
+The Commission may recover from a sponsor any payment made on
+4
+5
+the basis of inaccurate or incomplete information provided by the
+5
+6
+sponsor and may withhold further payments to a sponsor that fails to
+6
+7
+comply with the provisions of this act.
+7
+8
+I. The Commission may enter into data-sharing agreements with
+8
+9
+the Oklahoma Department of Career and Technology Education, the
+9
+10
+Oklahoma Employment Security Commission, the United States
+10
+11
+Department of Labor, and other agencies or entities necessary to
+11
+12
+verify information submitted by sponsors pursuant to subsection H of
+12
+13
+this section.
+13
+14
+J. The Commission shall promulgate rules necessary to
+14
+15
+effectuate the provisions of this section and effectively implement
+15
+16
+the program.
+16
+17
+SECTION 3. NEW LAW A new section of law to be codified
+17
+18
+in the Oklahoma Statutes as Section 923 of Title 40, unless there is
+18
+19
+created a duplication in numbering, reads as follows:
+19
+20
+By December 1 of each year, the Oklahoma Workforce Commission
+20
+21
+shall, utilizing the centralized filing system provided for in
+21
+22
+Section 600 of Title 75 of the Oklahoma Statutes, electronically
+22
+23
+submit to the Governor, President Pro Tempore of the Senate, and
+23
+24
+Speaker of the House of Representatives a report stating:
+24
+Req. No. 836 Page 6
+
+1
+1. The number of sponsors receiving milestone payments and the
+1
+2
+occupations and regions supported by the Oklahoma Apprenticeship
+2
+3
+Opportunity Grant Program Revolving Fund, created in Section 4 of
+3
+4
+this act;
+4
+5
+2. The number of apprentices for whom each milestone was paid;
+5
+6
+3. The total amount disbursed and the average amount paid per
+6
+7
+apprentice; and
+7
+8
+4. Recommended statutory, regulatory, or budgetary changes to
+8
+9
+the program.
+9
+10
+SECTION 4. NEW LAW A new section of law to be codified
+10
+11
+in the Oklahoma Statutes as Section 924 of Title 40, unless there is
+11
+12
+created a duplication in numbering, reads as follows:
+12
+13
+There is hereby created in the State Treasury a revolving fund
+13
+14
+for the Oklahoma Workforce Commission to be designated the “Oklahoma
+14
+15
+Apprenticeship Opportunity Grant Program Revolving Fund”. The fund
+15
+16
+shall be a continuing fund, not subject to fiscal year limitations,
+16
+17
+and shall consist of all monies received by the Commission from the
+17
+18
+Legislature and all gifts, grants, donations, and other monies
+18
+19
+received by the Commission provided for the purpose of administering
+19
+20
+the Oklahoma Apprenticeship Opportunity Grant Program. All monies
+20
+21
+accruing to the credit of the fund are hereby appropriated and may
+21
+22
+be budgeted and expended by the Commission for the purpose provided
+22
+23
+for in this act. Expenditures from the fund shall be made upon
+23
+24
+warrants issued by the State Treasurer against claims filed as
+24
+Req. No. 836 Page 7
+
+1
+prescribed by law with the Director of the Office of Management and
+1
+2
+Enterprise Services for approval and payment.
+2
+3
+SECTION 5. NEW LAW A new section of law to be codified
+3
+4
+in the Oklahoma Statutes as Section 925 of Title 40, unless there is
+4
+5
+created a duplication in numbering, reads as follows:
+5
+6
+The provisions of this act shall be terminated effective July 1,
+6
+7
+2035.
+7
+8
+SECTION 6. This act shall become effective November 1, 2027.
+8
+9
+9
+10
+61-1-836 BRC 12/29/2026 8:03:59 PM
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 836 Page 8

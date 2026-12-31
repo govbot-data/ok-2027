@@ -1,0 +1,209 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 207 By: Nice
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to the Department of Corrections;
+7
+establishing certain pilot program; stating minimum
+8
+time frame of pilot program; requiring coordination
+8
+with certain entities; providing types of acceptable
+9
+services; authorizing certain treatment; prohibiting
+9
+certain assessment or evaluation; prohibiting co-
+10
+payment charge; requiring promulgation of rules;
+10
+providing for codification; and providing an
+11
+effective date.
+11
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. NEW LAW A new section of law to be codified
+15
+16
+in the Oklahoma Statutes as Section 750 of Title 57, unless there is
+16
+17
+created a duplication in numbering, reads as follows:
+17
+18
+A. The Department of Corrections shall establish a pilot
+18
+19
+program to furnish mental health care to veterans in the custody of
+19
+20
+the Department of Corrections with priority given to those veterans
+20
+21
+with a service-connected disability relating to:
+21
+22
+1. Post-traumatic stress disorder;
+22
+23
+2. Traumatic brain injury; or
+23
+24
+3. Military sexual trauma.
+24
+Req. No. 1191 Page 1
+
+1
+B. The pilot program shall be carried out at not fewer than
+1
+2
+three facilities.
+2
+3
+C. The Department of Corrections shall develop the pilot
+3
+4
+program in coordination with relevant entities including, but not
+4
+5
+limited to, the Department of Mental Health and Substance Abuse
+5
+6
+Services, the Oklahoma Department of Veterans Affairs, and nonprofit
+6
+7
+organizations.
+7
+8
+D. 1. If the facility where a veteran is in the custody of the
+8
+9
+Department of Corrections has the necessary equipment, telehealth
+9
+10
+mental services shall be provided as the means of providing mental
+10
+11
+health services to the veteran.
+11
+12
+2. If such telehealth mental services are not feasible, mental
+12
+13
+health services provided by mobile mental health units shall be
+13
+14
+utilized through the Department of Mental Health and Substance Abuse
+14
+15
+Services or other mental health services as determined by the
+15
+16
+Department.
+16
+17
+E. A health care provider providing mental health care pursuant
+17
+18
+to this section shall provide treatment and assessment of medical
+18
+19
+conditions and shall not provide assessment or evaluation for
+19
+20
+current or future disability claims.
+20
+21
+F. No co-payment shall be charged for the receipt of mental
+21
+22
+health services provided pursuant to this section.
+22
+23
+G. The Department of Corrections shall promulgate rules to
+23
+24
+effectuate the provisions of this section.
+24
+Req. No. 1191 Page 2
+
+1
+SECTION 2. This act shall become effective November 1, 2027.
+1
+2
+2
+3
+61-1-1191 CK 12/30/2026 2:49:13 PM
+3
+4
+4
+5
+5
+6
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1191 Page 3

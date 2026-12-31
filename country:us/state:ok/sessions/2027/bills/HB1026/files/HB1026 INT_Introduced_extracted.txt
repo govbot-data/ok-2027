@@ -1,0 +1,277 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1 STATE OF OKLAHOMA
+2 1st Session of the 61st Legislature (2027)
+3 HOUSE BILL 1026 By: Woolley
+4
+5
+6 AS INTRODUCED
+7 An Act relating to postsecondary education; defining
+terms; prohibiting postsecondary institutions from
+8 having differentiated standardized test score
+requirements based on a prospective student's primary
+9 or secondary educational background; authorizing
+State Regents for Higher Education and State Board of
+10 Career and Technology Education to ensure compliance
+and promulgate rules; amending 70 O.S. 2021, Section
+11 2603, as last amended by Section 7, Chapter 277,
+O.S.L. 2025 (70 O.S. Supp. 2026, Section 2603), which
+12 relates to the Oklahoma Higher Learning Access
+Program eligibility requirements; removing
+13 differentiated grade point average and standardized
+test score requirements based on educational means;
+14 providing for codification; providing an effective
+date; and declaring an emergency.
+15
+16
+17
+18 BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+19 SECTION 1. NEW LAW A new section of law to be codified
+20 in the Oklahoma Statutes as Section 4316 of Title 70, unless there
+21 is created a duplication in numbering, reads as follows:
+22 A. As used in this section:
+23 1. "Postsecondary institution" means:
+24
+Req. No. 10258 Page 1
+
+1 a. any public university, college, or other postsecondary
+2 institution within The Oklahoma State System of Higher
+3 Education, and
+4 b. any technology center school or college governed by
+5 the State Board of Career and Technology Education;
+6 and
+7 2. "Standardized test score requirement" means any minimum
+8 composite or subscore on the ACT test, SAT, CLT, or any equivalent
+9 assessment used for admission, placement, or scholarship purposes.
+10 B. No postsecondary institution shall have differentiated
+11 standardized test score requirements based on a prospective
+12 student's primary or secondary educational background, including the
+13 type of school, whether the school was accredited or unaccredited,
+14 the program, or the mode of education, for purposes of:
+15 1. General undergraduate admission;
+16 2. Assured admission;
+17 3. Program-specific admission;
+18 4. Concurrent enrollment eligibility; or
+19 5. Scholarship or financial aid eligibility administered by the
+20 postsecondary institution.
+21 C. The Oklahoma State Regents for Higher Education and the
+22 State Board of Career and Technology Education shall ensure
+23 compliance with this section and may promulgate rules as necessary.
+24
+Req. No. 10258 Page 2
+
+1 SECTION 2. AMENDATORY 70 O.S. 2021, Section 2603, as
+2 last amended by Section 7, Chapter 277, O.S.L. 2025 (70 O.S. Supp.
+3 2026, Section 2603), is amended to read as follows:
+4 Section 2603. A. Except as otherwise provided for in
+5 subsection B of this section and elsewhere in this section, to be
+6 eligible to participate in the Oklahoma Higher Learning Access
+7 Program and to qualify for an award which includes payment of an
+8 amount equivalent to resident tuition or other tuition pursuant to
+9 Section 2604 of this title for the first semester or other academic
+10 unit of postsecondary enrollment, a student shall:
+11 1. Be a resident of this state or be enrolled in a school
+12 district located in this state that serves students who reside in
+13 both this state and an adjacent state pursuant to a contract as
+14 authorized in Section 5-117.1 of this title;
+15 2. Be a United States citizen or lawfully present in the United
+16 States. A student who is not a United States citizen or lawfully
+17 present in the United States shall not be eligible to participate in
+18 the Oklahoma Higher Learning Access Program and to qualify for an
+19 award notwithstanding the provisions of Section 3242 of this title.
+20 The provisions of this paragraph shall not apply to any student who
+21 was enrolled in the Oklahoma Higher Learning Access Program prior to
+22 the end of the 2006-2007 school year;
+23 3. Have a record of satisfactory compliance with agreements
+24 executed pursuant to Section 2605 of this title;
+Req. No. 10258 Page 3
+
+1 4. a. have Have graduated within the previous three (3)
+2 years from a high school accredited by the State Board
+3 of Education or the Oklahoma School of Science and
+4 Mathematics with a minimum 2.5 cumulative grade point
+5 average on a 4.0 scale for all work attempted in
+6 grades nine through twelve,
+7 b. have graduated within the previous three (3) years
+8 from a high school not accredited by the State Board
+9 of Education with a minimum 2.5 cumulative grade point
+10 average on a 4.0 scale for all work attempted in
+11 grades nine through twelve and have achieved a
+12 composite score of 22 or higher on the ACT test or an
+13 equivalent score on the SAT or CLT as determined by
+14 the Oklahoma State Regents for Higher Education, or
+15 c. have satisfactorily completed within the previous
+16 three (3) years an educational program that was
+17 provided through a means other than a public or
+18 private school and have achieved a composite score of
+19 22 or higher on the ACT test or an equivalent score on
+20 the SAT or CLT as determined by the Oklahoma State
+21 Regents for Higher Education;
+22 5. Have completed the curricular requirements for admission to
+23 an institution within The Oklahoma State System of Higher Education
+24 and one additional unit or set of competencies in a course that
+Req. No. 10258 Page 4
+
+1 meet s college admission requirements, or have completed the core
+2 curriculum and be seeking admission to a technology center school
+3 overseen by the State Board of Career and Technology Education. The
+4 curriculum requirements for admission to an institution within The
+5 Oklahoma State System of Higher Education shall include two units or
+6 sets of competencies in foreign or non-English language or
+7 technology courses that meet the college admission requirements and
+8 one unit or set of competencies of a fine arts course. Students
+9 shall also have attained a 2.5 grade point average in the core
+10 curriculum courses. Students who attended a high school which did
+11 not offer all the core curriculum courses or students who were
+12 educated by other means and were not offered all the core curriculum
+13 courses shall be allowed to satisfy this curriculum requirement by
+14 participating in a program approved by the Oklahoma State Regents
+15 for Higher Education for remediation of high school curricular
+16 deficiencies;
+17 6. Have satisfied admission standards as determined by the
+18 Oklahoma State Regents for Higher Education for first-time-entering
+19 students for the appropriate type of institution, or, if attending a
+20 private institution, have satisfied admission standards as
+21 determined by the private institution. No student participating in
+22 the Oklahoma Higher Learning Access Program shall be admitted into
+23 an institution of higher education by special admission standards;
+24
+Req. No. 10258 Page 5
+
+1 7. Have secured admission to, and enrolled in, an institution
+2 which is a member of The Oklahoma State System of Higher Education,
+3 a postsecondary vocational-technical program offered by a technology
+4 center school that meets the requirements to be eligible for federal
+5 student financial aid, or a private institution of higher learning
+6 located within this state and accredited pursuant to Section 4103 of
+7 this title; and
+8 8. a. have established financial need according to the
+9 provisions of subsection D of Section 2605 of this
+10 title and standards and provisions promulgated by the
+11 Oklahoma State Regents for Higher Education,
+12 b. if the student was adopted between birth and twelve
+13 (12) years of age while in the permanent custody of
+14 the Department of Human Services, in the court-ordered
+15 custody of a licensed private nonprofit child-placing
+16 agency, or federally recognized Indian tribe, as
+17 defined by the federal Indian Child Welfare Act of
+18 1978, have established financial need according to the
+19 provisions of paragraph 1 of subsection E of Section
+20 2605 of this title and standards and provisions
+21 promulgated by the Oklahoma State Regents for Higher
+22 Education, or
+23 c. if the student was adopted between thirteen (13) and
+24 seventeen (17) years of age while in the permanent
+Req. No. 10258 Page 6
+
+1 custody of the Department of Human Services, in the
+2 court-ordered custody of a licensed private nonprofit
+3 child-placing agency, or federally recognized Indian
+4 tribe, as defined by the federal Indian Child Welfare
+5 Act of 1978, have established financial need according
+6 to the provisions of paragraph 2 of subsection E of
+7 Section 2605 of this title and standards and
+8 provisions promulgated by the Oklahoma State Regents
+9 for Higher Education.
+10 B. 1. A student shall be eligible to participate in the
+11 Oklahoma Higher Learning Access Program and to qualify for an award
+12 which includes payment of an amount equivalent to resident tuition
+13 or other tuition pursuant to Section 2604 of this title for the
+14 first semester or other academic unit of postsecondary enrollment if
+15 the student meets all of the following criteria:
+16 a. is a child of any person killed after January 1, 2000,
+17 in the line of duty in any branch of the United States
+18 Armed Forces or who died after January 1, 2000, as a
+19 result of an injury sustained while in the line of
+20 duty in any branch of the United States Armed Forces
+21 and the person who was killed or died filed an
+22 individual or joint Oklahoma income tax return for the
+23 tax year prior to the year during which the person was
+24 killed or died,
+Req. No. 10258 Page 7
+
+1 b. is a resident of this state or is enrolled in a school
+2 district located in this state that serves students
+3 who reside in both this state and an adjacent state
+4 pursuant to a contract as authorized in Section 5-
+5 117.1 of this title,
+6 c. enrolls in an institution within The Oklahoma State
+7 System of Higher Education prior to reaching the age
+8 of twenty-one (21),
+9 d. has satisfied admission standards as determined by the
+10 Oklahoma State Regents for Higher Education for first-
+11 time-entering students for the appropriate type of
+12 institution, or, if attending a private institution,
+13 has satisfied admission standards as determined by the
+14 private institution. No student participating in the
+15 Oklahoma Higher Learning Access Program shall be
+16 admitted into an institution of higher education by
+17 special admission standards,
+18 e. has secured admission to, and enrolled in, an
+19 institution which is a member of The Oklahoma State
+20 System of Higher Education, a postsecondary
+21 vocational-technical program offered by a technology
+22 center school that meets the requirements to be
+23 eligible for federal student financial aid, or a
+24 private institution of higher learning located within
+Req. No. 10258 Page 8
+
+1 this state and accredited pursuant to Section 4103 of
+2 this title, and
+3 f. executes an agreement pursuant to subsection C of
+4 Section 2605 of this title.
+5 2. A student who is eligible to participate in the program
+6 pursuant to this subsection shall not be required to meet the
+7 eligibility requirements set forth in subsection A of this section.
+8 C. To retain eligibility while pursuing the program of higher
+9 learning in which enrolled, the student shall:
+10 1. Meet the requirements for retention and degree completion as
+11 established by the institution in which the student is enrolled;
+12 2. Maintain good academic standing and satisfactory academic
+13 progress according to standards of the Oklahoma State Regents for
+14 Higher Education;
+15 3. Maintain satisfactory academic progress as required for
+16 eligibility for federal Title IV student financial aid programs.
+17 The provisions of this paragraph shall become effective for the
+18 2012-2013 school year;
+19 4. Comply with the standards related to maintenance of
+20 eligibility as promulgated by the Oklahoma State Regents for Higher
+21 Education; and
+22 5. Refrain from conduct that leads to expulsion or suspension
+23 of more than one semester from an institution of higher education.
+24 A student who violates the provisions of this paragraph shall
+Req. No. 10258 Page 9
+
+1 perm anently lose eligibility for program benefits. The provisions
+2 of this paragraph shall become effective January 1, 2008.
+3 D. The Oklahoma State Regents for Higher Education and the
+4 State Board of Career and Technology Education shall promulgate
+5 rules relating to maintenance of eligibility under the Oklahoma
+6 Higher Learning Access Act by a student.
+7 E. It is the intent of the Legislature that students in the
+8 ninth grade for the 1992-93 school year who are determined to be
+9 eligible Oklahoma Higher Learning Access students pursuant to the
+10 Oklahoma Higher Learning Access Act shall be the first students
+11 eligible for benefits from the Oklahoma Higher Learning Access Trust
+12 Fund.
+13 F. The Oklahoma State Regents for Higher Education are
+14 authorized to study, develop, and propose criteria for determining
+15 award eligibility based upon the completion of seven semesters of
+16 high school coursework by a student.
+17 SECTION 3. This act shall become effective July 1, 2027.
+18 SECTION 4. It being immediately necessary for the preservation
+19 of the public peace, health or safety, an emergency is hereby
+20 declared to exist, by reason whereof this act shall take effect and
+21 be in full force from and after its passage and approval.
+22
+23 61-1-10258 AQH 11/18/26
+24
+Req. No. 10258 Page 10

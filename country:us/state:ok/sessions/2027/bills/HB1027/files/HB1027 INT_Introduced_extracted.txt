@@ -1,0 +1,64 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1 STATE OF OKLAHOMA
+2 1st Session of the 61st Legislature (2027)
+3 HOUSE BILL 1027 By: Woolley
+4
+5
+6 AS INTRODUCED
+7 An Act relating to cities and towns; prohibiting
+municipalities from compelling or charging payment
+8 from abutting property owners without written
+consent; repairs of city property and easements;
+9 clarifying exception for recovering reasonable costs
+for intentional or negligent damage; providing for
+10 codification; and providing an effective date.
+11
+12
+13 BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14 SECTION 1. NEW LAW A new section of law to be codified
+15 in the Oklahoma Statutes as Section 1-111 of Title 11, unless there
+16 is created a duplication in numbering, reads as follows:
+17 A. No municipality shall compel or charge payment from a
+18 property owner whose property abuts city property or easement for
+19 the repair of that same city property or easement without first
+20 obtaining the written consent of the abutting property owner.
+21 B. This section shall not be construed as to prohibit a
+22 municipality from recovering the reasonable cost of repair to city
+23 property or easement from a person who directly caused damage to the
+24 city property or easement by an intentional or negligent act,
+Req. No. 10022 Page 1
+
+1 incl uding damage caused by a private construction project,
+2 excavation, utility work, vehicle, or other activity, provided that
+3 liability is established in accordance with applicable law.
+4 SECTION 2. This act shall become effective November 1, 2027.
+5
+6 61-1-10022 MJ 10/28/26
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+Req. No. 10022 Page 2

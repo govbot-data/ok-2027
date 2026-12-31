@@ -1,0 +1,154 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 201 By: Pugh
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to the State Department of Education;
+7
+creating the School Innovation Revolving Fund;
+8
+specifying source of fund; providing for
+8
+expenditures; providing purpose of fund; requiring
+9
+expenditures to be made in accordance with certain
+9
+guidelines; making an appropriation; providing for
+10
+codification; providing an effective date; and
+10
+declaring an emergency.
+11
+11
+12
+12
+13
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+13
+14
+SECTION 1. NEW LAW A new section of law to be codified
+14
+15
+in the Oklahoma Statutes as Section 1-130 of Title 70, unless there
+15
+16
+is created a duplication in numbering, reads as follows:
+16
+17
+A. There is hereby created in the State Treasury a revolving
+17
+18
+fund for the State Department of Education to be designated the
+18
+19
+“School Innovation Revolving Fund”. The fund shall be a continuing
+19
+20
+fund, not subject to fiscal year limitations, and shall consist of
+20
+21
+all monies received by the Department from state appropriations
+21
+22
+provided for the purpose of supporting public school activities in
+22
+23
+this state. All monies accruing to the credit of the fund are
+23
+24
+hereby appropriated and may be budgeted and expended by the
+24
+Req. No. 902 Page 1
+
+1
+Department for the purpose provided for in this subsection.
+1
+2
+Expenditures from the fund shall be made upon warrants issued by the
+2
+3
+State Treasurer against claims filed as prescribed by law with the
+3
+4
+Director of the Office of Management and Enterprise Services for
+4
+5
+approval and payment.
+5
+6
+B. Expenditures from the School Innovation Revolving Fund
+6
+7
+created pursuant to subsection A of this section shall be made in
+7
+8
+accordance with applicable federal program guidelines.
+8
+9
+SECTION 2. There is hereby appropriated to the School
+9
+10
+Innovation Revolving Fund created pursuant to Section 1 of this act
+10
+11
+from any monies not otherwise appropriated from the General Revenue
+11
+12
+Fund of the State Treasury for the fiscal year ending June 30, 2028,
+12
+13
+the sum of One Hundred Forty-five Million Dollars ($145,000,000.00)
+13
+14
+for the purpose of supporting public school activities in this
+14
+15
+state.
+15
+16
+SECTION 3. This act shall become effective July 1, 2027.
+16
+17
+SECTION 4. It being immediately necessary for the preservation
+17
+18
+of the public peace, health, or safety, an emergency is hereby
+18
+19
+declared to exist, by reason whereof this act shall take effect and
+19
+20
+be in full force from and after its passage and approval.
+20
+21
+21
+22
+61-1-902 EB 12/30/2026 1:50:47 PM
+22
+23
+23
+24
+24
+Req. No. 902 Page 2

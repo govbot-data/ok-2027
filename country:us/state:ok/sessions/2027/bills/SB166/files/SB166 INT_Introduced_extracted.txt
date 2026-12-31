@@ -1,0 +1,231 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 166 By: Dossett
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to trauma systems; amending 63 O.S.
+6
+2021, Section 1-2530.9, as amended by Section 179,
+7
+Chapter 445, O.S.L. 2026 (63 O.S. Supp. 2026, Section
+7
+1-2530.9), which relates to the Trauma Care
+8
+Assistance Revolving Fund; adding certain source of
+8
+monies; updating statutory language; updating
+9
+statutory references; providing an effective date;
+9
+and declaring an emergency.
+10
+10
+11
+11
+12
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+12
+13
+SECTION 1. AMENDATORY 63 O.S. 2021, Section 1-2530.9, as
+13
+14
+amended by Section 179, Chapter 445, O.S.L. 2026 (63 O.S. Supp.
+14
+15
+2026, Section 1-2530.9), is amended to read as follows:
+15
+16
+Section 1-2530.9. A. There is hereby created in the State
+16
+17
+Treasury a revolving fund for the State Department of Health to be
+17
+18
+designated the “Trauma Care Assistance Revolving Fund”. The fund
+18
+19
+shall be a continuing fund, not subject to fiscal year limitations,
+19
+20
+and shall consist of all monies received by the State Department of
+20
+21
+Health from state appropriations and monies apportioned thereto to
+21
+22
+the fund for purposes of this section. All monies accruing to the
+22
+23
+credit of the fund are hereby appropriated and may be budgeted and
+23
+24
+expended by the Department as follows:
+24
+Req. No. 956 Page 1
+
+1
+1. Ninety percent (90%) of such monies shall be used to
+1
+2
+reimburse recognized trauma facilities, licensed ambulance service
+2
+3
+providers, and physicians for uncompensated trauma care expenditures
+3
+4
+as documented in the statewide emergency medical services and trauma
+4
+5
+analysis system developed pursuant to the provisions of Section 1-
+5
+6
+2511 of this title. In lieu of or in combination with reimbursement
+6
+7
+for uncompensated care, monies from the fund may also be used to
+7
+8
+support readiness costs incurred by recognized trauma facilities
+8
+9
+associated with ensuring a stable trauma care system with
+9
+10
+availability of twenty-four-hour physician services for the
+10
+11
+provision of trauma care. Any monies used for the treatment of
+11
+12
+Medicaid-eligible patients that are subsequently used to establish
+12
+13
+federal matching fund requirements shall also be reimbursed to
+13
+14
+eligible trauma facilities, licensed ambulance service providers,
+14
+15
+and physicians; and
+15
+16
+2. Ten percent (10%) of such monies shall be used by the
+16
+17
+Department in the furtherance of its powers and duties set forth in
+17
+18
+the Oklahoma Emergency Response Systems Development Act.
+18
+19
+B. Expenditures from the fund shall be made upon warrants
+19
+20
+issued by the State Treasurer against claims filed as prescribed by
+20
+21
+law with the Director of the Office of Management and Enterprise
+21
+22
+Services for approval and payment.
+22
+23
+C. The State Board Commissioner of Health shall establish by
+23
+24
+rule a formula and procedure for the distribution of funds for
+24
+Req. No. 956 Page 2
+
+1
+uncompensated trauma care or readiness costs that shall provide for
+1
+2
+the allocation of funds to hospitals, ambulance service providers,
+2
+3
+and physicians.
+3
+4
+D. Annually, monies accumulated in the fund may be transferred
+4
+5
+to the Oklahoma Health Care Authority, by order of the State
+5
+6
+Commissioner of Health, to maximize Medicaid reimbursement of trauma
+6
+7
+care. The Oklahoma Health Care Authority shall use these funds with
+7
+8
+federal matching funds to reimburse hospitals, ambulance service
+8
+9
+providers and physicians for trauma care provided to severely
+9
+10
+injured patients who are participants in Medicaid.
+10
+11
+E. An annual report detailing the disbursements from the fund
+11
+12
+shall be electronically provided on January 1 of each year to the
+12
+13
+Speaker of the House of Representatives, the President Pro Tempore
+13
+14
+of the Senate, and the Chair chair of each health-related committee
+14
+15
+of both the House of Representatives and the Senate utilizing the
+15
+16
+centralized filing system provided for in Section 378 of this act
+16
+17
+Section 600 of Title 75 of the Oklahoma Statutes.
+17
+18
+SECTION 2. This act shall become effective July 1, 2027.
+18
+19
+SECTION 3. It being immediately necessary for the preservation
+19
+20
+of the public peace, health or safety, an emergency is hereby
+20
+21
+declared to exist, by reason whereof this act shall take effect and
+21
+22
+be in full force from and after its passage and approval.
+22
+23
+23
+24
+61-1-956 DC 12/30/2026 11:01:21 AM
+24
+Req. No. 956 Page 3

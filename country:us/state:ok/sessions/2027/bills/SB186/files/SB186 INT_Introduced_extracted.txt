@@ -1,0 +1,447 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 186 By: Pugh
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to higher education; amending 70 O.S.
+7
+2021, Section 698.1, as last amended by Section 265,
+8
+Chapter 445, O.S.L. 2026 (70 O.S. Supp. 2026, Section
+8
+698.1), which relates to the Inspired to Teach
+9
+Program; allowing additional scholarship amount for
+9
+students who enroll in certain teacher preparation
+10
+program; increasing maximum amount of scholarship
+10
+funds that may be awarded to a participant; updating
+11
+statutory language; updating statutory reference;
+11
+providing an effective date; and declaring an
+12
+emergency.
+12
+13
+13
+14
+14
+15
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+15
+16
+SECTION 1. AMENDATORY 70 O.S. 2021, Section 698.1, as
+16
+17
+last amended by Section 265, Chapter 445, O.S.L. 2026 (70 O.S. Supp.
+17
+18
+2026, Section 698.1), is amended to read as follows:
+18
+19
+Section 698.1. A. The Oklahoma State Regents for Higher
+19
+20
+Education shall establish and maintain an incentive scholarship
+20
+21
+program and teacher employment incentive program, as funding is
+21
+22
+available, to encourage the preparation of public school teachers
+22
+23
+for prekindergarten through twelfth grade, including minority
+23
+24
+teachers, at all state public higher education institutions of
+24
+Req. No. 872 Page 1
+
+1
+higher education within The Oklahoma State System of Higher
+1
+2
+Education or private higher education institutions accredited
+2
+3
+pursuant to Section 4103 of this title and incentivize employment as
+3
+4
+public teachers for prekindergarten through twelfth grade in the
+4
+5
+this state for at least five (5) years, to be known as the Inspired
+5
+6
+to Teach Program. Prospective teachers planning to pursue an
+6
+7
+undergraduate teacher education program at an accredited Oklahoma
+7
+8
+teacher preparation program in this state shall be considered if
+8
+9
+they graduated from high school, completed high-school level
+9
+10
+instruction at home, or completed General Educational Development
+10
+11
+(GED) test requirements; meet the institution of higher education
+11
+12
+admission standards; and declare a pre-education major or major in
+12
+13
+an approved Oklahoma teacher preparation degree program in this
+13
+14
+state leading to a standard teaching certificate.
+14
+15
+B. To the extent that funds are available, scholarships,
+15
+16
+renewable for up to three (3) additional years for qualified
+16
+17
+students meeting satisfactory academic progress standards in
+17
+18
+completing a teacher preparation degree program leading to a
+18
+19
+standard teaching certificate, shall be awarded to cover costs of
+19
+20
+tuition, general enrollment fees, other fees, books, materials, and
+20
+21
+services provided by the institution, including room and board, in
+21
+22
+the following manner:
+22
+23
+23
+24
+24
+Req. No. 872 Page 2
+
+1
+1. One Thousand Dollars ($1,000.00) per academic year for up to
+1
+2
+three (3) academic years for full-time students who have earned less
+2
+3
+fewer than ninety (90) credit hours; and
+3
+4
+2. In addition to the amount provided for in paragraph 1 of
+4
+5
+this subsection, One Thousand Dollars ($1,000.00) per academic year
+5
+6
+for up to three (3) academic years for full-time students who enroll
+6
+7
+in an approved teacher preparation degree program in this state
+7
+8
+leading to a standard teaching certificate in special education; and
+8
+9
+3. Two Thousand Five Hundred Dollars ($2,500.00) for the final
+9
+10
+academic year for full-time students who have earned ninety (90) or
+10
+11
+more credit hours.
+11
+12
+The maximum amount of scholarship funds awarded as provided in this
+12
+13
+subsection to any qualified student shall not exceed Five Thousand
+13
+14
+Five Hundred Dollars ($5,500.00) Eight Thousand Five Hundred Dollars
+14
+15
+($8,500.00).
+15
+16
+C. As used in this section, “full-time student” means:
+16
+17
+1. An undergraduate student enrolled in twelve (12) or more
+17
+18
+semester credits toward teacher education degree requirements;
+18
+19
+2. An undergraduate student who is a teacher education major
+19
+20
+who is enrolled in or has completed an internship or student
+20
+21
+teaching credit hours in order to complete the degree program prior
+21
+22
+to certification and who has been approved to take less fewer than
+22
+23
+twelve (12) credit hours; or
+23
+24
+24
+Req. No. 872 Page 3
+
+1
+3. An undergraduate student who is a teacher education major
+1
+2
+with an approved reasonable accommodation from Student Accessibility
+2
+3
+Services student accessibility services at the institution of higher
+3
+4
+education due to a documented disability and who has been approved
+4
+5
+to take less fewer than twelve (12) credit hours.
+5
+6
+D. It is the intent of the Oklahoma Legislature that the
+6
+7
+Oklahoma State Regents for Higher Education create a committee
+7
+8
+composed of educators, teacher educators from the participating
+8
+9
+institutions of higher education, and representatives of the public
+9
+10
+schools and the State Department of Education to provide
+10
+11
+recommendations to the State Regents to improve effectiveness of the
+11
+12
+Inspired to Teach Program. The committee shall prepare and,
+12
+13
+utilizing the centralized filing system provided for in Section 378
+13
+14
+600 of this act Title 75 of the Oklahoma Statutes, electronically
+14
+15
+deliver a report on the program to the Legislature on or before July
+15
+16
+1 of each year.
+16
+17
+E. Each scholarship participant, prior to entry into the
+17
+18
+Inspired to Teach Program, shall have agreed to teach in an Oklahoma
+18
+19
+a public prekindergarten through twelfth grade school in this state
+19
+20
+for a minimum of five (5) consecutive years upon graduation and
+20
+21
+licensure as a teacher. Any scholarship participant failing to
+21
+22
+maintain a 2.5 grade point average throughout matriculation,
+22
+23
+changing to an ineligible area of study, failing to meet
+23
+24
+satisfactory academic progress standards, withdrawing, or otherwise
+24
+Req. No. 872 Page 4
+
+1
+leaving school, or failing to meet requirements for licensure and
+1
+2
+certification to teach as established by law shall be subject to
+2
+3
+disqualification from the program.
+3
+4
+F. The Oklahoma State Regents for Higher Education are
+4
+5
+authorized to make employment incentive payments pursuant to the
+5
+6
+provisions of this section to Inspired to Teach Program participants
+6
+7
+who are employed as traditionally certified teachers in Oklahoma
+7
+8
+public prekindergarten through twelfth grade schools in this state
+8
+9
+following graduation. Incentive payments may be awarded following
+9
+10
+each consecutive year of satisfactory service as documented by the
+10
+11
+employing school district, up to five (5) years of service for
+11
+12
+scholarship recipients as provided in subsection A of this section,
+12
+13
+upon graduation from an accredited Oklahoma teacher preparation
+13
+14
+degree program in this state. The maximum amount of employment
+14
+15
+incentive payments for any qualified participant shall be Four
+15
+16
+Thousand Dollars ($4,000.00) per year for up to five (5) years, not
+16
+17
+to exceed a total of Twenty Thousand Dollars ($20,000.00) per
+17
+18
+participant.
+18
+19
+G. The Oklahoma State Regents for Higher Education shall
+19
+20
+require the execution of appropriate contracts with eligible
+20
+21
+Inspired to Teach Program participants. Participants failing to
+21
+22
+comply with the requirements of this section or failing to provide
+22
+23
+current contact information shall not be eligible for the employment
+23
+24
+incentive payments provided for in this section. The Chancellor of
+24
+Req. No. 872 Page 5
+
+1
+the Oklahoma State Regents for Higher Education, with the approval
+1
+2
+of the State Regents, may contract with any other appropriate
+2
+3
+organization or unit of government for the administration of the
+3
+4
+provisions of this section.
+4
+5
+H. If sufficient funds are not available for employment
+5
+6
+incentive payments to qualified participants during any fiscal year,
+6
+7
+the Chancellor may make reductions in the payments made to qualified
+7
+8
+participants.
+8
+9
+I. The Oklahoma State Regents for Higher Education may, at the
+9
+10
+time an award is made on behalf of the Inspired to Teach Program,
+10
+11
+set aside funds for the full commitment made to an eligible student.
+11
+12
+J. The Oklahoma State Regents for Higher Education may utilize
+12
+13
+Inspired to Teach Program designated funds for administration of the
+13
+14
+program.
+14
+15
+SECTION 2. This act shall become effective July 1, 2027.
+15
+16
+SECTION 3. It being immediately necessary for the preservation
+16
+17
+of the public peace, health, or safety, an emergency is hereby
+17
+18
+declared to exist, by reason whereof this act shall take effect and
+18
+19
+be in full force from and after its passage and approval.
+19
+20
+20
+21
+61-1-872 EB 12/30/2026 12:46:13 PM
+21
+22
+22
+23
+23
+24
+24
+Req. No. 872 Page 6

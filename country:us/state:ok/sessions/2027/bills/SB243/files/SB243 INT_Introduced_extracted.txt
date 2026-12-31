@@ -1,0 +1,223 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 243 By: Nice
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to income tax; amending 68 O.S. 2021,
+7
+Section 2357, which relates to credits against income
+8
+tax; authorizing claim for child tax credit in the
+8
+tax year for which certain stillborn birth
+9
+certificates are issued; prescribing calculation of
+9
+credit amount; authorizing the Oklahoma Tax
+10
+Commission to promulgate rules; updating statutory
+10
+language; updating statutory references; and
+11
+providing an effective date.
+11
+12
+12
+13
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+13
+14
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 2357, is
+14
+15
+amended to read as follows:
+15
+16
+Section 2357. A. The withheld taxes and estimated taxes paid
+16
+17
+shall be allowed as credits as provided by law.
+17
+18
+B. 1. There shall be allowed as a credit against the tax
+18
+19
+imposed by Section 2355 of this title the amount of tax paid another
+19
+20
+state by a resident individual, as defined in paragraph 4 of Section
+20
+21
+2353 of this title, upon income received as compensation for
+21
+22
+personal services in such other state; provided, such credit shall
+22
+23
+not be allowed with respect to any income specified in Section 114
+23
+24
+of Title 4 of the United States Code, 4 U.S.C., Section 114, upon
+24
+Req. No. 367 Page 1
+
+1
+which a state is prohibited from imposing an income tax. The credit
+1
+2
+shall not exceed such proportion of the tax payable under Section
+2
+3
+2355 of this title as the compensation for personal services subject
+3
+4
+to tax in the other state and also taxable under Section 2355 of
+4
+5
+this title bears to the Oklahoma adjusted gross income as defined in
+5
+6
+paragraph 13 of Section 2353 of this title.
+6
+7
+2. For tax years beginning after December 31, 2007, there shall
+7
+8
+be allowed to a resident individual or part-year resident individual
+8
+9
+or nonresident individual member of the Armed Forces of the United
+9
+10
+States as a credit against the tax imposed by Section 2355 of this
+10
+11
+title twenty percent (20%) of the credit for child care expenses
+11
+12
+allowed under the Internal Revenue Code of the United States 1986,
+12
+13
+as amended, or five percent (5%) of the child tax credit allowed
+13
+14
+under the Internal Revenue Code of 1986, as amended, whichever
+14
+15
+amount is greater. Neither credit authorized by this paragraph
+15
+16
+shall exceed the tax imposed by Section 2355 of this title. The
+16
+17
+maximum child care credit allowable on the Oklahoma income tax
+17
+18
+return shall be prorated on the ratio that Oklahoma adjusted gross
+18
+19
+income bears to the federal adjusted gross income. The credit
+19
+20
+authorized by this paragraph shall not be claimed by any taxpayer if
+20
+21
+the federal adjusted gross income reflected on the Oklahoma return
+21
+22
+for the taxpayer is in excess of One Hundred Thousand Dollars
+22
+23
+($100,000.00).
+23
+24
+24
+Req. No. 367 Page 2
+
+1
+C. For tax year 2028 and subsequent tax years, a taxpayer may
+1
+2
+claim the child tax credit allowed pursuant to paragraph 2 of
+2
+3
+subsection B of this section for each birth that a certificate of
+3
+4
+birth resulting in stillbirth has been issued pursuant to Section 1-
+4
+5
+318.2 of Title 63 of the Oklahoma Statutes, if the child otherwise
+5
+6
+would have been a member of the household of the taxpayer. The
+6
+7
+taxpayer may claim the credit only in the tax year in which the
+7
+8
+stillbirth occurred. The credit authorized pursuant to this
+8
+9
+subsection shall be five percent (5%) of the child tax credit that
+9
+10
+would be allowed under the Internal Revenue Code of 1986, as
+10
+11
+amended, if the child would have been a dependent and if the child
+11
+12
+would have been a member of the household. The Oklahoma Tax
+12
+13
+Commission may promulgate rules to enforce the provisions of this
+13
+14
+subsection.
+14
+15
+SECTION 2. This act shall become effective November 1, 2027.
+15
+16
+16
+17
+61-1-367 QD 12/31/2026 2:37:54 AM
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 367 Page 3

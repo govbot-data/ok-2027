@@ -1,0 +1,296 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 193 By: Pugh
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to schools; creating the State Open
+7
+Educational Resources and Instructional Transparency
+8
+Act; providing short title; allowing the State
+8
+Department of Education, subject to available
+9
+funding, to develop, acquire, or contract for the
+9
+development of certain open educational resources;
+10
+defining term; requiring open educational resources
+10
+to meet certain requirements; allowing open
+11
+educational resources to include certain materials
+11
+and resources; allowing the Department to collaborate
+12
+in the development, acquisition, contracting for, or
+12
+review of certain resources; directing the Department
+13
+to make certain resources publicly available on
+13
+certain platform; allowing the Department to provide
+14
+certain guidance, supports, and resources; requiring
+14
+certain resources to be released under certain
+15
+license; providing certain construction; providing
+15
+for codification; providing an effective date; and
+16
+declaring an emergency.
+16
+17
+17
+18
+18
+19
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+19
+20
+SECTION 1. NEW LAW A new section of law to be codified
+20
+21
+in the Oklahoma Statutes as Section 16-125 of Title 70, unless there
+21
+22
+is created a duplication in numbering, reads as follows:
+22
+23
+A. This act shall be known and may be cited as the “State Open
+23
+24
+Educational Resources and Instructional Transparency Act”.
+24
+Req. No. 1036 Page 1
+
+1
+B. Subject to the availability of funding, the State Department
+1
+2
+of Education may develop, acquire, or contract for the development
+2
+3
+of comprehensive open educational resources aligned to the subject
+3
+4
+matter standards adopted pursuant to Section 11-103.6a of Title 70
+4
+5
+of the Oklahoma Statutes. For the purposes of this section, “open
+5
+6
+educational resources” means instructional materials released under
+6
+7
+an open license that permits free use, reproduction, adaptation, and
+7
+8
+distribution.
+8
+9
+C. Open educational resources developed, acquired, or
+9
+10
+contracted for development pursuant to this section shall:
+10
+11
+1. Be age and grade-level appropriate;
+11
+12
+2. Be accessible to students, parents and legal guardians of
+12
+13
+students, and educators without charge;
+13
+14
+3. Comply with applicable accessibility requirements under
+14
+15
+state and federal law;
+15
+16
+4. Promote American values and civic understanding; and
+16
+17
+5. Be free from material that is harmful to minors, as defined
+17
+18
+in Section 1040.75 of Title 21 of the Oklahoma Statutes, and
+18
+19
+obscene, as defined in Section 1024.1 of Title 21 of the Oklahoma
+19
+20
+Statutes.
+20
+21
+D. Open educational resources developed, acquired, or
+21
+22
+contracted for development pursuant to this section may include
+22
+23
+comprehensive instructional materials and curriculum resources for
+23
+24
+24
+Req. No. 1036 Page 2
+
+1
+any grade level or subject area in grades prekindergarten through
+1
+2
+twelve including, but not limited to:
+2
+3
+1. Course scopes and sequences;
+3
+4
+2. Unit-level and lesson-level implementation guides and
+4
+5
+assessments;
+5
+6
+3. Daily lesson plans;
+6
+7
+4. Text selection guides; and
+7
+8
+5. Student-facing instructional and assessment materials.
+8
+9
+E. The State Department of Education may collaborate with
+9
+10
+teachers, scholars, school districts, charter schools, and other
+10
+11
+subject matter experts in the development, acquisition, contracting
+11
+12
+for, or review of open educational resources.
+12
+13
+F. 1. The State Department of Education shall make open
+13
+14
+educational resources developed, acquired, or contracted for
+14
+15
+development pursuant to this section publicly available through a
+15
+16
+centralized digital platform. The resources shall be clearly
+16
+17
+identified and accessible to educators, students, parents and legal
+17
+18
+guardians of students, and the public.
+18
+19
+2. The Department may provide instructional guidance,
+19
+20
+implementation supports, and professional development resources for
+20
+21
+open educational resources made available pursuant to paragraph 1 of
+21
+22
+this subsection.
+22
+23
+G. Open educational resources developed, acquired, or
+23
+24
+contracted for development pursuant to this section shall be
+24
+Req. No. 1036 Page 3
+
+1
+released under an open license that permits free public use,
+1
+2
+adaptation, reproduction, and distribution.
+2
+3
+H. Nothing in this section shall be construed to require a
+3
+4
+school district, charter school, or educator to adopt or use open
+4
+5
+educational resources.
+5
+6
+SECTION 2. This act shall become effective July 1, 2027.
+6
+7
+SECTION 3. It being immediately necessary for the preservation
+7
+8
+of the public peace, health, or safety, an emergency is hereby
+8
+9
+declared to exist, by reason whereof this act shall take effect and
+9
+10
+be in full force from and after its passage and approval.
+10
+11
+11
+12
+61-1-1036 EB 12/30/2026 12:49:21 PM
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1036 Page 4

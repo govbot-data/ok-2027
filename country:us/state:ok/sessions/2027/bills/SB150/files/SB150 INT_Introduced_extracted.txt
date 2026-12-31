@@ -1,0 +1,434 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 150 By: Daniels
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to criminal court costs and fines;
+7
+amending 22 O.S. 2021, Sections 983a and 983b, as
+8
+amended by Section 2, Chapter 29, O.S.L. 2022 (22
+8
+O.S. Supp. 2026, Section 983b), which relate to
+9
+waiver and ability to pay; modifying applicability of
+9
+certain provisions; requiring waiver of certain costs
+10
+and fees upon completion of certain requirements;
+10
+specifying time period for timely payment; requiring
+11
+substantial compliance of certain requirements;
+11
+requiring certain waiver; updating statutory
+12
+language; updating statutory references; and
+12
+providing an effective date.
+13
+13
+14
+14
+15
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+15
+16
+SECTION 1. AMENDATORY 22 O.S. 2021, Section 983a, is
+16
+17
+amended to read as follows:
+17
+18
+Section 983a. A. On or after November 1, 2016 the effective
+18
+19
+date of this act, the court shall have the authority to waive all
+19
+20
+outstanding fines, court costs, and fees in a criminal case for any
+20
+21
+person who:
+21
+22
+1. Served a period of imprisonment in the custody of the
+22
+23
+Department of Corrections after conviction for a crime;
+23
+24
+24
+Req. No. 963 Page 1
+
+1
+2. Has been released from the custody of the Department of
+1
+2
+Corrections;
+2
+3
+3. Has complied with all probation or supervision requirements
+3
+4
+since being released from the custody of the Department of
+4
+5
+Corrections; and
+5
+6
+4. Has made installment payments on outstanding fines, court
+6
+7
+costs, fees, and restitution ordered by the court on a timely basis
+7
+8
+every month for the previous twenty-four (24) months following
+8
+9
+release from the custody of the Department of Corrections, including
+9
+10
+any payments made prior to the effective date of this act.
+10
+11
+B. On or after the effective date of this act, upon request by
+11
+12
+or on behalf of a party, the court shall waive all outstanding
+12
+13
+fines, court costs, and fees in a criminal case for any person who
+13
+14
+has made installment payments on outstanding fines, court costs,
+14
+15
+fees, and restitution ordered by the court on a timely basis for
+15
+16
+forty-eight (48) months in the previous sixty-month period,
+16
+17
+including any payments made prior to the effective date of this act.
+17
+18
+To be eligible for a waiver pursuant to this subsection, the person
+18
+19
+shall have complied with all probation or supervision requirements
+19
+20
+as ordered by the court.
+20
+21
+C. 1. A payment shall be considered to be timely under this
+21
+22
+section if the payment was made within thirty (30) days of the date
+22
+23
+the payment originally became due.
+23
+24
+24
+Req. No. 963 Page 2
+
+1
+2. The court shall grant a waiver under subsection A or B of
+1
+2
+this section if the court finds that the person has substantially
+2
+3
+complied with the requirements of such subsections.
+3
+4
+3. For the purposes of this section, a person shall be deemed
+4
+5
+to have complied with all probation or supervision requirements if
+5
+6
+the court has not revoked a suspended sentence or accelerated a
+6
+7
+deferred sentence for the person.
+7
+8
+D. The provisions of this section shall not apply to amounts
+8
+9
+owed by the person for restitution to a victim pursuant to a court
+9
+10
+order or child support obligations pursuant to a court order.
+10
+11
+E. Waiver under this section shall only be effective upon the
+11
+12
+entry of a court order.
+12
+13
+SECTION 2. AMENDATORY 22 O.S. 2021, Section 983b, as
+13
+14
+amended by Section 2, Chapter 29, O.S.L. 2022 (22 O.S. Supp. 2026,
+14
+15
+Section 983b), is amended to read as follows:
+15
+16
+Section 983b. A. Any person released on parole or released
+16
+17
+without parole from a term of imprisonment with the Department of
+17
+18
+Corrections shall be required to report at a time not less than one
+18
+19
+hundred eighty (180) days after his or her release from the
+19
+20
+Department of Corrections to:
+20
+21
+1. The district court of the county from which the judgment and
+21
+22
+sentence resulting in incarceration arose; and
+22
+23
+2. All other district courts or municipal courts where the
+23
+24
+person owes fines, fees, costs, and assessments,
+24
+Req. No. 963 Page 3
+
+1
+for the purpose of scheduling a hearing to determine the ability of
+1
+2
+the person to pay fines, fees, costs, or assessments owed by the
+2
+3
+person in every felony or misdemeanor criminal case filed in a
+3
+4
+district court or criminal case filed in a municipal court of this
+4
+5
+state. Such hearing shall be held in accordance with the provisions
+5
+6
+of Chapter 18, Appendix, Section VIII of the Rules of the Court of
+6
+7
+Criminal Appeals, 22 O.S. 2011, Ch. 18, App. A court may for good
+7
+8
+cause shown or in its discretion continue such hearing for up to one
+8
+9
+hundred eighty (180) days.
+9
+10
+B. In determining the ability of the person to satisfy fines,
+10
+11
+fees, costs, or assessments owed to a district or municipal court,
+11
+12
+the court shall inquire of the person at the time of the hearing
+12
+13
+which counties and municipalities the person owes fines, fees,
+13
+14
+costs, or assessments in every felony or misdemeanor criminal case
+14
+15
+filed against the person and shall consider all court-ordered debt,
+15
+16
+including restitution and child support, in determining the ability
+16
+17
+of the person to pay. In calculating and determining the ability of
+17
+18
+a person to pay his or her fines, fees, costs, or assessments under
+18
+19
+the provisions of this subsection, any monies received from a
+19
+20
+federal or state government need-based assistance program shall not
+20
+21
+be counted as personal income to pay for the legal and financial
+21
+22
+obligations owed to the court. The court may reduce a person’s
+22
+23
+fines, fees, costs, or assessments if it is determined by the court
+23
+24
+that the person does not have the ability to pay the fines, fees,
+24
+Req. No. 963 Page 4
+
+1
+costs, or assessments. However, if the court determines that a
+1
+2
+reduction in the fines, fees, costs, or assessments is warranted,
+2
+3
+the court shall equally apply the same percentage reduction to the
+3
+4
+fines, fees, costs, or assessments owed by the person. The person
+4
+5
+shall not be required to pay any outstanding fines, fees, costs, or
+5
+6
+assessments prior to the expiration of the one-hundred-eighty-day
+6
+7
+period; provided, however, the person shall not be precluded from
+7
+8
+voluntarily making payment toward the satisfaction of any fines,
+8
+9
+fees, costs, or assessments due and owing to a district or municipal
+9
+10
+court of this state.
+10
+11
+C. On or after the effective date of this act, upon request by
+11
+12
+or on behalf of a party, the court shall waive all outstanding
+12
+13
+district or municipal court fines, fees, costs, and assessments in a
+13
+14
+criminal case for any person who meets the requirements of Section
+14
+15
+983a of this title. Waiver under this subsection shall only be
+15
+16
+effective upon the entry of a court order.
+16
+17
+D. The Court of Criminal Appeals shall promulgate rules
+17
+18
+governing the provisions of this section including, but not limited
+18
+19
+to:
+19
+20
+1. Reporting, hearing and payment requirements as provided for
+20
+21
+in subsections A and B of this section;
+21
+22
+2. Consolidating district and municipal court fines, fees,
+22
+23
+costs, or assessments owed by a person into one order for payment;
+23
+24
+and
+24
+Req. No. 963 Page 5
+
+1
+3. Accepting and distributing payments received for fines,
+1
+2
+fees, costs, or assessments to various district and municipal courts
+2
+3
+when consolidated by the court into one order for payment.
+3
+4
+SECTION 3. This act shall become effective November 1, 2027.
+4
+5
+5
+6
+61-1-963 BLB 12/30/2026 8:45:37 AM
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 963 Page 6

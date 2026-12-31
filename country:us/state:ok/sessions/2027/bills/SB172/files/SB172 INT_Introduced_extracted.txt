@@ -1,0 +1,300 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 172 By: Wingard
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to emergency medical services;
+7
+providing certain recognition to the regional
+8
+emergency medical services system (REMSS) and REMSS
+8
+teams related to major events and disasters;
+9
+providing certain limitation; directing establishment
+9
+of certain steering committee; specifying functions
+10
+and membership of steering committee; directing
+10
+promulgation of certain rules; creating the Regional
+11
+Emergency Medical Services System Revolving Fund;
+11
+specifying type of fund and source of monies; stating
+12
+allowable use of monies; providing for expenditure of
+12
+funds; imposing certain limits on expenditures;
+13
+making an appropriation for specified purpose;
+13
+providing for codification; providing an effective
+14
+date; and declaring an emergency.
+14
+15
+15
+16
+16
+17
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+17
+18
+SECTION 1. NEW LAW A new section of law to be codified
+18
+19
+in the Oklahoma Statutes as Section 1-2524.1 of Title 63, unless
+19
+20
+there is created a duplication in numbering, reads as follows:
+20
+21
+A. The regional emergency medical services system (REMSS) shall
+21
+22
+be recognized as the official network for, and REMSS teams shall be
+22
+23
+recognized as the official deployment asset teams for, emergency
+23
+24
+medical services, emergency transport, nonemergency transport, and
+24
+Req. No. 552 Page 1
+
+1
+standby transport in response to major events and disasters in this
+1
+2
+state including, but not limited to, tornadoes, floods, wildland
+2
+3
+fires, terrorist incidents, and other natural disasters and human-
+3
+4
+caused disasters. Any deployment outside of this state shall be
+4
+5
+directed by the state agency coordinating federal or out-of-state
+5
+6
+requests for mutual aid.
+6
+7
+B. 1. The Office of Homeland Security within the Department of
+7
+8
+Public Safety shall establish a steering committee to oversee the
+8
+9
+REMSS teams, to make recommendations on allocations from the
+9
+10
+Regional Emergency Medical Services System Revolving Fund created in
+10
+11
+Section 2 of this act, to oversee such allocations, and to make
+11
+12
+recommendations on rules governing REMSS including, but not limited
+12
+13
+to, the rules described in subsection C of this section.
+13
+14
+2. The steering committee shall be composed of:
+14
+15
+a. the regional medical directors of each of the five
+15
+16
+REMSS regions,
+16
+17
+b. the Commissioner of Public Safety or designee,
+17
+18
+c. the State Commissioner of Health or designee,
+18
+19
+d. the Director of the Office of Homeland Security or
+19
+20
+designee,
+20
+21
+e. a representative of the Medical Emergency Response
+21
+22
+Center, and
+22
+23
+f. two at-large members who are part of the emergency
+23
+24
+medical services system, one selected by the State
+24
+Req. No. 552 Page 2
+
+1
+Commissioner of Health and one selected by the
+1
+2
+Commissioner of Public Safety.
+2
+3
+C. The Commissioner of Public Safety shall promulgate and
+3
+4
+enforce rules governing the administration, allowable uses, and
+4
+5
+oversight of the Regional Emergency Medical Services System
+5
+6
+Revolving Fund created in Section 2 of this act.
+6
+7
+SECTION 2. NEW LAW A new section of law to be codified
+7
+8
+in the Oklahoma Statutes as Section 1-2524.2 of Title 63, unless
+8
+9
+there is created a duplication in numbering, reads as follows:
+9
+10
+A. There is hereby created in the State Treasury a revolving
+10
+11
+fund for the Department of Public Safety to be designated the
+11
+12
+“Regional Emergency Medical Services System Revolving Fund”. The
+12
+13
+fund shall be a continuing fund, not subject to fiscal year
+13
+14
+limitations, and shall consist of all monies received by the
+14
+15
+Department from appropriations provided for the purpose of
+15
+16
+reimbursing regional emergency medical services system (REMSS)
+16
+17
+teams. All monies accruing to the credit of the fund are hereby
+17
+18
+appropriated and may be budgeted and expended by the Department for
+18
+19
+the purpose provided for in this section. Expenditures from the
+19
+20
+fund shall be made upon warrants issued by the State Treasurer
+20
+21
+against claims filed as prescribed by law with the Director of the
+21
+22
+Office of Management and Enterprise Services for approval and
+22
+23
+payment.
+23
+24
+24
+Req. No. 552 Page 3
+
+1
+B. Expenditures from the Regional Emergency Medical Services
+1
+2
+System Revolving Fund shall not exceed Five Hundred Thousand Dollars
+2
+3
+($500,000.00) in any fiscal year and shall be fairly divided among
+3
+4
+all five REMSS regions in this state.
+4
+5
+SECTION 3. There is hereby appropriated to the Regional
+5
+6
+Emergency Medical Services System Revolving Fund of the Department
+6
+7
+of Public Safety, from any monies not otherwise appropriated from
+7
+8
+the General Revenue Fund of the State Treasury for the fiscal year
+8
+9
+ending June 30, 2028, the sum of Two Million Five Hundred Thousand
+9
+10
+Dollars ($2,500,000.00) or so much thereof as may be necessary to
+10
+11
+support REMSS teams.
+11
+12
+SECTION 4. This act shall become effective July 1, 2027.
+12
+13
+SECTION 5. It being immediately necessary for the preservation
+13
+14
+of the public peace, health or safety, an emergency is hereby
+14
+15
+declared to exist, by reason whereof this act shall take effect and
+15
+16
+be in full force from and after its passage and approval.
+16
+17
+17
+18
+61-1-552 DC 12/30/2026 11:25:35 AM
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 552 Page 4

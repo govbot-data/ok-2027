@@ -1,0 +1,156 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 143 By: Green
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to oil and gas wells; authorizing
+7
+certain agreement between landowner and Corporation
+8
+Commission; requiring certain costs be paid by
+8
+certain entities; requiring certain remittance;
+9
+requiring certain direction and guidance from
+9
+Corporation Commission; requiring certain
+10
+prioritization; requiring promulgation of rules;
+10
+making an appropriation; providing for codification;
+11
+providing an effective date; and declaring an
+11
+emergency.
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. NEW LAW A new section of law to be codified
+15
+16
+in the Oklahoma Statutes as Section 58 of Title 17, unless there is
+16
+17
+created a duplication in numbering, reads as follows:
+17
+18
+A. A landowner of this state may enter into a cooperative
+18
+19
+agreement with the Corporation Commission to plug oil or gas wells
+19
+20
+deemed abandoned by the Commission located on the landowner’s
+20
+21
+property.
+21
+22
+B. The agreement pursuant to subsection A of this section shall
+22
+23
+require the landowner to pay for half of the cost of plugging the
+23
+24
+wells, with the remaining cost to be paid for from the Corporation
+24
+Req. No. 134 Page 1
+
+1
+Commission Plugging Fund created pursuant to Section 180.10 of Title
+1
+2
+17 of the Oklahoma Statutes. Payment from the landowner pursuant to
+2
+3
+this subsection shall be remitted to the Commission.
+3
+4
+C. An oil or gas well to be plugged pursuant to this section
+4
+5
+shall be plugged under the direction and supervision of Commission
+5
+6
+employees as may be prescribed by the Commission as provided for in
+6
+7
+subsection A of Section 53 of Title 17 of the Oklahoma Statutes.
+7
+8
+D. The Commission shall prioritize the plugging of oil or gas
+8
+9
+wells under agreements pursuant to this section.
+9
+10
+E. The Commission shall promulgate rules to effectuate the
+10
+11
+provisions of this section.
+11
+12
+SECTION 2. There is hereby appropriated to the Corporation
+12
+13
+Commission Plugging Fund from any monies not otherwise appropriated
+13
+14
+from the General Revenue Fund of the State Treasury for the fiscal
+14
+15
+year ending June 30, 2028, the sum of Five Million Dollars
+15
+16
+($5,000,000.00) for the purpose provided in Section 1 of this act.
+16
+17
+SECTION 3. This act shall become effective July 1, 2027.
+17
+18
+SECTION 4. It being immediately necessary for the preservation
+18
+19
+of the public peace, health or safety, an emergency is hereby
+19
+20
+declared to exist, by reason whereof this act shall take effect and
+20
+21
+be in full force from and after its passage and approval.
+21
+22
+22
+23
+61-1-134 CK 12/29/2026 3:20:40 PM
+23
+24
+24
+Req. No. 134 Page 2

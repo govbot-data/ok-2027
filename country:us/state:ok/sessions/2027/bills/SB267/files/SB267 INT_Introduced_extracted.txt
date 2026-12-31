@@ -1,0 +1,154 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 267 By: Rader
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to motor fuel tax; amending 68 O.S.
+7
+2021, Section 500.10-1, which relates to retail
+8
+credit for ethyl alcohol contained in ethanol;
+8
+limiting credit for sales in certain period; updating
+9
+statutory language; updating statutory references;
+9
+and providing an effective date.
+10
+10
+11
+11
+12
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+12
+13
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 500.10-1, is
+13
+14
+amended to read as follows:
+14
+15
+Section 500.10-1. A. As used in this section:
+15
+16
+1. “Ethanol” means a blend of gasoline and ethyl alcohol
+16
+17
+consisting of not more than fifteen percent (15%) ethyl alcohol by
+17
+18
+volume; and
+18
+19
+2. “Retail dealer” means the type of dealer described by
+19
+20
+paragraph 53 57 of Section 500.3 of Title 68 of the Oklahoma
+20
+21
+Statutes this title.
+21
+22
+B. Unless For sales occurring before January 1, 2028, unless
+22
+23
+the federal government mandates the use of reformulated fuel in an
+23
+24
+area within the State of Oklahoma this state in nonattainment with
+24
+Req. No. 201 Page 1
+
+1
+the National Ambient Air Quality Standards, there shall be allowed
+1
+2
+as a credit against the tax levy imposed pursuant to paragraph 1 of
+2
+3
+subsection A of Section 500.4 of Title 68 of the Oklahoma Statutes
+3
+4
+this title in the amount of one and six-tenths cents ($0.016) for
+4
+5
+each gallon of ethyl alcohol which is contained in ethanol sold by a
+5
+6
+retail dealer.
+6
+7
+C. Notwithstanding any other provision of the Oklahoma Motor
+7
+8
+Fuel Tax Code to the contrary, the retail dealer described by
+8
+9
+subsection A of this section may make the claim for refund from the
+9
+10
+Oklahoma Tax Commission. The refund claim process for the credit
+10
+11
+authorized by this section shall be substantially the same as the
+11
+12
+refund claims process authorized by the Motor Fuel Tax Code for
+12
+13
+other refunds provided by law.
+13
+14
+D. Each claim for refund filed pursuant to this section shall
+14
+15
+be accompanied by such documentation as may be required by the Tax
+15
+16
+Commission that the retail dealer reduced the retail price for each
+16
+17
+gallon of ethyl alcohol which is contained in ethanol sold, and for
+17
+18
+which the credit authorized by this section is claimed, by one and
+18
+19
+six-tenths cents ($0.016) and that such cost savings was
+19
+20
+economically provided to the purchaser of the ethanol fuel.
+20
+21
+SECTION 2. This act shall become effective November 1, 2027.
+21
+22
+22
+23
+61-1-201 QD 12/31/2026 4:06:12 AM
+23
+24
+24
+Req. No. 201 Page 2

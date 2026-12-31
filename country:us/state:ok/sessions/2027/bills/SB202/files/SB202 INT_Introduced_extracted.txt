@@ -1,0 +1,3007 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+RBS No. 24
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 202 By: Bullard
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to retirement; amending 11 O.S. 2021,
+7
+Sections 49-100.9, as amended by Section 36, Chapter
+8
+445, O.S.L. 2026, and 50-105.4, as amended by Section
+8
+38, Chapter 445, O.S.L. 2026 (11 O.S. Supp. 2026,
+9
+Sections 49-100.9 and 50-105.4), which relate to the
+9
+Oklahoma Firefighters Pension and Retirement System
+10
+and the Oklahoma Police Pension and Retirement
+10
+System; allowing the Oklahoma Firefighters Pension
+11
+and Retirement Board and the Oklahoma Police Pension
+11
+and Retirement Board to approve cost-of-living
+12
+adjustment under certain circumstances; amending 20
+12
+O.S. 2021, Section 1108, as amended by Section 49,
+13
+Chapter 445, O.S.L. 2026 (20 O.S. Supp. 2026, Section
+13
+1108), which relates to the Uniform Retirement System
+14
+for Justices and Judges; allowing the Board of
+14
+Trustees of the Oklahoma Public Employees Retirement
+15
+System to approve cost-of-living adjustment under
+15
+certain circumstances; amending 47 O.S. 2021, Section
+16
+2-303.1, as amended by Section 88, Chapter 445,
+16
+O.S.L. 2026 (47 O.S. Supp. 2026, Section 2-303.1),
+17
+which relates to the Oklahoma Law Enforcement
+17
+Retirement System; allowing the Oklahoma Law
+18
+Enforcement Retirement Board to approve cost-of-
+18
+living adjustment under certain circumstances;
+19
+amending 70 O.S. 2021, Section 17-106.1, as amended
+19
+by Section 257, Chapter 445, O.S.L. 2026 (70 O.S.
+20
+Supp. 2026, Section 17-106.1), which relates to the
+20
+Teachers’ Retirement System of Oklahoma; allowing the
+21
+Board of Trustees of the Teachers’ Retirement System
+21
+of Oklahoma to approve cost-of-living adjustment
+22
+under certain circumstances; amending 74 O.S. 2021,
+22
+Section 905, which relates to the Oklahoma Public
+23
+Employees Retirement System; allowing the Board of
+23
+Trustees of the Oklahoma Public Employees Retirement
+24
+System to approve cost-of-living adjustment under
+24
+Req. No. 24 Page 1
+
+RBS No. 24
+1
+certain circumstances; updating statutory language;
+1
+updating statutory references; and making language
+2
+gender neutral.
+2
+3
+3
+4
+4
+5
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+5
+6
+SECTION 1. AMENDATORY 11 O.S. 2021, Section 49-100.9, as
+6
+7
+amended by Section 36, Chapter 445, O.S.L. 2026 (11 O.S. Supp. 2026,
+7
+8
+Section 49-100.9), is amended to read as follows:
+8
+9
+Section 49-100.9. A. The Oklahoma Firefighters Pension and
+9
+10
+Retirement Board shall discharge their duties with respect to the
+10
+11
+Oklahoma Firefighters Pension and Retirement System solely in the
+11
+12
+interest of the participants and beneficiaries and:
+12
+13
+1. For the exclusive purpose of:
+13
+14
+a. providing benefits to participants and their
+14
+15
+beneficiaries, and
+15
+16
+b. defraying reasonable expenses of administering the
+16
+17
+System;
+17
+18
+2. With the care, skill, prudence, and diligence under the
+18
+19
+circumstances then prevailing that a prudent person acting in a like
+19
+20
+capacity and familiar with such matters would use in the conduct of
+20
+21
+an enterprise of a like character and with like aims;
+21
+22
+3. By diversifying the investments of the System so as to
+22
+23
+minimize the risk of large losses, unless under the circumstances it
+23
+24
+is clearly prudent not to do so; and
+24
+Req. No. 24 Page 2
+
+RBS No. 24
+1
+4. In accordance with the laws, documents, and instruments
+1
+2
+governing the System.
+2
+3
+B. The State Board may procure insurance indemnifying the
+3
+4
+members of the State Board from personal loss or accountability from
+4
+5
+liability resulting from a member’s action or inaction as a member
+5
+6
+of the State Board.
+6
+7
+C. The State Board may establish an investment committee. The
+7
+8
+investment committee shall be composed of not more than five (5)
+8
+9
+members of the State Board appointed by the chairman chair of the
+9
+10
+State Board. The committee shall make recommendations to the full
+10
+11
+State Board on all matters related to the choice of custodians and
+11
+12
+managers of the assets of the System, on the establishment of
+12
+13
+investment and fund management guidelines, and in planning future
+13
+14
+investment policy. The committee shall have no authority to act on
+14
+15
+behalf of the State Board in any circumstances whatsoever. No
+15
+16
+recommendation of the committee shall have effect as an action of
+16
+17
+the State Board nor take effect without the approval of the State
+17
+18
+Board as provided by law.
+18
+19
+D. The Board shall retain qualified investment managers to
+19
+20
+provide for the investment of the monies of the System. The
+20
+21
+investment managers shall be chosen by a solicitation of proposals
+21
+22
+on a competitive bid basis pursuant to standards set by the State
+22
+23
+Board. Subject to the overall investment guidelines set by the
+23
+24
+State Board, the investment managers shall have full discretion in
+24
+Req. No. 24 Page 3
+
+RBS No. 24
+1
+the management of those monies of the System allocated to the
+1
+2
+investment managers. The State Board shall manage those monies not
+2
+3
+specifically allocated to the investment managers. The monies of
+3
+4
+the System allocated to the investment managers shall be actively
+4
+5
+managed by the investment managers, which may include selling
+5
+6
+investments and realizing losses if such action is considered
+6
+7
+advantageous to longer term return maximization. Because of the
+7
+8
+total return objective, no distinction shall be made for management
+8
+9
+and performance evaluation purposes between realized and unrealized
+9
+10
+capital gains and losses.
+10
+11
+E. Funds and revenues for investment by the investment managers
+11
+12
+or the State Board shall be placed with a custodian selected by the
+12
+13
+State Board. The custodian shall be a bank or trust company
+13
+14
+offering pension fund master trustee and master custodial services
+14
+15
+and any related custodial agreement or trust agreement is
+15
+16
+incorporated herein by reference. The custodian shall be chosen by
+16
+17
+a solicitation of proposals on a competitive bid basis pursuant to
+17
+18
+standards set by the State Board. In compliance with the investment
+18
+19
+policy guidelines of the State Board, the custodian bank or trust
+19
+20
+company shall be contractually responsible for ensuring that all
+20
+21
+monies of the System are invested in income-producing investment
+21
+22
+vehicles at all times. If a custodian bank or trust company has not
+22
+23
+received direction from the investment managers of the System as to
+23
+24
+the investment of the monies of the System in specific investment
+24
+Req. No. 24 Page 4
+
+RBS No. 24
+1
+vehicles, the custodian bank or trust company shall be contractually
+1
+2
+responsible to the State Board for investing the monies in
+2
+3
+appropriately collateralized short-term interest-bearing investment
+3
+4
+vehicles. Any assets of the System may be invested in a collective
+4
+5
+investment fund or group trust that satisfies the requirements of
+5
+6
+Revenue Ruling 81-100, as further amended by Revenue Ruling 2004-67,
+6
+7
+Revenue Ruling 2008-40, and Revenue Ruling 2011-1, and as
+7
+8
+subsequently amended by future guidance. Each such collective
+8
+9
+investment fund or group trust is adopted, with respect to any
+9
+10
+monies invested therein, as part of the System, its trust, and
+10
+11
+custodial account and each such declaration of trust or trust
+11
+12
+agreement and related adoption, participation, investment
+12
+13
+management, subtrust, or other agreements, as amended from time to
+13
+14
+time, with respect to any monies invested therein, are incorporated
+14
+15
+by reference into the System, its trust agreement(s), or custodial
+15
+16
+agreement(s), upon approval by the State Board.
+16
+17
+F. By November 1, 1988, and prior to August 1 of each year
+17
+18
+thereafter, the State Board shall develop a written investment plan
+18
+19
+for the System.
+19
+20
+G. The State Board shall compile a quarterly financial report
+20
+21
+of all the funds of the System on a fiscal year basis. The report
+21
+22
+shall be compiled pursuant to uniform reporting standards prescribed
+22
+23
+by the Oklahoma State Pension Commission for all state retirement
+23
+24
+systems. The report shall include several relevant measures of
+24
+Req. No. 24 Page 5
+
+RBS No. 24
+1
+investment value, including acquisition cost and current fair market
+1
+2
+value with appropriate summaries of total holdings and returns. The
+2
+3
+report shall contain combined and individual rate of returns of the
+3
+4
+investment managers by category of investment, over periods of time.
+4
+5
+The State Board shall include in the quarterly reports all
+5
+6
+commissions, fees, or payments for investment services performed on
+6
+7
+behalf of the State Board. The report shall be electronically
+7
+8
+distributed to the Governor, the Oklahoma State Pension Commission,
+8
+9
+the Legislative Service Bureau, the Speaker of the House of
+9
+10
+Representatives, and the President Pro Tempore of the Senate
+10
+11
+utilizing the centralized filing system provided for in Section 378
+11
+12
+of this act Section 600 of Title 75 of the Oklahoma Statutes.
+12
+13
+H. After July 1 and before December 1 of each year, the State
+13
+14
+Board shall publish widely an annual report presented in simple and
+14
+15
+easily understood language pursuant to uniform reporting standards
+15
+16
+prescribed by the Oklahoma State Pension Commission for all state
+16
+17
+retirement systems. The report shall be electronically submitted to
+17
+18
+the Governor, the Speaker of the House of Representatives, the
+18
+19
+President Pro Tempore of the Senate, the Oklahoma State Pension
+19
+20
+Commission, and the members of the System utilizing the centralized
+20
+21
+filing system provided for in Section 378 of this act Section 600 of
+21
+22
+Title 75 of the Oklahoma Statutes. The annual report shall cover
+22
+23
+the operation of the System during the past fiscal year, including
+23
+24
+income, disbursements, and the financial condition of the System at
+24
+Req. No. 24 Page 6
+
+RBS No. 24
+1
+the end of the fiscal year. The annual report shall also contain
+1
+2
+the information issued in the quarterly reports required pursuant to
+2
+3
+subsection G of this section as well as a summary of the results of
+3
+4
+the most recent actuarial valuation to include total assets, total
+4
+5
+liabilities, unfunded liability or over funded overfunded status,
+5
+6
+contributions, and any other information deemed relevant by the
+6
+7
+State Board. The annual report shall be written in such a manner as
+7
+8
+to permit a readily understandable means for analyzing the financial
+8
+9
+condition and performance of the System for the fiscal year.
+9
+10
+I. Effective July 1, 2000, the State Board is hereby authorized
+10
+11
+to do all acts and things necessary and proper to carry out the
+11
+12
+purpose of the System and to make the least costly amendments and
+12
+13
+changes, if any, as may be necessary to qualify the System under the
+13
+14
+applicable sections of the Internal Revenue Code of 1986, as
+14
+15
+amended.
+15
+16
+J. 1. The Board may approve a cost-of-living adjustment of up
+16
+17
+to two percent (2%), pursuant to the schedule prescribed by this
+17
+18
+subsection for persons who have received benefits from the System
+18
+19
+for one (1) or more years. The Board may only approve a cost-of-
+19
+20
+living adjustment when the System’s funded ratio, according to the
+20
+21
+latest annual actuarial valuation, exceeds the percentage as
+21
+22
+prescribed in paragraph 2 of this subsection. The funded ratio
+22
+23
+shall be maintained on a rolling average for not less than three (3)
+23
+24
+years. Provided, a cost-of-living adjustment shall not be granted
+24
+Req. No. 24 Page 7
+
+RBS No. 24
+1
+if the adjustment would cause the funding ratio of the System to
+1
+2
+drop below the percentage which authorized the adjustment.
+2
+3
+2. a. Except as provided in paragraph 1 of this subsection,
+3
+4
+a one-time cost-of-living adjustment may be approved
+4
+5
+by the Board if the funded ratio of the System exceeds
+5
+6
+eighty percent (80%). Subsequent one-time cost-of-
+6
+7
+living adjustments may be approved each time
+7
+8
+thereafter that the System’s funded ratio increases by
+8
+9
+five percent (5%) from the percentage which authorized
+9
+10
+the previous cost-of-living adjustment.
+10
+11
+b. Provided, if the System’s funded ratio exceeds one
+11
+12
+hundred percent (100%), the System may approve a cost-
+12
+13
+of-living adjustment at any time, so long as the
+13
+14
+adjustment does not cause the funded ratio of the
+14
+15
+System to drop below one hundred percent (100%).
+15
+16
+After approving a cost-of-living adjustment as
+16
+17
+provided for in this subparagraph, the funded ratio
+17
+18
+shall be maintained on a rolling average for not less
+18
+19
+than three (3) years.
+19
+20
+c. The Board shall promulgate rules to enact the
+20
+21
+provisions of this subsection.
+21
+22
+SECTION 2. AMENDATORY 11 O.S. 2021, Section 50-105.4, as
+22
+23
+amended by Section 38, Chapter 445, O.S.L. 2026 (11 O.S. Supp. 2026,
+23
+24
+Section 50-105.4) is amended to read as follows:
+24
+Req. No. 24 Page 8
+
+RBS No. 24
+1
+Section 50-105.4. A. The Oklahoma Police Pension and
+1
+2
+Retirement Board shall discharge their duties with respect to the
+2
+3
+Oklahoma Police Pension and Retirement System solely in the interest
+3
+4
+of the participants and beneficiaries and:
+4
+5
+1. For the exclusive purpose of:
+5
+6
+a. providing benefits to participants and their
+6
+7
+beneficiaries, and
+7
+8
+b. defraying reasonable expenses of administering the
+8
+9
+System;
+9
+10
+2. With the care, skill, prudence, and diligence under the
+10
+11
+circumstances then prevailing that a prudent person acting in a like
+11
+12
+capacity and familiar with such matters would use in the conduct of
+12
+13
+an enterprise of a like character and with like aims;
+13
+14
+3. By diversifying the investments of the System so as to
+14
+15
+minimize the risk of large losses, unless under the circumstances it
+15
+16
+is clearly prudent not to do so; and
+16
+17
+4. In accordance with the laws, documents, and instruments
+17
+18
+governing the System.
+18
+19
+B. The State Board may procure insurance indemnifying the
+19
+20
+members of the State Board from personal loss or accountability from
+20
+21
+liability resulting from a member’s action or inaction as a member
+21
+22
+of the State Board.
+22
+23
+C. The State Board may establish an investment committee. The
+23
+24
+investment committee shall be composed of not more than five (5)
+24
+Req. No. 24 Page 9
+
+RBS No. 24
+1
+members of the State Board appointed by the chairman chair of the
+1
+2
+State Board. The committee shall make recommendations to the full
+2
+3
+State Board on all matters related to the choice of custodians and
+3
+4
+managers of the assets of the System, on the establishment of
+4
+5
+investment and fund management guidelines, and in planning future
+5
+6
+investment policy. The committee shall have no authority to act on
+6
+7
+behalf of the State Board in any circumstances whatsoever. No
+7
+8
+recommendation of the committee shall have effect as an action of
+8
+9
+the State Board nor take effect without the approval of the State
+9
+10
+Board as provided by law.
+10
+11
+D. The State Board shall retain qualified investment managers
+11
+12
+to provide for the investment of the monies of the System. The
+12
+13
+investment managers shall be chosen by a solicitation of proposals
+13
+14
+on a competitive bid basis pursuant to standards set by the State
+14
+15
+Board unless the State Board deems it necessary and prudent to do
+15
+16
+otherwise to fulfill its fiduciary responsibility. Subject to the
+16
+17
+overall investment guidelines set by the State Board, the investment
+17
+18
+managers shall have full discretion in the management of those
+18
+19
+monies of the System allocated to the investment managers. The
+19
+20
+State Board shall manage those monies not specifically allocated to
+20
+21
+the investment managers. The monies of the System allocated to the
+21
+22
+investment managers shall be actively managed by the investment
+22
+23
+managers, which may include selling investments and realizing losses
+23
+24
+if such action is considered advantageous to longer term return
+24
+Req. No. 24 Page 10
+
+RBS No. 24
+1
+maximization. Because of the total return objective, no distinction
+1
+2
+shall be made for management and performance evaluation purposes
+2
+3
+between realized and unrealized capital gains and losses.
+3
+4
+E. Funds and revenues for investment by the investment managers
+4
+5
+or the State Board shall be placed with a custodian selected by the
+5
+6
+State Board. The custodian shall be a bank or trust company
+6
+7
+offering pension fund master trustee and master custodial services
+7
+8
+and any related custodial agreement or trust agreement is
+8
+9
+incorporated herein by reference. The custodian shall be chosen by
+9
+10
+a solicitation of proposals on a competitive basis pursuant to
+10
+11
+standards set by the State Board. In compliance with the investment
+11
+12
+policy guidelines of the State Board, the custodian bank or trust
+12
+13
+company shall be contractually responsible for ensuring that all
+13
+14
+monies of the System are invested in income-producing investment
+14
+15
+vehicles at all times. If a custodian bank or trust company has not
+15
+16
+received direction from the investment managers of the System as to
+16
+17
+the investment of the monies of the System in specific investment
+17
+18
+vehicles, the custodian bank or trust company shall be contractually
+18
+19
+responsible to the State Board for investing the monies in
+19
+20
+appropriately collateralized short-term interest-bearing investment
+20
+21
+vehicles. Any assets of the System may be invested in a collective
+21
+22
+investment fund or in a group trust that satisfies the requirements
+22
+23
+of Rev. Rul. Revenue Ruling 81-100, as further amended by Rev. Rul.
+23
+24
+Revenue Ruling 2004-67, Rev. Rul. Revenue Ruling 2008-40, and Rev.
+24
+Req. No. 24 Page 11
+
+RBS No. 24
+1
+Rul. Revenue Ruling 2011-1, and as subsequently amended by future
+1
+2
+guidance. Each such collective investment fund or group trust is
+2
+3
+adopted, with respect to any monies invested therein, as part of the
+3
+4
+System, its trust, and custodial account and each such declaration
+4
+5
+of trust or trust agreement and related adoption, participation,
+5
+6
+investment management, subtrust, or other agreements, as amended
+6
+7
+from time to time, with respect to any monies invested therein, are
+7
+8
+incorporated by reference into the System, its trust agreement(s),
+8
+9
+or custodial agreement(s), upon approval by the State Board.
+9
+10
+F. By November 1, 1988, and prior to August 1 of each year
+10
+11
+thereafter, the State Board shall develop a written investment plan
+11
+12
+for the System.
+12
+13
+G. After July 1 and before November 1 of each year, the State
+13
+14
+Board shall publish widely an annual report presented in simple and
+14
+15
+easily understood language pursuant to uniform reporting standards
+15
+16
+prescribed by the Oklahoma State Pension Commission for all state
+16
+17
+retirement systems. The report shall be electronically submitted to
+17
+18
+the Governor, the Speaker of the House of Representatives, the
+18
+19
+President Pro Tempore of the Senate, the Oklahoma State Pension
+19
+20
+Commission, and the members of the System utilizing the centralized
+20
+21
+filing system provided for in Section 378 of this act Section 600 of
+21
+22
+Title 75 of the Oklahoma Statutes. The annual report shall cover
+22
+23
+the operation of the System during the past fiscal year, including
+23
+24
+income, disbursements, and the financial condition of the System at
+24
+Req. No. 24 Page 12
+
+RBS No. 24
+1
+the end of the fiscal year. The annual report shall also contain a
+1
+2
+summary of the results of the most recent actuarial valuation to
+2
+3
+include total assets, total liabilities, unfunded liability or over
+3
+4
+funded overfunded status, contributions, and any other information
+4
+5
+deemed relevant by the State Board. The annual report shall be
+5
+6
+written in such a manner as to permit a readily understandable means
+6
+7
+for analyzing the financial condition and performances of the System
+7
+8
+for the fiscal year.
+8
+9
+H. The State Board shall adopt a cost of living cost-of-living
+9
+10
+adjustment actuarial assumption in its annual actuarial valuation
+10
+11
+report.
+11
+12
+I. 1. The Board may approve a cost-of-living adjustment of up
+12
+13
+to two percent (2%), pursuant to the schedule prescribed by this
+13
+14
+subsection for persons who have received benefits from the System
+14
+15
+for one (1) or more years. The Board may only approve a cost-of-
+15
+16
+living adjustment when the System’s funded ratio, according to the
+16
+17
+latest annual actuarial valuation, exceeds the percentage as
+17
+18
+prescribed in paragraph 2 of this subsection. The funded ratio
+18
+19
+shall be maintained on a rolling average for not less than three (3)
+19
+20
+years. Provided, a cost-of-living adjustment shall not be granted
+20
+21
+if the adjustment would cause the funding ratio of the System to
+21
+22
+drop below the percentage which authorized the adjustment.
+22
+23
+2. a. Except as provided in paragraph 1 of this subsection,
+23
+24
+a one-time cost-of-living adjustment may be approved
+24
+Req. No. 24 Page 13
+
+RBS No. 24
+1
+by the Board if the funded ratio of the System exceeds
+1
+2
+eighty percent (80%). Subsequent one-time cost-of-
+2
+3
+living adjustments may be approved each time
+3
+4
+thereafter that the System’s funded ratio increases by
+4
+5
+five percent (5%) from the percentage which authorized
+5
+6
+the previous cost-of-living adjustment.
+6
+7
+b. Provided, if the System’s funded ratio exceeds one
+7
+8
+hundred percent (100%), the System may approve a cost-
+8
+9
+of-living adjustment at any time, so long as the
+9
+10
+adjustment does not cause the funded ratio of the
+10
+11
+System to drop below one hundred percent (100%).
+11
+12
+After approving the cost-of-living adjustment provided
+12
+13
+for in this subparagraph, the funded ratio shall be
+13
+14
+maintained on a rolling average for not less than
+14
+15
+three (3) years.
+15
+16
+c. The Board shall promulgate rules to enact the
+16
+17
+provisions of this subsection.
+17
+18
+SECTION 3. AMENDATORY 20 O.S. 2021, Section 1108, as
+18
+19
+amended by Section 49, Chapter 445, O.S.L. 2026 (20 O.S. Supp. 2026,
+19
+20
+Section 1108) is amended to read as follows:
+20
+21
+Section 1108. A. The Board of Trustees of the Oklahoma Public
+21
+22
+Employees Retirement System shall have the responsibility for
+22
+23
+management of the Uniform Retirement System for Justices and Judges
+23
+24
+and the State Oklahoma Judicial Retirement Fund. All benefits
+24
+Req. No. 24 Page 14
+
+RBS No. 24
+1
+payable under The the Uniform Retirement System for Justices and
+1
+2
+Judges, refunds of contributions and overpayments, purchases or
+2
+3
+investments under the law, and all expenses in connection with the
+3
+4
+System shall be paid from the Oklahoma Judicial Retirement Fund.
+4
+5
+The State Oklahoma Judicial Retirement Fund shall be invested and
+5
+6
+managed in the same manner as now or hereinafter provided by law for
+6
+7
+the investment and management of funds belonging to the Oklahoma
+7
+8
+Public Employees Retirement System. The Uniform Retirement System
+8
+9
+for Justices and Judges shall be an instrumentality of the State of
+9
+10
+Oklahoma this state. The System shall be vested with the powers and
+10
+11
+duties specified in this act Section 1101 et seq. of this title and
+11
+12
+such other powers as may be necessary to enable it, its officers,
+12
+13
+employees, and agents to carry out fully and effectively the
+13
+14
+purposes and intent of this act Section 1101 et seq. of this title.
+14
+15
+1. The Board shall distribute the corpus and income of the
+15
+16
+System to the members and their beneficiaries in accordance with the
+16
+17
+System’s law. At no time prior to the satisfaction of all
+17
+18
+liabilities with respect to members and their beneficiaries shall
+18
+19
+any part of the corpus and income be used for, or diverted to,
+19
+20
+purposes other than the exclusive benefit of the members and their
+20
+21
+beneficiaries.
+21
+22
+2. The Board may not engage in a transaction prohibited by
+22
+23
+Section 503(b) of the federal Internal Revenue Code of 1986, as
+23
+24
+amended.
+24
+Req. No. 24 Page 15
+
+RBS No. 24
+1
+3. The Board shall be responsible for the policies and rules
+1
+2
+for the general administration of the System, subject to the
+2
+3
+provisions of this act Section 1101 et seq. of this title. Except
+3
+4
+as specifically provided in this act Section 1101 et seq. of this
+4
+5
+title, the Uniform Retirement System for Justices and Judges shall
+5
+6
+generally be managed in the same manner as now or hereinafter
+6
+7
+provided by law or by rule for the management of the Oklahoma Public
+7
+8
+Employees Retirement System.
+8
+9
+4. The Board shall establish rules for the administration of
+9
+10
+the System and for the transaction of its business consistent with
+10
+11
+law, which rules shall be promulgated in compliance with the
+11
+12
+Administrative Procedures Act.
+12
+13
+5. The Board may adopt all necessary actuarial tables to be
+13
+14
+used in the operation of the System as recommended by the actuary
+14
+15
+and may compile such additional data as may be necessary for
+15
+16
+required actuarial valuation calculations.
+16
+17
+6. All decisions of the Board as to questions of fact shall be
+17
+18
+final and conclusive on all persons except for the right of review
+18
+19
+as provided by law and except for fraud or such gross mistake of
+19
+20
+fact as to have effect equivalent to fraud.
+20
+21
+7. Any person who shall knowingly make any false statement, or
+21
+22
+who shall falsify or permit to be falsified any record necessary for
+22
+23
+carrying out the intent of this act Section 1101 et seq. of this
+23
+24
+title for the purpose of committing fraud, shall be guilty of a
+24
+Req. No. 24 Page 16
+
+RBS No. 24
+1
+misdemeanor, and upon conviction shall be punished by a fine not
+1
+2
+exceeding Five Hundred Dollars ($500.00) or by imprisonment for not
+2
+3
+exceeding one (1) year. Should any error in any records of the
+3
+4
+Uniform Retirement System for Justices and Judges result in any
+4
+5
+member or beneficiary receiving more or less than he or she would
+5
+6
+have been entitled to receive had the records been correct, the
+6
+7
+Board shall correct such error, and, as far as practicable, make
+7
+8
+future payments in such manner that the actuarial equivalent of the
+8
+9
+benefit to which such member or beneficiary was entitled shall be
+9
+10
+paid, and to this end, may recover any overpayments.
+10
+11
+B. The Board of Trustees of the Oklahoma Public Employees
+11
+12
+Retirement System shall compile a quarterly financial report of all
+12
+13
+the funds of the State Oklahoma Judicial Retirement Fund on a fiscal
+13
+14
+year basis. The report shall be compiled pursuant to uniform
+14
+15
+reporting standards prescribed by the Oklahoma State Pension
+15
+16
+Commission for all state retirement systems. The report shall
+16
+17
+include several relevant measures of investment value, including
+17
+18
+acquisition cost and current fair market value with appropriate
+18
+19
+summaries of total holdings and returns. The report shall contain
+19
+20
+combined and individual rate of returns of the investment managers
+20
+21
+by category of investment, over periods of time. The Board of
+21
+22
+Trustees shall include in the quarterly reports all commissions,
+22
+23
+fees, or payments for investment services performed on behalf of the
+23
+24
+Board of Trustees with respect to the State Oklahoma Judicial
+24
+Req. No. 24 Page 17
+
+RBS No. 24
+1
+Retirement Fund. The report shall be electronically distributed to
+1
+2
+the Governor, the Oklahoma State Pension Commission, the Legislative
+2
+3
+Service Bureau, the Speaker of the House of Representatives, and the
+3
+4
+President Pro Tempore of the Senate utilizing the centralized filing
+4
+5
+system provided for in Section 378 of this act Section 600 of Title
+5
+6
+75 of the Oklahoma Statutes. In lieu of compiling and distributing
+6
+7
+the quarterly report, the Board may provide the Pension Commission
+7
+8
+with direct access to the same data from the custodian bank for the
+8
+9
+System.
+9
+10
+C. There is hereby created the Retirement Medical Benefit Fund.
+10
+11
+The fund shall to be maintained as a subaccount of the State
+11
+12
+Oklahoma Judicial Retirement Fund. The Retirement Medical Benefit
+12
+13
+Fund is composed of all assets which may be contributed to this
+13
+14
+subaccount to pay the retirement system’s portion of the monthly
+14
+15
+retiree health insurance premium benefit described by Section 1316.2
+15
+16
+of Title 74 of the Oklahoma Statutes. All such allocated assets and
+16
+17
+any earnings thereon in the Retirement Medical Benefit Fund shall be
+17
+18
+held for the exclusive purpose of providing retiree medical
+18
+19
+benefits. The Retirement Medical Benefit Fund is to be administered
+19
+20
+in accordance with the requirements of Section 401(h) of the
+20
+21
+Internal Revenue Code of 1986, as amended, from time to time. The
+21
+22
+Board of Trustees may promulgate such rules as are necessary to
+22
+23
+implement the funding and administration of the fund pursuant to the
+23
+24
+provisions of this subsection.
+24
+Req. No. 24 Page 18
+
+RBS No. 24
+1
+D. After July 1 and before December 1 of each year, the Board
+1
+2
+of Trustees of the Oklahoma Public Employees Retirement System shall
+2
+3
+publish widely an annual report presented in simple and easily
+3
+4
+understood language pursuant to uniform reporting standards
+4
+5
+prescribed by the Oklahoma State Pension Commission for all state
+5
+6
+retirement systems. The report shall be electronically submitted to
+6
+7
+the Governor, the Speaker of the House of Representatives, the
+7
+8
+President Pro Tempore of the Senate, the Oklahoma State Pension
+8
+9
+Commission, and the members of the System utilizing the centralized
+9
+10
+filing system provided for in Section 378 of this act Section 600 of
+10
+11
+Title 75 of the Oklahoma Statutes. The annual report shall cover
+11
+12
+the operation of the System during the past fiscal year, including
+12
+13
+income, disbursements, and the financial condition of the System at
+13
+14
+the end of the fiscal year. The annual report shall also contain
+14
+15
+the information issued in the quarterly reports required pursuant to
+15
+16
+subsection B of this section as well as a summary of the results of
+16
+17
+the most recent actuarial valuation to include total assets, total
+17
+18
+liabilities, unfunded liability or overfunded status, contributions,
+18
+19
+and any other information deemed relevant by the Board of Trustees.
+19
+20
+The annual report shall be written in such a manner as to permit a
+20
+21
+readily understandable means for analyzing the financial condition
+21
+22
+and performance of the System for the fiscal year.
+22
+23
+23
+24
+24
+Req. No. 24 Page 19
+
+RBS No. 24
+1
+E. The Board shall adopt a cost of living cost-of-living
+1
+2
+adjustment actuarial assumption in its annual actuarial valuation
+2
+3
+report.
+3
+4
+F. 1. The Board may approve a cost-of-living adjustment of up
+4
+5
+to two percent (2%), pursuant to the schedule prescribed by this
+5
+6
+subsection for persons who have received benefits from the System
+6
+7
+for one (1) or more years. The Board may only approve a cost-of-
+7
+8
+living adjustment when the System’s funded ratio, according to the
+8
+9
+latest annual actuarial valuation, exceeds the percentage as
+9
+10
+prescribed in paragraph 2 of this subsection. The funded ratio
+10
+11
+shall be maintained on a rolling average for not less than three (3)
+11
+12
+years. Provided, a cost-of-living adjustment shall not be granted
+12
+13
+if the adjustment would cause the funding ratio of the System to
+13
+14
+drop below the percentage which authorized the adjustment.
+14
+15
+2. a. Except as provided in paragraph 1 of this subsection,
+15
+16
+a one-time cost-of-living adjustment may be approved
+16
+17
+by the Board if the funded ratio of the System exceeds
+17
+18
+eighty percent (80%). Subsequent one-time cost-of-
+18
+19
+living adjustments may be approved each time
+19
+20
+thereafter that the System’s funded ratio increases by
+20
+21
+five percent (5%) from the percentage which authorized
+21
+22
+the previous cost-of-living adjustment.
+22
+23
+b. Provided, if the System’s funded ratio exceeds one
+23
+24
+hundred percent (100%), the System may approve a cost-
+24
+Req. No. 24 Page 20
+
+RBS No. 24
+1
+of-living adjustment at any time, so long as the
+1
+2
+adjustment does not cause the funded ratio of the
+2
+3
+System to drop below one hundred percent (100%).
+3
+4
+After approving the cost-of-living adjustment provided
+4
+5
+for in this subparagraph, the funded ratio shall be
+5
+6
+maintained on a rolling average for not less than
+6
+7
+three (3) years.
+7
+8
+c. The Board shall promulgate rules to enact the
+8
+9
+provisions of this subsection.
+9
+10
+SECTION 4. AMENDATORY 47 O.S. 2021, Section 2-303.1, as
+10
+11
+amended by Section 88, Chapter 445, O.S.L. 2026 (47 O.S. Supp. 2026,
+11
+12
+Section 2-303.1), is amended to read as follows:
+12
+13
+Section 2-303.1. A. The Oklahoma Law Enforcement Retirement
+13
+14
+Board shall discharge its duties with respect to the Oklahoma Law
+14
+15
+Enforcement Retirement System solely in the interest of the
+15
+16
+participants and beneficiaries and:
+16
+17
+1. For the exclusive purpose of:
+17
+18
+a. providing benefits to participants and their
+18
+19
+beneficiaries, and
+19
+20
+b. defraying reasonable expenses of administering the
+20
+21
+System;
+21
+22
+2. With the care, skill, prudence, and diligence under the
+22
+23
+circumstances then prevailing that a prudent person acting in a like
+23
+24
+24
+Req. No. 24 Page 21
+
+RBS No. 24
+1
+capacity and familiar with such matters would use in the conduct of
+1
+2
+an enterprise of a like character and with like aims;
+2
+3
+3. By diversifying the investments of the System so as to
+3
+4
+minimize the risk of large losses, unless under the circumstances it
+4
+5
+is clearly prudent not to do so; and
+5
+6
+4. In accordance with the laws, documents, and instruments
+6
+7
+governing the System.
+7
+8
+B. The Board may procure insurance indemnifying the members of
+8
+9
+the Board from personal loss or accountability from liability
+9
+10
+resulting from a member’s action or inaction as a member of the
+10
+11
+Board.
+11
+12
+C. The Board may establish an investment committee. The
+12
+13
+investment committee shall be composed of not more than five (5)
+13
+14
+members of the Board appointed by the president of the Board. The
+14
+15
+committee shall make recommendations to the full Board on all
+15
+16
+matters related to the choice of custodians and managers of the
+16
+17
+assets of the System, on the establishment of investment and fund
+17
+18
+management guidelines, and in planning future investment policy.
+18
+19
+The committee shall have no authority to act on behalf of the Board
+19
+20
+in any circumstances whatsoever. No recommendation of the committee
+20
+21
+shall have effect as an action of the Board nor take effect without
+21
+22
+the approval of the Board as provided by law.
+22
+23
+D. The Board shall retain qualified investment managers to
+23
+24
+provide for the investment of the monies of the System. The
+24
+Req. No. 24 Page 22
+
+RBS No. 24
+1
+investment managers shall be chosen by a solicitation of proposals
+1
+2
+on a competitive bid basis pursuant to standards set by the Board.
+2
+3
+Subject to the overall investment guidelines set by the Board, the
+3
+4
+investment managers shall have full discretion in the management of
+4
+5
+those monies of the System allocated to the investment managers.
+5
+6
+The Board shall manage those monies not specifically allocated to
+6
+7
+the investment managers. The monies of the System allocated to the
+7
+8
+investment managers shall be actively managed by the investment
+8
+9
+managers, which may include selling investments and realizing losses
+9
+10
+if such action is considered advantageous to longer term return
+10
+11
+maximization. Because of the total return objective, no distinction
+11
+12
+shall be made for management and performance evaluation purposes
+12
+13
+between realized and unrealized capital gains and losses.
+13
+14
+E. All assets of the System shall be held in trust for the
+14
+15
+exclusive purpose of providing benefits for the members and
+15
+16
+beneficiaries of the System, including defraying reasonable expenses
+16
+17
+of administering the System, and shall not be encumbered for or
+17
+18
+diverted to any other purposes. Funds and revenues for investment
+18
+19
+by the investment managers or the Board shall be placed with a
+19
+20
+custodian selected by the Board. The custodian shall be a bank or
+20
+21
+trust company offering pension fund master trustee and master
+21
+22
+custodial services, and any related custodial agreement or trust
+22
+23
+agreement is incorporated herein by reference. The custodian shall
+23
+24
+be chosen by a solicitation of proposals on a competitive bid basis
+24
+Req. No. 24 Page 23
+
+RBS No. 24
+1
+pursuant to standards set by the Board. In compliance with the
+1
+2
+investment policy guidelines of the Board, the custodian bank or
+2
+3
+trust company shall be contractually responsible for ensuring that
+3
+4
+all monies of the System are invested in income-producing investment
+4
+5
+vehicles at all times. If a custodian bank or trust company has not
+5
+6
+received direction from the investment managers of the System as to
+6
+7
+the investment of the monies of the System in specific investment
+7
+8
+vehicles, the custodian bank or trust company shall be contractually
+8
+9
+responsible to the Board for investing the monies in appropriately
+9
+10
+collateralized short-term interest-bearing investment vehicles. Any
+10
+11
+assets of the System may be invested in a collective investment fund
+11
+12
+or in a group trust provided the investment in such collective
+12
+13
+investment fund or group trust is in compliance with the provisions
+13
+14
+of Rev. Rul. Revenue Ruling 81-100, as further amended by Rev. Rul.
+14
+15
+Revenue Ruling 2004-67, Rev. Rul. Revenue Ruling 2008-40, and Rev.
+15
+16
+Rul. Revenue Ruling 2011-1, or any successor ruling, regulation, or
+16
+17
+similar pronouncement. Each such collective investment fund or
+17
+18
+group trust is adopted with respect to any monies invested therein,
+18
+19
+as part of the System, its trust and custodial agreement, and the
+19
+20
+provisions of such trust agreement or such declaration of trust and
+20
+21
+related adoption, participation, investment management, subtrust, or
+21
+22
+other agreements, as amended from time to time, with respect to any
+22
+23
+monies invested therein, are incorporated by reference into the
+23
+24
+24
+Req. No. 24 Page 24
+
+RBS No. 24
+1
+System, its trust agreement(s), or custodial agreement(s), upon
+1
+2
+approval by the Board.
+2
+3
+F. Prior to August 1 of each year, the Board shall develop a
+3
+4
+written investment plan for the System.
+4
+5
+G. The Board shall compile a quarterly financial report of all
+5
+6
+the funds of the System on a fiscal year basis. The report shall be
+6
+7
+compiled pursuant to uniform reporting standards prescribed by the
+7
+8
+Oklahoma State Pension Commission for all state retirement systems.
+8
+9
+The report shall include several relevant measures of investment
+9
+10
+value, including acquisition cost and current fair market value with
+10
+11
+appropriate summaries of total holdings and returns. The report
+11
+12
+shall contain combined and individual rate of returns of the
+12
+13
+investment managers by category of investment, over periods of time.
+13
+14
+The Board shall include in the quarterly reports all commissions,
+14
+15
+fees, or payments for investment services performed on behalf of the
+15
+16
+Board. The report shall be electronically distributed to the
+16
+17
+Governor, the Oklahoma State Pension Commission, the Legislative
+17
+18
+Service Bureau, the Speaker of the House of Representatives, and the
+18
+19
+President Pro Tempore of the Senate utilizing the centralized filing
+19
+20
+system provided for in Section 378 of this act Section 600 of Title
+20
+21
+75 of the Oklahoma Statutes.
+21
+22
+H. After July 1 and before October 31 of each year, the Board
+22
+23
+shall publish widely an annual report presented in simple and easily
+23
+24
+understood language pursuant to uniform reporting standards
+24
+Req. No. 24 Page 25
+
+RBS No. 24
+1
+prescribed by the Oklahoma State Pension Commission for all state
+1
+2
+retirement systems. The report shall be electronically submitted to
+2
+3
+the Governor, the Speaker of the House of Representatives, the
+3
+4
+President Pro Tempore of the Senate, the Oklahoma State Pension
+4
+5
+Commission, and the members of the System utilizing the centralized
+5
+6
+filing system provided for in Section 378 of this act Section 600 of
+6
+7
+Title 75 of the Oklahoma Statutes. The annual report shall cover
+7
+8
+the operation of the System during the past fiscal year, including
+8
+9
+income, disbursements, and the financial condition of the System at
+9
+10
+the end of the fiscal year. The annual report shall also contain
+10
+11
+the information issued in the quarterly reports required pursuant to
+11
+12
+subsection G of this section as well as a summary of the results of
+12
+13
+the most recent actuarial valuation to include total assets, total
+13
+14
+liabilities, unfunded liability or over funded overfunded status,
+14
+15
+contributions, and any other information deemed relevant by the
+15
+16
+Board. The annual report shall be written in such a manner as to
+16
+17
+permit a readily understandable means for analyzing the financial
+17
+18
+condition and performance of the System for the fiscal year. The
+18
+19
+annual financial statements shall be audited and filed in accordance
+19
+20
+with the requirements set forth for financial statement audits in
+20
+21
+Section 212A of Title 74 of the Oklahoma Statutes.
+21
+22
+I. The Board may retain an attorney licensed to practice law in
+22
+23
+this state. The attorney shall serve at the pleasure of the Board
+23
+24
+24
+Req. No. 24 Page 26
+
+RBS No. 24
+1
+for such compensation as set by the Board. The Attorney General
+1
+2
+shall furnish such legal services as may be requested by the Board.
+2
+3
+J. All information, documents, and copies thereof contained in
+3
+4
+a member’s retirement file shall be given confidential treatment and
+4
+5
+shall not be made public by the System without the prior written
+5
+6
+consent of the member to which it pertains, but shall be subject
+6
+7
+only to court order. Provided, the System, its employees, or its
+7
+8
+attorneys, may use such records in defense of any action brought
+8
+9
+against the System.
+9
+10
+K. Effective July 1, 1999, the Board is hereby authorized to do
+10
+11
+all acts and things necessary and proper to carry out the purpose of
+11
+12
+the System and to make the least costly amendments and changes, if
+12
+13
+any, as may be necessary to qualify the System under the applicable
+13
+14
+sections of the Internal Revenue Code of 1986, as amended.
+14
+15
+L. The Executive Director and such employees of the System as
+15
+16
+the Executive Director may designate are hereby authorized to
+16
+17
+prepare certified copies of records of the System and every such
+17
+18
+certified copy shall be admissible in any proceeding in any court in
+18
+19
+like manner as the original thereof.
+19
+20
+M. On or after July 1, 2011, the Board may permit, effective
+20
+21
+for applicable notices, elections, and consents provided or made for
+21
+22
+a member, beneficiary, alternate payee, or individual entitled to
+22
+23
+benefits under the System, the use of electronic media to provide
+23
+24
+24
+Req. No. 24 Page 27
+
+RBS No. 24
+1
+applicable notices and make such elections and consents as described
+1
+2
+in Section 1.401(a)-21 of the Income Tax Regulations.
+2
+3
+N. The Board shall develop such procedures and may require such
+3
+4
+information from the distributing plan as it deems necessary to
+4
+5
+reasonably conclude that a potential rollover contribution is a
+5
+6
+valid rollover contribution under Section 1.401(a)(31)-1, Q&A-
+6
+7
+14(b)(2), of the Income Tax Regulations.
+7
+8
+O. 1. The Board may approve a cost-of-living adjustment of up
+8
+9
+to two percent (2%), pursuant to the schedule prescribed by this
+9
+10
+subsection for persons who have received benefits from the System
+10
+11
+for one (1) or more years. The Board may only approve a cost-of-
+11
+12
+living adjustment when the System’s funded ratio, according to the
+12
+13
+latest annual actuarial valuation, exceeds the percentage as
+13
+14
+prescribed in paragraph 2 of this subsection. The funded ratio
+14
+15
+shall be maintained on a rolling average for not less than three (3)
+15
+16
+years. Provided, a cost-of-living adjustment shall not be granted
+16
+17
+if the adjustment would cause the funding ratio of the System to
+17
+18
+drop below the percentage which authorized the adjustment.
+18
+19
+2. a. Except as provided in paragraph 1 of this subsection,
+19
+20
+a one-time cost-of-living adjustment may be approved
+20
+21
+by the Board if the funded ratio of the System exceeds
+21
+22
+eighty percent (80%). Subsequent one-time cost-of-
+22
+23
+living adjustments may be approved each time
+23
+24
+thereafter that the System’s funded ratio increases by
+24
+Req. No. 24 Page 28
+
+RBS No. 24
+1
+five percent (5%) from the percentage which authorized
+1
+2
+the previous cost-of-living adjustment.
+2
+3
+b. Provided, if the System’s funded ratio exceeds one
+3
+4
+hundred percent (100%), the System may approve a cost-
+4
+5
+of-living adjustment at any time, so long as the
+5
+6
+adjustment does not cause the funded ratio of the
+6
+7
+System to drop below one hundred percent (100%).
+7
+8
+After approving the cost-of-living adjustment provided
+8
+9
+for in this subparagraph, the funded ratio shall be
+9
+10
+maintained on a rolling average for not less than
+10
+11
+three (3) years.
+11
+12
+c. The Board shall promulgate rules to enact the
+12
+13
+provisions of this subsection.
+13
+14
+SECTION 5. AMENDATORY 70 O.S. 2021, Section 17-106.1, as
+14
+15
+amended by Section 257, Chapter 445, O.S.L. 2026 (70 O.S. Supp.
+15
+16
+2026, Section 17-106.1), is amended to read as follows:
+16
+17
+Section 17-106.1. A. The Board of Trustees of the Teachers’
+17
+18
+Retirement System of Oklahoma shall discharge their duties with
+18
+19
+respect to the System solely in the interest of the participants and
+19
+20
+beneficiaries and:
+20
+21
+1. For the exclusive purpose of:
+21
+22
+a. providing benefits to participants and their
+22
+23
+beneficiaries, and
+23
+24
+24
+Req. No. 24 Page 29
+
+RBS No. 24
+1
+b. defraying reasonable expenses of administering the
+1
+2
+System;
+2
+3
+2. With the care, skill, prudence, and diligence under the
+3
+4
+circumstances then prevailing that a prudent person acting in a like
+4
+5
+capacity and familiar with such matters would use in the conduct of
+5
+6
+an enterprise of a like character and with like aims;
+6
+7
+3. By diversifying the investments of the System so as to
+7
+8
+minimize the risk of large losses, unless under the circumstances it
+8
+9
+is clearly prudent not to do so; and
+9
+10
+4. In accordance with the laws, documents, and instruments
+10
+11
+governing the System.
+11
+12
+B. The Board of Trustees of the Teachers’ Retirement System of
+12
+13
+Oklahoma may invest the assets of the System in real property owned
+13
+14
+or to be acquired by the State of Oklahoma state. It is further
+14
+15
+authorized to acquire, exchange, and grant any real property under
+15
+16
+its jurisdiction as is necessary to carry out the investment in the
+16
+17
+real property. The Board of Trustees of the Teachers’ Retirement
+17
+18
+System of Oklahoma is authorized to invest not more than ten percent
+18
+19
+(10%) of the total value of assets of the System in connection with
+19
+20
+such investments. Limitations on investment of the assets of the
+20
+21
+System provided herein shall be determined as of the date of its
+21
+22
+making or acquisition.
+22
+23
+C. The Board of Trustees may procure insurance indemnifying the
+23
+24
+members of the Board of Trustees from personal loss or
+24
+Req. No. 24 Page 30
+
+RBS No. 24
+1
+accountability from liability resulting from a member’s action or
+1
+2
+inaction as a member of the Board.
+2
+3
+D. The Board of Trustees may establish an investment committee.
+3
+4
+The investment committee shall be composed of not more than five (5)
+4
+5
+members of the Board of Trustees appointed by the chairman chair of
+5
+6
+the Board of Trustees. The committee shall make recommendations to
+6
+7
+the full Board of Trustees on all matters related to the choice of
+7
+8
+custodians and managers of the assets of the System, on the
+8
+9
+establishment of investment and fund management guidelines, and in
+9
+10
+planning future investment policy. The committee shall have no
+10
+11
+authority to act on behalf of the Board of Trustees in any
+11
+12
+circumstances whatsoever. No recommendation of the committee shall
+12
+13
+have effect as an action of the Board of Trustees nor take effect
+13
+14
+without the approval of the Board of Trustees as provided by law.
+14
+15
+E. The Board of Trustees may retain qualified investment
+15
+16
+managers to provide for the investment of the monies of the System.
+16
+17
+The investment managers shall be chosen by a solicitation of
+17
+18
+proposals on a competitive bid basis pursuant to standards set by
+18
+19
+the Board of Trustees. Subject to the overall investment guidelines
+19
+20
+set by the Board of Trustees, the investment managers shall have
+20
+21
+full discretion in the management of those monies of the System
+21
+22
+allocated to the investment managers. The Board of Trustees shall
+22
+23
+manage those monies not specifically allocated to the investment
+23
+24
+managers. The monies of the System allocated to the investment
+24
+Req. No. 24 Page 31
+
+RBS No. 24
+1
+managers shall be actively managed by the investment managers, which
+1
+2
+may include selling investments and realizing losses if such action
+2
+3
+is considered advantageous to longer term return maximization.
+3
+4
+Because of the total return objective, no distinction shall be made
+4
+5
+for management and performance evaluation purposes between realized
+5
+6
+and unrealized capital gains and losses.
+6
+7
+F. Funds and revenues for investment by the investment managers
+7
+8
+or the Board of Trustees shall be placed with a custodian selected
+8
+9
+by the Board of Trustees. The custodian shall be a bank or trust
+9
+10
+company offering pension fund master trustee and master custodial
+10
+11
+services. The custodian shall be chosen by a solicitation of
+11
+12
+proposals on a competitive bid basis pursuant to standards set by
+12
+13
+the Board of Trustees. In compliance with the investment policy
+13
+14
+guidelines of the Board of Trustees, the custodian bank or trust
+14
+15
+company shall be contractually responsible for ensuring that all
+15
+16
+monies of the System are invested in income-producing investment
+16
+17
+vehicles at all times. If a custodian bank or trust company has not
+17
+18
+received direction from the investment managers of the System as to
+18
+19
+the investment of the monies of the System in specific investment
+19
+20
+vehicles, the custodian bank or trust company shall be contractually
+20
+21
+responsible to the Board of Trustees for investing the monies in
+21
+22
+appropriately collateralized short-term interest-bearing investment
+22
+23
+vehicles.
+23
+24
+24
+Req. No. 24 Page 32
+
+RBS No. 24
+1
+G. By November 1, 1988, and prior to August 1 of each year
+1
+2
+thereafter, the Board of Trustees shall develop a written investment
+2
+3
+plan for the System.
+3
+4
+H. The Board of Trustees shall compile a quarterly financial
+4
+5
+report of all the funds of the System on a fiscal year basis. The
+5
+6
+report shall be compiled pursuant to uniform reporting standards
+6
+7
+prescribed by the Oklahoma State Pension Commission for all state
+7
+8
+retirement systems. The report shall include several relevant
+8
+9
+measures of investment value, including acquisition cost and current
+9
+10
+fair market value with appropriate summaries of total holdings and
+10
+11
+returns. The report shall contain combined and individual rate of
+11
+12
+returns of the investment managers by category of investment, over
+12
+13
+periods of time. The Board of Trustees shall include in the
+13
+14
+quarterly reports all commissions, fees, or payments for investment
+14
+15
+services performed on behalf of the Board. The report shall be
+15
+16
+electronically distributed to the Governor, the Oklahoma State
+16
+17
+Pension Commission, the Legislative Service Bureau, the Speaker of
+17
+18
+the House of Representatives, and the President Pro Tempore of the
+18
+19
+Senate utilizing the centralized filing system provided for in
+19
+20
+Section 378 of this act Section 600 of Title 75 of the Oklahoma
+20
+21
+Statutes. In lieu of compiling and distributing the quarterly
+21
+22
+report, the Board may provide the Oklahoma State Pension Commission
+22
+23
+with direct access to the same data from the custodian bank for the
+23
+24
+System.
+24
+Req. No. 24 Page 33
+
+RBS No. 24
+1
+I. After July 1 and before December 1 of each year, the Board
+1
+2
+of Trustees shall publish widely an annual report presented in
+2
+3
+simple and easily understood language pursuant to uniform reporting
+3
+4
+standards prescribed by the Oklahoma State Pension Commission for
+4
+5
+all state retirement systems. The report shall be electronically
+5
+6
+submitted to the Governor, the Speaker of the House of
+6
+7
+Representatives, the President Pro Tempore of the Senate, the
+7
+8
+Oklahoma State Pension Commission, and the members of the System
+8
+9
+utilizing the centralized filing system provided for in Section 600
+9
+10
+of Title 75 of the Oklahoma Statutes. The annual report shall cover
+10
+11
+the operation of the System during the past fiscal year, including
+11
+12
+income, disbursements, and the financial condition of the System at
+12
+13
+the end of the fiscal year. The annual report shall also contain
+13
+14
+the information issued in the quarterly reports required pursuant to
+14
+15
+subsection H of this section as well as a summary of the results of
+15
+16
+the most recent actuarial valuation to include total assets, total
+16
+17
+liabilities, unfunded liability or over funded overfunded status,
+17
+18
+contributions, and any other information deemed relevant by the
+18
+19
+Board of Trustees. The annual report shall be written in such a
+19
+20
+manner as to permit a readily understandable means for analyzing the
+20
+21
+financial condition and performance of the System for the fiscal
+21
+22
+year.
+22
+23
+J. 1. The Board of Trustees may approve a cost-of-living
+23
+24
+adjustment of up to two percent (2%), pursuant to the schedule
+24
+Req. No. 24 Page 34
+
+RBS No. 24
+1
+prescribed by this subsection for persons who have received benefits
+1
+2
+from the System for one (1) or more years. The Board of Trustees
+2
+3
+may only approve a cost-of-living adjustment when the System’s
+3
+4
+funded ratio, according to the latest annual actuarial valuation,
+4
+5
+exceeds the percentage as prescribed in paragraph 2 of this
+5
+6
+subsection. The funded ratio shall be maintained on a rolling
+6
+7
+average for not less than three (3) years. Provided, a cost-of-
+7
+8
+living adjustment shall not be granted if the adjustment would cause
+8
+9
+the funding ratio of the System to drop below the percentage which
+9
+10
+authorized the adjustment.
+10
+11
+2. a. Except as provided in paragraph 1 of this subsection,
+11
+12
+a one-time cost-of-living adjustment may be approved
+12
+13
+by the Board if the funded ratio of the System exceeds
+13
+14
+eighty percent (80%). Subsequent one-time cost-of-
+14
+15
+living adjustments may be approved each time
+15
+16
+thereafter that the System’s funded ratio increases by
+16
+17
+five percent (5%) from the percentage which authorized
+17
+18
+the previous cost-of-living adjustment.
+18
+19
+b. Provided, if the System’s funded ratio exceeds one
+19
+20
+hundred percent (100%), the System may approve a cost-
+20
+21
+of-living adjustment at any time, so long as the
+21
+22
+adjustment does not cause the funded ratio of the
+22
+23
+System to drop below one hundred percent (100%).
+23
+24
+After approving the cost-of-living adjustment provided
+24
+Req. No. 24 Page 35
+
+RBS No. 24
+1
+for in this subparagraph, the funded ratio shall be
+1
+2
+maintained on a rolling average for not less than
+2
+3
+three (3) years.
+3
+4
+c. The Board shall promulgate rules to enact the
+4
+5
+provisions of this subsection.
+5
+6
+SECTION 6. AMENDATORY 74 O.S. 2021, Section 905, is
+6
+7
+amended to read as follows:
+7
+8
+Section 905. (1) A. There shall be a Board of Trustees of the
+8
+9
+Oklahoma Public Employees Retirement System which shall consist of
+9
+10
+fourteen (14) members as follows and all appointees shall serve
+10
+11
+their terms at the pleasure of the appointing authority and may be
+11
+12
+removed or replaced without cause: a member of the Corporation
+12
+13
+Commission or the Commission’s designee selected by the Corporation
+13
+14
+Commission, the Director of the Office of Management and Enterprise
+14
+15
+Services or the Director’s designee, the State Insurance
+15
+16
+Commissioner or the Commissioner’s designee, the Director of Human
+16
+17
+Capital Management of the Office of Management and Enterprise
+17
+18
+Services, a member of the Oklahoma Tax Commission selected by the
+18
+19
+Tax Commission, the State Treasurer or the Treasurer’s designee,
+19
+20
+three members appointed by the Governor, one member appointed by the
+20
+21
+Supreme Court, two members appointed by the Speaker of the House of
+21
+22
+Representatives, and two members appointed by the President Pro
+22
+23
+Tempore of the State Senate. One member appointed by the Governor
+23
+24
+shall be an active member of the System. One member appointed by
+24
+Req. No. 24 Page 36
+
+RBS No. 24
+1
+the Speaker of the House of Representatives shall be an active
+1
+2
+member of the System. One member appointed by the President Pro
+2
+3
+Tempore of the Senate shall be a retired member of the System.
+3
+4
+(2) B. The member of the Board of Trustees on July 1, 1988, who
+4
+5
+was appointed by the Supreme Court shall complete the term of office
+5
+6
+for which the member was appointed. The members thereafter
+6
+7
+appointed by the Supreme Court shall serve terms of office of four
+7
+8
+(4) years.
+8
+9
+(3) C. Members of the Board of Trustees on July 1, 1988, who
+9
+10
+were appointed by the Speaker of the House of Representatives or by
+10
+11
+the President Pro Tempore of the Senate shall complete their term of
+11
+12
+office for which they were appointed. The initial term of office of
+12
+13
+members appointed thereafter shall expire on January 8, 1991. The
+13
+14
+members thereafter appointed by the Speaker of the House of
+14
+15
+Representatives and by the President Pro Tempore of the Senate shall
+15
+16
+serve terms of office of four (4) years.
+16
+17
+(4) D. The initial term of office of the members appointed by
+17
+18
+the Governor shall expire on January 14, 1991. The members
+18
+19
+thereafter appointed by the Governor shall serve a term of office of
+19
+20
+four (4) years which is coterminous with the term of office of the
+20
+21
+office of the appointing authority.
+21
+22
+(5) E. One of the members appointed to the Board by the Speaker
+22
+23
+of the House of Representatives and by the President Pro Tempore of
+23
+24
+24
+Req. No. 24 Page 37
+
+RBS No. 24
+1
+the Senate and two members appointed to the Board by the Governor
+1
+2
+shall:
+2
+3
+(a) have 1. Have demonstrated professional experience in
+3
+4
+investment or funds management, public funds management, public or
+4
+5
+private pension fund management, or retirement system management,;
+5
+6
+(b) have 2. Have demonstrated experience in the banking
+6
+7
+profession and have demonstrated professional experience in
+7
+8
+investment or funds management,;
+8
+9
+(c) be 3. Be licensed to practice law in this state and have
+9
+10
+demonstrated professional experience in commercial matters,; or
+10
+11
+(d) be 4. Be licensed by the Oklahoma Accountancy Board to
+11
+12
+practice in this state as a public accountant or a certified public
+12
+13
+accountant.
+13
+14
+The appointing authorities, in making appointments that conform
+14
+15
+to the requirements of this subsection, shall give due consideration
+15
+16
+to balancing the appointments among the criteria specified in
+16
+17
+paragraphs (a) 1 through (d) 4 of this subsection.
+17
+18
+(6) F. No member of the Board of Trustees shall be a lobbyist
+18
+19
+registered in this state as provided by law.
+19
+20
+(7) G. Any vacancy that occurs on the Board of Trustees shall
+20
+21
+be filled for the unexpired term in the same manner as the office
+21
+22
+was previously filled.
+22
+23
+(8) H. Notwithstanding any of the provisions of this section to
+23
+24
+the contrary, any person serving as an appointed member of the Board
+24
+Req. No. 24 Page 38
+
+RBS No. 24
+1
+on July 1, 1988, shall be eligible for reappointment when the term
+1
+2
+of office of the member expires.
+2
+3
+(9) I. The Board shall elect one of its members as Chairman
+3
+4
+chair of the Board at its annual meeting. He or she shall preside
+4
+5
+over meetings of the Board and perform such other duties as may be
+5
+6
+required by the Board.
+6
+7
+(10) J. The Board shall also elect another member to serve as
+7
+8
+Vice Chairman vice chair, and the Vice Chairman vice chair shall
+8
+9
+perform duties of Chairman the chair in the absence of the latter or
+9
+10
+upon his or her inability or refusal to act.
+10
+11
+K. 1. The Board may approve a cost-of-living adjustment of up
+11
+12
+to two percent (2%), pursuant to the schedule prescribed by this
+12
+13
+subsection for persons who have received benefits from the System
+13
+14
+for one (1) or more years. The Board may only approve a cost-of-
+14
+15
+living adjustment when the System’s funded ratio, according to the
+15
+16
+latest annual actuarial valuation, exceeds the percentage as
+16
+17
+prescribed in paragraph 2 of this subsection. The funded ratio
+17
+18
+shall be maintained on a rolling average for not less than three (3)
+18
+19
+years. Provided, a cost-of-living adjustment shall not be granted
+19
+20
+if the adjustment would cause the funding ratio of the System to
+20
+21
+drop below the percentage which authorized the adjustment.
+21
+22
+2. a. Except as provided in paragraph 1 of this subsection,
+22
+23
+a one-time cost-of-living adjustment may be approved
+23
+24
+by the Board if the funded ratio of the System exceeds
+24
+Req. No. 24 Page 39
+
+RBS No. 24
+1
+eighty percent (80%). Subsequent one-time cost-of-
+1
+2
+living adjustments may be approved each time
+2
+3
+thereafter that the System’s funded ratio increases by
+3
+4
+five percent (5%) from the percentage which authorized
+4
+5
+the previous cost-of-living adjustment.
+5
+6
+b. Provided, if the System’s funded ratio exceeds one
+6
+7
+hundred percent (100%), the System may approve a cost-
+7
+8
+of-living adjustment at any time, so long as the
+8
+9
+adjustment does not cause the funded ratio of the
+9
+10
+System to drop below one hundred percent (100%).
+10
+11
+After approving the cost-of-living adjustment provided
+11
+12
+for in this subparagraph, the funded ratio shall be
+12
+13
+maintained on a rolling average for not less than
+13
+14
+three (3) years.
+14
+15
+c. The Board shall promulgate rules to enact the
+15
+16
+provisions of this subsection.
+16
+17
+17
+18
+61-1-24 MSBB 12/30/2026 1:54:50 PM
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 24 Page 40

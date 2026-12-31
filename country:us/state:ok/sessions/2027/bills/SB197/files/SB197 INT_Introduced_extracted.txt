@@ -1,0 +1,588 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 197 By: Seifried
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to higher education; amending 70 O.S.
+7
+2021, Section 698.1, as last amended by Section 265,
+8
+Chapter 445, O.S.L. 2026 (70 O.S. Supp. 2026, Section
+8
+698.1), which relates to the Inspired to Teach
+9
+Program; modifying type of private higher education
+9
+institution in which individuals may enroll to
+10
+participate; allowing additional scholarship amount
+10
+for certain students enrolled in student teaching
+11
+credit hours; increasing maximum amount of
+11
+scholarship funds that may be awarded to a
+12
+participant; removing requirement for certain
+12
+committee to submit certain annual report; modifying
+13
+eligibility for employment incentive payments;
+13
+providing for certain payments for certain years of
+14
+teaching service; requiring initial employment
+14
+incentive payment to be claimed within certain time
+15
+period; allowing the Oklahoma State Regents for
+15
+Higher Education to extend certain time period for
+16
+certain reason; allowing certain institutions of
+16
+higher education to use certain funds for certain
+17
+purposes; allowing the State Regents to contract with
+17
+certain private institutions of higher education for
+18
+certain purpose; providing for promulgation of rules;
+18
+updating statutory language; providing an effective
+19
+date; and declaring an emergency.
+19
+20
+20
+21
+21
+22
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+22
+23
+23
+24
+24
+Req. No. 858 Page 1
+
+1
+SECTION 1. AMENDATORY 70 O.S. 2021, Section 698.1, as
+1
+2
+last amended by Section 265, Chapter 445, O.S.L. 2026 (70 O.S. Supp.
+2
+3
+2026, Section 698.1), is amended to read as follows:
+3
+4
+Section 698.1. A. The Oklahoma State Regents for Higher
+4
+5
+Education shall establish and maintain an incentive scholarship
+5
+6
+program and teacher employment incentive program, as funding is
+6
+7
+available, to encourage the preparation of public school teachers
+7
+8
+for prekindergarten through twelfth grade, including minority
+8
+9
+teachers, at all state public higher education institutions of
+9
+10
+higher education within The Oklahoma State System of Higher
+10
+11
+Education or private higher education institutions accredited
+11
+12
+participating in the Oklahoma Tuition Equalization Grant program
+12
+13
+pursuant to Section 4103 2632 of this title and incentivize
+13
+14
+employment as public teachers for prekindergarten through twelfth
+14
+15
+grade in the this state for at least five (5) years, to be known as
+15
+16
+the Inspired to Teach Program. Prospective teachers planning to
+16
+17
+pursue an undergraduate teacher education program at an accredited
+17
+18
+Oklahoma teacher preparation program in this state shall be
+18
+19
+considered if they graduated from high school, completed high-school
+19
+20
+level instruction at home, or completed General Educational
+20
+21
+Development (GED) test requirements; meet the institution of higher
+21
+22
+education admission standards; and declare a pre-education major or
+22
+23
+major in an approved Oklahoma teacher preparation degree program in
+23
+24
+this state leading to a standard teaching certificate.
+24
+Req. No. 858 Page 2
+
+1
+B. To the extent that funds are available, scholarships,
+1
+2
+renewable for up to three (3) additional years for qualified
+2
+3
+students meeting satisfactory academic progress standards in
+3
+4
+completing a teacher preparation degree program leading to a
+4
+5
+standard teaching certificate, shall be awarded to cover costs of
+5
+6
+tuition, general enrollment fees, other fees, books, materials, and
+6
+7
+services provided by the institution, including room and board, in
+7
+8
+the following manner:
+8
+9
+1. One Thousand Dollars ($1,000.00) per academic year for up to
+9
+10
+three (3) academic years for full-time students who have earned less
+10
+11
+fewer than ninety (90) credit hours; and
+11
+12
+2. Two Thousand Five Hundred Dollars ($2,500.00) for the final
+12
+13
+academic year for full-time students who have earned ninety (90) or
+13
+14
+more credit hours; and
+14
+15
+3. An additional amount up to Six Thousand Five Hundred Dollars
+15
+16
+($6,500.00) for one semester for full-time students who are enrolled
+16
+17
+in student teaching credit hours to complete a teacher preparation
+17
+18
+degree program.
+18
+19
+The maximum amount of scholarship funds awarded as provided in this
+19
+20
+subsection to any qualified student shall not exceed Five Thousand
+20
+21
+Five Hundred Dollars ($5,500.00) Twelve Thousand Dollars
+21
+22
+($12,000.00).
+22
+23
+C. As used in this section, “full-time student” means:
+23
+24
+24
+Req. No. 858 Page 3
+
+1
+1. An undergraduate student enrolled in twelve (12) or more
+1
+2
+semester credits toward teacher education degree requirements;
+2
+3
+2. An undergraduate student who is a teacher education major
+3
+4
+who is enrolled in or has completed an internship or student
+4
+5
+teaching credit hours in order to complete the degree program prior
+5
+6
+to certification and who has been approved to take less fewer than
+6
+7
+twelve (12) credit hours; or
+7
+8
+3. An undergraduate student who is a teacher education major
+8
+9
+with an approved reasonable accommodation from Student Accessibility
+9
+10
+Services student accessibility services at the institution of higher
+10
+11
+education due to a documented disability and who has been approved
+11
+12
+to take less fewer than twelve (12) credit hours.
+12
+13
+D. It is the intent of the Oklahoma Legislature that the
+13
+14
+Oklahoma State Regents for Higher Education create a committee
+14
+15
+composed of educators, teacher educators from the participating
+15
+16
+institutions of higher education, and representatives of the public
+16
+17
+schools and the State Department of Education to provide
+17
+18
+recommendations to the State Regents to improve effectiveness of the
+18
+19
+Inspired to Teach Program. The committee shall prepare and,
+19
+20
+utilizing the centralized filing system provided for in Section 378
+20
+21
+of this act, electronically deliver a report on the program to the
+21
+22
+Legislature on or before July 1 of each year.
+22
+23
+E. Each scholarship participant, prior to entry into the
+23
+24
+Inspired to Teach Program, shall have agreed to teach in an Oklahoma
+24
+Req. No. 858 Page 4
+
+1
+a public prekindergarten through twelfth grade school in this state
+1
+2
+for a minimum of five (5) consecutive years upon graduation and
+2
+3
+licensure as a teacher. Any scholarship participant failing to
+3
+4
+maintain a 2.5 grade point average throughout matriculation,
+4
+5
+changing to an ineligible area of study, failing to meet
+5
+6
+satisfactory academic progress standards, withdrawing, or otherwise
+6
+7
+leaving school, or failing to meet requirements for licensure and
+7
+8
+certification to teach as established by law shall be subject to
+8
+9
+disqualification from the program.
+9
+10
+F. The Oklahoma State Regents for Higher Education are
+10
+11
+authorized to make employment incentive payments pursuant to the
+11
+12
+provisions of this section to Inspired to Teach Program participants
+12
+13
+who are employed as traditionally certified teachers obtain a
+13
+14
+standard teaching certificate and provide eligible full-time
+14
+15
+teaching service under a teaching contract in the area of
+15
+16
+certification or a qualified subject area in Oklahoma public
+16
+17
+prekindergarten through twelfth grade schools in this state
+17
+18
+following graduation. Incentive payments may be awarded following
+18
+19
+each consecutive year of satisfactory service as documented by the
+19
+20
+employing school district, up to five (5) years of service for
+20
+21
+scholarship recipients as provided in subsection A of this section,
+21
+22
+upon graduation from an accredited Oklahoma teacher preparation
+22
+23
+degree program in this state. The maximum amount of employment
+23
+24
+incentive payments for any qualified participant shall be Four
+24
+Req. No. 858 Page 5
+
+1
+Thousand Dollars ($4,000.00) per year for up to five (5) years up to
+1
+2
+Five Thousand Five Hundred Dollars ($5,500.00) for the first and
+2
+3
+fifth years of service and Three Thousand Dollars ($3,000.00) for
+3
+4
+the second, third, and fourth years of service, not to exceed a
+4
+5
+total of Twenty Thousand Dollars ($20,000.00) per participant. To
+5
+6
+be eligible for employment incentive payments, a participant shall
+6
+7
+enter the employment incentive phase of the program and claim the
+7
+8
+first employment incentive payment within twenty-four (24) months
+8
+9
+following graduation from an accredited teacher preparation degree
+9
+10
+program in this state. The State Regents may extend the time period
+10
+11
+by up to twelve (12) additional months for a participant who
+11
+12
+experiences an unexpected health matter that prevents the
+12
+13
+participant from meeting the twenty-four-month requirement, as
+13
+14
+documented by a licensed health care provider.
+14
+15
+G. The Oklahoma State Regents for Higher Education shall
+15
+16
+require the execution of appropriate contracts with eligible
+16
+17
+Inspired to Teach Program participants. Participants failing to
+17
+18
+comply with the requirements of this section or failing to provide
+18
+19
+current contact information shall not be eligible for the employment
+19
+20
+incentive payments provided for in this section. The Chancellor of
+20
+21
+the Oklahoma State Regents for Higher Education, with the approval
+21
+22
+of the State Regents, may contract with any other appropriate
+22
+23
+organization or unit of government for the administration of the
+23
+24
+provisions of this section.
+24
+Req. No. 858 Page 6
+
+1
+H. If sufficient funds are not available for employment
+1
+2
+incentive payments to qualified participants during any fiscal year,
+2
+3
+the Chancellor may make reductions in the payments made to qualified
+3
+4
+participants.
+4
+5
+I. The Oklahoma State Regents for Higher Education may, at the
+5
+6
+time an award is made on behalf of the Inspired to Teach Program,
+6
+7
+set aside funds for the full commitment made to an eligible student.
+7
+8
+J. The Oklahoma State Regents for Higher Education and
+8
+9
+participating institutions of higher education, as determined and
+9
+10
+directed by the State Regents, may utilize Inspired to Teach Program
+10
+11
+designated funds for program administration of the program,
+11
+12
+recruitment, retention, and student success efforts. The State
+12
+13
+Regents may allocate Inspired to Teach Program designated funds to
+13
+14
+participating institutions of higher education within The Oklahoma
+14
+15
+State System of Higher Education and may contract with private
+15
+16
+institutions of higher education participating in the Oklahoma
+16
+17
+Tuition Equalization Grant program pursuant to Section 2632 of this
+17
+18
+title to implement the provisions of this subsection.
+18
+19
+K. The State Regents may promulgate rules for administration of
+19
+20
+the Inspired to Teach Program and to implement the provisions of
+20
+21
+this section including, but not limited to, rules governing
+21
+22
+applications, deadlines, eligibility, participation,
+22
+23
+disqualification, disbursement of benefits, fiscal limitations, and
+23
+24
+verification.
+24
+Req. No. 858 Page 7
+
+1
+SECTION 2. This act shall become effective July 1, 2027.
+1
+2
+SECTION 3. It being immediately necessary for the preservation
+2
+3
+of the public peace, health, or safety, an emergency is hereby
+3
+4
+declared to exist, by reason whereof this act shall take effect and
+4
+5
+be in full force from and after its passage and approval.
+5
+6
+6
+7
+61-1-858 EB 12/30/2026 1:21:35 PM
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 858 Page 8

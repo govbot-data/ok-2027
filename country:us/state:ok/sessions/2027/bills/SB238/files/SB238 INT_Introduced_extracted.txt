@@ -1,0 +1,606 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 238 By: Haste
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to tax credit; creating the Strong
+6
+Families Act; providing short title; defining terms;
+7
+authorizing tax credit for certain contributions to
+7
+eligible organizations; requiring the Office of the
+8
+Secretary of State to accept applications to be
+8
+certified as an eligible organization; authorizing
+9
+the Office to promulgate rules and establish certain
+9
+fee; prescribing certification and renewal
+10
+requirements; authorizing the Office to consult with
+10
+the Oklahoma Tax Commission; requiring the Office to
+11
+provide certain list to the Commission; prescribing
+11
+duties of an eligible organization; requiring the
+12
+eligible organization to provide certificate of
+12
+contribution upon receipt of designated contribution;
+13
+requiring the Commission to accept application for
+13
+credit allocation; requiring the Commission to
+14
+promulgate rules prescribing the application process;
+14
+requiring the Commission to allocate credit upon
+15
+approval; authorizing partial allocation under
+15
+certain circumstance; making certain application
+16
+eligible in subsequent years; limiting credit amount
+16
+per taxpayer and per tax year; prohibiting
+17
+refundability of credit; authorizing carryforward of
+17
+credit; authorizing the Commission to promulgate
+18
+rules; providing for noncodification; providing for
+18
+codification; and providing an effective date.
+19
+19
+20
+20
+21
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+21
+22
+SECTION 1. NEW LAW A new section of law not to be
+22
+23
+codified in the Oklahoma Statutes reads as follows:
+23
+24
+24
+Req. No. 713 Page 1
+
+1
+This act shall be known and may be cited as the “Strong Families
+1
+2
+Act”.
+2
+3
+SECTION 2. NEW LAW A new section of law to be codified
+3
+4
+in the Oklahoma Statutes as Section 2357.210 of Title 68, unless
+4
+5
+there is created a duplication in numbering, reads as follows:
+5
+6
+A. As used in this section:
+6
+7
+1. “At-risk family” means a family with at least one child and
+7
+8
+at least one of the following:
+8
+9
+a. a child in the family has been the subject of an
+9
+10
+investigation of abuse, neglect, or exploitation by
+10
+11
+the Department of Human Services,
+11
+12
+b. the family is experiencing conditions that increase
+12
+13
+the likelihood of involvement with the child welfare
+13
+14
+system, the criminal justice system, or the juvenile
+14
+15
+justice system, or
+15
+16
+c. the family is experiencing other conditions that
+16
+17
+threaten the self-sufficiency or stability of the
+17
+18
+family;
+18
+19
+2. “Designated contribution” means a monetary contribution to
+19
+20
+an eligible organization that the contributor designates at the time
+20
+21
+of contribution as being made for the purpose of claiming the tax
+21
+22
+credit authorized pursuant to this section; and
+22
+23
+3. “Taxpayer” means any corporation, limited liability company,
+23
+24
+partnership, sole proprietorship, business trust, or other entity.
+24
+Req. No. 713 Page 2
+
+1
+B. For tax year 2028 and subsequent tax years, there shall be
+1
+2
+allowed a credit against the tax imposed pursuant to Section 624 of
+2
+3
+Title 36 of the Oklahoma Statutes and the tax imposed pursuant to
+3
+4
+Sections 2355, 2355.1P-4, and 2370 of Title 68 of the Oklahoma
+4
+5
+Statutes equivalent to the designated contribution by a taxpayer
+5
+6
+that is allocated credit pursuant to subsection H of this section.
+6
+7
+C. The Office of the Secretary of State shall accept
+7
+8
+applications to be certified as an eligible organization able to
+8
+9
+receive designated contributions pursuant to this section.
+9
+10
+Applications shall be submitted on a form prescribed by the Office.
+10
+11
+The Office may promulgate rules to prescribe the application and
+11
+12
+renewal process pursuant to this subsection and subsection D of this
+12
+13
+section and may establish an application and renewal fee sufficient
+13
+14
+to cover the costs to certify the organization. The Office shall
+14
+15
+certify an organization as an eligible organization if the
+15
+16
+organization:
+16
+17
+1. Is exempt from taxation pursuant to 26 U.S.C., Section
+17
+18
+501(c)(3);
+18
+19
+2. Is compliant with the provisions of the Oklahoma
+19
+20
+Solicitation of Charitable Contributions Act, Section 552.1a et seq.
+20
+21
+of Title 18 of the Oklahoma Statutes;
+21
+22
+3. Has provided the following in this state for at least three
+22
+23
+(3) years prior to applying to be certified as an eligible
+23
+24
+organization:
+24
+Req. No. 713 Page 3
+
+1
+a. comprehensive case management services for at-risk
+1
+2
+families based on an assessment of family strengths
+2
+3
+and needs, including assisting families in achieving
+3
+4
+self-sufficiency and stability and encouraging
+4
+5
+workforce participation, or
+5
+6
+b. services and resources to assist fathers in learning
+6
+7
+and improving parenting skills and being more engaged
+7
+8
+in the lives of their children through in-school
+8
+9
+programs and online resources;
+9
+10
+4. Does not directly or indirectly provide abortion services,
+10
+11
+or offer information related to abortion services; and
+11
+12
+5. Has not received, either directly or indirectly through a
+12
+13
+contractor, more than fifty percent (50%) of its total annual
+13
+14
+revenue from this state or a political subdivision of this state in
+14
+15
+the preceding fiscal year.
+15
+16
+D. To remain an eligible organization, the following
+16
+17
+information shall be submitted for each calendar year to the Office
+17
+18
+of the Secretary of State on a form prescribed by the Office:
+18
+19
+1. A description of the qualifying services and resources
+19
+20
+provided by the organization;
+20
+21
+2. The total number of individuals served through the services
+21
+22
+and resources described by paragraph 1 of this subsection during the
+22
+23
+previous calendar year and the number of those individuals served
+23
+24
+24
+Req. No. 713 Page 4
+
+1
+and provided with resources that year using designated
+1
+2
+contributions;
+2
+3
+3. Outcomes for services and resources described by paragraph 1
+3
+4
+of this subsection;
+4
+5
+4. The financial information of the organization;
+5
+6
+5. The contact information of the organization;
+6
+7
+6. A statement, signed under penalty of perjury by an officer
+7
+8
+of the organization, that the organization meets all criteria to
+8
+9
+qualify as an eligible organization pursuant to the provisions of
+9
+10
+this section, has complied with the requirements of subsection F of
+10
+11
+this section in the previous calendar year, and intends to comply
+11
+12
+with those requirements for the next calendar year;
+12
+13
+7. A copy of the most recent Form 990 filed with the Internal
+13
+14
+Revenue Service; and
+14
+15
+8. Any other documentation necessary to verify eligibility or
+15
+16
+compliance with this section.
+16
+17
+E. The Office of the Secretary of State may consult with the
+17
+18
+Oklahoma Tax Commission to determine the manner in which an
+18
+19
+organization shall demonstrate that it is an eligible organization
+19
+20
+for the purposes of this section. The Office shall provide a list
+20
+21
+of certified eligible organizations to the Commission by a date
+21
+22
+sufficient to process the applications for credit pursuant to
+22
+23
+subsection G of this section.
+23
+24
+F. 1. An eligible organization shall:
+24
+Req. No. 713 Page 5
+
+1
+a. conduct a local, state, and national criminal
+1
+2
+background check for all individuals working directly
+2
+3
+with children in a program funded by designated
+3
+4
+contributions that includes the use of:
+4
+5
+(1) a commercial multistate and multi-jurisdictional
+5
+6
+criminal records locator or other similar
+6
+7
+commercial nationwide database, and
+7
+8
+(2) the national sex offender registry database
+8
+9
+maintained by the United States Department of
+9
+10
+Justice or a successor agency,
+10
+11
+b. spend all designated contributions, other than the
+11
+12
+amount described by subparagraph c of this paragraph,
+12
+13
+to provide services or resources as described in
+13
+14
+paragraph 3 of subsection C of this section for
+14
+15
+residents of this state, and
+15
+16
+c. spend no more than five percent (5%) of the total
+16
+17
+dollar amount of designated contributions on
+17
+18
+administrative expenses.
+18
+19
+2. Upon receipt of a designated contribution, an eligible
+19
+20
+organization shall provide the entity making the contribution with a
+20
+21
+certificate of contribution, as prescribed by the Oklahoma Tax
+21
+22
+Commission, that includes:
+22
+23
+a. the name of the taxpayer,
+23
+24
+b. the name of the eligible organization,
+24
+Req. No. 713 Page 6
+
+1
+c. the federal employer identification number of the
+1
+2
+taxpayer, if applicable,
+2
+3
+d. the amount of the designated contribution, and
+3
+4
+e. the date the designated contribution was made.
+4
+5
+3. An eligible organization shall provide to the Commission a
+5
+6
+copy of each certificate of contribution provided to a taxpayer
+6
+7
+pursuant to paragraph 2 of this subsection no later than thirty (30)
+7
+8
+days after the date the organization provided the certificate to the
+8
+9
+taxpayer making the designated contribution.
+9
+10
+G. The Oklahoma Tax Commission shall accept applications for
+10
+11
+credit, on a form prescribed by the Commission, for designated
+11
+12
+contributions made pursuant to this section. The Commission shall
+12
+13
+promulgate rules to prescribe the application process, including,
+13
+14
+but not limited to:
+14
+15
+1. The process by which credit is allocated in order of when
+15
+16
+applications are received;
+16
+17
+2. The application period; and
+17
+18
+3. Any information required to be submitted with the
+18
+19
+application.
+19
+20
+H. The Commission shall allocate credit to a taxpayer upon the
+20
+21
+approval of an application submitted pursuant to subsection G of
+21
+22
+this section. If an application for credit is denied due to the
+22
+23
+limitation provided in subsection I of this section, the application
+23
+24
+shall be eligible for credit in the application period of the
+24
+Req. No. 713 Page 7
+
+1
+subsequent tax year and shall be processed in the order it was
+1
+2
+submitted. The Commission may allocate a portion of credit applied
+2
+3
+for by a taxpayer due to the limitation provided for in subsection I
+3
+4
+of this section. The remaining portion of credit not allocated
+4
+5
+shall be considered in the application period of the subsequent tax
+5
+6
+year. No taxpayer shall be allocated credit in excess of One
+6
+7
+Million Dollars ($1,000,000.00) in any tax year. For credit
+7
+8
+allocated against the tax imposed pursuant to Section 624 of Title
+8
+9
+36 of the Oklahoma Statutes, the Commission shall notify the
+9
+10
+Insurance Department of such allocation.
+10
+11
+I. The total amount of credits allocated by the Commission
+11
+12
+shall not exceed Five Million Dollars ($5,000,000.00) for each tax
+12
+13
+year.
+13
+14
+J. The credit authorized by this section shall not be used to
+14
+15
+reduce the liability of the taxpayer to less than zero (0).
+15
+16
+K. Any credit allocated, but not used, may be carried over, in
+16
+17
+order, to each of the four (4) subsequent tax years.
+17
+18
+L. The Oklahoma Tax Commission may promulgate rules to
+18
+19
+effectuate the provisions of this section.
+19
+20
+SECTION 3. This act shall become effective November 1, 2027.
+20
+21
+21
+22
+61-1-713 QD 12/31/2026 1:25:36 AM
+22
+23
+23
+24
+24
+Req. No. 713 Page 8

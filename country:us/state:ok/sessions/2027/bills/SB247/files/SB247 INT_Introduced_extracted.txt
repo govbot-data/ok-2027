@@ -1,0 +1,881 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 247 By: Rader
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to taxation; amending 68 O.S. 2021,
+7
+Section 1354, which relates to sales tax; clarifying
+8
+that dues paid for membership to certain wine club is
+8
+considered off-premises sale; updating statutory
+9
+language; updating statutory references; and
+9
+providing an effective date.
+10
+10
+11
+11
+12
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+12
+13
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 1354, is
+13
+14
+amended to read as follows:
+14
+15
+Section 1354. A. There is hereby levied upon all sales, not
+15
+16
+otherwise exempted in the Oklahoma Sales Tax Code, an excise tax of
+16
+17
+four and one-half percent (4.5%) of the gross receipts or gross
+17
+18
+proceeds of each sale of the following:
+18
+19
+1. Tangible personal property, except newspapers and
+19
+20
+periodicals;
+20
+21
+2. Natural or artificial gas, electricity, ice, steam, or any
+21
+22
+other utility or public service, except water, sewage and refuse.
+22
+23
+Provided, the rate of four and one-half percent (4.5%) shall not
+23
+24
+24
+Req. No. 926 Page 1
+
+1
+apply to sales subject to the provisions of paragraph 6 8 of Section
+1
+2
+1357 of this title;
+2
+3
+3. Transportation for hire to persons by common carriers,
+3
+4
+including railroads both steam and electric, motor transportation
+4
+5
+companies, pullman car companies, airlines, and other means of
+5
+6
+transportation for hire, excluding:
+6
+7
+a. transportation services provided by a tourism service
+7
+8
+broker which are incidental to the rendition of
+8
+9
+tourism brokerage services by such broker to a
+9
+10
+customer regardless of whether or not such
+10
+11
+transportation services are actually owned and
+11
+12
+operated by the tourism service broker. For purposes
+12
+13
+of this subsection paragraph, “tourism service broker”
+13
+14
+means any person, firm, association or corporation or
+14
+15
+any employee of such person, firm, association or
+15
+16
+corporation which, for a fee, commission or other
+16
+17
+valuable consideration, arranges or offers to arrange
+17
+18
+trips, tours or other vacation or recreational travel
+18
+19
+plans for a customer, and
+19
+20
+b. transportation services provided by a funeral
+20
+21
+establishment to family members and other persons for
+21
+22
+purposes of conducting a funeral in this state;
+22
+23
+23
+24
+24
+Req. No. 926 Page 2
+
+1
+4. Intrastate, interstate and international telecommunications
+1
+2
+services sourced to this state in accordance with Section 1354.30 of
+2
+3
+this title and ancillary services. Provided:
+3
+4
+a. the term “telecommunications services” shall mean the
+4
+5
+electronic transmission, conveyance, or routing of
+5
+6
+voice, data, audio, video, or any other information or
+6
+7
+signals to a point, or between or among points. The
+7
+8
+term “telecommunications services” telecommunications
+8
+9
+services includes such transmission, conveyance, or
+9
+10
+routing in which computer processing applications are
+10
+11
+used to act on the form, code or protocol of the
+11
+12
+content for purposes of transmission, conveyance or
+12
+13
+routing without regard to whether such service is
+13
+14
+referred to as voice-over Internet protocol services
+14
+15
+or is classified by the Federal Communications
+15
+16
+Commission as enhanced or value added.
+16
+17
+“Telecommunications services” Telecommunications
+17
+18
+services do not include:
+18
+19
+(1) data processing and information services that
+19
+20
+allow data to be generated, acquired, stored,
+20
+21
+processed, or retrieved and delivered by an
+21
+22
+electronic transmission to a purchaser where such
+22
+23
+purchaser’s primary purpose for the underlying
+23
+24
+transaction is the processed data or information,
+24
+Req. No. 926 Page 3
+
+1
+(2) installation or maintenance of wiring or
+1
+2
+equipment on a customer’s premises,
+2
+3
+(3) tangible personal property,
+3
+4
+(4) advertising, including, but not limited to,
+4
+5
+directory advertising,
+5
+6
+(5) billing and collection services provided to third
+6
+7
+parties,
+7
+8
+(6) Internet access services,
+8
+9
+(7) radio and television audio and video programming
+9
+10
+services, regardless of the medium, including the
+10
+11
+furnishing of transmission, conveyance and
+11
+12
+routing of such services by the programming
+12
+13
+service provider. Radio and television audio and
+13
+14
+video programming services shall include, but not
+14
+15
+be limited to, cable service as defined in 47
+15
+16
+U.S.C., Section 522(6) and audio and video
+16
+17
+programming services delivered by providers of
+17
+18
+commercial mobile radio service providers, as
+18
+19
+defined in 47 C.F.R., Section 20.3,
+19
+20
+(8) ancillary services, or
+20
+21
+(9) digital products delivered electronically,
+21
+22
+including, but not limited to, software, music,
+22
+23
+video, reading materials or ring tones ringtones,
+23
+24
+24
+Req. No. 926 Page 4
+
+1
+b. the term “interstate” means a “telecommunications
+1
+2
+service” telecommunications service that originates in
+2
+3
+one United States state, or a United States territory
+3
+4
+or possession, and terminates in a different United
+4
+5
+States state or a United States territory or
+5
+6
+possession,
+6
+7
+c. the term “intrastate” means a telecommunications
+7
+8
+service that originates in one United States state or
+8
+9
+a United States territory or possession, and
+9
+10
+terminates in the same United States state or a United
+10
+11
+States territory or possession,
+11
+12
+d. the term “ancillary services” means services that are
+12
+13
+associated with or incidental to the provision of
+13
+14
+telecommunications services, including, but not
+14
+15
+limited to “detailed telecommunications billing”,
+15
+16
+detailed telecommunications billing, “directory
+16
+17
+assistance” directory assistance, “vertical service”
+17
+18
+vertical service, and “voice mail services” voicemail
+18
+19
+services,
+19
+20
+e. in the case of a bundled transaction that includes
+20
+21
+telecommunication telecommunications service,
+21
+22
+ancillary service, Internet access or audio or video
+22
+23
+programming service:
+23
+24
+24
+Req. No. 926 Page 5
+
+1
+(1) if the price is attributable to products that are
+1
+2
+taxable and products that are nontaxable, the
+2
+3
+portion of the price attributable to the
+3
+4
+nontaxable products may be subject to tax unless
+4
+5
+the provider can identify by reasonable and
+5
+6
+verifiable standards such portion for its books
+6
+7
+and records kept in the regular course of
+7
+8
+business for other purposes, including, but not
+8
+9
+limited to, nontax purposes, and
+9
+10
+(2) the provisions of this paragraph shall apply
+10
+11
+unless otherwise provided by federal law, and
+11
+12
+f. a sale of prepaid calling service or prepaid wireless
+12
+13
+calling service shall be taxable at the time of sale
+13
+14
+to the customer;
+14
+15
+5. Telecommunications nonrecurring charges, which means an
+15
+16
+amount billed for the installation, connection, change or initiation
+16
+17
+of telecommunications services received by a customer;
+17
+18
+6. Printing or printed matter of all types, kinds, or character
+18
+19
+and, except for services of printing, copying or photocopying
+19
+20
+performed by a privately owned scientific and educational library
+20
+21
+sustained by monthly or annual dues paid by members sharing the use
+21
+22
+of such services with students interested in the study of geology,
+22
+23
+petroleum engineering or related subjects, any service of printing
+23
+24
+or overprinting, including the copying of information by mimeograph,
+24
+Req. No. 926 Page 6
+
+1
+multigraph, or by otherwise duplicating written or printed matter in
+1
+2
+any manner, or the production of microfiche containing information
+2
+3
+from magnetic tapes or other media furnished by customers;
+3
+4
+7. Service of furnishing rooms by hotel, apartment hotel,
+4
+5
+public rooming house, motel, public lodging house, or tourist camp;
+5
+6
+8. Service of furnishing storage or parking privileges by auto
+6
+7
+hotels or parking lots;
+7
+8
+9. Computer hardware, software, coding sheets, cards, magnetic
+8
+9
+tapes or other media on which prewritten programs have been coded,
+9
+10
+punched, or otherwise recorded, including the gross receipts from
+10
+11
+the licensing of software programs;
+11
+12
+10. Foods, confections, and all drinks sold or dispensed by
+12
+13
+hotels, restaurants, or other dispensers, and sold for immediate
+13
+14
+consumption upon the premises or delivered or carried away from the
+14
+15
+premises for consumption elsewhere;
+15
+16
+11. Advertising of all kinds, types, and characters, including
+16
+17
+any and all devices used for advertising purposes except those
+17
+18
+specifically exempt pursuant to the provisions of Section 1357 of
+18
+19
+this title;
+19
+20
+12. Dues or fees to clubs including free or complimentary dues
+20
+21
+or fees which have a value equivalent to the charge that would have
+21
+22
+otherwise been made, including any fees paid for the use of
+22
+23
+facilities or services rendered at a health spa or club or any
+23
+24
+similar facility or business;
+24
+Req. No. 926 Page 7
+
+1
+13. Tickets for admission to or voluntary contributions made to
+1
+2
+places of amusement, sports, entertainment, exhibition, display, or
+2
+3
+other recreational events or activities, including free or
+3
+4
+complimentary admissions which have a value equivalent to the charge
+4
+5
+that would have otherwise been made; provided, that the state tax
+5
+6
+generated from the sale of tickets for admission by an aquarium
+6
+7
+exempt from taxation pursuant to the provisions of the Internal
+7
+8
+Revenue Code of 1986, as amended, 26 U.S.C., Section 501(c)(3), or
+8
+9
+owned or operated by a public trust or political subdivision of this
+9
+10
+state, shall be collected and disbursed to the nonprofit
+10
+11
+organization, public trust or political subdivision responsible for
+11
+12
+the aquarium’s operations for use by that entity for promoting
+12
+13
+visitation primarily to out-of-state residents;
+13
+14
+14. Charges made for the privilege of entering or engaging in
+14
+15
+any kind of activity, such as tennis, racquetball, or handball, when
+15
+16
+spectators are charged no admission fee;
+16
+17
+15. Charges made for the privilege of using items for
+17
+18
+amusement, sports, entertainment, or recreational activity, such as
+18
+19
+trampolines or golf carts;
+19
+20
+16. The rental of equipment for amusement, sports,
+20
+21
+entertainment, or other recreational activities, such as bowling
+21
+22
+shoes, skates, golf carts, or other sports or athletic equipment;
+22
+23
+17. The gross receipts from sales from any vending machine
+23
+24
+without any deduction for rental to locate the vending machine on
+24
+Req. No. 926 Page 8
+
+1
+the premises of a person who is not the owner or any other
+1
+2
+deductions therefrom;
+2
+3
+18. The gross receipts or gross proceeds from the rental or
+3
+4
+lease of tangible personal property, including rental or lease of
+4
+5
+personal property when the rental or lease agreement requires the
+5
+6
+vendor to launder, clean, repair, or otherwise service the rented or
+6
+7
+leased property on a regular basis, without any deduction for the
+7
+8
+cost of the service rendered. If the rental or lease charge is
+8
+9
+based on the retail value of the property at the time of making the
+9
+10
+rental or lease agreement and the expected life of the property, and
+10
+11
+the rental or lease charge is separately stated from the service
+11
+12
+cost in the statement, bill, or invoice delivered to the consumer,
+12
+13
+the cost of services rendered shall be deducted from the gross
+13
+14
+receipts or gross proceeds;
+14
+15
+19. Flowers, plants, shrubs, trees, and other floral items,
+15
+16
+whether or not produced by the vendor, sold by persons engaged in
+16
+17
+florist or nursery business in this state, including all orders
+17
+18
+taken by an Oklahoma business for delivery in another state. All
+18
+19
+orders taken outside this state for delivery within this state shall
+19
+20
+not be subject to the taxes levied in this section;
+20
+21
+20. Tangible personal property sold to persons, peddlers,
+21
+22
+solicitors, or other salesmen, for resale when there is likelihood
+22
+23
+that this state will lose tax revenue due to the difficulty of
+23
+24
+enforcing the provisions of the Oklahoma Sales Tax Code because of:
+24
+Req. No. 926 Page 9
+
+1
+a. the operation of the business,
+1
+2
+b. the nature of the business,
+2
+3
+c. the turnover of independent contractors,
+3
+4
+d. the lack of place of business in which to display a
+4
+5
+permit or keep records,
+5
+6
+e. the lack of adequate records,
+6
+7
+f. the fact that the persons are minors or transients,
+7
+8
+g. the fact that the persons are engaged in service
+8
+9
+businesses, or
+9
+10
+h. any other reasonable reason;
+10
+11
+21. Any taxable services and tangible personal property
+11
+12
+including materials, supplies, and equipment sold to contractors for
+12
+13
+the purpose of developing and improving real estate even though said
+13
+14
+such real estate is intended for resale as real property, hereby
+14
+15
+declared to be sales to consumers or users, however, taxable
+15
+16
+materials, supplies and equipment sold to contractors as provided by
+16
+17
+this subsection which are purchased as a result of and subsequent to
+17
+18
+the date of a contract entered into either prior to the effective
+18
+19
+date of any law increasing the rate of sales tax imposed by this
+19
+20
+article, or entered into prior to the effective date of an ordinance
+20
+21
+or other measure increasing the sales tax levy of a political
+21
+22
+subdivision shall be subject to the rate of sales tax applicable, as
+22
+23
+of the date such contract was entered into, to sales of such
+23
+24
+materials, supplies and equipment if such purchases are required in
+24
+Req. No. 926 Page 10
+
+1
+order to complete the contract. Such rate shall be applicable to
+1
+2
+purchases made pursuant to the contract or any change order under
+2
+3
+the contract until the contract or any change order has been
+3
+4
+completed, accepted and the contractor has been discharged from any
+4
+5
+further obligation under the contract or change order or until two
+5
+6
+(2) years from the date on which the contract was entered into
+6
+7
+whichever occurs first. The increased sales tax rate shall be
+7
+8
+applicable to all such purchases at the time of sale and the
+8
+9
+contractor shall file a claim for refund before the expiration of
+9
+10
+three (3) years after the date of contract completion or five (5)
+10
+11
+years after the contract was entered into, whichever occurs earlier.
+11
+12
+However, the Oklahoma Tax Commission shall prescribe rules and
+12
+13
+regulations and shall provide procedures for the refund to a
+13
+14
+contractor of sales taxes collected on purchases eligible for the
+14
+15
+lower sales tax rate authorized by this subsection;
+15
+16
+22. Any taxable services and tangible personal property sold to
+16
+17
+persons who are primarily engaged in selling their services, such as
+17
+18
+repairmen, hereby declared to be sales to consumers or users; and
+18
+19
+23. Canoes and paddleboats as defined in Section 4002 of Title
+19
+20
+63 of the Oklahoma Statutes; and
+20
+21
+24. Dues or fees paid for a membership, to a club, or any other
+21
+22
+type of periodic payment plan for participation in a wine club. The
+22
+23
+dues or fees shall be considered an off-premises sale for purposes
+23
+24
+of calculating the gross receipts or gross proceeds for which the
+24
+Req. No. 926 Page 11
+
+1
+tax is levied pursuant to this section upon any tangible goods or
+1
+2
+intangible benefits received through the wine club membership. As
+2
+3
+used in this paragraph, “wine club” means a recurring membership
+3
+4
+that entitles the enrolled member to the receipt of one or more
+4
+5
+sealed original bottles of wine curated and offered on a specified
+5
+6
+schedule and any additional tangible and intangible benefits related
+6
+7
+to the wine club membership.
+7
+8
+B. All solicitations or advertisements in print or electronic
+8
+9
+media by Group Three vendors, for the sale of tangible property to
+9
+10
+be delivered within this state, shall contain a notice that the sale
+10
+11
+is subject to Oklahoma sales tax, unless the sale is exempt from
+11
+12
+such taxation.
+12
+13
+SECTION 2. This act shall become effective November 1, 2027.
+13
+14
+14
+15
+61-1-926 QD 12/31/2026 3:07:05 AM
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 926 Page 12

@@ -1,0 +1,806 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 183 By: Boren
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to the Oklahoma Turnpike Authority;
+7
+amending 69 O.S. 2021, Section 708.2, which relates
+8
+to solicitations to construction managers capable of
+8
+providing desired services; requiring written
+9
+justification by Department of Transportation or
+9
+Oklahoma Turnpike Authority in certain circumstance;
+10
+requiring certain negotiation; mandating the
+10
+Department or Authority record certain cost estimate
+11
+before taking certain action; requiring certain
+11
+resolution of the Authority; establishing certain
+12
+contract procedure in certain circumstance; providing
+12
+exception; requiring certain affirmative approval of
+13
+Transportation Commission or Authority in certain
+13
+circumstance; amending 69 O.S. 2021, Section 1728, as
+14
+amended by Section 241, Chapter 445, O.S.L. 2026 (69
+14
+O.S. Supp. 2026, Section 1728), which relates to
+15
+minimum payments for engineering and legal services;
+15
+requiring certain request before Authority provides
+16
+certain approval; modifying contents of certain
+16
+report; requiring certain publication of certain
+17
+report by the Authority; updating statutory language;
+17
+updating statutory reference; providing an effective
+18
+date; and declaring an emergency.
+18
+19
+19
+20
+20
+21
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+21
+22
+SECTION 1. AMENDATORY 69 O.S. 2021, Section 708.2, is
+22
+23
+amended to read as follows:
+23
+24
+24
+Req. No. 1413 Page 1
+
+1
+Section 708.2. A. The Department of Transportation and the
+1
+2
+Oklahoma Turnpike Authority shall each compile a list of all persons
+2
+3
+and entities interested in and capable of performing construction
+3
+4
+management and design consultant services specific to the
+4
+5
+transportation industry. The consultant list shall include, but
+5
+6
+shall not be limited to, qualified construction managers and design
+6
+7
+consultants capable of performing such services as solicited from
+7
+8
+the Office of Management and Enterprise Services file on an annual
+8
+9
+basis. The Department and the Authority shall each determine the
+9
+10
+qualifications of the prospective construction managers and design
+10
+11
+consultants. The construction managers and design consultants shall
+11
+12
+be selected at the discretion of the Department or the Authority.
+12
+13
+B. The Department or the Authority shall issue a solicitation
+13
+14
+to construction managers or design consultants capable of providing
+14
+15
+the services desired. The solicitation shall, at a minimum,
+15
+16
+contain:
+16
+17
+1. A description and scope of the projects;
+17
+18
+2. An estimated construction cost, anticipated starting date,
+18
+19
+and completion date the Department or the Authority desires for the
+19
+20
+project;
+20
+21
+3. A certification of funds available for the construction
+21
+22
+manager or design consultant fee, including federal, state, or other
+22
+23
+participation;
+23
+24
+24
+Req. No. 1413 Page 2
+
+1
+4. The closing date for construction manager or design
+1
+2
+consultant to give notice of interest; and
+2
+3
+5. Additional data the Department or the Authority requires
+3
+4
+from the construction manager or design consultant. The closing
+4
+5
+date for submission of construction manager or design consultant
+5
+6
+notice of interest for consideration shall be within thirty (30)
+6
+7
+days of the date the notice is issued by the Department or the
+7
+8
+Authority.
+8
+9
+C. The Department or the Authority shall review the
+9
+10
+qualifications of the entities on the consultant list and shall
+10
+11
+select no less than three and no more than five consultants per
+11
+12
+contract for further consideration. If fewer than three qualified
+12
+13
+consultants submit a written notice of interest, the Department or
+13
+14
+the Authority shall document the outreach efforts made and execute a
+14
+15
+written justification explaining why readvertisement is not in the
+15
+16
+public interest before proceeding with evaluation or negotiation.
+16
+17
+The review shall include consideration of the following information:
+17
+18
+1. Professional qualifications for the type of work
+18
+19
+contemplated;
+19
+20
+2. Capacity for completing the project in the specified time
+20
+21
+period;
+21
+22
+3. Past performance on projects of a similar nature; and
+22
+23
+4. Percentage of work to be performed by residents of Oklahoma.
+23
+24
+24
+Req. No. 1413 Page 3
+
+1
+D. 1. The Department and the Authority shall each establish a
+1
+2
+committee which will evaluate the construction managers or design
+2
+3
+consultants selected for consideration and rank the construction
+3
+4
+managers or design consultants in order of preference.
+4
+5
+2. Following the review and ranking of selected consultants,
+5
+6
+the Department or the Authority shall negotiate a contract with the
+6
+7
+highest-ranked consultant at compensation determined in writing to
+7
+8
+be fair, reasonable, and, for the Authority, consistent with the
+8
+9
+cost-minimization mandate provided for in Section 1728 of this
+9
+10
+title.
+10
+11
+3. Prior to initiating fee negotiations for any contract or
+11
+12
+contract modification exceeding One Hundred Thousand Dollars
+12
+13
+($100,000.00), the Department or the Authority shall prepare and
+13
+14
+place in the procurement file an independent government cost
+14
+15
+estimate detailing anticipated labor hours, classification rates,
+15
+16
+overhead multipliers, and direct expenses.
+16
+17
+4. The Department or the Authority shall maintain a
+17
+18
+contemporaneous written negotiation record documenting initial fee
+18
+19
+proposals, variance analyses against the independent cost estimate,
+19
+20
+counteroffers, agreed rate caps, and final scope justifications.
+20
+21
+Should the Department or the Authority fail to negotiate a
+21
+22
+satisfactory contract with the highest-ranked consultant,
+22
+23
+negotiations shall be formally terminated in writing before
+23
+24
+commencing negotiations with the next highest-ranked consultant.
+24
+Req. No. 1413 Page 4
+
+1
+E. The Department or the Authority shall enter into
+1
+2
+negotiations with the first-choice consultant. If the Department or
+2
+3
+Authority and the first-choice consultant cannot reach an agreement,
+3
+4
+their negotiations shall be terminated and negotiations with the
+4
+5
+second-choice consultant shall commence. If the Department or the
+5
+6
+Authority and the second-choice consultant cannot reach an
+6
+7
+agreement, their negotiations shall be terminated and negotiations
+7
+8
+with the third-choice consultant shall commence. If the Department
+8
+9
+or the Authority and the third-choice consultant cannot reach an
+9
+10
+agreement, then all negotiations shall be terminated. Should the
+10
+11
+Department or the Authority be unable to negotiate a satisfactory
+11
+12
+contract with any of the three selected consultants, the Department
+12
+13
+or the Authority shall reevaluate the proposed work and send out a
+13
+14
+new notice.
+14
+15
+F. As provided for in the Transportation Commission rules or by
+15
+16
+Authority resolutions, the Department or the Authority shall perform
+16
+17
+a written evaluation of the services provided by the consultant.
+17
+18
+This evaluation shall become a part of the Department’s and the
+18
+19
+Authority’s consultant file. Failure of the consultant to perform
+19
+20
+the prescribed work in a timely and accurate manner shall be grounds
+20
+21
+for exclusion from the list of qualified construction managers or
+21
+22
+design consultants until such time as the consultant can reasonably
+22
+23
+document and demonstrate performance improvement to the satisfaction
+23
+24
+of the Department or the Authority.
+24
+Req. No. 1413 Page 5
+
+1
+G. F. 1. As provided for in the Transportation Commission
+1
+2
+rules or by Authority resolutions, the Department or the Authority
+2
+3
+may enter into demand services contracts for consultant services to
+3
+4
+provide a specific project work type or activity for unspecified
+4
+5
+projects or facilities on an as-needed basis. When soliciting and
+5
+6
+securing such services, the Department and the Authority shall
+6
+7
+utilize the procedure as set forth in this section are authorized to
+7
+8
+enter into demand service contracts for recurring or on-call
+8
+9
+engineering, design, or construction management services. When
+9
+10
+soliciting and securing such services, the Department and the
+10
+11
+Authority shall utilize the procedure as set forth in this section.
+11
+12
+2. No demand service contract shall be solicited, awarded, or
+12
+13
+extended by the Authority without a prior formal resolution of the
+13
+14
+Authority specifying the scope of services authorized, a maximum
+14
+15
+contract term not to exceed three (3) years, and an aggregate not-
+15
+16
+to-exceed dollar ceiling.
+16
+17
+3. Where multiple consultants hold demand service contracts for
+17
+18
+the same discipline, individual task orders exceeding Two Hundred
+18
+19
+Fifty Thousand Dollars ($250,000.00) shall be awarded through a
+19
+20
+documented secondary competition or published objective rotation
+20
+21
+among qualified contract holders, unless a written single-source
+21
+22
+exception is approved by the Executive Director of the Oklahoma
+22
+23
+Turnpike Authority and reported to the Board at its next regular
+23
+24
+meeting.
+24
+Req. No. 1413 Page 6
+
+1
+4. Any contract amendment, change order, or cumulative task-
+1
+2
+order authorization that increases the original value of a
+2
+3
+consultant or demand service contract by more than fifteen percent
+3
+4
+(15%) or Five Hundred Thousand Dollars ($500,000.00), whichever is
+4
+5
+less, shall require affirmative approval by the Commission or the
+5
+6
+Authority supported by a written cost and scope analysis.
+6
+7
+G. 1. No contract, amendment, supplemental agreement, change
+7
+8
+order, or task order of the Authority shall be executed or
+8
+9
+authorized for payment unless the requirements of this section have
+9
+10
+been satisfied. The State Auditor and Inspector shall have
+10
+11
+authority to ensure compliance with this section and refer suspected
+11
+12
+violations to the Attorney General for appropriate civil enforcement
+12
+13
+and recovery of unlawfully expended funds.
+13
+14
+2. No contract, project, scope of work, amendment, or task
+14
+15
+order shall be divided, segmented, phased, or otherwise structured
+15
+16
+for the purpose of avoiding any competitive selection, cost
+16
+17
+estimation, disclosure, or approval requirement established by this
+17
+18
+section. Related services arising from the same project or
+18
+19
+substantially similar scope of work shall be aggregated for the
+19
+20
+purposes of determining applicable thresholds.
+20
+21
+H. The provisions of this section shall apply to all new
+21
+22
+contracts and to all amendments, renewals, extensions, supplemental
+22
+23
+agreements, additional task orders, and increases in authorized
+23
+24
+compensation approved on or after the effective date of this act,
+24
+Req. No. 1413 Page 7
+
+1
+regardless of the original execution date of the underlying
+1
+2
+contract, to the extent permitted by law.
+2
+3
+SECTION 2. AMENDATORY 69 O.S. 2021, Section 1728, as
+3
+4
+amended by Section 241, Chapter 445, O.S.L. 2026 (69 O.S. Supp.
+4
+5
+2026, Section 1728), is amended to read as follows:
+5
+6
+Section 1728. A. It is hereby declared to be the intent of the
+6
+7
+Legislature, and the Oklahoma Turnpike Authority is therefor
+7
+8
+directed, to hold payments for engineering and legal services to the
+8
+9
+barest minimum, and it is further the intent of the Legislature that
+9
+10
+in regard to bonds hereafter issued, so far as possible, the service
+10
+11
+of the chief engineer of the Authority to be utilized as the
+11
+12
+consulting engineer and the service of the Attorney General be
+12
+13
+utilized as legal counsel for the Authority. Prior to retaining
+13
+14
+outside legal counsel, the Authority shall request representation
+14
+15
+from the Attorney General and obtain written confirmation that such
+15
+16
+representation is unavailable or impracticable or presents a
+16
+17
+conflict of interest.
+17
+18
+B. To enforce compliance with the provisions of subsection A of
+18
+19
+this section, the Authority shall not execute any external
+19
+20
+engineering, program management, or design consultation contract, or
+20
+21
+any modification thereto, unless the chief engineer and the Chief
+21
+22
+Financial Officer formally request approval from the Authority by
+22
+23
+certifying in writing that:
+23
+24
+24
+Req. No. 1413 Page 8
+
+1
+1. In-house engineering staff lack the specialized technical
+1
+2
+expertise or capacity required to perform the work within project
+2
+3
+schedules;
+3
+4
+2. An independent cost estimate and fee reasonableness analysis
+4
+5
+were completed and documented prior to the final fee agreement.
+5
+6
+Such independent government cost estimate shall be prepared by
+6
+7
+qualified personnel having no direct or indirect financial interest
+7
+8
+in the award or performance of the contract under consideration. No
+8
+9
+prospective consultant, subconsultant, affiliate, or entity under
+9
+10
+common ownership or control with a prospective consultant shall
+10
+11
+participate in the preparation or approval of such estimate; and
+11
+12
+3. Negotiated hourly rates, overhead multipliers, fixed fees,
+12
+13
+and subconsultant pass-through costs conform to established
+13
+14
+benchmark caps and exclude unverified markups.
+14
+15
+C. The Authority is hereby directed to, utilizing the
+15
+16
+centralized filing system provided for in Section 378 600 of this
+16
+17
+act Section 75 of the Oklahoma Statutes, electronically submit to
+17
+18
+the Governor, the State Auditor and Inspector, and the Legislature a
+18
+19
+complete detailed and itemized annual report of all sums, expended
+19
+20
+for engineering and legal services, showing the amounts of and to
+20
+21
+whom paid, together with:
+21
+22
+1. Identification of each contract awarded via sole-source
+22
+23
+exception, limited competition of fewer than three respondents, or
+23
+24
+demand-service task order;
+24
+Req. No. 1413 Page 9
+
+1
+2. The original contract ceiling, cumulative amendments or
+1
+2
+change orders, and total amount paid to date for each consultant;
+2
+3
+and
+3
+4
+3. Confirmation that independent cost estimates and negotiation
+4
+5
+records are on file for each reported expenditure.
+5
+6
+Such report shall be submitted within thirty (30) days after the
+6
+7
+convening of the Legislature for general sessions and published
+7
+8
+concurrently in a searchable form on the public website of the
+8
+9
+Authority.
+9
+10
+D. The State Auditor and Inspector shall conduct an annual
+10
+11
+compliance and performance audit of the Authority’s expenditures for
+11
+12
+engineering, design, program management, construction management,
+12
+13
+and legal services. The audit shall evaluate compliance with this
+13
+14
+section, the reasonableness of compensation, the necessity of
+14
+15
+outsourcing, and opportunities for cost savings. Audit findings
+15
+16
+shall be made publicly available.
+16
+17
+E. The provisions of this section shall apply to all
+17
+18
+expenditures for engineering, design, program management,
+18
+19
+construction management, and legal services approved on or after the
+19
+20
+effective date of this act, regardless of the original execution
+20
+21
+date of the underlying contract or agreement, to the extent
+21
+22
+permitted by law.
+22
+23
+SECTION 3. This act shall become effective July 1, 2027.
+23
+24
+24
+Req. No. 1413 Page 10
+
+1
+SECTION 4. It being immediately necessary for the preservation
+1
+2
+of the public peace, health or safety, an emergency is hereby
+2
+3
+declared to exist, by reason whereof this act shall take effect and
+3
+4
+be in full force from and after its passage and approval.
+4
+5
+5
+6
+61-1-1413 MSBB 12/30/2026 12:29:04 PM
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1413 Page 11

@@ -1,0 +1,517 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 174 By: Stanley
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to mental health; defining terms;
+6
+designating the Department of Mental Health and
+7
+Substance Abuse Services to have primary oversight of
+7
+9-8-8 Lifeline crisis centers; requiring crisis
+8
+centers to meet certain program requirements and best
+8
+practice guidelines; directing promulgation of
+9
+certain rules; requiring certain information sharing;
+9
+mandating certain utilization of technology; creating
+10
+the 9-8-8 Lifeline Revolving Fund; specifying type of
+10
+fund and sources of monies; stating allowable use of
+11
+monies; providing for expenditure of funds; requiring
+11
+the State of Oklahoma to implement certain
+12
+strategies; providing for codification; and providing
+12
+an effective date.
+13
+13
+14
+14
+15
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+15
+16
+SECTION 1. NEW LAW A new section of law to be codified
+16
+17
+in the Oklahoma Statutes as Section 12-201 of Title 43A, unless
+17
+18
+there is created a duplication in numbering, reads as follows:
+18
+19
+As used in this act:
+19
+20
+1. “9-8-8” means the universal telephone number within the
+20
+21
+United States designated by the Federal Communications Commission
+21
+22
+for the purpose of the National Suicide Prevention Lifeline program
+22
+23
+operating through the 9-8-8 Mental Health Lifeline (9-8-8 Lifeline),
+23
+24
+or its successor maintained by the Assistant Secretary for Mental
+24
+Req. No. 762 Page 1
+
+1
+Health and Substance Use under Section 520E–3 of the Public Health
+1
+2
+Service Act, 42 U.S.C., Section 290bb-36c;
+2
+3
+2. “Behavioral health crisis services” means intensive services
+3
+4
+that are provided to address or prevent behavioral health symptoms,
+4
+5
+situations, or events that may negatively impact an individual’s
+5
+6
+ability to function within his or her current family or caregiver
+6
+7
+and living situation, school, workplace, or community. Behavioral
+7
+8
+health crisis services are for anyone, anywhere, and at any time and
+8
+9
+can be provided in a variety of settings, including via text or
+9
+10
+telephone, face-to-face at an individual’s home, or in the
+10
+11
+community;
+11
+12
+3. a. “Behavioral health crisis system” means an organized
+12
+13
+set of structures, processes, and services in place to
+13
+14
+meet all types of urgent and emerging mental health
+14
+15
+and substance use needs in a defined population or
+15
+16
+community, effectively and efficiently.
+16
+17
+b. Essential elements of a behavioral health crisis
+17
+18
+system include:
+18
+19
+(1) a 9-8-8 Lifeline that accepts all calls and texts
+19
+20
+and provides support and referrals based on the
+20
+21
+needs of the individual or family member or
+21
+22
+caregiver,
+22
+23
+(2) mobile crisis teams that respond to the location
+23
+24
+of need in the community, and
+24
+Req. No. 762 Page 2
+
+1
+(3) crisis stabilization facilities that serve every
+1
+2
+person who enters the facility from all referral
+2
+3
+sources.
+3
+4
+c. A comprehensive behavioral health crisis system:
+4
+5
+(1) addresses recovery needs, significant use of
+5
+6
+peers, and trauma-informed care,
+6
+7
+(2) ensures safety and security of staff and those in
+7
+8
+crisis, and
+8
+9
+(3) involves collaboration with law enforcement and
+9
+10
+emergency medical services;
+10
+11
+4. “Crisis stabilization services” means a range of models and
+11
+12
+care to support individuals through emergent and urgent behavioral
+12
+13
+health needs. Crisis stabilization services involve facility-,
+13
+14
+home-, and community-based services that provide access to care and
+14
+15
+stabilization for adults and youth in crisis. Crisis stabilization
+15
+16
+services are delivered across a continuum of care that includes no
+16
+17
+barrier, low barrier, and referral-based services; and
+17
+18
+5. “Mobile crisis team” means a multidisciplinary behavioral
+18
+19
+health team whose members are trained in trauma-informed care, de-
+19
+20
+escalation strategies, and harm reduction that:
+20
+21
+a. includes:
+21
+22
+(1) at least one behavioral health care professional
+22
+23
+who is capable of conducting an assessment of the
+23
+24
+24
+Req. No. 762 Page 3
+
+1
+individual, in accordance with the professional’s
+1
+2
+permitted scope of practice under state law, and
+2
+3
+(2) other professionals or paraprofessionals with
+3
+4
+appropriate expertise in behavioral health crisis
+4
+5
+response, including nurses, social workers, peer
+5
+6
+support specialists, and others,
+6
+7
+b. is able to respond in a timely manner and, where
+7
+8
+appropriate, provide screening and assessment,
+8
+9
+stabilization, and de-escalation, and coordination
+9
+10
+with, and referrals to, health, social, and other
+10
+11
+services and supports as needed, and
+11
+12
+c. maintains relationships with relevant community
+12
+13
+partners, including medical and behavioral health care
+13
+14
+professionals.
+14
+15
+SECTION 2. NEW LAW A new section of law to be codified
+15
+16
+in the Oklahoma Statutes as Section 12-202 of Title 43A, unless
+16
+17
+there is created a duplication in numbering, reads as follows:
+17
+18
+A. The State of Oklahoma shall designate the Department of
+18
+19
+Mental Health and Substance Abuse Services to have primary oversight
+19
+20
+of the suicide prevention and behavioral health crisis service
+20
+21
+activities and essential coordination with designated 9-8-8 Lifeline
+21
+22
+crisis centers to provide crisis stabilization services and crisis
+22
+23
+care coordination to individuals accessing the 9-8-8 Lifeline
+23
+24
+24
+Req. No. 762 Page 4
+
+1
+program from any jurisdiction within this state twenty-four (24)
+1
+2
+hours per day, seven (7) days per week.
+2
+3
+B. The designated 9-8-8 Lifeline crisis centers shall meet 9-8-
+3
+4
+8 Lifeline program requirements and best practice guidelines for
+4
+5
+operational, performance, and clinical standards.
+5
+6
+C. The Board of Mental Health and Substance Abuse Services
+6
+7
+shall promulgate rules to allow appropriate information sharing and
+7
+8
+communication between and across crisis and emergency response
+8
+9
+systems for the purpose of real-time crisis care coordination
+9
+10
+including, but not limited to, deployment of crisis and outgoing
+10
+11
+services and linked, flexible services specific to crisis response.
+11
+12
+D. The Department shall assure active collaboration and
+12
+13
+coordination of service linkages between the designated centers and
+13
+14
+crisis receiving and stabilization services for individuals
+14
+15
+accessing the 9-8-8 Lifeline through appropriate information sharing
+15
+16
+regarding availability of services.
+16
+17
+E. The Department and designated 9-8-8 Lifeline crisis centers
+17
+18
+shall utilize technology to enhance communication and coordination
+18
+19
+in the delivery of behavioral health crisis services and for data
+19
+20
+collection, analysis, and sharing.
+20
+21
+SECTION 3. NEW LAW A new section of law to be codified
+21
+22
+in the Oklahoma Statutes as Section 12-203 of Title 43A, unless
+22
+23
+there is created a duplication in numbering, reads as follows:
+23
+24
+24
+Req. No. 762 Page 5
+
+1
+There is hereby created in the State Treasury a revolving fund
+1
+2
+for the Department of Mental Health and Substance Abuse Services to
+2
+3
+be designated the “9-8-8 Lifeline Revolving Fund”. The fund shall
+3
+4
+be a continuing fund, not subject to fiscal year limitations, and
+4
+5
+shall consist of all monies received by the Department as directed
+5
+6
+by law to support the Lifeline and all monies from grants or gifts
+6
+7
+to support the Lifeline. All monies accruing to the credit of the
+7
+8
+fund are hereby appropriated and may be budgeted and expended by the
+8
+9
+Department for the purpose of staffing, supporting, and operating
+9
+10
+the 9-8-8 Lifeline system. Expenditures from the fund shall be made
+10
+11
+upon warrants issued by the State Treasurer against claims filed as
+11
+12
+prescribed by law with the Director of the Office of Management and
+12
+13
+Enterprise Services for approval and payment.
+13
+14
+SECTION 4. NEW LAW A new section of law to be codified
+14
+15
+in the Oklahoma Statutes as Section 12-204 of Title 43A, unless
+15
+16
+there is created a duplication in numbering, reads as follows:
+16
+17
+The State of Oklahoma shall implement strategies to ensure that
+17
+18
+the behavioral health crisis system is adequately funded, including
+18
+19
+mechanisms for reimbursement of behavioral health crisis services,
+19
+20
+but not limited to:
+20
+21
+1. Ensuring that to the extent available any necessary federal
+21
+22
+approvals are obtained and federal financial participation is
+22
+23
+available and is not otherwise jeopardized, seeking to maximize all
+23
+24
+available funding sources for the purposes of behavioral health
+24
+Req. No. 762 Page 6
+
+1
+crisis services and administrative activities related to 9-8-8
+1
+2
+implementation, including:
+2
+3
+a. federal Medicaid reimbursement for services,
+3
+4
+b. federal Medicaid reimbursement for administrative
+4
+5
+expenses, including the development and maintenance of
+5
+6
+information technology, and
+6
+7
+c. federal grants; and
+7
+8
+2. Supporting implementation of the behavioral health crisis
+8
+9
+system through Medicaid and the Children’s Health Insurance Program
+9
+10
+(CHIP) through Section 5124 of the Consolidated Appropriations Act,
+10
+11
+2023 (CAA, 2023).
+11
+12
+SECTION 5. This act shall become effective November 1, 2027.
+12
+13
+13
+14
+61-1-762 DC 12/30/2026 11:32:40 AM
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 762 Page 7

@@ -1,0 +1,232 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 176 By: Gollihare
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to the Council on Law Enforcement
+6
+Education and Training; establishing the Law
+7
+Enforcement Hearing Protection Program; stating
+7
+purpose; providing criteria for procurement of
+8
+certain hearing protection devices; requiring hearing
+8
+protection devices be made available to certain peace
+9
+officers; creating the Law Enforcement Hearing
+9
+Protection Revolving Fund; providing for purpose of
+10
+fund; providing for expenditures; making an
+10
+appropriation; providing for codification; providing
+11
+an effective date; and declaring an emergency.
+11
+12
+12
+13
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+13
+14
+SECTION 1. NEW LAW A new section of law to be codified
+14
+15
+in the Oklahoma Statutes as Section 3311.19 of Title 70, unless
+15
+16
+there is created a duplication in numbering, reads as follows:
+16
+17
+A. The Council on Law Enforcement Education and Training
+17
+18
+(CLEET) shall establish the Law Enforcement Hearing Protection
+18
+19
+Program for the purpose of procuring electronic active hearing
+19
+20
+protection devices for CLEET-certified peace officers of this state.
+20
+21
+B. The electronic active hearing protection devices shall be
+21
+22
+commercially available for purchase directly from a manufacturer
+22
+23
+headquartered in the United States and shall meet the following
+23
+24
+minimum specifications:
+24
+Req. No. 446 Page 1
+
+1
+1. Be completely in-canal in design to ensure compatibility
+1
+2
+with duty equipment, communications systems, protective gear, and
+2
+3
+tactical operations;
+3
+4
+2. Provide a minimum Noise Reduction Rating of twenty-five (25)
+4
+5
+decibels to protect peace officers from hazardous occupational noise
+5
+6
+exposure;
+6
+7
+3. Limit amplified sound output to no more than eighty (80)
+7
+8
+decibels to reduce the risk of additional hearing injury while
+8
+9
+preserving speech intelligibility and environmental awareness; and
+9
+10
+4. Achieve a minimum ingress protection rating of IP68, as
+10
+11
+verified by an independently accredited testing laboratory, to
+11
+12
+ensure reliable operation in rain, water immersion, dust,
+12
+13
+perspiration, and other adverse duty conditions.
+13
+14
+C. The hearing protection devices procured pursuant to this
+14
+15
+section shall be made available to every CLEET-certified peace
+15
+16
+officer in this state.
+16
+17
+SECTION 2. NEW LAW A new section of law to be codified
+17
+18
+in the Oklahoma Statutes as Section 3311.20 of Title 70, unless
+18
+19
+there is created a duplication in numbering, reads as follows:
+19
+20
+There is hereby created in the State Treasury a revolving fund
+20
+21
+for the Council on Law Enforcement Education and Training to be
+21
+22
+designated the “Law Enforcement Hearing Protection Revolving Fund”.
+22
+23
+The fund shall be a continuing fund, not subject to fiscal year
+23
+24
+limitations, and shall consist of all monies received by the Council
+24
+Req. No. 446 Page 2
+
+1
+on Law Enforcement Education and Training from legislative
+1
+2
+appropriations, grants, or donations provided for the purpose of
+2
+3
+procuring electronic active hearing protection devices for peace
+3
+4
+officers of this state. All monies accruing to the credit of the
+4
+5
+fund are hereby appropriated and may be budgeted and expended by the
+5
+6
+Council on Law Enforcement Education and Training for the purpose
+6
+7
+provided for in Section 1 of this act. Expenditures from the fund
+7
+8
+shall be made upon warrants issued by the State Treasurer against
+8
+9
+claims filed as prescribed by law with the Director of the Office of
+9
+10
+Management and Enterprise Services for approval and payment.
+10
+11
+SECTION 3. There is hereby appropriated to the Law Enforcement
+11
+12
+Hearing Protection Revolving Fund from any monies not otherwise
+12
+13
+appropriated from the General Revenue Fund of the State Treasury for
+13
+14
+the fiscal year ending June 30, 2028, the sum of Five Million
+14
+15
+Dollars ($5,000,000.00) for the purpose provided in Section 1 of
+15
+16
+this act.
+16
+17
+SECTION 4. This act shall become effective July 1, 2027.
+17
+18
+SECTION 5. It being immediately necessary for the preservation
+18
+19
+of the public peace, health or safety, an emergency is hereby
+19
+20
+declared to exist, by reason whereof this act shall take effect and
+20
+21
+be in full force from and after its passage and approval.
+21
+22
+22
+23
+61-1-446 CK 12/30/2026 11:48:46 AM
+23
+24
+24
+Req. No. 446 Page 3

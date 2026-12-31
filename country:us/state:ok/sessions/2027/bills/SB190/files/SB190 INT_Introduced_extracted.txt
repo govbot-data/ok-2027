@@ -1,0 +1,359 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 190 By: Reinhardt
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to foster care; allowing youth to
+7
+request certain voluntary continued residential
+8
+placement; stating eligibility criteria; directing
+8
+the Department of Human Services to establish certain
+9
+process; prohibiting certain denial of consideration;
+9
+prohibiting and requiring certain considerations;
+10
+specifying conditions for continued placements;
+10
+requiring certain reviews; granting certain rights to
+11
+youth; limiting duration of placement; providing
+11
+certain exception; directing certain actions by the
+12
+Department related to funding; providing certain
+12
+construction; directing promulgation of rules;
+13
+providing for codification; and providing an
+13
+effective date.
+14
+14
+15
+15
+16
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+16
+17
+SECTION 1. NEW LAW A new section of law to be codified
+17
+18
+in the Oklahoma Statutes as Section 1-7-112b of Title 10A, unless
+18
+19
+there is created a duplication in numbering, reads as follows:
+19
+20
+A. A youth shall be eligible to request voluntary continued
+20
+21
+residential placement if the youth:
+21
+22
+1. Is seventeen (17) years of age or older;
+22
+23
+23
+24
+24
+Req. No. 1396 Page 1
+
+1
+2. Is in the custody of the Department of Human Services or is
+1
+2
+otherwise eligible for an extended foster care program authorized by
+2
+3
+law;
+3
+4
+3. Currently resides in a qualified residential treatment
+4
+5
+program;
+5
+6
+4. No longer meets, or is approaching the expiration of,
+6
+7
+clinical or administrative eligibility requirements for continued
+7
+8
+qualified residential treatment program placement;
+8
+9
+5. Voluntarily expresses an informed desire to remain in the
+9
+10
+current residential setting; and
+10
+11
+6. Demonstrates that continued placement supports the youth’s
+11
+12
+individualized goals, safety, permanency, or successful transition
+12
+13
+to adulthood.
+13
+14
+B. 1. The Department of Human Services shall establish a
+14
+15
+process through which an eligible youth may request continued
+15
+16
+qualified residential treatment program placement under an
+16
+17
+authorized transitional residential care designation.
+17
+18
+2. A youth shall not be denied consideration for continued
+18
+19
+placement solely because the youth:
+19
+20
+a. no longer meets qualified residential treatment
+20
+21
+program clinical eligibility criteria,
+21
+22
+b. has demonstrated therapeutic or behavioral
+22
+23
+improvement,
+23
+24
+c. has reached a specified length-of-stay threshold, or
+24
+Req. No. 1396 Page 2
+
+1
+d. no longer requires the same intensity of clinical
+1
+2
+treatment.
+2
+3
+3. A determination shall consider:
+3
+4
+a. the youth’s expressed placement preference,
+4
+5
+b. educational stability and anticipated graduation,
+5
+6
+c. employment and vocational goals,
+6
+7
+d. established relationships with supportive adults,
+7
+8
+e. emotional and developmental readiness,
+8
+9
+f. availability and suitability of alternative
+9
+10
+placements,
+10
+11
+g. potential adverse effects of placement disruption, and
+11
+12
+h. the youth’s individualized transition-to-adulthood
+12
+13
+plan.
+13
+14
+C. 1. Continued placement shall require the informed agreement
+14
+15
+of the youth, acceptance by the qualified residential treatment
+15
+16
+program, an individualized best-interest determination, and
+16
+17
+appropriate judicial approval for youth remaining in state custody.
+17
+18
+2. Placement shall be reviewed at least every ninety (90) days
+18
+19
+to determine whether it continues to support the youth’s goals and
+19
+20
+remains appropriate.
+20
+21
+3. Youth shall retain the right to withdraw their request for
+21
+22
+voluntary continued placement and receive assistance in identifying
+22
+23
+an appropriate alternative. Continued efforts toward family
+23
+24
+24
+Req. No. 1396 Page 3
+
+1
+connections, permanency, and less restrictive placements shall not
+1
+2
+be discontinued.
+2
+3
+D. 1. An approved youth may remain in the qualified
+3
+4
+residential treatment program setting until reaching eighteen (18)
+4
+5
+years of age.
+5
+6
+2. Continued participation beyond eighteen (18) years of age
+6
+7
+may be permitted, up to twenty-one (21) years of age, through an
+7
+8
+appropriately licensed or authorized transitional or extended foster
+8
+9
+care program, subject to applicable eligibility requirements and the
+9
+10
+voluntary agreement of the young adult.
+10
+11
+E. 1. The Department of Human Services shall establish a
+11
+12
+state-funded reimbursement mechanism for eligible youth whose
+12
+13
+placement no longer qualifies for federal Title IV-E foster care
+13
+14
+maintenance reimbursement.
+14
+15
+2. The Department shall identify applicable state
+15
+16
+appropriations, eligible federal funding sources, and other
+16
+17
+available resources to support continued placement.
+17
+18
+3. Nothing in this section shall authorize the improper
+18
+19
+claiming of federal reimbursement or the designation of a youth as
+19
+20
+clinically eligible for qualified residential treatment program
+20
+21
+treatment when such eligibility requirements are not met.
+21
+22
+F. The Director of Human Services shall promulgate rules
+22
+23
+establishing eligibility, provider licensing requirements,
+23
+24
+reimbursement rates, youth rights, placement review procedures,
+24
+Req. No. 1396 Page 4
+
+1
+safety standards, and reporting requirements necessary to implement
+1
+2
+this section.
+2
+3
+SECTION 2. This act shall become effective November 1, 2027.
+3
+4
+4
+5
+61-1-1396 DC 12/30/2026 12:49:20 PM
+5
+6
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1396 Page 5

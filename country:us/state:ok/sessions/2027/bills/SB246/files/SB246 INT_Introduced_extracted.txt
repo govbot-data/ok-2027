@@ -1,0 +1,876 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 246 By: Murdock
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to taxation; amending 68 O.S. 2021,
+7
+Sections 402, 402-1, and 402-3, which relate to the
+8
+tobacco products tax; modifying tax rates imposed
+8
+upon smokeless tobacco; making language gender
+9
+neutral; updating statutory language; updating
+9
+statutory references; and providing an effective
+10
+date.
+10
+11
+11
+12
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+12
+13
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 402, is
+13
+14
+amended to read as follows:
+14
+15
+Section 402. There shall be levied, assessed, collected and
+15
+16
+paid in respect to the articles containing tobacco enumerated in
+16
+17
+Section 401 et seq. of this title, a tax in the following amounts:
+17
+18
+1. Little Cigars. Upon cigars of all descriptions made of
+18
+19
+tobacco, or any substitute therefor, and weighing not more than
+19
+20
+three (3) pounds per thousand, the tax levied on the products coming
+20
+21
+under this paragraph shall be equal to the tax on such products that
+21
+22
+is reported and paid as cigarette tax under Sections 301 through 325
+22
+23
+of this title. Further, the tax levied herein shall be paid in the
+23
+24
+same manner as required in Sections 301 through 325 of this title;
+24
+Req. No. 593 Page 1
+
+1
+2. Cigars. Upon cigars of all descriptions made of tobacco, or
+1
+2
+any substitute therefor, weighing more than three (3) pounds per
+2
+3
+thousand and having a manufacturer’s recommended retail selling
+3
+4
+price, under the Federal Code U.S.C. and C.F.R., of not exceeding
+4
+5
+four cents ($0.04) per cigar, one cent ($0.01) for each cigar;
+5
+6
+3. Cigars. Upon all other cigars of all descriptions made of
+6
+7
+tobacco, or any substitute therefor, and weighing more than three
+7
+8
+(3) pounds per thousand, Twenty Dollars ($20.00) per thousand. For
+8
+9
+the purpose of computing the tax, cheroots, stogies, etc., are
+9
+10
+hereby classed as cigars;
+10
+11
+4. Smoking Tobacco. Upon all smoking tobacco, the tax shall be
+11
+12
+twenty-five percent (25%) of the factory list price exclusive of any
+12
+13
+trade discount, special discount or deals; and
+13
+14
+5. Smokeless Tobacco. Upon smokeless tobacco, the tax shall be
+14
+15
+twenty percent (20%) of the factory list price exclusive of any
+15
+16
+trade discount, special discount or deals sixty cents ($0.60) per
+16
+17
+ounce and a proportionate tax at the same rate on all fractional
+17
+18
+parts of an ounce thereof. The tax on smokeless tobacco shall be
+18
+19
+imposed based on the net weight of the product as listed by the
+19
+20
+manufacturer.
+20
+21
+It shall not be permissible for a retailer to advertise that the
+21
+22
+retailer will absorb the tax due on the taxable merchandise
+22
+23
+described herein. Such tax shall be paid by the consumer.
+23
+24
+24
+Req. No. 593 Page 2
+
+1
+Notwithstanding any other provision of law, the tax levied
+1
+2
+pursuant to the provisions of Section 401 et seq. of this title
+2
+3
+shall be part of the gross proceeds or gross receipts from the sale
+3
+4
+of tobacco products, or both, as those terms are defined in
+4
+5
+paragraph 12 18 of Section 1352 of this title.
+5
+6
+SECTION 2. AMENDATORY 68 O.S. 2021, Section 402-1, is
+6
+7
+amended to read as follows:
+7
+8
+Section 402-1. In addition to the tax levied by Section 402 of
+8
+9
+this title, there is hereby levied upon the sale, use, exchange or
+9
+10
+possession of articles containing tobacco products as defined in
+10
+11
+Section 402 401 of this title, a tax in the following amounts:
+11
+12
+1. Upon cigars of all descriptions made of tobacco, or any
+12
+13
+substitute therefor, and weighing more than three (3) pounds per
+13
+14
+thousand, and having a manufacturer’s recommended retail selling
+14
+15
+price, under the Federal Code U.S.C. and C.F.R., of more than four
+15
+16
+cents ($0.04) for each cigar, Ten Dollars ($10.00) per thousand.
+16
+17
+For the purpose of computing the tax, cheroots, stogies, etc., are
+17
+18
+hereby classed as cigars;
+18
+19
+2. Upon all smoking tobacco, the tax shall be fifteen percent
+19
+20
+(15%) of the factory list price exclusive of any trade discount,
+20
+21
+special discount or deals; and
+21
+22
+3. Upon smokeless tobacco, the tax shall be ten percent (10%)
+22
+23
+of the factory list price exclusive of any trade discount, special
+23
+24
+discount or deals thirty cents ($0.30) per ounce and a proportionate
+24
+Req. No. 593 Page 3
+
+1
+tax at the same rate on all fractional parts of an ounce thereof.
+1
+2
+The tax on smokeless tobacco shall be imposed based on the net
+2
+3
+weight of the product as listed by the manufacturer.
+3
+4
+This tax shall be paid by the consumer and no retailer may
+4
+5
+advertise that he or she will pay or absorb this tax.
+5
+6
+The tax herein levied on tobacco products shall be collected on
+6
+7
+the same basis and in the same manner and in all respects as the tax
+7
+8
+levied by the Tobacco Products Tax Law Section 400 et seq. of this
+8
+9
+title. The revenue from this additional tax shall be apportioned by
+9
+10
+the Oklahoma Tax Commission in the same manner as provided in
+10
+11
+Section 404 of this title, for the apportionment of other tobacco
+11
+12
+products tax revenue.
+12
+13
+SECTION 3. AMENDATORY 68 O.S. 2021, Section 402-3, is
+13
+14
+amended to read as follows:
+14
+15
+Section 402-3. A. In addition to the tax levied in Sections
+15
+16
+402 and 402-1 of this title, effective January 1, 2005, there shall
+16
+17
+be levied, assessed, collected, and paid in respect to the articles
+17
+18
+containing tobacco enumerated in Section 401 et seq. of this title,
+18
+19
+a tax in the following amounts:
+19
+20
+1. Cigars. Upon all cigars of all descriptions made of
+20
+21
+tobacco, or any substitute therefor, and weighing more than three
+21
+22
+(3) pounds per thousand, Ninety Dollars ($90.00) per thousand. For
+22
+23
+the purpose of computing the tax, cheroots, stogies, etc., are
+23
+24
+hereby classed as cigars;
+24
+Req. No. 593 Page 4
+
+1
+2. Smoking Tobacco. Upon all smoking tobacco, the tax shall be
+1
+2
+forty percent (40%) of the factory list price exclusive of any trade
+2
+3
+discount, special discount or deals; and
+3
+4
+3. Smokeless Tobacco. Upon smokeless tobacco, the tax shall be
+4
+5
+thirty percent (30%) of the factory list price exclusive of any
+5
+6
+trade discount, special discount or deals ninety cents ($0.90) per
+6
+7
+ounce and a proportionate tax at the same rate on all fractional
+7
+8
+parts of an ounce thereof. The tax on smokeless tobacco shall be
+8
+9
+imposed based on the net weight of the product as listed by the
+9
+10
+manufacturer.
+10
+11
+B. Except as provided in subsection C of this section, the
+11
+12
+revenue resulting from the additional tax levied in subsection A of
+12
+13
+this section shall be apportioned by the Oklahoma Tax Commission and
+13
+14
+transmitted to the State Treasurer as follows:
+14
+15
+1. Twenty-two and six-hundredths percent (22.06%) shall be
+15
+16
+placed to the credit of the Health Employee and Economy Improvement
+16
+17
+Act (HEEIA) Revolving Fund created in Section 1010.1 of Title 56 of
+17
+18
+the Oklahoma Statutes;
+18
+19
+2. Three and nine-hundredths percent (3.09%) shall be placed to
+19
+20
+the credit of the Comprehensive Cancer Center Debt Service Revolving
+20
+21
+Fund created in Section 160.1 of Title 62 of the Oklahoma Statutes;
+21
+22
+3. Before July 1, 2008, seven and fifty-hundredths percent
+22
+23
+(7.50%) shall be placed to the credit of the Trauma Care Assistance
+23
+24
+Revolving Fund created in Section 1-2530.9 of Title 63 of the
+24
+Req. No. 593 Page 5
+
+1
+Oklahoma Statutes. On and after July 1, 2008, seven and fifty-
+1
+2
+hundredths percent (7.50%) shall be allocated as follows:
+2
+3
+a. every month, an amount equal to the actual amount
+3
+4
+placed to the credit of the Trauma Care Assistance
+4
+5
+Revolving Fund pursuant to this paragraph for the same
+5
+6
+month of the 2008 fiscal year shall be credited to the
+6
+7
+Trauma Care Assistance Revolving Fund,
+7
+8
+b. every month, any amount over and above the amount
+8
+9
+placed to the credit of the Trauma Care Assistance
+9
+10
+Revolving Fund pursuant to subparagraph a of this
+10
+11
+paragraph shall be credited to the Oklahoma Emergency
+11
+12
+Response Systems Stabilization and Improvement
+12
+13
+Revolving Fund as created in Section 1-2512.1 of Title
+13
+14
+63 of the Oklahoma Statutes until the combined amount
+14
+15
+credited to the Oklahoma Emergency Response Systems
+15
+16
+Stabilization and Improvement Revolving Fund pursuant
+16
+17
+to this section and Section 302-5 of this title is
+17
+18
+equal to Two Million Five Hundred Thousand Dollars
+18
+19
+($2,500,000.00) each year, and
+19
+20
+c. any additional revenue allocated pursuant to this
+20
+21
+paragraph shall be placed to the credit of the Trauma
+21
+22
+Care Assistance Revolving Fund;
+22
+23
+4. Three and nine-hundredths percent (3.09%) shall be placed to
+23
+24
+the credit of the Oklahoma State University College of Osteopathic
+24
+Req. No. 593 Page 6
+
+1
+Medicine Revolving Fund created in Section 160.2 of Title 62 of the
+1
+2
+Oklahoma Statutes;
+2
+3
+5. Twenty-six and thirty-eight-hundredths percent (26.38%)
+3
+4
+shall be placed to the credit of the Oklahoma Health Care Authority
+4
+5
+Medicaid Program Fund created in Section 5020 of Title 63 of the
+5
+6
+Oklahoma Statutes for the purposes of maintaining programs and
+6
+7
+services funded under the federal “Jobs Jobs and Growth Tax Relief
+7
+8
+Reconciliation Act of 2003” 2003, reimbursing city/county-owned
+8
+9
+hospitals, increasing emergency room physician rates, and providing
+9
+10
+TEFRA 134 Tax Equity and Fiscal Responsibility Act of 1982, Section
+10
+11
+134, also known as “Katie Beckett” Katie Beckett services;
+11
+12
+6. Two and sixty-five-hundredths percent (2.65%) shall be
+12
+13
+placed to the credit of the Department of Mental Health and
+13
+14
+Substance Abuse Services Revolving Fund created in Section 2-303 of
+14
+15
+Title 43A of the Oklahoma Statutes;
+15
+16
+7. Forty-four-hundredths of one percent (0.44%) shall be placed
+16
+17
+to the credit of the Belle Maxine Hilliard Breast and Cervical
+17
+18
+Cancer Treatment Revolving Fund created in Section 1-559 of Title 63
+18
+19
+of the Oklahoma Statutes;
+19
+20
+8. One percent (1%) shall be placed to the credit of the The
+20
+21
+Teachers’ Retirement System Revolving Fund created in Section 158 of
+21
+22
+Title 62 of the Oklahoma Statutes;
+22
+23
+23
+24
+24
+Req. No. 593 Page 7
+
+1
+9. Two and seven-hundredths percent (2.07%) shall be placed to
+1
+2
+the credit of the Education Reform Revolving Fund created in Section
+2
+3
+34.89 of Title 62 of the Oklahoma Statutes;
+3
+4
+10. Sixty-six-hundredths of one percent (0.66%) shall be placed
+4
+5
+to the credit of the Tobacco Prevention and Cessation Revolving Fund
+5
+6
+created in Section 1-105d of Title 63 of the Oklahoma Statutes;
+6
+7
+11. Sixteen and eighty-three-hundredths percent (16.83%) shall
+7
+8
+be placed to the credit of the General Revenue Fund; and
+8
+9
+12. For fiscal years beginning July 1, 2004, and ending June
+9
+10
+30, 2006, fourteen and twenty-three-hundredths percent (14.23%)
+10
+11
+shall be apportioned to municipalities and counties that levy a
+11
+12
+sales tax, in the proportions which total municipal and county sales
+12
+13
+tax revenue was apportioned by the Tax Commission in the preceding
+13
+14
+month.
+14
+15
+For fiscal years beginning July 1, 2006, and thereafter, the
+15
+16
+apportionment percentage specified in paragraph 12 of this
+16
+17
+subsection will be adjusted by dividing the total municipal and
+17
+18
+county sales tax revenue collected in the calendar year immediately
+18
+19
+preceding the commencement of the fiscal year by the sum of the
+19
+20
+state sales tax revenue and total municipal and county sales tax
+20
+21
+revenue collected in the same year. This ratio shall be divided by
+21
+22
+the ratio of the total municipal and county sales tax revenue
+22
+23
+collected in the calendar year beginning January 1, 2004, and ending
+23
+24
+December 31, 2004, divided by the sum of the state sales tax revenue
+24
+Req. No. 593 Page 8
+
+1
+and total municipal and county sales tax revenue collected in the
+1
+2
+same year. The resulting quotient shall be multiplied by fourteen
+2
+3
+and twenty-three-hundredths percent (14.23%) to determine the
+3
+4
+apportionment percentage for the fiscal year.
+4
+5
+For fiscal years beginning July 1, 2006, and thereafter, any
+5
+6
+adjustment to the percentage of revenues apportioned to
+6
+7
+municipalities and counties shall be reflected in the percent of
+7
+8
+revenues apportioned to the General Revenue Fund.
+8
+9
+C. The net amount of any revenue resulting from a payment in
+9
+10
+lieu of excise taxes on little cigars, cigars, smoking tobacco and
+10
+11
+smokeless tobacco levied by this section, pursuant to a compact with
+11
+12
+a federally recognized Indian tribe or nation after deductions for
+12
+13
+deposits into trust accounts pursuant to such compacts, shall be
+13
+14
+apportioned by the Tax Commission and transmitted to the State
+14
+15
+Treasurer as follows:
+15
+16
+1. Thirty-three and forty-nine-hundredths percent (33.49%)
+16
+17
+shall be placed to the credit of the Health Employee and Economy
+17
+18
+Improvement Act (HEEIA) Revolving Fund created in Section 1010.1 of
+18
+19
+Title 56 of the Oklahoma Statutes;
+19
+20
+2. Four and sixty-nine-hundredths percent (4.69%) shall be
+20
+21
+placed to the credit of the Comprehensive Cancer Center Debt Service
+21
+22
+Revolving Fund created in Section 160.1 of Title 62 of the Oklahoma
+22
+23
+Statutes;
+23
+24
+24
+Req. No. 593 Page 9
+
+1
+3. Before July 1, 2008, eleven and thirty-nine-hundredths
+1
+2
+percent (11.39%) shall be placed to the credit of the Trauma Care
+2
+3
+Assistance Revolving Fund created in Section 1-2530.9 of Title 63 of
+3
+4
+the Oklahoma Statutes. On and after July 1, 2008, eleven and
+4
+5
+thirty-nine-hundredths percent (11.39%) shall be allocated as
+5
+6
+follows:
+6
+7
+a. every month, an amount equal to the actual amount
+7
+8
+placed to the credit of the Trauma Care Assistance
+8
+9
+Revolving Fund pursuant to this paragraph for the same
+9
+10
+month of the 2008 fiscal year shall be credited to the
+10
+11
+Trauma Care Assistance Revolving Fund,
+11
+12
+b. every month, any amount over and above the amount
+12
+13
+placed to the credit of the Trauma Care Assistance
+13
+14
+Revolving Fund pursuant to subparagraph a of this
+14
+15
+paragraph shall be credited to the Oklahoma Emergency
+15
+16
+Response Systems Stabilization and Improvement
+16
+17
+Revolving Fund as created in Section 1-2512.1 of Title
+17
+18
+63 of the Oklahoma Statutes until the combined amount
+18
+19
+credited to the Oklahoma Emergency Response Systems
+19
+20
+Stabilization and Improvement Revolving Fund pursuant
+20
+21
+to this section and Section 302-5 of this title is
+21
+22
+equal to Two Million Five Hundred Thousand Dollars
+22
+23
+($2,500,000.00) each year, and
+23
+24
+24
+Req. No. 593 Page 10
+
+1
+c. any additional revenue allocated pursuant to this
+1
+2
+paragraph shall be placed to the credit of the Trauma
+2
+3
+Care Assistance Revolving Fund;
+3
+4
+4. Four and sixty-nine-hundredths percent (4.69%) shall be
+4
+5
+placed to the credit of the Oklahoma State University College of
+5
+6
+Osteopathic Medicine Revolving Fund created in Section 160.2 of
+6
+7
+Title 62 of the Oklahoma Statutes;
+7
+8
+5. Forty and six-hundredths percent (40.06%) shall be placed to
+8
+9
+the credit of the Oklahoma Health Care Authority Medicaid Program
+9
+10
+Fund created in Section 5020 of Title 63 of the Oklahoma Statutes
+10
+11
+for the purposes of maintaining programs and services funded under
+11
+12
+the federal “Jobs Jobs and Growth Tax Relief Reconciliation Act of
+12
+13
+2003” 2003, reimbursing city/county-owned hospitals, increasing
+13
+14
+emergency room physician rates, and providing TEFRA 134 Tax Equity
+14
+15
+and Fiscal Responsibility Act of 1982, Section 134, also known as
+15
+16
+“Katie Beckett” Katie Beckett services;
+16
+17
+6. Four and one-hundredths percent (4.01%) shall be placed to
+17
+18
+the credit of the Department of Mental Health and Substance Abuse
+18
+19
+Services Revolving Fund created in Section 2-303 of Title 43A of the
+19
+20
+Oklahoma Statutes;
+20
+21
+7. Sixty-seven-hundredths of one percent (0.67%) shall be
+21
+22
+placed to the credit of the Belle Maxine Hilliard Breast and
+22
+23
+Cervical Cancer Treatment Revolving Fund created in Section 1-559 of
+23
+24
+Title 63 of the Oklahoma Statutes; and
+24
+Req. No. 593 Page 11
+
+1
+8. One percent (1%) shall be placed to the credit of the
+1
+2
+Tobacco Prevention and Cessation Revolving Fund created in Section
+2
+3
+1-105d of Title 63 of the Oklahoma Statutes.
+3
+4
+D. It shall not be permissible for a retailer to advertise that
+4
+5
+the retailer will absorb the tax due on the taxable merchandise
+5
+6
+described herein. Such tax shall be paid by the consumer.
+6
+7
+SECTION 4. This act shall become effective November 1, 2027.
+7
+8
+8
+9
+61-1-593 QD 12/31/2026 3:02:02 AM
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 593 Page 12
