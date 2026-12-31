@@ -1,0 +1,453 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 223 By: Murdock
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to veterinarians; creating the Horse
+7
+Racing Commission Veterinary Training Program;
+8
+establishing program intent; allowing the Oklahoma
+8
+State University Veterinary Medicine Authority to
+9
+enter into certain agreements; determining program
+9
+prioritization; limiting certain assistance amount;
+10
+establishing certain factors to satisfy certain
+10
+financial obligations; establishing certain program
+11
+agreement provisions; establishing certain obligation
+11
+postponement criteria; establishing certain
+12
+obligation satisfaction agreements; allowing the
+12
+Authority to adopt additional provisions; creating
+13
+the Veterinary Training Program Revolving Fund;
+13
+specifying source of fund; providing for
+14
+expenditures; providing purpose of fund; creating the
+14
+Veterinary Training Program Matching Revolving Fund;
+15
+specifying source of fund; providing for
+15
+expenditures; requiring the Chief Executive Officer
+16
+of the Oklahoma State University Veterinary Medicine
+16
+Authority to request transfer of funds; requiring
+17
+fund to transfer in certain circumstance;
+17
+appropriating funds; providing for codification; and
+18
+providing an effective date.
+18
+19
+19
+20
+20
+21
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+21
+22
+SECTION 1. NEW LAW A new section of law to be codified
+22
+23
+in the Oklahoma Statutes as Section 698.34 of Title 59, unless there
+23
+24
+is created a duplication in numbering, reads as follows:
+24
+Req. No. 1192 Page 1
+
+1
+A. There is hereby established the Horse Racing Commission
+1
+2
+Veterinary Training Program to be administered by the Oklahoma State
+2
+3
+University Veterinary Medicine Authority. The program shall be
+3
+4
+developed and implemented in order to provide encouragement,
+4
+5
+opportunities, and incentives for persons pursuing a veterinary
+5
+6
+medicine degree at Oklahoma State University to engage in veterinary
+6
+7
+practice with the Commission.
+7
+8
+B. Each year the Authority may enter into program agreements
+8
+9
+with veterinary students or currently practicing equine
+9
+10
+veterinarians with qualifying school loans, as determined by the
+10
+11
+Authority. Allocation shall be prioritized to eligible students
+11
+12
+currently enrolled at the Oklahoma State University College of
+12
+13
+Veterinary Medicine.
+13
+14
+C. Each student or equine veterinarian entering into a program
+14
+15
+agreement under this section shall receive assistance in an amount
+15
+16
+not to exceed Twenty-five Thousand Dollars ($25,000.00) per year for
+16
+17
+no more than four (4) years for tuition, books, supplies, other
+17
+18
+school expenses, and travel and training expenses incurred by the
+18
+19
+student in pursuing a veterinary medicine degree or for qualifying
+19
+20
+student loans, as determined by the Authority. Upon satisfaction of
+20
+21
+all commitments under the provisions of the agreement and the
+21
+22
+provisions of this section, the financial obligations pursuant to
+22
+23
+this section shall be deemed satisfied and forgiven.
+23
+24
+24
+Req. No. 1192 Page 2
+
+1
+D. Each program agreement shall require that the person
+1
+2
+receiving the assistance:
+2
+3
+1. Complete the veterinary medicine degree program at the
+3
+4
+Oklahoma State University College of Veterinary Medicine;
+4
+5
+2. Complete all requirements in public health, livestock
+5
+6
+biosecurity, foreign animal disease diagnosis, regulatory veterinary
+6
+7
+medicine, and zoonotic disease, and an externship and mentoring
+7
+8
+requirement with a licensed accredited veterinarian, as required by
+8
+9
+the Oklahoma State University College of Veterinary Medicine; and
+9
+10
+3. Contract with the Commission to receive employment or
+10
+11
+licensure for a period of at least twelve (12) continuous months for
+11
+12
+each separate year a student receives assistance under the program,
+12
+13
+unless the obligation is otherwise satisfied under this section.
+13
+14
+E. An obligation to engage in the practice of veterinary
+14
+15
+medicine in accordance with the provisions of this section shall be
+15
+16
+postponed during:
+16
+17
+1. Any period of temporary medical disability during which the
+17
+18
+person obligated is unable to practice veterinary medicine due to
+18
+19
+the disability; and
+19
+20
+2. Any other period of postponement agreed to or determined in
+20
+21
+accordance with criteria agreed to in the practice agreement.
+21
+22
+F. An obligation to engage in the practice of veterinary
+22
+23
+medicine in accordance with the provisions of this section and the
+23
+24
+agreement shall be satisfied:
+24
+Req. No. 1192 Page 3
+
+1
+1. If the obligation to engage in the practice of veterinary
+1
+2
+medicine in accordance with the agreement has been completed;
+2
+3
+2. If, due to permanent disability, the person obligated is
+3
+4
+unable to practice veterinary medicine; or
+4
+5
+3. If the person who is obligated dies.
+5
+6
+G. The Authority may adopt additional provisions, requirements,
+6
+7
+or conditions to participate in the program established under this
+7
+8
+section as are practicable and appropriate to accomplish the
+8
+9
+provisions of this section or may be required for the implementation
+9
+10
+or administration of the program and are not inconsistent with the
+10
+11
+provisions of this section.
+11
+12
+SECTION 2. NEW LAW A new section of law to be codified
+12
+13
+in the Oklahoma Statutes as Section 204.1E of Title 3A, unless there
+13
+14
+is created a duplication in numbering, reads as follows:
+14
+15
+There is hereby created in the State Treasury a revolving fund
+15
+16
+for the Oklahoma State University Veterinary Medicine Authority to
+16
+17
+be designated the “Veterinary Training Program Revolving Fund”. The
+17
+18
+fund shall be a continuing fund, not subject to fiscal year
+18
+19
+limitations, and shall consist of all monies received by the
+19
+20
+Authority from gifts and donations by non-state entities and
+20
+21
+approved transfers from the Veterinary Training Program Matching
+21
+22
+Revolving Fund provided for the purpose of funding the Horse Racing
+22
+23
+Commission Veterinary Training Program established in Section 1 of
+23
+24
+this act. All monies accruing to the credit of the fund are hereby
+24
+Req. No. 1192 Page 4
+
+1
+appropriated and may be budgeted and expended by the Authority for
+1
+2
+the purpose provided for in this act. Expenditures from the fund
+2
+3
+shall be made upon warrants issued by the State Treasurer against
+3
+4
+claims filed as prescribed by law with the Director of the Office of
+4
+5
+Management and Enterprise Services for approval and payment.
+5
+6
+SECTION 3. NEW LAW A new section of law to be codified
+6
+7
+in the Oklahoma Statutes as Section 204.1F of Title 3A, unless there
+7
+8
+is created a duplication in numbering, reads as follows:
+8
+9
+There is hereby created in the State Treasury a revolving fund
+9
+10
+for the Oklahoma Horse Racing Commission to be designated the
+10
+11
+“Veterinary Training Program Matching Revolving Fund”. The fund
+11
+12
+shall be a continuing fund, not subject to fiscal year limitations,
+12
+13
+and shall consist of all monies received by the Oklahoma Horse
+13
+14
+Racing Commission from appropriations of the Legislature designated
+14
+15
+for deposit in this fund. All monies accruing to the credit of the
+15
+16
+fund are hereby appropriated and may be budgeted and expended by the
+16
+17
+Horse Racing Commission Veterinary Training Program established in
+17
+18
+Section 1 of this act.
+18
+19
+Beginning July 1, 2028, and each year thereafter, the Chief
+19
+20
+Executive Officer of the Oklahoma State University Veterinary
+20
+21
+Medicine Authority shall request a transfer of funding no greater
+21
+22
+than the amount of donations made by non-state entities to the
+22
+23
+Veterinary Training Program Revolving Fund established in Section 2
+23
+24
+of this act, in the prior fiscal year. Upon receipt of this
+24
+Req. No. 1192 Page 5
+
+1
+request, the Executive Director of the Oklahoma Horse Racing
+1
+2
+Commission shall request that amount to be transferred from this
+2
+3
+fund and deposited to the Veterinary Training Program Revolving Fund
+3
+4
+by the Director of the Office of Management and Enterprise Services.
+4
+5
+On July 1, 2030, if no request has ever been made by the Chief
+5
+6
+Executive Officer of the Oklahoma State University Veterinary
+6
+7
+Medicine Authority, all funds remaining in the Veterinary Training
+7
+8
+Program Matching Revolving Fund shall be transferred to the State
+8
+9
+Treasurer for deposit in the General Revenue Fund of the State
+9
+10
+Treasury for the fiscal year ending June 30, 2026.
+10
+11
+SECTION 4. There is hereby appropriated to the Veterinary
+11
+12
+Training Program Matching Revolving Fund from any monies not
+12
+13
+otherwise appropriated from the General Revenue Fund of the State
+13
+14
+Treasury for the fiscal year ending June 30, 2026, the sum of One
+14
+15
+Million Dollars ($1,000,000.00) or so much thereof as may be
+15
+16
+necessary to carry out the provisions of Section 3 of this act.
+16
+17
+SECTION 5. This act shall become effective November 1, 2027.
+17
+18
+18
+19
+61-1-1192 CAD 12/30/2026 4:01:48 PM
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1192 Page 6

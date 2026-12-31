@@ -1,0 +1,443 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 147 By: Hines
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to workforce development; creating
+7
+the Oklahoma Workforce Commitment Loan Repayment
+8
+Program; directing the Oklahoma Workforce Commission
+8
+to publish a list of certain industry areas;
+9
+directing the Oklahoma State Regents for Higher
+9
+Education to identify certain programs; establishing
+10
+criteria for certain programs; providing for
+10
+identification of costs; establishing eligibility
+11
+requirements; providing for verification of
+11
+eligibility for certain award; providing for funding;
+12
+directing the Oklahoma State Regents for Higher
+12
+Education to make certain estimate; providing for
+13
+promulgation of rules; requiring submission of
+13
+certain report; creating the Oklahoma Workforce
+14
+Commitment Loan Repayment Program Revolving Fund;
+14
+specifying source of fund; providing for
+15
+expenditures; providing purpose of fund; providing
+15
+for codification; providing an effective date; and
+16
+declaring an emergency.
+16
+17
+17
+18
+18
+19
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+19
+20
+SECTION 1. NEW LAW A new section of law to be codified
+20
+21
+in the Oklahoma Statutes as Section 2641 of Title 70, unless there
+21
+22
+is created a duplication in numbering, reads as follows:
+22
+23
+There is hereby created the Oklahoma Workforce Commitment Loan
+23
+24
+Repayment Program. The program shall be a five-year pilot program
+24
+Req. No. 461 Page 1
+
+1
+and shall be administered by the Oklahoma Workforce Commission. The
+1
+2
+program shall, subject to the availability of funds, provide loan
+2
+3
+repayment assistance to eligible students at eligible institutions
+3
+4
+within The Oklahoma State System of Higher Education in exchange for
+4
+5
+qualifying service in critical industry areas identified by the
+5
+6
+Oklahoma Workforce Commission pursuant to Section 2 of this act.
+6
+7
+SECTION 2. NEW LAW A new section of law to be codified
+7
+8
+in the Oklahoma Statutes as Section 2642 of Title 70, unless there
+8
+9
+is created a duplication in numbering, reads as follows:
+9
+10
+A. The Oklahoma Workforce Commission, in consultation with the
+10
+11
+Oklahoma State Regents for Higher Education, shall publish no later
+11
+12
+than January 15, 2028, and on January 15 of each subsequent year, a
+12
+13
+list of critical industry areas that meet the guidelines of the
+13
+14
+identified core competencies of the state based on wealth
+14
+15
+generation, growth potential, and competitive advantage.
+15
+16
+B. The Oklahoma State Regents for Higher Education shall
+16
+17
+identify degree programs offered at institutions within The Oklahoma
+17
+18
+State System of Higher Education that correlate to industry areas
+18
+19
+identified by the Oklahoma Workforce Commission. Degree programs
+19
+20
+shall meet the requirements for federal financial aid.
+20
+21
+C. The Oklahoma State Regents for Higher Education shall
+21
+22
+annually identify the total cost of resident tuition and mandatory
+22
+23
+fees broken down by each institution of all industry areas
+23
+24
+identified by the Oklahoma Workforce Commission. Loan repayment for
+24
+Req. No. 461 Page 2
+
+1
+eligible students enrolled in a qualifying degree program offered at
+1
+2
+institutions within The Oklahoma State System of Higher Education
+2
+3
+shall include payment of an amount equivalent to resident tuition
+3
+4
+and mandatory fees at the institution of higher education.
+4
+5
+D. To be eligible to participate in the Oklahoma Workforce
+5
+6
+Commitment Loan Repayment Program, a student shall:
+6
+7
+1. Meet the applicable eligibility for the Oklahoma Higher
+7
+8
+Learning Access Program pursuant to Sections 2603 and 2605 of Title
+8
+9
+70 of the Oklahoma Statutes, as verified by the Oklahoma State
+9
+10
+Regents for Higher Education; and
+10
+11
+2. Enroll in a qualifying program offered by an institution of
+11
+12
+higher education identified by the Oklahoma State Regents for Higher
+12
+13
+Education.
+13
+14
+E. An institution of higher education shall verify with the
+14
+15
+Oklahoma State Regents for Higher Education that a student is
+15
+16
+eligible for an Oklahoma Workforce Commitment Loan Repayment Program
+16
+17
+award.
+17
+18
+F. To receive loan repayment assistance pursuant to this act, a
+18
+19
+qualifying student shall, not later than thirty (30) months after
+19
+20
+graduating from a qualifying degree program, enter into a contract
+20
+21
+with the Oklahoma Workforce Commission agreeing to work a number of
+21
+22
+consecutive months in rural communities in this state equivalent to
+22
+23
+the length of the qualifying degree program from which he or she
+23
+24
+graduated in a critical industry area identified by the Oklahoma
+24
+Req. No. 461 Page 3
+
+1
+Workforce Commission pursuant to this section. Subject to the
+1
+2
+availability of funds, an amount equal to the resident tuition and
+2
+3
+mandatory fees for any eligible Oklahoma Workforce Commitment Loan
+3
+4
+Repayment Program student enrolled in a qualifying program offered
+4
+5
+at an institution of higher education for the purposes set forth in
+5
+6
+this section shall be awarded by allocation from the Oklahoma
+6
+7
+Workforce Commitment Loan Repayment Program Revolving Fund created
+7
+8
+in Section 3 of this act.
+8
+9
+G. Benefits awarded according to this section through the
+9
+10
+Oklahoma Workforce Commitment Loan Repayment Program to students
+10
+11
+attending qualifying higher education institution programs shall be
+11
+12
+awarded on a first-come, first-served basis to all eligible
+12
+13
+applicants, subject to availability of funding.
+13
+14
+H. The Oklahoma State Regents for Higher Education shall
+14
+15
+estimate the amount of revenue deemed necessary to fund the loan
+15
+16
+repayments allowed under this section for the fiscal year that
+16
+17
+begins July 1, 2027, and provide the estimate to the President Pro
+17
+18
+Tempore of the Senate and the Speaker of the House of
+18
+19
+Representatives within thirty (30) days of passage and approval of
+19
+20
+this act. For each subsequent year, the estimates shall be provided
+20
+21
+annually by October 1 to the President Pro Tempore of the Senate and
+21
+22
+the Speaker of the House of Representatives.
+22
+23
+23
+24
+24
+Req. No. 461 Page 4
+
+1
+I. The Oklahoma Workforce Commission and the Oklahoma State
+1
+2
+Regents for Higher Education shall promulgate rules as necessary to
+2
+3
+implement the provisions of this section.
+3
+4
+J. Not later than the end of each calendar year, the Oklahoma
+4
+5
+State Regents for Higher Education shall, utilizing the centralized
+5
+6
+filing system provided for in Section 600 of Title 75 of the
+6
+7
+Oklahoma Statutes, electronically submit a report to the President
+7
+8
+Pro Tempore of the Senate, the Speaker of the House of
+8
+9
+Representatives, the Governor, and the Oklahoma Workforce Commission
+9
+10
+containing the number and types of degrees achieved by students who
+10
+11
+received benefits awarded under the Oklahoma Workforce Commitment
+11
+12
+Loan Repayment Program.
+12
+13
+SECTION 3. NEW LAW A new section of law to be codified
+13
+14
+in the Oklahoma Statutes as Section 2643 of Title 70, unless there
+14
+15
+is created a duplication in numbering, reads as follows:
+15
+16
+There is hereby created in the State Treasury a revolving fund
+16
+17
+for the Oklahoma Workforce Commission to be designated the “Oklahoma
+17
+18
+Workforce Commitment Loan Repayment Program Revolving Fund”. The
+18
+19
+fund shall be a continuing fund, not subject to fiscal year
+19
+20
+limitations, and shall consist of all monies received by the
+20
+21
+Commission from state appropriations provided for the purpose of
+21
+22
+administering the Oklahoma Workforce Commitment Loan Repayment
+22
+23
+Program. All monies accruing to the credit of the fund are hereby
+23
+24
+appropriated and may be budgeted and expended by the Commission for
+24
+Req. No. 461 Page 5
+
+1
+the purpose provided for in this section. Expenditures from the
+1
+2
+fund shall be made upon warrants issued by the State Treasurer
+2
+3
+against claims filed as prescribed by law with the Director of the
+3
+4
+Office of Management and Enterprise Services for approval and
+4
+5
+payment.
+5
+6
+SECTION 4. This act shall become effective July 1, 2027.
+6
+7
+SECTION 5. It being immediately necessary for the preservation
+7
+8
+of the public peace, health or safety, an emergency is hereby
+8
+9
+declared to exist, by reason whereof this act shall take effect and
+9
+10
+be in full force from and after its passage and approval.
+10
+11
+11
+12
+61-1-461 BRC 12/29/2026 6:33:53 PM
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 461 Page 6

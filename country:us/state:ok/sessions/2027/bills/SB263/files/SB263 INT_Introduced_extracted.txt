@@ -1,0 +1,373 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 263 By: Rader
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to income tax credit; amending 68
+7
+O.S. 2021, Section 2357.403, as last amended by
+8
+Section 1, Chapter 66, O.S.L. 2024 (68 O.S. Supp.
+8
+2026, Section 2357.403), which relates to the
+9
+Oklahoma Affordable Housing Act; prohibiting
+9
+transferability of credits allocated in certain tax
+10
+years; making credits refundable in certain tax
+10
+years; and providing an effective date.
+11
+11
+12
+12
+13
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+13
+14
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 2357.403, as
+14
+15
+last amended by Section 1, Chapter 66, O.S.L. 2024 (68 O.S. Supp.
+15
+16
+2026, Section 2357.403), is amended to read as follows:
+16
+17
+Section 2357.403. A. This act shall be known and may be cited
+17
+18
+as the “Oklahoma Affordable Housing Act”.
+18
+19
+B. As used in this section:
+19
+20
+1. “Allocation year” means the year for which the Oklahoma
+20
+21
+Housing Finance Agency allocates credits pursuant to this section;
+21
+22
+2. “Eligibility statement” means a statement authorized and
+22
+23
+issued by the Oklahoma Housing Finance Agency certifying that a
+23
+24
+given project qualifies for the Oklahoma Affordable Housing Tax
+24
+Req. No. 203 Page 1
+
+1
+Credit authorized by this section. The Oklahoma Housing Finance
+1
+2
+Agency, under Title 330, Oklahoma Housing Finance Agency, Chapter
+2
+3
+36, Affordable Housing Tax Credit Program Rules of the Oklahoma
+3
+4
+Administrative Code, shall promulgate rules establishing criteria
+4
+5
+upon which the eligibility statements will be issued. The
+5
+6
+eligibility statement shall specify the amount of Oklahoma
+6
+7
+Affordable Housing Tax Credits allocated to a qualified project.
+7
+8
+The Oklahoma Housing Finance Agency shall only authorize the tax
+8
+9
+credits created by this section to qualified projects which are
+9
+10
+placed in service after July 1, 2015, but which shall not be used to
+10
+11
+reduce tax liability accruing prior to January 1, 2016;
+11
+12
+3. “Federal low-income housing tax credit” means the federal
+12
+13
+tax credit as provided in Section 42 of the Internal Revenue Code of
+13
+14
+1986, as amended;
+14
+15
+4. “Oklahoma Affordable Housing Tax Credit” means the tax
+15
+16
+credit created by this section;
+16
+17
+5. “Qualified project” means a qualified low-income building as
+17
+18
+that term is defined in Section 42 of the Internal Revenue Code of
+18
+19
+1986, as amended; and
+19
+20
+6. “Taxpayer” means a person, firm or corporation subject to
+20
+21
+the tax imposed by Section 2355 of this title or an insurance
+21
+22
+company subject to the tax imposed by Section 624 or 628 of Title 36
+22
+23
+of the Oklahoma Statutes or other financial institution subject to
+23
+24
+the tax imposed by Section 2370 of this title.
+24
+Req. No. 203 Page 2
+
+1
+C. For qualified projects placed in service after July 1, 2015,
+1
+2
+the amount of state tax credits created by this section which are
+2
+3
+allocated to a project shall not exceed that of the federal low-
+3
+4
+income housing tax credits for a qualified project. The total
+4
+5
+Oklahoma Affordable Housing Tax Credits allocated to all qualified
+5
+6
+projects for an allocation year shall not exceed Four Million
+6
+7
+Dollars ($4,000,000.00). For purposes of this section, the “credit
+7
+8
+period” shall mean the period of ten (10) taxable years and “placed
+8
+9
+in service” shall have the same meaning as is applicable under the
+9
+10
+federal credit program. Reallocated and rolled over credits will
+10
+11
+count against the four-million-dollar limit of their original
+11
+12
+allocation year and not count against the limit of the year in which
+12
+13
+they are allocated.
+13
+14
+D. A taxpayer owning an interest in an investment in a
+14
+15
+qualified project shall be allowed Oklahoma Affordable Housing Tax
+15
+16
+Credits under this section for tax years beginning on or after
+16
+17
+January 1, 2016, if the Oklahoma Housing Finance Agency issues an
+17
+18
+eligibility statement for such project, which tax credit shall be
+18
+19
+allocated among some or all of the partners, members or shareholders
+19
+20
+of the taxpayer owning such interest in any manner agreed to by such
+20
+21
+partners, members or shareholders. Such For credits allocated in
+21
+22
+tax year 2027 and prior tax years, such taxpayer may assign its
+22
+23
+interest in the investment. For tax year 2028 and subsequent tax
+23
+24
+24
+Req. No. 203 Page 3
+
+1
+years, credits allocated pursuant to this section shall not be
+1
+2
+transferable.
+2
+3
+E. An insurance company claiming a credit against state premium
+3
+4
+tax or retaliatory tax or any other tax imposed by Section 624 or
+4
+5
+628 of Title 36 of the Oklahoma Statutes shall not be required to
+5
+6
+pay any additional retaliatory tax under Section 628 of Title 36 of
+6
+7
+the Oklahoma Statutes as a result of claiming the credit. The
+7
+8
+credit may fully offset any retaliatory tax imposed by Section 628
+8
+9
+of Title 36 of the Oklahoma Statutes.
+9
+10
+F. The For credits allocated in tax year 2027 and prior tax
+10
+11
+years, the credit authorized by this section shall not be used to
+11
+12
+reduce the tax liability of the taxpayer to less than zero ($0.00).
+12
+13
+For credits allocated in tax year 2028 and subsequent tax years, if
+13
+14
+the credit authorized by this section exceeds the tax liability of
+14
+15
+the taxpayer, the excess shall be refunded to the taxpayer.
+15
+16
+G. Any For credits allocated in tax year 2027 and prior tax
+16
+17
+years, any credit claimed but not used in a taxable year may be
+17
+18
+carried forward two (2) subsequent taxable years.
+18
+19
+H. The owner of a qualified project eligible for the credit
+19
+20
+authorized by this section shall submit, at the time of filing the
+20
+21
+tax return with the Oklahoma Tax Commission, an eligibility
+21
+22
+statement from the Oklahoma Housing Finance Agency. In the case of
+22
+23
+failure to attach the eligibility statement, no credit under this
+23
+24
+24
+Req. No. 203 Page 4
+
+1
+section shall be allowed with respect to such project for that year
+1
+2
+until required documents are provided to the Tax Commission.
+2
+3
+I. If under Section 42 of the Internal Revenue Code of 1986, as
+3
+4
+amended, a portion of any federal low-income housing credits taken
+4
+5
+on a qualified project is required to be recaptured during the first
+5
+6
+ten (10) years after a project is placed in service, the taxpayer
+6
+7
+claiming Oklahoma Affordable Housing Tax Credits with respect to
+7
+8
+such project shall also be required to recapture a portion of such
+8
+9
+credits. The amount of Oklahoma Affordable Housing Tax Credits
+9
+10
+subject to recapture shall be proportionally equal to the amount of
+10
+11
+federal low-income housing credits subject to recapture.
+11
+12
+J. The Oklahoma Housing Finance Agency or the Oklahoma Tax
+12
+13
+Commission may require the filing of additional documentation
+13
+14
+necessary to determine the accuracy of a tax credit claimed.
+14
+15
+K. The Oklahoma Affordable Housing Act shall undergo a review
+15
+16
+every five (5) years by a committee of nine (9) persons, to be
+16
+17
+appointed three persons each by the Governor, President Pro Tempore
+17
+18
+of the Senate, and the Speaker of the House of Representatives.
+18
+19
+SECTION 2. This act shall become effective November 1, 2027.
+19
+20
+20
+21
+61-1-203 QD 12/31/2026 3:54:59 AM
+21
+22
+22
+23
+23
+24
+24
+Req. No. 203 Page 5

@@ -1,0 +1,154 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 216 By: Nice
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to higher education; creating the
+7
+Morrill Act of 1890 Revolving Fund; specifying source
+8
+of fund; providing for expenditures; providing
+8
+purpose of fund; directing the Oklahoma State Regents
+9
+for Higher Education to distribute certain amount of
+9
+funds to certain institution beginning in certain
+10
+academic year; providing for codification; providing
+10
+an effective date; and declaring an emergency.
+11
+11
+12
+12
+13
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+13
+14
+SECTION 1. NEW LAW A new section of law to be codified
+14
+15
+in the Oklahoma Statutes as Section 3915 of Title 70, unless there
+15
+16
+is created a duplication in numbering, reads as follows:
+16
+17
+A. There is hereby created for the Oklahoma State Regents for
+17
+18
+Higher Education a revolving fund to be designated the “Morrill Act
+18
+19
+of 1890 Revolving Fund”. The fund shall be a continuing fund, not
+19
+20
+subject to fiscal year limitations, and shall consist of all monies
+20
+21
+received by the State Regents from state appropriations provided for
+21
+22
+the purpose of providing matching funds to Oklahoma’s land-grant
+22
+23
+institution created pursuant to the Morrill Act of 1890 in
+23
+24
+accordance with the provisions of subsection B of this section. All
+24
+Req. No. 1149 Page 1
+
+1
+monies accruing to the credit of the fund are hereby appropriated
+1
+2
+and shall be budgeted and expended by the Oklahoma State Regents for
+2
+3
+Higher Education for the purpose provided for in this section.
+3
+4
+Expenditures from the fund shall be made upon warrants issued by the
+4
+5
+State Treasurer against claims filed as prescribed by law with the
+5
+6
+Director of the Office of Management and Enterprise Services for
+6
+7
+approval and payment.
+7
+8
+B. Beginning with the 2027-2028 academic year, the Oklahoma
+8
+9
+State Regents for Higher Education shall distribute funds allocated
+9
+10
+by the Legislature to Oklahoma’s land-grant institution created
+10
+11
+pursuant to the Morrill Act of 1890 in an amount equal to twice the
+11
+12
+amount of federal funds distributed to the land-grant institution in
+12
+13
+this state for the applicable academic year to aid remediation of
+13
+14
+underfunding to Oklahoma’s land-grant institution created pursuant
+14
+15
+to the Morrill Act of 1890.
+15
+16
+SECTION 2. This act shall become effective July 1, 2027.
+16
+17
+SECTION 3. It being immediately necessary for the preservation
+17
+18
+of the public peace, health or safety, an emergency is hereby
+18
+19
+declared to exist, by reason whereof this act shall take effect and
+19
+20
+be in full force from and after its passage and approval.
+20
+21
+21
+22
+61-1-1149 EB 12/30/2026 3:24:33 PM
+22
+23
+23
+24
+24
+Req. No. 1149 Page 2

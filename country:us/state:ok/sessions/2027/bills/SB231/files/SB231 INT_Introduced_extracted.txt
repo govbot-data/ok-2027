@@ -1,0 +1,588 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 231 By: Gillespie
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to aerospace, aircraft, and aviation
+7
+infrastructure; creating the Airport Industrial
+8
+Complex Child Care Facility Grant Program; providing
+8
+short title; allowing Oklahoma Department of
+9
+Aerospace and Aeronautics to oversee certain grant
+9
+program; providing for eligibility of certain
+10
+entities for certain grant program; stating
+10
+conditions necessary for consideration; requiring
+11
+certain written agreement; creating the Airport
+11
+Industrial Complex Child Care Facility Grant Program
+12
+Revolving Fund; providing purpose of certain fund;
+12
+directing deposit of certain monies in certain fund;
+13
+appropriating certain monies to certain fund;
+13
+providing for codification; and declaring an
+14
+emergency.
+14
+15
+15
+16
+16
+17
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+17
+18
+SECTION 1. NEW LAW A new section of law to be codified
+18
+19
+in the Oklahoma Statutes as Section 504.1 of Title 3, unless there
+19
+20
+is created a duplication in numbering, reads as follows:
+20
+21
+This act shall be known and may be cited as the “Airport
+21
+22
+Industrial Complex Child Care Facility Grant Program”.
+22
+23
+23
+24
+24
+Req. No. 1538 Page 1
+
+1
+SECTION 2. NEW LAW A new section of law to be codified
+1
+2
+in the Oklahoma Statutes as Section 504.2 of Title 3, unless there
+2
+3
+is created a duplication in numbering, reads as follows:
+3
+4
+A. As used in this act:
+4
+5
+1. “Airport industrial complex” means a publicly owned, public-
+5
+6
+use airport and associated properties utilized for aviation,
+6
+7
+aerospace, manufacturing, maintenance, repair, overhaul,
+7
+8
+transportation, logistics, or other commercial and industrial
+8
+9
+activities; and
+9
+10
+2. “Eligible entity” means a municipality, county, airport
+10
+11
+authority, airport sponsor, public trust, or other public entity
+11
+12
+that owns, operates, manages, or oversees an airport industrial
+12
+13
+complex in this state.
+13
+14
+B. 1. There is hereby created, within the Oklahoma Department
+14
+15
+of Aerospace and Aeronautics, the Airport Industrial Complex Child
+15
+16
+Care Facility Grant Program (AICCCFGP) to offer financial assistance
+16
+17
+by grant to eligible entities for the purpose of supporting economic
+17
+18
+development, enhancing workforce recruitment and retention, and
+18
+19
+expanding access to affordable, accessible, and reliable child care
+19
+20
+services for employees working within airport industrial complexes
+20
+21
+and the aerospace and aviation industry of this state through the
+21
+22
+planning, development, construction, renovation, improvement, or
+22
+23
+equipping of child care facilities located within or in close
+23
+24
+proximity to an airport industrial complex. Grant funding shall be
+24
+Req. No. 1538 Page 2
+
+1
+administered based on merit and the potential for a specific project
+1
+2
+to enhance the economy of this state.
+2
+3
+2. Grants issued under the provisions of this act shall be used
+3
+4
+by eligible entities to plan, develop, construct, renovate, improve,
+4
+5
+or equip child care facilities located within or in close proximity
+5
+6
+to an airport industrial complex in this state.
+6
+7
+3. Grants issued under the provisions of this act shall not be
+7
+8
+used to support or supplant current space industry activities unless
+8
+9
+a potential awardee demonstrates that such investment will bring a
+9
+10
+net positive economic value to this state.
+10
+11
+C. 1. Eligible entities within this state that have sufficient
+11
+12
+financial and management capacity to complete the requested project
+12
+13
+are eligible for funding under this program.
+13
+14
+2. Each applicant shall provide the following information:
+14
+15
+a. a description of the proposed child care facility,
+15
+16
+including:
+16
+17
+(1) its location, anticipated capacity, and estimated
+17
+18
+project cost, and
+18
+19
+(2) documentation demonstrating the need for child
+19
+20
+care services among employees working within the
+20
+21
+airport industrial complex,
+21
+22
+b. a proposal summary,
+22
+23
+c. applicant organization description, history, and
+23
+24
+ability to fund the requested project. An applicant
+24
+Req. No. 1538 Page 3
+
+1
+shall have the ability to provide at minimum twenty
+1
+2
+percent (20%) matching funds for the project from
+2
+3
+sources other than funds provided by the Oklahoma
+3
+4
+Department of Aerospace and Aeronautics. Matching
+4
+5
+funds should be dedicated to the project and evidenced
+5
+6
+by letters of commitment before an application is
+6
+7
+submitted. Any application that does not include the
+7
+8
+matching funds required by this subparagraph shall be
+8
+9
+eliminated from consideration,
+9
+10
+d. applicant and contract background and history of the
+10
+11
+requested project,
+11
+12
+e. project description, including a stated need for the
+12
+13
+funding and a description of the economic impact such
+13
+14
+project shall have to this state,
+14
+15
+f. timeline for implementation of the requested project,
+15
+16
+g. budget of the project, inclusive of the matching funds
+16
+17
+required in subparagraph c of this paragraph, and
+17
+18
+h. letters of support.
+18
+19
+3. Any application that fails to provide the information
+19
+20
+required in paragraph 2 of this subsection shall be eliminated from
+20
+21
+consideration. If an application is determined to have provided all
+21
+22
+the information required in paragraph 2 of this subsection,
+22
+23
+evaluation of the requested project shall be made comparative to
+23
+24
+24
+Req. No. 1538 Page 4
+
+1
+other applications, with special consideration granted to the
+1
+2
+following criteria:
+2
+3
+a. the demonstration of a significant need for child care
+3
+4
+services among aviation, aerospace, and airport
+4
+5
+industrial complex employees,
+5
+6
+b. how the proposed project will support workforce
+6
+7
+recruitment, retention, and economic development,
+7
+8
+c. the provision of child care services accommodating the
+8
+9
+nontraditional work schedules of airport and aerospace
+9
+10
+industry employees,
+10
+11
+d. the leveraging of public-private partnerships or other
+11
+12
+sources of financial support, and
+12
+13
+e. the demonstration of the ability to complete the
+13
+14
+proposed project in a timely manner.
+14
+15
+The Oklahoma Department of Aerospace and Aeronautics may request
+15
+16
+additional information from the applicant and may require the
+16
+17
+applicant to respond to any inquiries with a written response. The
+17
+18
+Department may require formal presentations from an applicant to
+18
+19
+explain the details of a requested project.
+19
+20
+D. The Department will enter into a grant agreement contract
+20
+21
+with an awardee prior to the distribution of program funds. The
+21
+22
+agreement shall include:
+22
+23
+1. The specific project receiving grant funding;
+23
+24
+24
+Req. No. 1538 Page 5
+
+1
+2. The maximum dollar amount of grant funding provided by the
+1
+2
+Department;
+2
+3
+3. The effective dates of the grant;
+3
+4
+4. The right of the Department to terminate the grant
+4
+5
+agreement;
+5
+6
+5. Inspection and reporting requirements to verify project
+6
+7
+status and expenditures; and
+7
+8
+6. Conditions for the disbursement of grant funds, including
+8
+9
+the obligation to repay funds if the terms of the agreement are not
+9
+10
+met.
+10
+11
+The grant agreement contract shall require the awardee to
+11
+12
+provide ongoing quarterly reports to the Department, which shall
+12
+13
+state the progress of the project and detail any activity related to
+13
+14
+the project.
+14
+15
+E. 1. An eligible entity receiving a grant pursuant to the
+15
+16
+provisions of this act may enter into a contract, lease, or other
+16
+17
+agreement with a qualified child care provider licensed by the
+17
+18
+Department of Human Services to operate and manage the child care
+18
+19
+facility.
+19
+20
+2. Child care facilities established utilizing grants disbursed
+20
+21
+under the provisions of this act shall primarily service employees
+21
+22
+of an airport industrial complex, including employees of airport
+22
+23
+tenants, airlines, aerospace companies, contractors, governmental
+23
+24
+entities, and other businesses operating within the airport
+24
+Req. No. 1538 Page 6
+
+1
+industrial complex. Additional child care capacity may be made
+1
+2
+available to the general public.
+2
+3
+F. The Department shall promulgate rules as necessary to
+3
+4
+effectuate the provisions of this act.
+4
+5
+SECTION 3. NEW LAW A new section of law to be codified
+5
+6
+in the Oklahoma Statutes as Section 504.3 of Title 3, unless there
+6
+7
+is created a duplication in numbering, reads as follows:
+7
+8
+There is hereby created in the State Treasury a revolving fund
+8
+9
+for the Oklahoma Department of Aerospace and Aeronautics to be
+9
+10
+designated the “Airport Industrial Complex Child Care Facility Grant
+10
+11
+Program Revolving Fund”. The fund shall be a continuing fund, not
+11
+12
+subject to fiscal year limitations, and shall consist of all monies
+12
+13
+received by the Oklahoma Tax Commission that are specifically
+13
+14
+required by law to be deposited in the fund, any public or private
+14
+15
+donations, contributions, and gifts received for the benefit of the
+15
+16
+fund, and any amounts appropriated by the Legislature. All monies
+16
+17
+accruing to the credit of the fund are hereby appropriated and may
+17
+18
+be budgeted and expended by the Department for the purpose of
+18
+19
+funding grants as provided for in this act. Expenditures from the
+19
+20
+fund shall be made upon warrants issued by the State Treasurer
+20
+21
+against claims filed as prescribed by law with the Director of the
+21
+22
+Office of Management and Enterprise Services for approval and
+22
+23
+payment.
+23
+24
+24
+Req. No. 1538 Page 7
+
+1
+SECTION 4. There is hereby appropriated to the Oklahoma
+1
+2
+Department of Aerospace and Aeronautics from any monies not
+2
+3
+otherwise appropriated from the General Revenue Fund of the State
+3
+4
+Treasury for the fiscal year ending June 30, 2028, the sum of Two
+4
+5
+Million Dollars ($2,000,000.00), to be deposited into the Airport
+5
+6
+Industrial Complex Child Care Facility Grant Program Revolving Fund
+6
+7
+for the purpose of providing grants pursuant to Section 2 of this
+7
+8
+act.
+8
+9
+SECTION 5. It being immediately necessary for the preservation
+9
+10
+of the public peace, health or safety, an emergency is hereby
+10
+11
+declared to exist, by reason whereof this act shall take effect and
+11
+12
+be in full force from and after its passage and approval.
+12
+13
+13
+14
+61-1-1538 MSBB 12/30/2026 7:19:08 PM
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1538 Page 8

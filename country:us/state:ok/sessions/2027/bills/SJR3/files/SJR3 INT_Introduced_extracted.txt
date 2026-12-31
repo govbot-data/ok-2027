@@ -1,0 +1,1848 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE JOINT
+3
+RESOLUTION 3 By: Kirt
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+A Joint Resolution directing the Secretary of State
+7
+to refer to the people for their approval or
+8
+rejection a proposed amendment to the Oklahoma
+8
+Constitution by adding new Sections 7, 8, 9, 10, and
+9
+11 to Article III; dividing the state into certain
+9
+Senate and House of Representatives districts;
+10
+vesting the power of redistricting with the Citizens’
+10
+Independent Redistricting Commission; defining terms;
+11
+requiring Commissioners to possess certain
+11
+qualifications; authorizing removal in certain
+12
+circumstances; requiring the Administrative Office of
+12
+the Courts to oversee Commissioner applications;
+13
+providing application requirements; providing process
+13
+of approval for applications; providing conditions
+14
+for removal and filling of vacancies; requiring the
+14
+waiving of certain rights; providing for compensation
+15
+of Commissioners; requiring Commission votes to be
+15
+taken by roll call and published; requiring public
+16
+notice of Commission meetings; defining powers and
+16
+duties of the Citizens’ Independent Redistricting
+17
+Commission; requiring Commissioners to appoint
+17
+certain officer; establishing certain duties of the
+18
+Secretary; requiring the Commission to take certain
+18
+actions; directing the Commission to conduct certain
+19
+processes while satisfying certain conditions;
+19
+establishing guidelines for approval of plans;
+20
+requiring Commission to develop preliminary plan;
+20
+requiring Administrator to submit approved plan to
+21
+certain officers; establishing fallback mechanism;
+21
+granting the Supreme Court original jurisdiction over
+22
+the Commission; authorizing aggrieved parties to
+22
+petition the Supreme Court; granting the Commission
+23
+standing in all legal proceedings; prohibiting
+23
+assertions of legislative privilege for certain
+24
+communications; creating the Citizens’ Independent
+24
+Req. No. 31 Page 1
+
+1
+Redistricting Commission Revolving Fund; providing
+1
+for dissolution of the Commission; authorizing the
+2
+people to override the Citizens’ Independent
+2
+Redistricting Commission; construing provisions;
+3
+repealing Sections 9A, 10A, 11A, 11B, 11C, 11D, and
+3
+11E of Article V of the Oklahoma Constitution, which
+4
+relate to the Legislature; providing ballot title;
+4
+and directing filing.
+5
+5
+6
+6
+7
+7
+8
+BE IT RESOLVED BY THE SENATE AND THE HOUSE OF REPRESENTATIVES OF THE
+8
+9
+1ST SESSION OF THE 61ST OKLAHOMA LEGISLATURE:
+9
+10
+SECTION 1. The Secretary of State shall refer to the people for
+10
+11
+their approval or rejection, as and in the manner provided by law,
+11
+12
+the following proposed amendment to the Oklahoma Constitution by
+12
+13
+adding new Sections 7, 8, 9, 10, and 11 to Article III to read as
+13
+14
+follows:
+14
+15
+Section 7. The Senate
+15
+16
+The state shall be divided into forty-eight Senatorial
+16
+17
+districts. Each Senatorial district shall be entitled to one
+17
+18
+Senator, who shall hold office for four (4) years, provided that any
+18
+19
+Senator, serving at the time of the adoption of this amendment,
+19
+20
+shall serve the full time for which he or she was elected.
+20
+21
+Vitalization of Senatorial districts shall provide for one-half of
+21
+22
+the Senators to be elected at each general election.
+22
+23
+Section 8. The House of Representatives
+23
+24
+24
+Req. No. 31 Page 2
+
+1
+The state shall be divided into one hundred one districts for
+1
+2
+the House of Representatives. Each district shall be entitled to
+2
+3
+one Representative. Each Representative elected shall hold office
+3
+4
+for two (2) years.
+4
+5
+Section 9. Power of Redistricting
+5
+6
+A. The power to redistrict the State of Oklahoma’s House of
+6
+7
+Representatives and Senatorial Districts is henceforth vested in the
+7
+8
+Citizens’ Independent Redistricting Commission.
+8
+9
+B. The power to redistrict Oklahoma’s federal congressional
+9
+10
+districts is henceforth vested in the Citizens’ Independent
+10
+11
+Redistricting Commission.
+11
+12
+Section 10. The Citizens’ Independent Redistricting Commission
+12
+13
+A. As used in this section:
+13
+14
+1. “Affiliated” shall refer to citizens who, as of the date of
+14
+15
+their application to serve as Commissioner, have been continuously
+15
+16
+registered with the same party with ballot access for the last four
+16
+17
+(4) years;
+17
+18
+2. “Census block” shall refer to a census block used by the
+18
+19
+United States Bureau of the Census in the most recent Federal
+19
+20
+Decennial Census;
+20
+21
+3. “Federal congressional districts” shall refer to Oklahoma’s
+21
+22
+United States Congressional Districts;
+22
+23
+4. “Groups” shall refer to the groups of candidates for
+23
+24
+Commissioners that have been sorted by their partisan affiliation as
+24
+Req. No. 31 Page 3
+
+1
+determined by their registration or non-registration with a party
+1
+2
+with ballot access at the time of the most recent General Election;
+2
+3
+5. “Immediate family member” shall refer to, with respect to an
+3
+4
+individual, a spouse, parent, sibling, or child, including
+4
+5
+stepparents, stepsiblings, or stepchildren;
+5
+6
+6. “Panel” shall refer to the group of retired judges or
+6
+7
+justices involved in the selection of Commissioners pursuant to
+7
+8
+paragraph 4 of subsection B of this section;
+8
+9
+7. “Plan” shall refer to any proposed or approved redistricting
+9
+10
+Plan for the districts for Representatives in the U.S. Congress, for
+10
+11
+Oklahoma State Representatives, or for Oklahoma State Senators;
+11
+12
+8. “Pool” shall refer to a group of applicants selected by the
+12
+13
+panel pursuant to paragraph 4 of subsection B of this section; and
+13
+14
+9. “Unaffiliated” shall refer to citizens who, as of the date
+14
+15
+of their application to serve as Commissioner, have not been
+15
+16
+registered with either of the two largest parties with ballot access
+16
+17
+for any of the last four (4) years.
+17
+18
+B. 1. The Citizens’ Independent Redistricting Commission shall
+18
+19
+consist of nine (9) Commissioners, with three Commissioners for the
+19
+20
+group representing the largest political party with ballot access at
+20
+21
+the time of the most recent General Election based on total
+21
+22
+registration, three Commissioners for the group representing the
+22
+23
+second largest political party with ballot access at the time of the
+23
+24
+most recent General Election based on total registration, and three
+24
+Req. No. 31 Page 4
+
+1
+Commissioners for the group representing those that are unaffiliated
+1
+2
+with either of the state’s two largest political parties with ballot
+2
+3
+access at the time of the most recent General Election.
+3
+4
+2. Each Commissioner shall possess all of the following
+4
+5
+qualifications:
+5
+6
+a. be a citizen who has been continuously domiciled in
+6
+7
+Oklahoma for five (5) years immediately preceding the
+7
+8
+date of appointment to the Commission and whose
+8
+9
+registered political affiliation has not changed in
+9
+10
+the four (4) years immediately preceding his or her
+10
+11
+date of appointment to the Commission or since the
+11
+12
+date the initiative petition proposing this article
+12
+13
+was filed, whichever period is shorter,
+13
+14
+b. has not held, and does not have an immediate family
+14
+15
+member who has held, partisan elective office at the
+15
+16
+federal, state, or political subdivision level in this
+16
+17
+state in the five (5) years immediately preceding his
+17
+18
+or her date of appointment to the Commission,
+18
+19
+c. has not registered, and does not have an immediate
+19
+20
+family member who has registered, as a lobbyist with
+20
+21
+the federal government or the state in the five (5)
+21
+22
+years immediately preceding his or her date of
+22
+23
+appointment to the Commission,
+23
+24
+24
+Req. No. 31 Page 5
+
+1
+d. has not held office or served, and does not have an
+1
+2
+immediate family member who has held office or served,
+2
+3
+as a paid staff member for a political party in the
+3
+4
+five (5) years immediately preceding the date of his
+4
+5
+or her appointment to the Commission,
+5
+6
+e. has not been nominated, and does not have an immediate
+6
+7
+family member who has been nominated, as a candidate
+7
+8
+for elective office by a political party in this state
+8
+9
+in the five (5) years immediately preceding the date
+9
+10
+of his or her appointment to the Commission, and
+10
+11
+f. has not been, and does not have an immediate family
+11
+12
+member who has been, an employee or paid consultant at
+12
+13
+the Legislature or United States Congress in the five
+13
+14
+(5) years immediately preceding his or her appointment
+14
+15
+to the Commission.
+15
+16
+3. If it is found during the work of the Commission that a
+16
+17
+Commissioner did not possess at the time of his or her appointment
+17
+18
+to the Commission any of the qualifications listed in subparagraphs
+18
+19
+a through f of paragraph 2 of this subsection, that Commissioner
+19
+20
+shall be removed and replaced with a Commissioner from the same
+20
+21
+group using the process described in subparagraph b of paragraph 5
+21
+22
+of this subsection. If it is found after the completion of the
+22
+23
+Commission’s activities that any member did not possess all of the
+23
+24
+qualifications in subparagraphs a through f of paragraph 2 of this
+24
+Req. No. 31 Page 6
+
+1
+subsection, this shall not create a sufficient cause of action to
+1
+2
+challenge any plan.
+2
+3
+4. a. Not later than thirty (30) days following the approval
+3
+4
+of this section, and not later than October 1 of each
+4
+5
+subsequent year ending in zero (0), the Chief Justice
+5
+6
+of the Oklahoma Supreme Court shall appoint the
+6
+7
+Director or an employee of the Administrative Office
+7
+8
+of the Courts to serve as an Administrator to act as a
+8
+9
+disinterested party to oversee the application process
+9
+10
+and the training of Commissioners, and to report the
+10
+11
+Commission’s progress to the panel. If no Director or
+11
+12
+employee of such Office is able or willing to serve in
+12
+13
+this capacity, then another public employee shall be
+13
+14
+appointed as the Administrator. The Administrator
+14
+15
+shall possess all qualifications pursuant to
+15
+16
+subparagraphs a through f of paragraph 2 of this
+16
+17
+subsection.
+17
+18
+b. Not later than sixty (60) days following the approval
+18
+19
+of this section, and not later than December 1 of each
+19
+20
+subsequent year ending in zero (0), the Chief Justice
+20
+21
+of the Oklahoma Supreme Court shall designate a panel
+21
+22
+to review applications for Commissioners. The panel
+22
+23
+shall consist of three judges or justices who have
+23
+24
+retired from the Oklahoma Supreme Court, the Oklahoma
+24
+Req. No. 31 Page 7
+
+1
+Court of Criminal Appeals, or the Oklahoma Court of
+1
+2
+Civil Appeals, and who are able and willing to serve
+2
+3
+on the panel, selected by random drawing. If fewer
+3
+4
+than three (3) state appellate judges or justices who
+4
+5
+are able and willing to serve have been identified,
+5
+6
+the Chief Justice shall appoint a retired Oklahoma
+6
+7
+federal district court judge who accepts each
+7
+8
+appointment.
+8
+9
+c. Application to serve as a member of the Commission
+9
+10
+shall be filed with, and on a form developed by, the
+10
+11
+Administrator indicating thereon evidence of his or
+11
+12
+her qualifications as provided by this subsection.
+12
+13
+The form must request information sufficient to allow
+13
+14
+the panel to adequately review and assess each
+14
+15
+candidate’s qualifications and experience to serve on
+15
+16
+the Commission. The form shall include language that
+16
+17
+requires the applicant to affirm that the information
+17
+18
+submitted is accurate and shall also contain an
+18
+19
+advisory that providing false information may lead to
+19
+20
+perjury charges. The Administrator shall advertise
+20
+21
+the opportunity to apply as a member of the Commission
+21
+22
+in the major news outlets in Oklahoma, including
+22
+23
+print, television, radio, and social media outlets.
+23
+24
+Such advertising shall be at a level to reasonably
+24
+Req. No. 31 Page 8
+
+1
+expose registered voters in the state to the
+1
+2
+opportunity to serve on the Commission.
+2
+3
+d. No later than one hundred twenty (120) days after the
+3
+4
+approval of this section, and not later than January
+4
+5
+31 of each subsequent redistricting year ending in one
+5
+6
+(1), the Administrator shall notify the panel that the
+6
+7
+application deadline is closed and submit the
+7
+8
+applications to the panel.
+8
+9
+e. In one or more public meetings conducted within twenty
+9
+10
+(20) days of receiving the applications from the
+10
+11
+Administrator, after reviewing the applications, the
+11
+12
+panel shall identify pools of twenty applicants who
+12
+13
+are affiliated with the state’s largest political
+13
+14
+party, twenty applicants who are affiliated with the
+14
+15
+state’s second largest political party, and twenty
+15
+16
+applicants who are unaffiliated with either of the two
+16
+17
+largest political parties, or such lesser number as
+17
+18
+there are available, and who, in the opinion of the
+18
+19
+panel, best demonstrate:
+19
+20
+(1) experience in organizing, representing,
+20
+21
+advocating for, adjudicating the interests of, or
+21
+22
+actively participating in groups, organizations,
+22
+23
+or associations in Oklahoma, and
+23
+24
+24
+Req. No. 31 Page 9
+
+1
+(2) relevant analytical skills, the ability to be
+1
+2
+impartial, and the ability to promote consensus
+2
+3
+on the Commission.
+3
+4
+The panel shall achieve geographic balance by
+4
+5
+ensuring, to the extent practicable, that there are no
+5
+6
+fewer than three applicants from each current federal
+6
+7
+congressional district within each pool. The pool
+7
+8
+shall also, to the extent practicable, ensure that
+8
+9
+each pool reflects the state’s diversity. If there
+9
+10
+are not sufficient numbers of applications to allow
+10
+11
+for three Commissioners and one alternate to be
+11
+12
+selected from any group, as required by this section,
+12
+13
+then the fallback mechanism shall take effect.
+13
+14
+f. Within twenty (20) days of receiving the applications
+14
+15
+from the Administrator from the pools of applicants
+15
+16
+identified in subparagraph e of this paragraph, the
+16
+17
+panel shall choose by lot, in random drawing, nine
+17
+18
+applicants to serve on the Commission as follows:
+18
+19
+(1) three Commissioners who are affiliated with the
+19
+20
+state’s largest political party,
+20
+21
+(2) three Commissioners who are affiliated with the
+21
+22
+state’s second largest political party, and
+22
+23
+23
+24
+24
+Req. No. 31 Page 10
+
+1
+(3) three Commissioners who are unaffiliated with
+1
+2
+either of the state’s two largest political
+2
+3
+parties.
+3
+4
+g. After the nine (9) Commissioners have been appointed
+4
+5
+pursuant to subparagraph f of this paragraph, from the
+5
+6
+remaining pools of applicants identified in
+6
+7
+subparagraph e of this paragraph, the panel shall
+7
+8
+choose by lot one Commissioner from each pool to serve
+8
+9
+as alternates in order to fill vacancies on the
+9
+10
+Commission.
+10
+11
+5. Removal of a member and vacancies on the Commission shall be
+11
+12
+subject to the following:
+12
+13
+a. A Commissioner’s office shall become vacant upon the
+13
+14
+occurrence of the following:
+14
+15
+(1) death or incapacitation of the Commissioner,
+15
+16
+(2) the Secretary of State’s receipt of the
+16
+17
+Commissioner’s written resignation,
+17
+18
+(3) the Commissioner ceases to be qualified to serve
+18
+19
+on the Commission under paragraph 2 of this
+19
+20
+subsection, or
+20
+21
+(4) after written notice and an opportunity for the
+21
+22
+Commissioner to respond, a vote of two-thirds
+22
+23
+(2/3) of the Commissioners finding substantial
+23
+24
+24
+Req. No. 31 Page 11
+
+1
+neglect of duty, gross misconduct in office, or
+1
+2
+inability to discharge the duties of office.
+2
+3
+b. Any vacancy in the Commission shall be filled within
+3
+4
+seven (7) days following the time the Commission is
+4
+5
+notified of the vacancy. The vacancy shall be filled
+5
+6
+by the alternate from the corresponding group chosen
+6
+7
+in subparagraph g of paragraph 4 of this subsection.
+7
+8
+If more alternates are needed, they may be selected by
+8
+9
+the panel from the applicants previously selected in
+9
+10
+subparagraph e of paragraph 4 of this subsection.
+10
+11
+6. A Commissioner shall waive his or her right to run for any
+11
+12
+elected office in a district created by the work of the Commission
+12
+13
+on which the member served.
+13
+14
+7. The Commissioners shall be compensated for their service in
+14
+15
+the same manner as the current per diem and travel reimbursements
+15
+16
+for members of the Legislature.
+16
+17
+8. There is hereby created in the State Treasury a revolving
+17
+18
+fund for the Citizens’ Independent Redistricting Commission to be
+18
+19
+designated as the “Citizens’ Independent Redistricting Commission
+19
+20
+Revolving Fund”. The fund shall be a continuing fund, not subject
+20
+21
+to fiscal year limitations, and shall consist of all monies
+21
+22
+apportioned to the fund by law. All monies accruing to the credit
+22
+23
+of the fund are hereby appropriated and may be budgeted and expended
+23
+24
+by the Commission for the purpose of performing its duties as
+24
+Req. No. 31 Page 12
+
+1
+prescribed by law. Expenditures from the fund shall be made upon
+1
+2
+warrants issued by the State Treasurer against claims filed as
+2
+3
+prescribed by law with the Director of the Office of Management and
+3
+4
+Enterprise Services for approval and payment. Within ninety (90)
+4
+5
+days following the approval of this section, and on or before
+5
+6
+February 25 of each subsequent year, the Commission shall receive an
+6
+7
+appropriation by the Legislature sufficient to enable the Commission
+7
+8
+to perform its duties as set forth in this article.
+8
+9
+9. All Commission votes must be taken by roll call and
+9
+10
+published on the Commission’s website, along with meeting
+10
+11
+transcripts or minutes including details of any plan voted on.
+11
+12
+10. The Commission shall provide the public at least forty-
+12
+13
+eight (48) hours’ notice for all public meetings and hearings. The
+13
+14
+Commission shall make each notice, which is required to be posted
+14
+15
+and published under this section, available in any language in which
+15
+16
+the state, or any jurisdiction of this state, is required to provide
+16
+17
+election materials under federal law. All meetings and hearings
+17
+18
+except for executive session shall be livestreamed over the
+18
+19
+Internet, and transcripts made publicly available via electronic
+19
+20
+archive, as well as digitally readable files of maps arising during
+20
+21
+hearings and meetings. The Commissioners shall not discuss
+21
+22
+redistricting matters with members of the public outside of an open
+22
+23
+meeting of the Commission, except that a Commissioner may
+23
+24
+communicate about redistricting matters with members of the public
+24
+Req. No. 31 Page 13
+
+1
+to gain information relevant to the performance of his or her duties
+1
+2
+if such communication occurs in writing available to the public or
+2
+3
+at a previously publicly noticed forum or town hall open to the
+3
+4
+general public. This paragraph shall not be construed to prohibit
+4
+5
+communication between Commissioners and staff, legal counsel, or
+5
+6
+consultants retained by the Commission.
+6
+7
+C. 1. After the Commissioners are appointed, the Commission
+7
+8
+shall select a Secretary. The Administrator shall nominate a
+8
+9
+Secretary. The nominee must meet all of the criteria listed in
+9
+10
+paragraph 2 of subsection B of this section and be approved by a
+10
+11
+majority vote of the Commission. If the Commission fails to approve
+11
+12
+the nominee by a majority vote, the Administrator shall make another
+12
+13
+nomination.
+13
+14
+2. The duties of the Secretary shall include the following:
+14
+15
+a. assist in the running and convening of Commission
+15
+16
+meetings, including the drafting of plans, and
+16
+17
+approving expenditures necessary for the Commission to
+17
+18
+fulfill its duties,
+18
+19
+b. publicize and hold regional field hearings in each
+19
+20
+federal congressional district of the state to seek
+20
+21
+public input relevant to redistricting,
+21
+22
+c. gather precinct-level shapefiles and data on voter
+22
+23
+registration and election returns for general and
+23
+24
+primary elections for the preceding decade, and make
+24
+Req. No. 31 Page 14
+
+1
+the data available for public download by the date of
+1
+2
+the first public hearing,
+2
+3
+d. disaggregate and reaggregate the electoral data to
+3
+4
+correspond to the census block that will be used to
+4
+5
+assemble districts,
+5
+6
+e. gather information from the Oklahoma Department of
+6
+7
+Corrections about the home addresses of state and
+7
+8
+federal inmates,
+8
+9
+f. begin analyzing election returns from recent primary
+9
+10
+and general elections to ensure that the Commission’s
+10
+11
+redistricting plans will not have the effect of
+11
+12
+denying or abridging the right to vote on account of
+12
+13
+race, ethnicity, or membership in a language minority
+13
+14
+group,
+14
+15
+g. hire and manage staff to assist in the Commission and
+15
+16
+Secretary’s duties,
+16
+17
+h. assist the Administrator in training Commissioners,
+17
+18
+and
+18
+19
+i. develop and maintain an Internet website that creates
+19
+20
+a public plan drawing system and allows members of the
+20
+21
+public to:
+21
+22
+(1) monitor and comment on the Commission’s work,
+22
+23
+(2) access, in a timely manner, the data sets and
+23
+24
+utilize the tools necessary to draw plans,
+24
+Req. No. 31 Page 15
+
+1
+(3) view prior district maps for comparison, and
+1
+2
+(4) submit proposed plans and maps indicating
+2
+3
+communities of interest and displaying those
+3
+4
+plans and maps.
+4
+5
+3. As soon as practicable following the approval of this
+5
+6
+section and after the United States Bureau of the Census releases
+6
+7
+the Federal Decennial Census data in each subsequent year ending in
+7
+8
+one (1), the Commission shall:
+8
+9
+a. add the data gathered under subparagraph e of
+9
+10
+paragraph 2 of this subsection to the Federal
+10
+11
+Decennial Census data so that incarcerated persons are
+11
+12
+counted in their home communities,
+12
+13
+b. update the analysis begun under subparagraph f of
+13
+14
+paragraph 2 of this subsection,
+14
+15
+c. promptly post on the Commission’s Internet website
+15
+16
+Federal Decennial Census data, electoral data, and
+16
+17
+boundary maps in a digitally readable format, at
+17
+18
+district and precinct levels of detail for general and
+18
+19
+primary elections for each plan submitted by a
+19
+20
+Commissioner,
+20
+21
+d. develop and publish publicly no more than two
+21
+22
+preliminary plans each for redistricting of the
+22
+23
+Oklahoma House of Representatives, Oklahoma Senate,
+23
+24
+and federal congressional districts,
+24
+Req. No. 31 Page 16
+
+1
+e. approve final plans for Oklahoma House of
+1
+2
+Representatives, Oklahoma Senate, and federal
+2
+3
+congressional redistricting, as set forth in
+3
+4
+subsection D of this section, and
+4
+5
+f. release all proposed maps for comment in formats that
+5
+6
+are easily accessible and readable by members of the
+6
+7
+public, such as Portable Document Format, machine-
+7
+8
+readable comma-separated values, shapefile, and on the
+8
+9
+same interactive Internet website the Secretary is
+9
+10
+required to create for public submission of maps.
+10
+11
+D. 1. The Commission shall simultaneously conduct separate
+11
+12
+processes for drawing and submitting plans for the redistricting of
+12
+13
+the Oklahoma House of Representatives, Oklahoma Senate, and federal
+13
+14
+congressional districts. The Commission shall consider both
+14
+15
+Commissioner-submitted draft plans and publicly submitted draft
+15
+16
+plans. Any draft plan submitted to the Commission shall:
+16
+17
+a. comply with the United States Constitution and all
+17
+18
+applicable federal law,
+18
+19
+b. not include state legislative districts with total
+19
+20
+populations exceeding that of any other district by
+20
+21
+more than five percent (5%),
+21
+22
+c. be geographically contiguous. The term “contiguous”
+22
+23
+means that the district is bounded by one unbroken
+23
+24
+line and is not divided into two or more discrete
+24
+Req. No. 31 Page 17
+
+1
+pieces. A district is not contiguous if pieces of the
+1
+2
+district touch at only a single point, and
+2
+3
+d. maximize compliance with each of the following
+3
+4
+criteria, set forth in the following order of
+4
+5
+priority:
+5
+6
+(1) racial and ethnic fairness,
+6
+7
+(2) communities of interest, which are defined as
+7
+8
+areas with recognized similarities of interests,
+8
+9
+including, but not limited to, racial, ethnic,
+9
+10
+economic, social, cultural, geographic, tribal,
+10
+11
+linguistic, or historic identities. Communities
+11
+12
+of interest shall not include common
+12
+13
+relationships, political parties, officeholders,
+13
+14
+or political candidates,
+14
+15
+(3) political subdivisions, and
+15
+16
+(4) compactness.
+16
+17
+2. A plan shall not, when considered on a statewide basis,
+17
+18
+provide a disproportionate advantage to any political party.
+18
+19
+Disproportionate advantage to a political party shall be determined
+19
+20
+using the proposed map, data from the last ten (10) years of
+20
+21
+statewide elections, and the best available, widely accepted
+21
+22
+statistical methods on identifying bias or inequality of opportunity
+22
+23
+to elect. Except to the extent necessary to comply with the
+23
+24
+criteria described in paragraph 1 of this subsection, and to enable
+24
+Req. No. 31 Page 18
+
+1
+the plan to be measured against the external metrics described in
+1
+2
+paragraph 5 of subsection E of this section, the Commission shall
+2
+3
+not take into consideration the residence of any member or candidate
+3
+4
+of the Oklahoma House of Representatives, Oklahoma Senate, or United
+4
+5
+States Congress.
+5
+6
+E. 1. An affirmative vote of at least six of the nine (9)
+6
+7
+Commissioners is required to approve a plan, including at least one
+7
+8
+Commissioner affiliated with each of the two largest political
+8
+9
+parties in this state and one Commissioner who is unaffiliated with
+9
+10
+either of the two largest political parties in this state.
+10
+11
+2. Prior to developing a final plan, the Commission shall
+11
+12
+develop and publish a preliminary plan as follows:
+12
+13
+a. prior to developing a preliminary plan under this
+13
+14
+subsection, the Commission shall hold no fewer than
+14
+15
+one public hearing in each federal congressional
+15
+16
+district at which members of the public may provide
+16
+17
+input relevant to redistricting, and
+17
+18
+b. the Commission shall develop and publish the
+18
+19
+preliminary plan publicly, including digitally
+19
+20
+downloadable maps and census block equivalency
+20
+21
+assignments of each district, and accept public
+21
+22
+comment on the preliminary plan for no fewer than
+22
+23
+fourteen (14) days.
+23
+24
+24
+Req. No. 31 Page 19
+
+1
+3. To hold a vote, the Commission must convene a voting
+1
+2
+meeting, open to the public, at which the Commission may vote on a
+2
+3
+preliminary plan. If the Commission votes to approve a plan, it
+3
+4
+shall be law.
+4
+5
+4. Upon approval of a plan by the Commission, the Administrator
+5
+6
+shall electronically submit, utilizing the centralized filing system
+6
+7
+provided for in Section 600 of Title 75 of the Oklahoma Statutes,
+7
+8
+the plan to the State Election Board, the Governor, the Secretary of
+8
+9
+State, the President Pro Tempore of the Senate, and the Speaker of
+9
+10
+the House of Representatives, as well as make the plan publicly
+10
+11
+available.
+11
+12
+5. The Commission shall issue with all preliminary and final
+12
+13
+plans written evaluations that measure the maps against external
+13
+14
+metrics. These metrics shall cover all criteria set forth in
+14
+15
+paragraphs 1 and 2 of subsection D of this section.
+15
+16
+6. The Commission shall have one (1) year following the
+16
+17
+approval of this article, or one hundred twenty (120) days from the
+17
+18
+release of the Federal Decennial Census data in each subsequent
+18
+19
+redistricting year, in which to approve final plans for the Oklahoma
+19
+20
+House of Representatives, Oklahoma Senate, and federal congressional
+20
+21
+districts.
+21
+22
+F. If the Commission does not approve an Oklahoma House of
+22
+23
+Representatives, Oklahoma Senate, or federal congressional district
+23
+24
+plan within one (1) year of the approval of this section, or within
+24
+Req. No. 31 Page 20
+
+1
+one hundred twenty (120) days of the release of the Federal
+1
+2
+Decennial Census data in each subsequent redistricting year, the
+2
+3
+following procedure shall be followed:
+3
+4
+1. The Administrator shall create a report to be submitted to
+4
+5
+the Oklahoma Supreme Court that advises the Court of available plans
+5
+6
+and provides enough information for the Court to approve a plan.
+6
+7
+The Court shall then have thirty (30) days to approve a plan;
+7
+8
+2. The Court shall approve a plan that is consistent with the
+8
+9
+criteria and prohibitions listed in subsection D of this section;
+9
+10
+and
+10
+11
+3. If the approval process is not completed by the minimum
+11
+12
+residency requirement deadline for candidates to the state office,
+12
+13
+such requirements shall be suspended and shall not apply for any
+13
+14
+affected election.
+14
+15
+G. 1. The Oklahoma Supreme Court has original and exclusive
+15
+16
+state-court jurisdiction to hear and decide all challenges to the
+16
+17
+Commission’s actions and final plan. The Court’s jurisdiction is
+17
+18
+limited to remedy only the specific violation alleged on the
+18
+19
+specific plan challenged.
+19
+20
+2. Within thirty (30) days following the approval of a plan,
+20
+21
+any aggrieved resident of the state may petition the Oklahoma
+21
+22
+Supreme Court to invalidate that plan. The Court shall consolidate
+22
+23
+all petitions challenging a plan, give the consolidated petitions
+23
+24
+24
+Req. No. 31 Page 21
+
+1
+precedence over other civil proceedings, conduct expedited hearings,
+1
+2
+and enter its judgment promptly.
+2
+3
+3. If the Oklahoma Supreme Court concludes that a plan approved
+3
+4
+by the Commission is invalid, the fallback mechanism in subsection F
+4
+5
+of this section shall be used to create a new plan. If the Court
+5
+6
+finds a violation in a plan produced under the fallback mechanism,
+6
+7
+the Court’s remedy shall be constrained by the criteria in
+7
+8
+subsection D of this section.
+8
+9
+4. The Commission has standing in all legal proceedings
+9
+10
+concerning its actions and has sole authority to determine whether
+10
+11
+it will be represented by the Attorney General or by legal counsel
+11
+12
+selected and employed by the Commission.
+12
+13
+5. Communications made in the course of the Commission’s,
+13
+14
+Secretary’s, or Administrator’s work under this article may not be
+14
+15
+shielded from the public on the basis of legislative privilege.
+15
+16
+This provision shall not be construed to abrogate or otherwise
+16
+17
+affect legislative immunity.
+17
+18
+H. Within thirty (30) days after a plan has taken effect and
+18
+19
+all pending legal challenges to the plan and the Commission’s
+19
+20
+actions are concluded, the Commission shall be dissolved, and any
+20
+21
+unexpended monies shall revert to the state’s General Revenue Fund.
+21
+22
+Section 11. Authority of the Legislature
+22
+23
+For purposes of interpreting this article, the people declare
+23
+24
+that the powers granted to the Citizens’ Independent Redistricting
+24
+Req. No. 31 Page 22
+
+1
+Commission herein are legislative functions not subject to the
+1
+2
+control or approval of the Legislature and are exclusively reserved
+2
+3
+to the Commission. The Commission and all of its responsibilities,
+3
+4
+operations, functions, contractors, consultants, and employees are
+4
+5
+not subject to change, transfer, reorganization, or reassignment,
+5
+6
+and shall not be altered or abrogated in any manner whatsoever by
+6
+7
+the Legislature. No other body shall be established by the
+7
+8
+Legislature to perform the functions that are the same or similar to
+8
+9
+those granted to the Commission in this article. This provision
+9
+10
+shall not be construed to limit the people’s power of initiative.
+10
+11
+SECTION 2. The Secretary of State shall refer to the people for
+11
+12
+their approval or rejection, as and in the manner provided by law,
+12
+13
+the repeal of Sections 9A, 10A, 11A, 11B, 11C, 11D, and 11E of
+13
+14
+Article V of the Oklahoma Constitution, effective January 1, 2028.
+14
+15
+SECTION 3. The Ballot Title for the proposed Constitutional
+15
+16
+amendment as set forth in Section 1 of this resolution shall be in
+16
+17
+the following form:
+17
+18
+BALLOT TITLE
+18
+19
+Legislative Referendum No. ____ State Question No. ____
+19
+20
+THE GIST OF THE PROPOSITION IS AS FOLLOWS:
+20
+21
+This measure will amend the Oklahoma Constitution by adding new
+21
+22
+Sections 7, 8, 9, 10 and 11 to Article 3. The measure will
+22
+23
+divide the state into a certain number of Senate and House of
+23
+24
+Representatives districts. The measure will vest the power of
+24
+Req. No. 31 Page 23
+
+1
+redistricting with the Citizens’ Independent Redistricting
+1
+2
+Commission. The measure will require Commissioners to possess
+2
+3
+certain qualifications. The measure will require the
+3
+4
+Administrative Office of the Courts to oversee Commissioner
+4
+5
+applications. The measure will authorize removal of
+5
+6
+Commissioners. The measure will require public notice of
+6
+7
+Citizens’ Independent Redistricting Commission meetings. The
+7
+8
+measure will create the Citizens’ Independent Redistricting
+8
+9
+Commission Revolving Fund. The measure will define powers and
+9
+10
+duties of the Citizens’ Independent Redistricting Commission.
+10
+11
+The measure will grant to the Supreme Court jurisdiction over
+11
+12
+the Citizens’ Independent Redistricting Commission. The measure
+12
+13
+will provide for the dissolution of the Citizens’ Independent
+13
+14
+Redistricting Commission. The measure will authorize the People
+14
+15
+to override the Citizens’ Independent Redistricting Commission.
+15
+16
+The measure repeals Sections 9A, 10A, 11A, 11B, 11C, 11D, and
+16
+17
+11E of Article 5 of the Oklahoma Constitution.
+17
+18
+SHALL THE PROPOSAL BE APPROVED?
+18
+19
+FOR THE PROPOSAL — YES _____________
+19
+20
+AGAINST THE PROPOSAL — NO _____________
+20
+21
+SECTION 4. The President Pro Tempore of the Senate shall,
+21
+22
+immediately after the passage of this order for legislative
+22
+23
+referendum, prepare and file in accordance with Section 3 of Article
+23
+24
+V of the Oklahoma Constitution, one copy of this order for
+24
+Req. No. 31 Page 24
+
+1
+legislative referendum, including the Ballot Title set forth in
+1
+2
+SECTION 3, with the Secretary of State and one copy with the
+2
+3
+Attorney General.
+3
+4
+4
+5
+61-1-31 BLB 12/29/2026 10:57:03 AM
+5
+6
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 31 Page 25

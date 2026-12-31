@@ -1,0 +1,1401 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 204 By: Standridge
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to the Oklahoma Used Tire Recycling
+7
+Act; amending 27A O.S. 2021, Section 2-11-401.2, as
+8
+amended by Section 21, Chapter 282, O.S.L. 2022 (27A
+8
+O.S. Supp. 2026, Section 2-11-401.2), which relates
+9
+to used tire recycling fees; modifying certain fee
+9
+amounts; amending 27A O.S. 2021, Section 2-11-401.4,
+10
+which relates to compensation to facilities;
+10
+modifying certain fee allocation; modifying certain
+11
+compensation amount; updating statutory language;
+11
+updating statutory reference; and providing an
+12
+effective date.
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. AMENDATORY 27A O.S. 2021, Section 2-11-401.2,
+15
+16
+as amended by Section 21, Chapter 282, O.S.L. 2022 (27A O.S. Supp.
+16
+17
+2026, Section 2-11-401.2), is amended to read as follows:
+17
+18
+Section 2-11-401.2. A. 1. Except as otherwise provided by
+18
+19
+this section, the following assessments shall be made for tires for
+19
+20
+use on vehicles:
+20
+21
+a. at the time any tire:
+21
+22
+(1) for an automobile as defined in the Oklahoma Used
+22
+23
+Tire Recycling Act or a tire with a rim diameter
+23
+24
+of less than or equal to nineteen and one-half
+24
+Req. No. 561 Page 1
+
+1
+(19 1/2) inches is sold by a tire dealer, there
+1
+2
+shall be assessed a used tire recycling fee of
+2
+3
+Two Dollars and ninety cents ($2.90) Three
+3
+4
+Dollars and thirty cents ($3.30) per tire,
+4
+5
+(2) for vehicles other than automobiles as defined by
+5
+6
+the Oklahoma Used Tire Recycling Act with a rim
+6
+7
+diameter greater than nineteen and one-half (19
+7
+8
+1/2) inches and a tread width of twelve (12)
+8
+9
+inches or less is sold by a tire dealer, there
+9
+10
+shall be assessed a used tire recycling fee of
+10
+11
+Five Dollars and fifty cents ($5.50) Eight
+11
+12
+Dollars and fifty cents ($8.50) per tire,
+12
+13
+(3) with a rim diameter greater than nineteen and
+13
+14
+one-half (19 1/2) inches and a tread width of
+14
+15
+greater than twelve (12) inches is sold by a tire
+15
+16
+dealer, there shall be assessed a used tire
+16
+17
+recycling fee of Ten Dollars ($10.00) Thirteen
+17
+18
+Dollars ($13.00) per tire, and
+18
+19
+(4) is sold by a tire dealer for use on a motorcycle
+19
+20
+or motor-driven cycle, there shall be assessed a
+20
+21
+used tire recycling fee of One Dollar ($1.00) per
+21
+22
+tire,
+22
+23
+b. at any time an automobile as defined by the Oklahoma
+23
+24
+Used Tire Recycling Act or a motor vehicle with a tire
+24
+Req. No. 561 Page 2
+
+1
+rim diameter of less than or equal to nineteen and
+1
+2
+one-half (19 1/2) inches is first registered in this
+2
+3
+state, there shall be assessed a used tire recycling
+3
+4
+fee of Two Dollars and ninety cents ($2.90) Three
+4
+5
+Dollars and thirty cents ($3.30) per tire, except as
+5
+6
+otherwise provided by subparagraphs e and f of this
+6
+7
+paragraph,
+7
+8
+c. at any time a vehicle other than an automobile as
+8
+9
+defined by the Oklahoma Used Tire Recycling Act with a
+9
+10
+tire rim diameter of greater than nineteen and one-
+10
+11
+half (19 1/2) inches is first registered in this
+11
+12
+state, there shall be assessed a used tire recycling
+12
+13
+fee of Five Dollars and fifty cents ($5.50) Eight
+13
+14
+Dollars and fifty cents ($8.50) per tire, except as
+14
+15
+otherwise provided by subparagraphs e, f and g of this
+15
+16
+paragraph,
+16
+17
+d. at any time a trailer or semitrailer with a tire rim
+17
+18
+diameter of less than or equal to nineteen and one-
+18
+19
+half (19 1/2) inches is first titled in this state,
+19
+20
+there shall be assessed a used tire recycling fee of
+20
+21
+Two Dollars and ninety cents ($2.90) Three Dollars and
+21
+22
+thirty cents ($3.30) per tire,
+22
+23
+e. at any time a motorcycle or motor-driven cycle is
+23
+24
+first registered in this state, there shall be
+24
+Req. No. 561 Page 3
+
+1
+assessed a used tire recycling fee of One Dollar
+1
+2
+($1.00) per tire,
+2
+3
+f. at the time a motor vehicle is first titled in this
+3
+4
+state, to be registered under the provisions of
+4
+5
+Section 1120 of Title 47 of the Oklahoma Statutes,
+5
+6
+there shall be assessed a used tire recycling fee of
+6
+7
+Seven Dollars ($7.00), and
+7
+8
+g. at the time a trailer or semitrailer is first titled
+8
+9
+in this state, to be registered under the provisions
+9
+10
+of Section 1133 of Title 47 of the Oklahoma Statutes,
+10
+11
+there shall be assessed a used tire recycling fee of
+11
+12
+Five Dollars ($5.00).
+12
+13
+2. No fee shall be assessed by a tire dealer for reusable tires
+13
+14
+or retreaded tires for which the tire dealer can document that the
+14
+15
+recycling fee has been previously paid.
+15
+16
+3. All-terrain vehicles and off-road motorcycles registered
+16
+17
+pursuant to the provisions of Section 1132 of Title 47 of the
+17
+18
+Oklahoma Statutes shall be exempt from the provisions of this
+18
+19
+section.
+19
+20
+B. 1. For tires used on implements of husbandry and
+20
+21
+agricultural equipment with a rim diameter of less than or equal to
+21
+22
+nineteen and one-half (19 1/2) inches and that are less than thirty
+22
+23
+(30) inches in total diameter, there shall be assessed a used tire
+23
+24
+recycling fee of Two Dollars and ninety cents ($2.90) per tire.
+24
+Req. No. 561 Page 4
+
+1
+2. For tires used on implements of husbandry and agricultural
+1
+2
+equipment with a rim diameter of greater than nineteen and one-half
+2
+3
+(19 1/2) inches and that are less than thirty (30) inches in total
+3
+4
+diameter, there shall be assessed a used tire recycling fee of Five
+4
+5
+Dollars and fifty cents ($5.50) per tire.
+5
+6
+3. For tires used on implements of husbandry and agricultural
+6
+7
+equipment that are greater than thirty (30) inches in total diameter
+7
+8
+and less than or equal to forty-four (44) inches in total diameter,
+8
+9
+there shall be assessed a used tire recycling fee of Eight Dollars
+9
+10
+($8.00) per tire. No fee shall be assessed by a tire dealer if the
+10
+11
+customer retains the used agricultural tire for use on a farm or
+11
+12
+ranch. The customer may return the used tire to the tire dealer at
+12
+13
+a later date and shall be assessed the proper fee.
+13
+14
+4. For tires used on implements of husbandry and agricultural
+14
+15
+equipment that are greater than forty-four (44) inches in total
+15
+16
+diameter and less than or equal to seventy-two (72) inches in total
+16
+17
+diameter and not more than thirty (30) inches wide, there shall be
+17
+18
+assessed a used tire recycling fee of Sixteen Dollars ($16.00) per
+18
+19
+tire. No fee shall be assessed by a tire dealer if the customer
+19
+20
+retains the used agricultural tire for use on a farm or ranch. The
+20
+21
+customer may return the used tire to the tire dealer at a later date
+21
+22
+and shall be assessed the proper fee.
+22
+23
+23
+24
+24
+Req. No. 561 Page 5
+
+1
+5. A tire dealer may pay the assessed fee for any used
+1
+2
+agricultural tire in current inventory and include that tire in the
+2
+3
+used tire recycling program.
+3
+4
+C. 1. The tire dealer and licensed operator shall remit such
+4
+5
+fee to the Oklahoma Tax Commission in the same manner as provided by
+5
+6
+Section 1365 of Title 68 of the Oklahoma Statutes.
+6
+7
+2. Except as otherwise provided by this section, the tire
+7
+8
+dealer shall remit to the Tax Commission ninety-seven and three-
+8
+9
+quarters percent (97.75%) of the fee due pursuant to this section at
+9
+10
+the time of filing any report as required by the Tax Commission.
+10
+11
+3. Licensed operators shall remit ninety percent (90%) of the
+11
+12
+fee assessed on each vehicle registered.
+12
+13
+4. Failure to remit the fee at the time of filing the returns
+13
+14
+shall cause the fee to become delinquent. If the fee becomes
+14
+15
+delinquent the tire dealer or licensed operator forfeits any claim
+15
+16
+to the discount authorized by this section and shall remit to the
+16
+17
+Tax Commission one hundred percent (100%) of the amount of the fee
+17
+18
+due plus any penalty due.
+18
+19
+D. If the fee imposed or levied by subsection A of this
+19
+20
+section, or any part of such amount, is not paid before the fee
+20
+21
+becomes delinquent, there shall be collected on the total delinquent
+21
+22
+fee interest at the rate of one and one-quarter percent (1 1/4%) per
+22
+23
+month from the date of the delinquency until paid.
+23
+24
+24
+Req. No. 561 Page 6
+
+1
+E. If any fee due under subsection A of this section, or any
+1
+2
+part thereof, is not paid within fifteen (15) days after the fee
+2
+3
+becomes delinquent, a penalty of ten percent (10%) on the total
+3
+4
+amount of fee due and delinquent shall be added and paid.
+4
+5
+F. All penalties or interest imposed by this section shall be
+5
+6
+recoverable by the Tax Commission as a part of the fee imposed and
+6
+7
+all penalties and interest shall be apportioned the same as the fee
+7
+8
+on which the penalties or interest are collected.
+8
+9
+SECTION 2. AMENDATORY 27A O.S. 2021, Section 2-11-401.4,
+9
+10
+is amended to read as follows:
+10
+11
+Section 2-11-401.4. A. Compensation to used tire facilities
+11
+12
+and tire-derived fuel or TDF facilities pursuant to this section
+12
+13
+shall be limited to facilities located in Oklahoma. Compensation
+13
+14
+for used tire activities pursuant to this section shall be limited
+14
+15
+to used tires from Oklahoma. A used tire recycling facility or
+15
+16
+tire-derived fuel or TDF facility may transport and deliver used
+16
+17
+tires collected from Oklahoma to an out-of-state used tire recycling
+17
+18
+facility or TDF facility but shall not be eligible for compensation
+18
+19
+from the Used Tire Recycling Indemnity Fund for those used tires.
+19
+20
+To be eligible, applicants for compensation shall be in compliance
+20
+21
+with the Oklahoma Used Tire Recycling Act.
+21
+22
+B. The monies accruing annually to the Used Tire Recycling
+22
+23
+Indemnity Fund shall be allocated first to the Department of
+23
+24
+Environmental Quality Revolving Fund, to be used for implementing
+24
+Req. No. 561 Page 7
+
+1
+applicable requirements related to the control of mobile and area
+1
+2
+sources of air emissions, for monitoring and modeling the impacts on
+2
+3
+Oklahoma of air pollution from other states, for implementing and
+3
+4
+enforcing other applicable air pollution control requirements or for
+4
+5
+other environmental programs or projects. The amount of money
+5
+6
+allocated for this purpose shall be twenty-four and one-tenth
+6
+7
+percent (24.1%) of the funds produced by the first two-dollar-and-
+7
+8
+ninety-cent per tire fee assessed pursuant to division (1) of
+8
+9
+subparagraph a of paragraph 1 of subsection A of Section 2-11-401.2
+9
+10
+of this title and subparagraph b of paragraph 1 of subsection A of
+10
+11
+Section 2-11-401.2 of this title. The portion of either fee in
+11
+12
+excess of Two Dollars and ninety cents ($2.90) per tire shall not be
+12
+13
+included in the calculation of the amount allocated pursuant to this
+13
+14
+subsection; provided, in no event shall the amount allocated
+14
+15
+annually exceed the 3-year three-year average of the total fiscal
+15
+16
+year amounts allocated calculated in the three most recent fiscal
+16
+17
+years 2015, 2016 and 2017 and any amount in excess of the 3-year
+17
+18
+three-year average shall be placed to the credit of the General
+18
+19
+Revenue Fund. After this allocation is deducted, the balance of the
+19
+20
+monies shall be allocated as follows:
+20
+21
+1. Two and one-fourth percent (2.25%), not to exceed Twenty
+21
+22
+Thousand Dollars ($20,000.00) per month, to the Oklahoma Tax
+22
+23
+Commission and five and three-fourths percent (5.75%), not to exceed
+23
+24
+Fifty Thousand Dollars ($50,000.00) per month, to the Department of
+24
+Req. No. 561 Page 8
+
+1
+Environmental Quality for the purpose of administering the
+1
+2
+requirements of the Oklahoma Used Tire Recycling Act; provided, in
+2
+3
+no event shall either of the amounts allocated annually pursuant to
+3
+4
+this paragraph exceed the 3-year three-year average of the total
+4
+5
+fiscal year amounts allocated calculated in the three most recent
+5
+6
+fiscal years 2015, 2016 and 2017 and any amount in excess of the 3-
+6
+7
+year three-year average shall be placed to the credit of the Used
+7
+8
+Tire Recycling Indemnity Fund; and
+8
+9
+2. An amount not to exceed Fifty Thousand Dollars ($50,000.00)
+9
+10
+per audit to the State Auditor and Inspector for the purpose of
+10
+11
+conducting audits of the Oklahoma Used Tire Recycling Program
+11
+12
+pursuant to Section 2-11-401.6 of this title.
+12
+13
+C. After the allocations under subsection B of this section are
+13
+14
+made, the balance of monies in the Fund fund shall be available for
+14
+15
+compensation pursuant to the provisions of the Oklahoma Used Tire
+15
+16
+Recycling Act as follows:
+16
+17
+1. Compensation to used tire facilities for used tire
+17
+18
+processing, at the rate of Fifty-four Dollars ($54.00) per ton of
+18
+19
+processed tire material. For compensation the following conditions
+19
+20
+shall apply:
+20
+21
+a. facilities that process used tires by altering the
+21
+22
+form of the used tires but do not produce tire-derived
+22
+23
+product shall not receive compensation until the
+23
+24
+facility documents the sale and movement of the
+24
+Req. No. 561 Page 9
+
+1
+processed used tire material off-site to a third
+1
+2
+party,
+2
+3
+b. facilities shall report and certify used tire
+3
+4
+processing activity in terms of weight. The facility
+4
+5
+shall by sworn affidavit provide to the Department
+5
+6
+sufficient information to verify that the facility has
+6
+7
+processed used tires and sold processed used tires for
+7
+8
+actual recycling or reuse in accordance with the
+8
+9
+purposes of the Oklahoma Used Tire Recycling Act, and
+9
+10
+c. to be eligible for compensation, a facility shall not
+10
+11
+have accumulated more processed material than the
+11
+12
+amount for which the facility has provided financial
+12
+13
+assurance under its solid waste permit or the amount
+13
+14
+accumulated from three (3) years of operation,
+14
+15
+whichever is less;
+15
+16
+2. a. Compensation to used tire recycling facilities or TDF
+16
+17
+facilities at the rate of Fifty-three Dollars ($53.00)
+17
+18
+Eighty-nine Dollars ($89.00) per ton of whole used
+18
+19
+tires for the collection and transportation of used
+19
+20
+tires from Oklahoma tire dealers, automotive
+20
+21
+dismantlers and parts recyclers, solid waste landfill
+21
+22
+sites, and dumps certified by the Department priority
+22
+23
+cleanup list, and delivering the tires to a used tire
+23
+24
+recycling facility or TDF facility. The collection
+24
+Req. No. 561 Page 10
+
+1
+and transportation of used tires shall be provided by
+1
+2
+the used tire recycling facility or TDF facility at no
+2
+3
+additional cost to the tire dealer or automotive
+3
+4
+dismantler and parts recycler or to the Fund fund.
+4
+5
+The used tire recycling facility or TDF facility shall
+5
+6
+collect from any location at which there are at least
+6
+7
+three hundred used tires.
+7
+8
+b. Compensation under this paragraph shall not be payable
+8
+9
+until the used tires have been actually processed
+9
+10
+according to the solid waste permit for the facility
+10
+11
+or actually used for energy or fuel recovery. A TDF
+11
+12
+facility that collects and transports whole used tires
+12
+13
+shall be eligible for compensation under this
+13
+14
+paragraph only for those whole used tires consumed by
+14
+15
+that facility.
+15
+16
+c. No tire dealer shall charge any customer any
+16
+17
+additional fee for the management, recycling, or
+17
+18
+disposal of any used tire upon which the used tire
+18
+19
+recycling fee has been remitted to the Tax Commission.
+19
+20
+For customers who choose not to leave a used tire upon
+20
+21
+which the used tire recycling fee has been remitted to
+21
+22
+the Tax Commission, the tire dealer shall issue a
+22
+23
+receipt which entitles the customer to deliver the
+23
+24
+used tire to the dealer at a later date.
+24
+Req. No. 561 Page 11
+
+1
+d. To be eligible for compensation pursuant to this
+1
+2
+paragraph, the used tire recycling facility or TDF
+2
+3
+facility shall:
+3
+4
+(1) demonstrate to the satisfaction of the Department
+4
+5
+that the facility is regularly engaged in the
+5
+6
+collection, transportation and delivery of used
+6
+7
+tires to a used tire recycling facility or to a
+7
+8
+TDF facility, on a statewide basis, and from each
+8
+9
+county of the state,
+9
+10
+(2) provide documentation to the Department, signed
+10
+11
+by a dealer at the time of collection, which
+11
+12
+certifies remittance of appropriate fees to the
+12
+13
+Oklahoma Tax Commission as a participating tire
+13
+14
+dealer pursuant to the provisions of the Oklahoma
+14
+15
+Used Tire Recycling Act, and
+15
+16
+(3) annually demonstrate that at least three to six
+16
+17
+percent (3-6%) of the tires were collected from
+17
+18
+tire dumps or landfills on the Department
+18
+19
+priority cleanup list or community-wide cleanup
+19
+20
+events approved by the Department. The
+20
+21
+Department is authorized to determine
+21
+22
+periodically the applicable percentage within the
+22
+23
+specified range set forth in this division based
+23
+24
+24
+Req. No. 561 Page 12
+
+1
+on the number of tires remaining in illegal dumps
+1
+2
+and available funding.
+2
+3
+e. In lieu of proof of remitted tire recycling fees, the
+3
+4
+used tire recycling facility or TDF facility shall
+4
+5
+accept proof of purchase of a salvage vehicle
+5
+6
+registered in Oklahoma by an automotive dismantler and
+6
+7
+parts recycler, licensed pursuant to the Automotive
+7
+8
+Dismantlers and Parts Recycler Act, for the collection
+8
+9
+and transportation of up to five used tires per
+9
+10
+salvage vehicle purchased on or after January 1, 1996;
+10
+11
+3. a. Compensation to a unit of local or county government
+11
+12
+that submits to the Department for approval a plan for
+12
+13
+the use of baled used tires in an engineering project.
+13
+14
+Compensation shall be at the rate of fifty cents
+14
+15
+($0.50) per tire.
+15
+16
+b. The plan shall be approved by the Department before
+16
+17
+construction of the project begins.
+17
+18
+c. Any unit of local or county government baling used
+18
+19
+tires shall not accumulate more than fifty used tire
+19
+20
+bales prior to beginning construction of an approved
+20
+21
+project.
+21
+22
+d. Used tires baled pursuant to this paragraph cannot be
+22
+23
+obtained from tire manufacturers, retailers,
+23
+24
+24
+Req. No. 561 Page 13
+
+1
+wholesalers, retreaders, or automotive dismantlers and
+1
+2
+parts recyclers.
+2
+3
+e. Any unit of local or county government authorized to
+3
+4
+receive reimbursement for the use of baled used tires
+4
+5
+in an engineering project shall report and certify
+5
+6
+whole used tires by number. The governmental unit
+6
+7
+shall by sworn affidavit provide sufficient
+7
+8
+information to the Department to verify that the unit
+8
+9
+has utilized the tires in accordance with the purposes
+9
+10
+of the Oklahoma Used Tire Recycling Act; and
+10
+11
+4. If the Fund fund contains insufficient funds in any month to
+11
+12
+satisfy the eligible reimbursements under this subsection, the
+12
+13
+Department shall determine the apportionment of payments to be made
+13
+14
+among the qualified applicants under this subsection according to
+14
+15
+the percentage of used tires processed, collected and transported,
+15
+16
+or utilized.
+16
+17
+D. 1. After the allocations under subsections B and C of this
+17
+18
+section are made, any remaining monies in the Fund fund shall be
+18
+19
+available for TDF facilities and used tire recycling facilities that
+19
+20
+produce tire-derived product for compensation at the rate of Twenty-
+20
+21
+nine Dollars ($29.00) per ton of processed or used tires utilized
+21
+22
+for energy or fuel recovery or the production of tire-derived
+22
+23
+product.
+23
+24
+24
+Req. No. 561 Page 14
+
+1
+2. The production of tire-derived product shall be considered a
+1
+2
+compensable event separate from and in addition to any compensation
+2
+3
+for used tire processing under subsection C of this section.
+3
+4
+3. TDF facilities and used tire recycling facilities authorized
+4
+5
+to receive reimbursement under this subsection shall report and
+5
+6
+certify tire material used by weight.
+6
+7
+4. The facilities shall by sworn affidavit provide to the
+7
+8
+Department sufficient information to verify that the facility has
+8
+9
+used the tires in accordance with the purposes of the Oklahoma Used
+9
+10
+Tire Recycling Act.
+10
+11
+5. If the Fund fund contains insufficient funds in any month to
+11
+12
+satisfy the eligible reimbursements under this subsection, the
+12
+13
+Department shall determine the apportionment of payments to be made
+13
+14
+among the qualified applicants according to the percentage of used
+14
+15
+tires intended for energy or fuel recovery or the production of
+15
+16
+tire-derived product.
+16
+17
+E. 1. After the allocations under subsections B, C and D of
+17
+18
+this section are made, any remaining monies in the Fund fund shall
+18
+19
+be available for capital investment reimbursement to used tire
+19
+20
+facilities and TDF facilities for the purchase of equipment
+20
+21
+necessary to utilize used tires. Only equipment purchased on or
+21
+22
+after January 1, 1995, shall be eligible. The facilities are
+22
+23
+eligible for compensation at a rate of Twenty Dollars ($20.00) per
+23
+24
+ton of used tires used. Total reimbursement shall not exceed one
+24
+Req. No. 561 Page 15
+
+1
+hundred percent (100%) of the capital investment in eligible
+1
+2
+equipment. The facilities may apply for compensation monthly to the
+2
+3
+Department of Environmental Quality and shall supply any information
+3
+4
+required by the Department.
+4
+5
+2. If the Fund fund contains insufficient funds in any month to
+5
+6
+satisfy the eligible reimbursements under this subsection, the
+6
+7
+Department shall determine the apportionment of payments to be made
+7
+8
+among the qualified applicants.
+8
+9
+F. Subject to subsection G of this section, after the
+9
+10
+allocations under subsections B, C, D and E of this section are
+10
+11
+made, any remaining monies in the Fund fund, excluding monies
+11
+12
+collected pursuant to paragraphs 3 and 4 of subsection B of Section
+12
+13
+2-11-401.2 of this title, shall be disbursed as follows:
+13
+14
+1. Additional compensation to used tire recycling facilities or
+14
+15
+TDF facilities for the remediation of dumps certified by the
+15
+16
+Department and delivering the tires to a used tire recycling
+16
+17
+facility or a TDF facility. The Department shall determine
+17
+18
+additional compensation made to qualified applicants under this
+18
+19
+subsection based on cleanup feasibility of the dump. The
+19
+20
+Environmental Quality Board shall promulgate rules establishing unit
+20
+21
+costs for compensation based on the remediation feasibility of the
+21
+22
+tire dumps. The Department may solicit bids for the remediation of
+22
+23
+tire dumps if no used tire recycling facilities or TDF facilities
+23
+24
+agree to remediate a priority tire dump authorized by the Department
+24
+Req. No. 561 Page 16
+
+1
+or if the Department determines the qualified applicant has not
+1
+2
+remediated the tires in the tire dump to meet reference conditions
+2
+3
+of comparable property in the immediate area; and
+3
+4
+2. Reimbursement to the Department of Environmental Quality for
+4
+5
+necessary costs associated with remediation or other necessary
+5
+6
+actions at sites at which used tires or other wastes incidental to
+6
+7
+the used tires present a threat to human health or environment, or
+7
+8
+for projects to increase market demand for products made from
+8
+9
+Oklahoma used tires. The Solid Waste Management Advisory Council
+9
+10
+shall recommend and the Environmental Quality Board shall adopt
+10
+11
+rules governing the types of market development projects that may
+11
+12
+qualify for reimbursement. To the extent possible, the rules shall
+12
+13
+favor and the Department shall prioritize projects with the greatest
+13
+14
+potential to benefit schools, communities and local governments.
+14
+15
+Upon its receipt of documentation from the Department showing
+15
+16
+expenditures relating to the remediation of such sites or market
+16
+17
+development projects, the Tax Commission shall reimburse the
+17
+18
+Department for its documented expenditures.
+18
+19
+G. Accrued funding for the purposes specified in subsection F
+19
+20
+of this section shall not exceed Five Hundred Thousand Dollars
+20
+21
+($500,000.00). Once Five Hundred Thousand Dollars ($500,000.00) is
+21
+22
+reached, any additional funds shall be distributed as additional
+22
+23
+compensation under paragraph 1 of subsection C of this section.
+23
+24
+24
+Req. No. 561 Page 17
+
+1
+H. 1. Used tire recycling facilities and TDF facilities that
+1
+2
+collect, transport and process tires used on implements of husbandry
+2
+3
+and agricultural equipment that are greater than thirty (30) inches
+3
+4
+in total diameter and less than or equal to forty-four (44) inches
+4
+5
+in total diameter shall be eligible for compensation at a rate of
+5
+6
+Eight Dollars ($8.00) per tire.
+6
+7
+a. Collection, transportation and processing of tires
+7
+8
+under this paragraph shall be considered a compensable
+8
+9
+event separate from and in addition to any
+9
+10
+compensation under subsection C of this section.
+10
+11
+b. Used tire recycling facilities and TDF facilities
+11
+12
+authorized to receive reimbursement under this
+12
+13
+paragraph shall report and certify the number of tires
+13
+14
+collected and transported.
+14
+15
+2. Used tire recycling facilities and TDF facilities that
+15
+16
+collect, transport and process tires used on implements of husbandry
+16
+17
+and agricultural equipment that are greater than forty-four (44)
+17
+18
+inches in total diameter and less than or equal to seventy-two (72)
+18
+19
+inches in total diameter and not more than thirty (30) inches wide,
+19
+20
+shall be eligible for compensation at the rate of Sixteen Dollars
+20
+21
+($16.00) per tire.
+21
+22
+a. Collection, transportation and processing of tires
+22
+23
+under this paragraph shall be considered a compensable
+23
+24
+24
+Req. No. 561 Page 18
+
+1
+event separate from and in addition to any
+1
+2
+compensation under subsection C of this section.
+2
+3
+b. Used tire recycling facilities and TDF facilities
+3
+4
+authorized to receive reimbursement under this
+4
+5
+paragraph shall report and certify the number of tires
+5
+6
+collected and transported.
+6
+7
+I. Used tire recycling facilities, TDF facilities, or persons,
+7
+8
+corporations or other legal entities authorized by the provisions of
+8
+9
+the Oklahoma Used Tire Recycling Act to receive reimbursement shall
+9
+10
+demonstrate that the facilities or legal entities have successfully
+10
+11
+complied with the requirements of the Oklahoma Used Tire Recycling
+11
+12
+Act through the filing of appropriate applications, reports, and
+12
+13
+other documentation that may be required by the Tax Commission and
+13
+14
+the Department.
+14
+15
+SECTION 3. This act shall become effective November 1, 2027.
+15
+16
+16
+17
+61-1-561 CK 12/30/2026 2:30:05 PM
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 561 Page 19

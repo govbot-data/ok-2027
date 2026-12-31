@@ -1,0 +1,443 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 244 By: Coleman
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to economic development; creating the
+7
+Oklahoma Small Town Opportunity Act; providing short
+8
+title; requiring the Oklahoma Department of Commerce
+8
+to accept applications for designation of Small Town
+9
+Opportunity Zones; requiring the Department to
+9
+prescribe certain form; creating deadline for
+10
+application approval; providing period of
+10
+designation; prescribing conditions for approval of
+11
+application; requiring submission of application upon
+11
+adoption of ordinance or resolution; allowing
+12
+deferment of certain taxable income; prescribing
+12
+period of deferment; providing exemption for certain
+13
+deferred income; providing exemption on certain gains
+13
+from investments in qualifying project or investment;
+14
+requiring the Department to accept applications for
+14
+qualifying project or investment; prescribing
+15
+qualifications; prescribing deadline for approval of
+15
+application; providing annual limitation on the value
+16
+of approved projects or investments; requiring the
+16
+Department to notify the Oklahoma Tax Commission of
+17
+qualifying projects or investments; requiring
+17
+submission of certain information; requiring the
+18
+Department to electronically submit report utilizing
+18
+certain centralized system; requiring promulgation of
+19
+rules; providing for noncodification; providing for
+19
+codification; providing an effective date; and
+20
+declaring an emergency.
+20
+21
+21
+22
+22
+23
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+23
+24
+24
+Req. No. 844 Page 1
+
+1
+SECTION 1. NEW LAW A new section of law not to be
+1
+2
+codified in the Oklahoma Statutes reads as follows:
+2
+3
+This act shall be known and may be cited as the “Oklahoma Small
+3
+4
+Town Opportunity Act”.
+4
+5
+SECTION 2. NEW LAW A new section of law to be codified
+5
+6
+in the Oklahoma Statutes as Section 2358.8A of Title 68, unless
+6
+7
+there is created a duplication in numbering, reads as follows:
+7
+8
+A. Upon the effective date of this act, the Oklahoma Department
+8
+9
+of Commerce shall accept applications, on a form prescribed by the
+9
+10
+Department, from cities and towns for tracts to be designated as
+10
+11
+Small Town Opportunity Zones. The Department shall approve all
+11
+12
+qualifying applications on or before December 31, 2027. All zones
+12
+13
+designated by the Department pursuant to this section shall be
+13
+14
+effective January 1, 2028, through December 31, 2037.
+14
+15
+B. To qualify, applicants shall meet the following conditions:
+15
+16
+1. The tract for which the application is submitted is a low-
+16
+17
+income community, as that term is defined pursuant to 26 U.S.C.,
+17
+18
+Section 1400Z-1;
+18
+19
+2. The tract for which the application is submitted is not
+19
+20
+designated as a qualified opportunity zone, as that term is defined
+20
+21
+pursuant to 26 U.S.C., Section 1400Z-1, for the period beginning
+21
+22
+January 1, 2027;
+22
+23
+23
+24
+24
+Req. No. 844 Page 2
+
+1
+3. The city or town has a population of less than five thousand
+1
+2
+(5,000) persons, according to the most recent Federal Decennial
+2
+3
+Census; and
+3
+4
+4. The city or town is not located within a metropolitan area.
+4
+5
+C. Applications shall be submitted to the Department upon
+5
+6
+adoption of an ordinance or resolution by the governing body of a
+6
+7
+city or town.
+7
+8
+SECTION 3. NEW LAW A new section of law to be codified
+8
+9
+in the Oklahoma Statutes as Section 2358.8B of Title 68, unless
+9
+10
+there is created a duplication in numbering, reads as follows:
+10
+11
+A. For tax year 2028 and subsequent tax years, a taxpayer shall
+11
+12
+be allowed a deferment of Oklahoma taxable income and Oklahoma
+12
+13
+adjusted gross income that is invested in a qualifying project or
+13
+14
+investment. The deferment shall continue for the period that the
+14
+15
+income remains invested in the qualifying project or investment, not
+15
+16
+to exceed ten (10) tax years.
+16
+17
+B. If the income deferred pursuant to subsection A of this
+17
+18
+section remains invested in the qualifying project or investment for
+18
+19
+at least five (5) years from the date of investment, thirty percent
+19
+20
+(30%) of the deferred income shall be exempt from the tax imposed
+20
+21
+pursuant to Section 2355 of Title 68 of the Oklahoma Statutes.
+21
+22
+C. Any gains resulting from the sale of investments in a
+22
+23
+qualifying project or investment shall be exempt from the tax
+23
+24
+imposed pursuant to Section 2355 of Title 68 of the Oklahoma
+24
+Req. No. 844 Page 3
+
+1
+Statutes if the sale occurs at least ten (10) years from the date of
+1
+2
+the initial investment.
+2
+3
+D. The Oklahoma Department of Commerce shall accept
+3
+4
+applications for qualifying projects or investments, on a form
+4
+5
+prescribed by the Department. Subject to the limitations provided
+5
+6
+in subsection E of this section, each qualifying application shall
+6
+7
+be approved and designated a qualifying project or investment if the
+7
+8
+following conditions are met:
+8
+9
+1. The investment or project is located in a Small Town
+9
+10
+Opportunity Zone, as designated pursuant to Section 2 of this act;
+10
+11
+2. The investment or project cost exceeds Fifty Thousand
+11
+12
+Dollars ($50,000.00); and
+12
+13
+3. The investment or project is related to:
+13
+14
+a. the rehabilitation of a vacant commercial building or
+14
+15
+a commercial building in a historic preservation area,
+15
+16
+as the term is defined in Section 853 of Title 62 of
+16
+17
+the Oklahoma Statutes,
+17
+18
+b. a new business or the expansion of an existing
+18
+19
+business; provided, a business as described by 26
+19
+20
+U.S.C., Section 144(c)(6)(B) shall not be considered a
+20
+21
+qualifying investment or project,
+21
+22
+c. the purchase of a business that would otherwise close,
+22
+23
+as determined by the Department; provided, a business
+23
+24
+as described by 26 U.S.C., Section 144(c)(6)(B) shall
+24
+Req. No. 844 Page 4
+
+1
+not be considered a qualifying investment or project,
+1
+2
+or
+2
+3
+d. the development of housing or lodging.
+3
+4
+E. The Department shall review all applications and make a
+4
+5
+qualifying determination within two (2) months of submission of the
+5
+6
+application. No more than Five Million Dollars ($5,000,000.00) in
+6
+7
+qualifying project costs or investments shall be approved in a
+7
+8
+calendar year. Applications denied pursuant to the limitation
+8
+9
+provided in this subsection may be approved in subsequent calendar
+9
+10
+years. The Department shall notify the Oklahoma Tax Commission of
+10
+11
+all qualifying projects or investments.
+11
+12
+F. Any taxpayer provided a deferment or exemption pursuant to
+12
+13
+this section shall annually provide information to the Department as
+13
+14
+follows:
+14
+15
+1. The number of jobs created as a result of the qualifying
+15
+16
+project or investment and the status of each job as of the date of
+16
+17
+submission of the report;
+17
+18
+2. The wages of each job created; and
+18
+19
+3. Any ancillary economic benefits as may be required by the
+19
+20
+Department.
+20
+21
+G. The Department shall electronically submit an annual report
+21
+22
+aggregating the information provided pursuant to subsection F of
+22
+23
+this section utilizing the centralized filing system provided for in
+23
+24
+Section 600 of Title 75 of the Oklahoma Statutes.
+24
+Req. No. 844 Page 5
+
+1
+H. The Department of Commerce shall promulgate rules to
+1
+2
+effectuate the provisions of this act.
+2
+3
+SECTION 4. This act shall become effective July 1, 2027.
+3
+4
+SECTION 5. It being immediately necessary for the preservation
+4
+5
+of the public peace, health or safety, an emergency is hereby
+5
+6
+declared to exist, by reason whereof this act shall take effect and
+6
+7
+be in full force from and after its passage and approval.
+7
+8
+8
+9
+61-1-844 QD 12/31/2026 2:41:56 AM
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 844 Page 6

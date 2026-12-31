@@ -1,0 +1,141 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 169 By: Dossett
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to the state Medicaid program;
+7
+amending Section 5, Chapter 132, O.S.L. 2024 (63 O.S.
+8
+Supp. 2026, Section 5029.1), which relates to
+8
+Medicaid reimbursement for accredited birthing
+9
+centers; providing for coverage of midwifery services
+9
+in home settings; directing promulgation of rules;
+10
+updating statutory reference; and providing an
+10
+effective date.
+11
+11
+12
+12
+13
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+13
+14
+SECTION 1. AMENDATORY Section 5, Chapter 132, O.S.L.
+14
+15
+2024 (63 O.S. Supp. 2026, Section 5029.1), is amended to read as
+15
+16
+follows:
+16
+17
+Section 5029.1. A. As used in this section, “birthing center”
+17
+18
+has the same meaning as provided by Section 1-701 of Title 63 of the
+18
+19
+Oklahoma Statutes this title.
+19
+20
+B. The Oklahoma Health Care Authority shall seek federal
+20
+21
+approval to allow a:
+21
+22
+1. A birthing center that is not licensed by the state but has
+22
+23
+been accredited as a freestanding birth center by the Commission for
+23
+24
+24
+Req. No. 611 Page 1
+
+1
+the Accreditation of Birth Centers to receive reimbursement under
+1
+2
+the state Medicaid program for services provided; and
+2
+3
+2. Coverage and reimbursement for midwifery services provided
+3
+4
+in a home setting by a Certified Nurse-Midwife (APRN-CNM), a
+4
+5
+Certified Midwife (CM), or a Certified Professional Midwife (CPM).
+5
+6
+C. The Oklahoma Health Care Authority Board shall promulgate
+6
+7
+rules as necessary to implement the provisions of this section.
+7
+8
+SECTION 2. This act shall become effective November 1, 2027.
+8
+9
+9
+10
+61-1-611 DC 12/30/2026 11:08:27 AM
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 611 Page 2

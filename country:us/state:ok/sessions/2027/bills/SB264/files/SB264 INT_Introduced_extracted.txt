@@ -1,0 +1,727 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 264 By: Rader
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to tax procedure; amending 68 O.S.
+7
+2021, Section 205.2, as amended by Section 1, Chapter
+8
+277, O.S.L. 2024 (68 O.S. Supp. 2026, Section 205.2),
+8
+which relates to claims for requesting deduction from
+9
+tax refund; modifying definition; authorizing certain
+9
+public authorities and trusts to make claims for
+10
+collection of certain delinquent charges; prohibiting
+10
+claims for certain medical expenses; updating
+11
+statutory language; updating statutory reference; and
+11
+providing an effective date.
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 205.2, as
+15
+16
+amended by Section 1, Chapter 277, O.S.L. 2024 (68 O.S. Supp. 2026,
+16
+17
+Section 205.2), is amended to read as follows:
+17
+18
+Section 205.2. A. For purposes of this section, a “qualified
+18
+19
+entity” shall mean a:
+19
+20
+1. State agency;
+20
+21
+2. Municipal court;
+21
+22
+3. District court;
+22
+23
+4. Public housing authority operating pursuant to Section 1062
+23
+24
+of Title 63 of the Oklahoma Statutes;
+24
+Req. No. 969 Page 1
+
+1
+5. District attorney seeking to collect unpaid court-ordered
+1
+2
+monetary obligations; or
+2
+3
+6. The designee Municipal public authority or public trust
+3
+4
+created pursuant to Section 176 of Title 60 of the Oklahoma Statutes
+4
+5
+or other applicable law, the beneficiary of which is a municipality
+5
+6
+of this state; or
+6
+7
+7. Designee of an entity described in paragraphs 1 through 5 6
+7
+8
+of this subsection.
+8
+9
+B. A qualified entity seeking to collect a debt, unpaid
+9
+10
+municipal or district court fines and costs or final judgment of at
+10
+11
+least Fifty Dollars ($50.00) from an individual who has filed a
+11
+12
+state income tax return may file a claim with the Oklahoma Tax
+12
+13
+Commission requesting that the amount owed to the qualified entity
+13
+14
+be deducted from any state income tax refund due to that individual.
+14
+15
+In addition to any debt authorized for collection pursuant to this
+15
+16
+section, a qualified entity that is a municipal public authority or
+16
+17
+public trust may file a claim with the Oklahoma Tax Commission
+17
+18
+requesting that the amount owed to the qualified entity for
+18
+19
+delinquent utility charges, including, but not limited to, water,
+19
+20
+sewer, sanitation, and related service fees be deducted from any
+20
+21
+state income tax refund due to that individual, provided that the
+21
+22
+utility charges are at least ninety (90) days delinquent and the
+22
+23
+utility service associated with the delinquent account has been
+23
+24
+lawfully disconnected for nonpayment. A qualified entity that is a
+24
+Req. No. 969 Page 2
+
+1
+municipal public authority or public trust shall not file a claim
+1
+2
+pursuant to this section for any amount owed to the municipal public
+2
+3
+authority or public trust for medical services or medical treatment
+3
+4
+received by an individual. The claim shall be filed electronically
+4
+5
+in a form prescribed by the Tax Commission and shall contain
+5
+6
+information necessary to identify the person owing the debt,
+6
+7
+including the full name and Social Security number of the debtor.
+7
+8
+1. Upon receiving a claim from a qualified entity, the Tax
+8
+9
+Commission shall deduct the claim amount, plus collection expenses
+9
+10
+as provided in this section, from the tax refund due to the debtor
+10
+11
+and transfer the amount to the qualified entity. Provided, the Tax
+11
+12
+Commission need not report available funds of less than Fifty
+12
+13
+Dollars ($50.00).
+13
+14
+2. The qualified entity shall send notice to the debtor by
+14
+15
+regular mail at the last-known address of the debtor as shown by the
+15
+16
+records of the Tax Commission when seeking to collect a debt not
+16
+17
+reduced to final judgment. The qualified entity shall send notice
+17
+18
+to the judgment debtor or defendant by first-class mail at the last-
+18
+19
+known address of the judgment debtor or defendant as shown by the
+19
+20
+records of the Tax Commission when seeking to collect a final
+20
+21
+judgment or unpaid court fines and costs. The Tax Commission shall
+21
+22
+provide in an agreed electronic format to the Department of Human
+22
+23
+Services the amount withheld by the Tax Commission, the home address
+23
+24
+24
+Req. No. 969 Page 3
+
+1
+and the Social Security number of the taxpayer. The notice shall
+1
+2
+state:
+2
+3
+a. that a claim has been filed with the Tax Commission
+3
+4
+for any portion of the tax refund due to the debtor or
+4
+5
+defendant which would satisfy the debt, unpaid court
+5
+6
+fines and costs, or final judgment in full or in part,
+6
+7
+b. the basis for the claim,
+7
+8
+c. that the Tax Commission has deducted an amount from
+8
+9
+the refund and remitted it to such qualified entity,
+9
+10
+d. that the debtor or defendant has the right to contest
+10
+11
+the claim by sending a written request to the
+11
+12
+qualified entity for a hearing to protest the claim,
+12
+13
+and if the debtor or defendant fails to apply for a
+13
+14
+hearing within sixty (60) days after the date of the
+14
+15
+mailing of the notice, the debtor or defendant shall
+15
+16
+be deemed to have waived his or her opportunity to
+16
+17
+contest the claim. Provided, if the claim was filed
+17
+18
+by the Department of Human Services, the notice shall
+18
+19
+state that the debtor must contest the claim by
+19
+20
+sending a written request to the Department within
+20
+21
+thirty (30) days after the date of the mailing of the
+21
+22
+notice, and
+22
+23
+e. that a collection expense of five percent (5%) of the
+23
+24
+gross proceeds owed to the qualified entity has been
+24
+Req. No. 969 Page 4
+
+1
+charged to the debtor or defendant and withheld from
+1
+2
+the refund.
+2
+3
+3. If the qualified entity determines that a refund is due to
+3
+4
+the taxpayer, the qualified entity shall reimburse the amount
+4
+5
+claimed plus the five-percent collection expense to the taxpayer.
+5
+6
+The qualified entity may request reimbursement of the two-percent
+6
+7
+collection expense retained by the Tax Commission. Such request
+7
+8
+must be made within ninety (90) days of reimbursement to the
+8
+9
+taxpayer. If timely requested, the Tax Commission shall make such
+9
+10
+reimbursement to the qualified entity within ninety (90) days of the
+10
+11
+request.
+11
+12
+4. In the case of a joint return, the notice shall state:
+12
+13
+a. the name of any taxpayer named in the return against
+13
+14
+whom no debt, no unpaid court fines and costs, or
+14
+15
+final judgment is claimed,
+15
+16
+b. the fact that a debt, unpaid court fines and costs, or
+16
+17
+final judgment is not claimed against the taxpayer,
+17
+18
+c. the fact that the taxpayer is entitled to receive a
+18
+19
+refund if it is due regardless of the debt, court
+19
+20
+fines and costs, or final judgment asserted against
+20
+21
+the debtor or defendant,
+21
+22
+d. that in order to obtain the refund due, the taxpayer
+22
+23
+must apply, in writing, for a hearing with the
+23
+24
+qualified entity named in the notice within sixty (60)
+24
+Req. No. 969 Page 5
+
+1
+days after the date of the mailing of the notice.
+1
+2
+Provided, if the claim was filed by the Department of
+2
+3
+Human Services, the notice shall state that the
+3
+4
+taxpayer must apply, in writing, for a hearing with
+4
+5
+the Department within thirty (30) days after the date
+5
+6
+of the mailing of the notice, and
+6
+7
+e. if the taxpayer against whom no debt, no unpaid court
+7
+8
+fines and costs, or final judgment is claimed fails to
+8
+9
+apply in writing for a hearing within sixty (60) days
+9
+10
+after the mailing of the notice, the taxpayer shall
+10
+11
+have waived his or her right to a refund. Provided,
+11
+12
+if the claim was filed by the Department of Human
+12
+13
+Services, the notice shall state that if the taxpayer
+13
+14
+fails to apply in writing for a hearing with the
+14
+15
+Department within thirty (30) days after the date of
+15
+16
+the mailing of the notice, the taxpayer shall have
+16
+17
+waived his or her right to a refund.
+17
+18
+C. If the qualified entity asserting the claim receives a
+18
+19
+written request for a hearing from the debtor or taxpayer against
+19
+20
+whom no debt, no court fines and costs, or final judgment is
+20
+21
+claimed, the qualified entity shall grant a hearing according to the
+21
+22
+provisions of the Administrative Procedures Act. It shall be
+22
+23
+determined at the hearing whether the claimed sum is correct or
+23
+24
+whether an adjustment to the claim shall be made. Pending final
+24
+Req. No. 969 Page 6
+
+1
+determination at the hearing of the validity of the debt, unpaid
+1
+2
+court fines and costs, or final judgment asserted by the qualified
+2
+3
+entity, no action shall be taken in furtherance of the collection of
+3
+4
+the debt, unpaid court fines and costs, or final judgment. Appeals
+4
+5
+from actions taken at the hearing shall be in accordance with the
+5
+6
+provisions of the Administrative Procedures Act.
+6
+7
+D. Upon final determination at a hearing, as provided for in
+7
+8
+subsection C of this section, of the amount of the debt, unpaid
+8
+9
+court fines and costs, or final judgment, or upon failure of the
+9
+10
+debtor or taxpayer against whom no debt, no unpaid court fines and
+10
+11
+costs, or final judgment is claimed to request such a hearing, the
+11
+12
+qualified entity shall apply the amount of the claim to the debt
+12
+13
+owed. Any amounts held by the qualified entity in excess of the
+13
+14
+final determination of the debt and collection expense shall be
+14
+15
+refunded by the qualified entity to the taxpayer. However, if the
+15
+16
+tax refund due is inadequate to pay the collection expense and debt,
+16
+17
+unpaid court fines and costs, or final judgment, the balance due the
+17
+18
+qualified entity shall be a continuing debt or final judgment until
+18
+19
+paid in full.
+19
+20
+E. Upon receipt of a claim as provided in subsection A of this
+20
+21
+section, the Tax Commission shall:
+21
+22
+1. Deduct from the refund five percent (5%) of the gross
+22
+23
+proceeds owed to the qualified entity, and distribute it by
+23
+24
+retaining two percent (2%) and transferring three percent (3%) to
+24
+Req. No. 969 Page 7
+
+1
+the qualified entity, as an expense of collection. The two percent
+1
+2
+(2%) retained by the Tax Commission shall be deposited in the
+2
+3
+Oklahoma Tax Commission Fund;
+3
+4
+2. Transfer the amount of the claimed debt, unpaid court fines
+4
+5
+and costs, or final judgment or so much thereof as is available to
+5
+6
+the qualified entity;
+6
+7
+3. Notify the debtor in writing as to how the refund was
+7
+8
+applied; and
+8
+9
+4. Refund to the debtor any balance remaining after deducting
+9
+10
+the collection expense and debt, unpaid court fines and costs, or
+10
+11
+final judgment.
+11
+12
+F. The Tax Commission shall deduct from any state tax refund
+12
+13
+due to a taxpayer the amount of delinquent state tax and penalty and
+13
+14
+interest thereon, which such taxpayer owes pursuant to any state tax
+14
+15
+law prior to payment of such refund.
+15
+16
+G. The Tax Commission shall have first priority over all other
+16
+17
+qualified entities when the Tax Commission is collecting a debt,
+17
+18
+court fines and costs, or final judgment pursuant to the provisions
+18
+19
+of this section. Subsequent to the Tax Commission priority, a claim
+19
+20
+filed by the Department of Human Services for the collection of
+20
+21
+child support and spousal support shall have priority over all other
+21
+22
+claims filed pursuant to this section. Priority in multiple claims
+22
+23
+by other qualified entities pursuant to the provisions of this
+23
+24
+section shall be in the order in time in which the Tax Commission
+24
+Req. No. 969 Page 8
+
+1
+receives the claim from the qualified entities required by the
+1
+2
+provisions of subsection B of this section.
+2
+3
+H. The Tax Commission shall prescribe or approve forms and
+3
+4
+promulgate rules and regulations for implementing the provisions of
+4
+5
+this section.
+5
+6
+I. The information obtained by a qualified entity from the Tax
+6
+7
+Commission pursuant to the provisions of this section shall be used
+7
+8
+only to aid in collection of the debt, unpaid court fines and costs,
+8
+9
+or final judgment owed to the qualified entity. Disclosure of the
+9
+10
+information for any other purpose shall constitute a misdemeanor.
+10
+11
+Any employee of a qualified entity or person convicted of violating
+11
+12
+this provision shall be subject to a fine not exceeding One Thousand
+12
+13
+Dollars ($1,000.00) or imprisonment in the county jail for a term
+13
+14
+not exceeding one (1) year, or both fine and imprisonment and, if
+14
+15
+still employed by the qualified entity, shall be dismissed from
+15
+16
+employment.
+16
+17
+J. The Tax Commission may employ the procedures provided by
+17
+18
+this section in order to collect a debt owed to the Internal Revenue
+18
+19
+Service if the Internal Revenue Service requires such procedure as a
+19
+20
+condition to providing information to the Commission concerning
+20
+21
+federal income tax.
+21
+22
+K. The provisions of this section shall not apply to claims
+22
+23
+filed under the provisions of Section 2906 or Section 5011 of this
+23
+24
+title or Section 28-101 of Title 70 of the Oklahoma Statutes.
+24
+Req. No. 969 Page 9
+
+1
+SECTION 2. This act shall become effective November 1, 2027.
+1
+2
+2
+3
+61-1-969 QD 12/31/2026 3:58:02 AM
+3
+4
+4
+5
+5
+6
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 969 Page 10

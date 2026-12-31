@@ -1,0 +1,212 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 261 By: Dossett
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to income tax; authorizing credit for
+7
+fees paid to complete a firearms safety and training
+8
+course and to apply for a license to carry a firearm;
+8
+requiring successful completion of the course to
+9
+claim certain credit; requiring the taxpayer to
+9
+obtain or renew license to claim certain credit;
+10
+limiting amount of credit; requiring the submission
+10
+of certain documentation; making credit refundable;
+11
+providing for codification; and providing an
+11
+effective date.
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. NEW LAW A new section of law to be codified
+15
+16
+in the Oklahoma Statutes as Section 2357.410 of Title 68, unless
+16
+17
+there is created a duplication in numbering, reads as follows:
+17
+18
+A. For tax year 2028 and subsequent tax years, there shall be
+18
+19
+allowed a credit against the tax imposed pursuant to Section 2355 of
+19
+20
+Title 68 of the Oklahoma Statutes an amount equal to the fees
+20
+21
+required for the taxpayer to:
+21
+22
+1. Successfully complete a firearms safety and training course
+22
+23
+subject to the provisions of Section 1290.14 of Title 21 of the
+23
+24
+Oklahoma Statutes; and
+24
+Req. No. 553 Page 1
+
+1
+2. Apply for an original or to renew a license to carry a
+1
+2
+concealed or unconcealed firearm pursuant to the Oklahoma Self-
+2
+3
+Defense Act; provided, a taxpayer who is ineligible for a license
+3
+4
+pursuant to Section 1290.10 of Title 21 of the Oklahoma Statutes
+4
+5
+shall not be allowed the credit for application fees as provided by
+5
+6
+this paragraph.
+6
+7
+B. The credit authorized by subsection A of this section shall
+7
+8
+be limited as follows:
+8
+9
+1. For fees associated with a safety and training course, no
+9
+10
+more than Seventy-five Dollars ($75.00) annually. The taxpayer
+10
+11
+shall not be required to apply for a license to receive credit for
+11
+12
+successful completion of a safety and training course; and
+12
+13
+2. For fees required to apply for a license or license renewal,
+13
+14
+no more than the minimum statutory fees, including the fees for
+14
+15
+filing an application, background checks, and fingerprints, required
+15
+16
+pursuant to Section 1290.1 et seq. of Title 21 of the Oklahoma
+16
+17
+Statutes.
+17
+18
+C. In order to claim the credit authorized by subsection A of
+18
+19
+this section, a taxpayer shall be required to provide documentation
+19
+20
+as may be determined by the Oklahoma Tax Commission to verify the
+20
+21
+successful completion of the firearms safety and training course,
+21
+22
+the obtainment or renewal of the license, and the amount of fees
+22
+23
+paid.
+23
+24
+24
+Req. No. 553 Page 2
+
+1
+D. If the credit exceeds the tax imposed by Section 2355 of
+1
+2
+Title 68 of the Oklahoma Statutes, the excess amount shall be
+2
+3
+refunded to the taxpayer.
+3
+4
+SECTION 2. This act shall become effective November 1, 2027.
+4
+5
+5
+6
+61-1-553 QD 12/31/2026 3:48:53 AM
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 553 Page 3

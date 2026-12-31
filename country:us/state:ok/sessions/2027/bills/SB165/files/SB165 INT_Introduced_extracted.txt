@@ -1,0 +1,359 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 165 By: Rader
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to food establishments; creating the
+7
+Oklahoma Restaurant Ingredient Disclosure Act;
+8
+providing short title; defining terms; requiring food
+8
+establishments to disclose major food allergens;
+9
+requiring food establishments to file certain
+9
+ingredient list; mandating certain additional
+10
+disclosures and filings; providing certain
+10
+publication requirements and limitations; authorizing
+11
+certain administrative fines; providing certain
+11
+defense; providing certain construction; creating
+12
+certain exception; directing promulgation of rules;
+12
+providing for codification; and providing an
+13
+effective date.
+13
+14
+14
+15
+15
+16
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+16
+17
+SECTION 1. NEW LAW A new section of law to be codified
+17
+18
+in the Oklahoma Statutes as Section 1-1161 of Title 63, unless there
+18
+19
+is created a duplication in numbering, reads as follows:
+19
+20
+A. This section shall be known and may be cited as the
+20
+21
+“Oklahoma Restaurant Ingredient Disclosure Act”.
+21
+22
+B. As used in this section:
+22
+23
+23
+24
+24
+Req. No. 1302 Page 1
+
+1
+1. “Food establishment” means an establishment required to hold
+1
+2
+a food establishment license under Section 1-1118 of Title 63 of the
+2
+3
+Oklahoma Statutes that serves food prepared on the premises;
+3
+4
+2. “Major food allergen” means a major food allergen as defined
+4
+5
+in Section 201(qq) of the Federal Food, Drug, and Cosmetic Act,
+5
+6
+including any allergen later added under federal law;
+6
+7
+3. “Ingredient list” means the common or usual name of each
+7
+8
+ingredient in a menu item. For a component prepared on the
+8
+9
+premises, the list shall name each ingredient individually,
+9
+10
+including each spice and flavoring. For a component purchased from
+10
+11
+a supplier, the list shall include the ingredients stated on the
+11
+12
+supplier’s label or specification sheet and, where the supplier
+12
+13
+declares only “spices”, “flavors”, or “natural flavors”, shall state
+13
+14
+that the component contains undisclosed spices or flavorings;
+14
+15
+4. “Standard menu item” means a food item routinely included on
+15
+16
+a menu or menu board or routinely offered for sale, but does not
+16
+17
+include a daily special, a temporary item offered fewer than sixty
+17
+18
+(60) days in a calendar year, or a customer-requested modification;
+18
+19
+and
+19
+20
+5. “Department” means the State Department of Health and any
+20
+21
+health department designated in writing by the State Commissioner of
+21
+22
+Health to perform duties under this section.
+22
+23
+23
+24
+24
+Req. No. 1302 Page 2
+
+1
+C. 1. Beginning November 1, 2028, each food establishment
+1
+2
+shall identify, for every standard menu item, each major food
+2
+3
+allergen the item contains.
+3
+4
+2. The disclosure shall appear on the menu, or in a digital
+4
+5
+menu accompanied by a printed allergen chart available to any
+5
+6
+customer on request.
+6
+7
+D. 1. Beginning November 1, 2029, each food establishment
+7
+8
+shall file an ingredient list for every standard menu item with the
+8
+9
+State Department of Health at initial licensure and at each annual
+9
+10
+renewal.
+10
+11
+2. A filing shall list ingredients only. Nothing in this
+11
+12
+section shall require disclosure of quantities, proportions, or
+12
+13
+preparation methods.
+13
+14
+3. When a recipe or supplier change alters the ingredients of a
+14
+15
+menu item, the food establishment shall update its filing within
+15
+16
+thirty (30) days.
+16
+17
+4. For daily specials and limited-time items not yet filed, the
+17
+18
+food establishment shall make a written ingredient list available to
+18
+19
+any customer on request.
+19
+20
+5. Upon request, the food establishment shall provide the
+20
+21
+current ingredient list for any menu item in written or electronic
+21
+22
+form.
+22
+23
+23
+24
+24
+Req. No. 1302 Page 3
+
+1
+E. 1. Beginning November 1, 2029, the Department shall publish
+1
+2
+all filings in a public database on a state website, searchable by
+2
+3
+establishment and by ingredient.
+3
+4
+2. The database and any menu disclosure shall state that
+4
+5
+ingredient disclosure does not guarantee a menu item is free from
+5
+6
+cross-contact.
+6
+7
+3. The Department shall publish filings as submitted and shall
+7
+8
+not be liable for the accuracy of information supplied by a food
+8
+9
+establishment.
+9
+10
+4. Supplier specification sheets submitted to support a filing
+10
+11
+shall be confidential and shall not be published. Only the
+11
+12
+resulting ingredient list shall be public.
+12
+13
+F. 1. The Department may assess an administrative fine against
+13
+14
+a food establishment that fails to file or update an ingredient list
+14
+15
+as required by this section, regardless of whether any customer has
+15
+16
+suffered a reaction.
+16
+17
+2. The Department may assess an enhanced fine where a customer
+17
+18
+requested ingredient information, the food establishment provided
+18
+19
+information that omitted an ingredient, and the Department finds
+19
+20
+that the customer suffered an allergic reaction to the omitted
+20
+21
+ingredient.
+21
+22
+3. It shall be a defense that the food establishment reported
+22
+23
+ingredients accurately as stated on a supplier’s label or
+23
+24
+specification sheet.
+24
+Req. No. 1302 Page 4
+
+1
+4. Nothing in this section shall be construed to create or
+1
+2
+limit any private right of action.
+2
+3
+G. This section shall not apply to prepackaged food labeled in
+3
+4
+accordance with federal allergen labeling requirements.
+4
+5
+H. The State Commissioner of Health shall promulgate rules as
+5
+6
+necessary to implement this section.
+6
+7
+SECTION 2. This act shall become effective November 1, 2027.
+7
+8
+8
+9
+61-1-1302 DC 12/30/2026 10:56:19 AM
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1302 Page 5

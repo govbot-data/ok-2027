@@ -1,0 +1,286 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 179 By: Frix
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to park rangers; amending 74 O.S.
+7
+2021, Section 2216, which relates to the duties of
+8
+park rangers; establishing a minimum salary for
+8
+certain periods; requiring certain methodology for
+9
+calculating minimum salary for certain periods;
+9
+providing limitation related to potential reductions
+10
+in pay; updating statutory language; updating
+10
+statutory references; providing an effective date;
+11
+and declaring an emergency.
+11
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. AMENDATORY 74 O.S. 2021, Section 2216, is
+15
+16
+amended to read as follows:
+16
+17
+Section 2216. A. Park Rangers rangers, subject to the policies
+17
+18
+of the Oklahoma Tourism and Recreation Commission, shall:
+18
+19
+1. Obtain a commission as an officer or employee pursuant to
+19
+20
+the certification specified in Section 3311 of Title 70 of the
+20
+21
+Oklahoma Statutes and by the Division of State Parks;
+21
+22
+2. Secure the parks and property of the Oklahoma Tourism and
+22
+23
+Recreation Department and maintain law and order therein;
+23
+24
+24
+Req. No. 440 Page 1
+
+1
+3. Maintain the powers of peace officers except the serving or
+1
+2
+execution of civil process, have in all parts of the state the same
+2
+3
+powers with respect to criminal matters and enforcement of the laws
+3
+4
+relating thereto as sheriffs, highway patrolmen and police officers
+4
+5
+in their respective jurisdictions and possess all immunities and
+5
+6
+matters of defense now available or hereafter made available to
+6
+7
+sheriffs, the highway patrol Oklahoma Highway Patrol, and police
+7
+8
+officers in any suit brought against them resulting from acts done
+8
+9
+in the course of their employment;
+9
+10
+4. Possess law enforcement jurisdiction over state parks,
+10
+11
+including all facilities located therein;
+11
+12
+5. Serve a probationary period of twelve (12) months. The
+12
+13
+Division of State Parks Director may extend the probationary period
+13
+14
+for up to three (3) additional months provided that the employee and
+14
+15
+the Office of Management and Enterprise Services are notified in
+15
+16
+writing as to such action and the reasons therefor. At any time
+16
+17
+during a probationary period the employment of a park ranger may be
+17
+18
+terminated in accordance with Department procedure and at the
+18
+19
+discretion of the Director of State Parks. Retention of the
+19
+20
+employee, after expiration of the probationary period, shall entitle
+20
+21
+the employee to be classified as a permanent employee;
+21
+22
+6. Provide law enforcement protection and enforcement pursuant
+22
+23
+to the terms of interlocal agreements authorized by the Commission
+23
+24
+24
+Req. No. 440 Page 2
+
+1
+with other entities of government or federally recognized tribes in
+1
+2
+the state; and
+2
+3
+7. Remain in the Oklahoma Law Enforcement Retirement System if
+3
+4
+promoted to the Park Manager job family classification series,
+4
+5
+provided they maintain their certification specified in Section 3311
+5
+6
+of Title 70 of the Oklahoma Statutes, perform the requisite training
+6
+7
+required by the Chief Park Ranger, and meet all other requirements,
+7
+8
+policies, and rules of the Department and laws of the state.
+8
+9
+B. Subject to the availability of funding, park rangers
+9
+10
+commissioned as provided in subsection A of this section shall be
+10
+11
+provided a salary as follows:
+11
+12
+1. For the fiscal years beginning on or after July 1, 2027, and
+12
+13
+ending on or prior to June 30, 2029, an amount not to be less than
+13
+14
+ninety percent (90%) of the minimum salary paid to a Trooper of
+14
+15
+equivalent rank for the Oklahoma Highway Patrol Division of the
+15
+16
+Department of Public Safety during the fiscal year ending June 30,
+16
+17
+2025; and
+17
+18
+2. Beginning with the fiscal year beginning on July 1, 2029,
+18
+19
+and in each fiscal year that begins in an odd-numbered calendar year
+19
+20
+thereafter, such salary shall be adjusted to be no less than ninety
+20
+21
+percent (90%) of the minimum salary paid to a Trooper of equivalent
+21
+22
+rank for the Oklahoma Highway Patrol Division of the Department of
+22
+23
+Public Safety during the most recent fiscal year ending in an even-
+23
+24
+24
+Req. No. 440 Page 3
+
+1
+numbered calendar year; provided, no adjustment shall be made that
+1
+2
+would result in the reduction of an applicable salary amount.
+2
+3
+SECTION 2. This act shall become effective July 1, 2027.
+3
+4
+SECTION 3. It being immediately necessary for the preservation
+4
+5
+of the public peace, health or safety, an emergency is hereby
+5
+6
+declared to exist, by reason whereof this act shall take effect and
+6
+7
+be in full force from and after its passage and approval.
+7
+8
+8
+9
+61-1-440 BRC 12/30/2026 11:59:53 AM
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 440 Page 4

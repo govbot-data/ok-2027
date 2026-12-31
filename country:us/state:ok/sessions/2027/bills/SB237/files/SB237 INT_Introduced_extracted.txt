@@ -1,0 +1,1110 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 237 By: Daniels
+3
+4
+4
+5
+5
+6
+6
+7
+AS INTRODUCED
+7
+8
+An Act relating to incentive rebates; amending 68
+8
+O.S. 2021, Sections 3632, as last amended by Section
+9
+1, Chapter 341, O.S.L. 2025, 3633, as last amended by
+9
+Section 229, Chapter 445, O.S.L. 2026, 3634, and
+10
+3635, as last amended by Section 159, Chapter 452,
+10
+O.S.L. 2024 (68 O.S. Supp. 2026, Sections 3632, 3633,
+11
+and 3635), which relate to the Filmed in Oklahoma Act
+11
+of 2021; modifying definitions; defining term;
+12
+expanding rebate program to include live theatrical
+12
+production; providing exception to minimum
+13
+expenditure requirement; providing additional
+13
+incentive amount for certain productions; updating
+14
+statutory language; updating statutory references;
+14
+providing an effective date; and declaring an
+15
+emergency.
+15
+16
+16
+17
+17
+18
+18
+19
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+19
+20
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 3632, as
+20
+21
+last amended by Section 1, Chapter 341, O.S.L. 2025 (68 O.S. Supp.
+21
+22
+2026, Section 3632), is amended to read as follows:
+22
+23
+Section 3632. As used in the Filmed in Oklahoma Act of 2021:
+23
+24
+24
+Req. No. 45 Page 1
+
+1
+1. “Above-the-line personnel” means producers, principal cast,
+1
+2
+screenwriters, and directors who work on production of films or
+2
+3
+television series. The qualifying salary of above-the-line
+3
+4
+personnel may be included as crew, as defined in paragraph 3 of this
+4
+5
+section, if the salaries are paid to loan-out corporations and
+5
+6
+limited liability companies registered to do business in this state
+6
+7
+or the salaries are paid to Oklahoma-based above-the-line personnel.
+7
+8
+The qualifying salary of above-the-line personnel shall not comprise
+8
+9
+more than twenty-five percent (25%) of total expenditures as defined
+9
+10
+in paragraph 5 of this section. For purposes of this paragraph,
+10
+11
+“Oklahoma-based” means a company or individual with an Oklahoma
+11
+12
+income tax requirement;
+12
+13
+2. “Apprentice” means a person who works for a skilled or
+13
+14
+qualified person in order to learn a trade or profession for an
+14
+15
+agreed-upon period of time. An apprentice may work in any of the
+15
+16
+trades recognized by the Oklahoma Department of Commerce as
+16
+17
+necessary for a film production. An apprentice shall be required to
+17
+18
+complete safety training appropriate for the duties to be performed
+18
+19
+in connection with a qualified project and also to complete a course
+19
+20
+related to and with the objective of preventing workplace
+20
+21
+misbehavior, such as bullying and sexual harassment;
+21
+22
+3. “Crew” means, for live theatrical production projects, any
+22
+23
+person who works for technical crews, including rigging, lighting
+23
+24
+and audio technicians, stagehands, wardrobe personnel, and talent,
+24
+Req. No. 45 Page 2
+
+1
+and, for film and eligible television series projects, any person
+1
+2
+who works on preproduction, principal photography and post-
+2
+3
+production, with the exception of above-the-line personnel;
+3
+4
+4. “Eligible television series” means a project if either
+4
+5
+seventy-five percent (75%) of the series season is filmed within the
+5
+6
+state or, for an episodic television pilot;
+6
+7
+5. “Expenditure” or “production cost” includes, but is not
+7
+8
+limited to:
+8
+9
+a. wages or salaries of persons who are residents of this
+9
+10
+state or who are enrolled as full-time students at a
+10
+11
+college or university located in the state offering an
+11
+12
+undergraduate degree program or an Oklahoma Department
+12
+13
+of Career Tech Certification Program and Technology
+13
+14
+Education certification program or who are on active
+14
+15
+military duty and stationed in Oklahoma or involved in
+15
+16
+a restorative workforce program and who have earned
+16
+17
+income from working on a film in this state including
+17
+18
+payments to personal services corporations with
+18
+19
+respect to the services of qualified performing
+19
+20
+artists, pursuant to the provisions of the Internal
+20
+21
+Revenue Code of 1986, as amended, 26 U.S.C., Section
+21
+22
+62(a)(2),
+22
+23
+b. the cost of construction and operations, wardrobe,
+23
+24
+accessories and related services,
+24
+Req. No. 45 Page 3
+
+1
+c. the cost of photography, sound synchronization,
+1
+2
+lighting and related services,
+2
+3
+d. the cost of editing and related services,
+3
+4
+e. rental of live theater facilities, facilities, and
+4
+5
+equipment,
+5
+6
+f. other direct costs of producing a film and live
+6
+7
+theatrical production, and
+7
+8
+g. the wages and salaries of persons who are defined and
+8
+9
+registered as an Oklahoma Expatriate by the Oklahoma
+9
+10
+Film and Music Office, and
+10
+11
+h. lodging, housing, and per diem expenses for traveling
+11
+12
+cast, crew, and creative teams during the rehearsal
+12
+13
+and technical period of a live theatrical production;
+13
+14
+6. “Film” means a professional single media, multimedia program
+14
+15
+or feature, which is not child sexual abuse material as defined in
+15
+16
+subsection A of Section 1024.1 of Title 21 of the Oklahoma Statutes
+16
+17
+or material that is obscene material as defined in paragraph 1 2 of
+17
+18
+subsection B C of Section 1024.1 of Title 21 of the Oklahoma
+18
+19
+Statutes including, but not limited to, animation, commercials,
+19
+20
+documentaries, feature films, game shows, pilots, reality
+20
+21
+television, scripted television, talk shows, national advertising
+21
+22
+messages that are broadcast on a national affiliate or cable
+22
+23
+network, fixed on film or digital video, which can be viewed or
+23
+24
+reproduced and which is exhibited in theaters, licensed for
+24
+Req. No. 45 Page 4
+
+1
+exhibition by individual television stations, groups of stations,
+1
+2
+networks, cable television stations or other means or licensed for
+2
+3
+home viewing markets. The term shall also include filming for
+3
+4
+interactive and video gaming including, but not limited to, green
+4
+5
+screen, motion capture and similar production techniques;
+5
+6
+7. “Live audience episodic television” means episodic
+6
+7
+television filmed in front of a live audience intended for broadcast
+7
+8
+on network television, cable and streaming platforms. The audience
+8
+9
+should consist of a minimum of fifty (50) people;
+9
+10
+8. “Live theatrical production” means a live stage
+10
+11
+presentation, including, but not limited to, plays, musicals, and
+11
+12
+touring stage productions, that is rehearsed, built, or technically
+12
+13
+staged within this state prior to its initial public performance or
+13
+14
+the launch of its national or regional tour;
+14
+15
+9. “Loan-out corporation” or “loan-out company” means a
+15
+16
+corporation or limited liability company actively registered with
+16
+17
+the Oklahoma Secretary of State to do business in this state as a
+17
+18
+foreign or domestic entity used by above-the-line personnel and crew
+18
+19
+to report payments received from the production as Oklahoma earnings
+19
+20
+for the personnel or crew member;
+20
+21
+9. 10. “Multi-film deal” means a project in which a production
+21
+22
+company films at least seventy-five percent (75%) of main crew
+22
+23
+principal photography for three (3) or more films in this state
+23
+24
+24
+Req. No. 45 Page 5
+
+1
+within three (3) years or where the third film starts main crew
+1
+2
+principal photography within the three-year period;
+2
+3
+10. 11. “Nonresident crew member” means a person who is not an
+3
+4
+Oklahoma resident, hired for a qualifying production project
+4
+5
+occurring within the state and who is subject to the payment of
+5
+6
+Oklahoma employment taxes;
+6
+7
+11. 12. “Production company” means a person, producer or
+7
+8
+company who produces live theatrical productions or film for
+8
+9
+exhibition in theaters, on television or elsewhere;
+9
+10
+12. 13. “Qualified production expenditure amount” means an
+10
+11
+expenditure defined pursuant to paragraph 5 of this section; and
+11
+12
+13. 14. “Qualified soundstage facility” means a state-certified
+12
+13
+industry standard soundstage facility having not less than seven
+13
+14
+thousand five hundred (7,500) square feet of combined soundstage
+14
+15
+space and with a total state rental cost to the production company
+15
+16
+equal to at least three percent (3%) of the qualifying Oklahoma
+16
+17
+expenditures with respect to a production.
+17
+18
+SECTION 2. AMENDATORY 68 O.S. 2021, Section 3633, as
+18
+19
+last amended by Section 229, Chapter 445, O.S.L. 2026 (68 O.S. Supp.
+19
+20
+2026, Section 3633), is amended to read as follows:
+20
+21
+Section 3633. A. There is hereby created an incentive rebate
+21
+22
+program for certain film projects and, eligible television series,
+22
+23
+and, on or after the effective date of this act, live theatrical
+23
+24
+production projects filmed or produced in Oklahoma who this state
+24
+Req. No. 45 Page 6
+
+1
+that meet the requirements of this act Sections 3631 through 3642 of
+1
+2
+this title.
+2
+3
+B. The rebate program shall be administered by the Oklahoma
+3
+4
+Department of Commerce and the Oklahoma Tax Commission.
+4
+5
+C. By October 1 of each year, the Oklahoma Department of
+5
+6
+Commerce shall, utilizing the centralized filing system provided for
+6
+7
+in Section 378 of this act 600 of Title 75 of the Oklahoma Statutes,
+7
+8
+electronically submit an annual report to the Speaker of the House
+8
+9
+of Representatives, the President Pro Tempore of the Senate, the
+9
+10
+Chair of the Appropriations and Budget Committee of the House of
+10
+11
+Representatives, the Chair of the Appropriations Committee of the
+11
+12
+Senate, and the Executive Director of the Legislative Office of
+12
+13
+Fiscal Transparency detailing the program and incentive rebate
+13
+14
+payments.
+14
+15
+D. The Oklahoma Department of Commerce and the Oklahoma Tax
+15
+16
+Commission may promulgate rules to implement the provisions of this
+16
+17
+act Sections 3631 through 3642 of this title.
+17
+18
+E. To be eligible for a rebate payment a production company
+18
+19
+shall:
+19
+20
+1. Submit an application and documentation to the Oklahoma
+20
+21
+Department of Commerce as required by the Department;
+21
+22
+2. Have filed any Oklahoma tax returns and tax documents
+22
+23
+required by law;
+23
+24
+24
+Req. No. 45 Page 7
+
+1
+3. Provide evidence that all Oklahoma crew and local vendors
+1
+2
+have been paid and that there are no pending liens against the
+2
+3
+production company in this state;
+3
+4
+4. Provide evidence of financing for production prior to the
+4
+5
+commencement of principal photography;
+5
+6
+5. Provide evidence of a certificate of general liability
+6
+7
+insurance with a minimum coverage of One Million Dollars
+7
+8
+($1,000,000.00) and a workers’ compensation policy in compliance
+8
+9
+with law, which shall include coverage of employer’s liability;
+9
+10
+6. Provide evidence, as required by the Department, that the
+10
+11
+projects pursuant to this act Sections 3631 through 3642 of this
+11
+12
+title are completed; and
+12
+13
+7. The production company, or its payroll service provider,
+13
+14
+shall withhold Oklahoma income tax at the highest percentage rate
+14
+15
+found in the withholding statutes, on all payments to loan-out
+15
+16
+companies for services performed in Oklahoma. The amounts so
+16
+17
+withheld shall be allocated to the loan-out company’s employees
+17
+18
+based on the payments made to the loan-out company’s employees for
+18
+19
+services performed in Oklahoma. The loan-out company employees
+19
+20
+performing services in Oklahoma shall be considered taxable and the
+20
+21
+loan-out company shall be subject to income taxation in the taxable
+21
+22
+year in which the loan-out company’s employees perform services in
+22
+23
+Oklahoma.
+23
+24
+24
+Req. No. 45 Page 8
+
+1
+F. A production company shall not be eligible to receive both a
+1
+2
+rebate payment pursuant to the provisions of this act Sections 3631
+2
+3
+through 3642 of this title and an exemption from sales tax pursuant
+3
+4
+to the provisions of paragraph 23 of Section 1357 of Title 68 of the
+4
+5
+Oklahoma Statutes this title. If a production company has received
+5
+6
+the exemption from sales taxes and submits a claim for rebate
+6
+7
+pursuant to the provisions of this act Sections 3631 through 3642 of
+7
+8
+this title, the company shall be required to fully repay the amount
+8
+9
+of the exemption to the Tax Commission. A claim for a rebate shall
+9
+10
+include documentation from the Tax Commission that repayment has
+10
+11
+been made as required in this subsection or shall include an
+11
+12
+affidavit from the production company that the company has not
+12
+13
+received an exemption from sales tax pursuant to the provisions of
+13
+14
+paragraph 23 of Section 1357 of Title 68 of the Oklahoma Statutes
+14
+15
+this title.
+15
+16
+G. The Oklahoma Department of Commerce shall approve or
+16
+17
+disapprove all claims for rebate and shall notify the Tax Commission
+17
+18
+subject to the limitations set forth in Section 4 of this act 3634
+18
+19
+of this title. Upon notification of approval from the Department,
+19
+20
+the Commission shall issue payment for all approved claims from
+20
+21
+funds held in the Filmed in Oklahoma Program Revolving Fund created
+21
+22
+pursuant to Section 9 of this act 3639 of this title and subject to
+22
+23
+the limitations set forth in Section 4 of this act 3634 of this
+23
+24
+title. If the amount of approved claims exceeds the balance of the
+24
+Req. No. 45 Page 9
+
+1
+revolving fund, payments shall be made in the order the claims are
+1
+2
+approved by the Department. If an approved claim is not paid in
+2
+3
+whole, the unpaid claim or unpaid portion of the claim shall be paid
+3
+4
+upon the availability of funds.
+4
+5
+SECTION 3. AMENDATORY 68 O.S. 2021, Section 3634, is
+5
+6
+amended to read as follows:
+6
+7
+Section 3634. A. The total amount of rebate payments
+7
+8
+conditionally pre-qualified by the Oklahoma Department of Commerce
+8
+9
+each fiscal year with respect to any of the incentives authorized
+9
+10
+pursuant to this act Sections 3631 through 3642 of this title shall
+10
+11
+not exceed Thirty Million Dollars ($30,000,000.00) for fiscal years
+11
+12
+2022 through 2027, and Thirty-three Million Dollars ($33,000,000.00)
+12
+13
+for fiscal years 2028 through 2031. Projects not conditionally pre-
+13
+14
+qualified for rebate payments due to the limitations provided in
+14
+15
+this section may be conditionally pre-qualified by the Department in
+15
+16
+subsequent fiscal years.
+16
+17
+B. The amount of rebate payments conditionally pre-qualified by
+17
+18
+the Oklahoma Department of Commerce each fiscal year with respect to
+18
+19
+any of the incentives authorized pursuant to this act Sections 3631
+19
+20
+through 3642 of this title shall not exceed:
+20
+21
+1. Seven Million Five Hundred Thousand Dollars ($7,500,000.00)
+21
+22
+for production projects with total expenditures of less than Seven
+22
+23
+Million Five Hundred Thousand Dollars ($7,500,000.00); and
+23
+24
+24
+Req. No. 45 Page 10
+
+1
+2. Twenty-two Million Five Hundred Thousand Dollars
+1
+2
+($22,500,000.00) for production projects with total expenditures of
+2
+3
+Seven Million Five Hundred Thousand Dollars ($7,500,000.00) or more;
+3
+4
+and
+4
+5
+3. For fiscal years 2028 through 2031, Three Million Dollars
+5
+6
+($3,000,000.00) for live theatrical production projects.
+6
+7
+C. A production project, not including live theatrical
+7
+8
+production projects, shall have total expenditures of Fifty Thousand
+8
+9
+Dollars ($50,000.00) or more to be eligible for the rebate payments
+9
+10
+provided in this act Sections 3631 through 3642 of this title.
+10
+11
+D. In any fiscal year if the amount of rebate payments
+11
+12
+conditionally pre-qualified by the Oklahoma Department of Commerce
+12
+13
+are less than the limitations provided in this section, the excess
+13
+14
+rebate payments not utilized shall be added to subsequent fiscal
+14
+15
+year’s limitation.
+15
+16
+SECTION 4. AMENDATORY 68 O.S. 2021, Section 3635, as
+16
+17
+last amended by Section 159, Chapter 452, O.S.L. 2024 (68 O.S. Supp.
+17
+18
+2026, Section 3635), is amended to read as follows:
+18
+19
+Section 3635. A. Subject to the final approval of the
+19
+20
+eligibility application by the Oklahoma Department of Commerce, a
+20
+21
+requirement that the incentive payments made pursuant to the
+21
+22
+provisions of the Filmed in Oklahoma Act of 2021 achieve the maximum
+22
+23
+positive impact for the Oklahoma economy and subject to the Oklahoma
+23
+24
+workforce requirements of Section 3637 of this title, the base
+24
+Req. No. 45 Page 11
+
+1
+incentive amount for a project filmed in this state or a live
+1
+2
+theatrical production project located in this state, not including
+2
+3
+above-the-line personnel, shall be a maximum of thirty percent (30%)
+3
+4
+of the qualified production expenditure amount. An incentive for a
+4
+5
+project filmed in this state or a live theatrical production project
+5
+6
+located in this state for wages paid to nonresident crew, not
+6
+7
+including above-the-line personnel, shall be provided in the amount
+7
+8
+of seven and one-half percent (7.5%) for wages paid before April 1,
+8
+9
+2023, and twenty percent (20%) for wages paid on or after April 1,
+9
+10
+2023.
+10
+11
+B. In addition to the amount authorized by subsection A of this
+11
+12
+section, there may be an additional incentive amount, subject to the
+12
+13
+final approval of the Oklahoma Department of Commerce, in the
+13
+14
+maximum amount of:
+14
+15
+1. Three percent (3%) of the qualified production expenditure
+15
+16
+amount for projects where at least twenty-five percent (25%) of main
+16
+17
+crew principal photography days are filmed on location, excluding
+17
+18
+sound stage production, in any county of this state if the county
+18
+19
+has a population of less than two hundred fifty thousand (250,000)
+19
+20
+persons according to the latest Federal Decennial Census or most
+20
+21
+recent population estimate;
+21
+22
+2. Two percent (2%) of the qualified production expenditure
+22
+23
+amount for projects whose hub location, as determined by the
+23
+24
+Department, is for projects where at least twenty-five percent (25%)
+24
+Req. No. 45 Page 12
+
+1
+of main crew principal photography days are filmed on location,
+1
+2
+excluding sound stage production, in a municipality having a
+2
+3
+population of twenty-five thousand (25,000) or fewer persons
+3
+4
+according to the latest Federal Decennial Census or most recent
+4
+5
+population estimate regardless of the county in which the
+5
+6
+municipality is located or partially located;
+6
+7
+3. On or after the effective date of this act, five percent
+7
+8
+(5%) of the qualified production expenditure amount for live
+8
+9
+theatrical production projects where technical rehearsals are
+9
+10
+located in a municipality having a population of fifty thousand
+10
+11
+(50,000) or fewer persons according to the latest Federal Decennial
+11
+12
+Census or most recent population estimate regardless of the county
+12
+13
+in which the municipality is located or partially located;
+13
+14
+4. Five percent (5%) of the qualified production expenditure
+14
+15
+amount for soundstage expenditures if at least twenty-five percent
+15
+16
+(25%) of main crew principal photography days are filmed at a
+16
+17
+qualified soundstage facility;
+17
+18
+4. 5. For eligible television series as defined in paragraph 4
+18
+19
+of Section 3632 of this title:
+19
+20
+a. two percent (2%) of the qualified production
+20
+21
+expenditure amount for an eligible television episodic
+21
+22
+pilot, and
+22
+23
+23
+24
+24
+Req. No. 45 Page 13
+
+1
+b. five percent (5%) of the qualified production
+1
+2
+expenditure amount if a television series is filmed
+2
+3
+for one or more seasons;
+3
+4
+5. 6. Five percent (5%) of the qualified production expenditure
+4
+5
+amount for an eligible multi-film deal as defined in paragraph 7 10
+5
+6
+of Section 3632 of this title;
+6
+7
+6. 7. On or after July 1, 2023, two percent (2%) of the
+7
+8
+qualified production expenditure amount for the post-production
+8
+9
+expenses of:
+9
+10
+a. music production, recording, mixing, or composition,
+10
+11
+or
+11
+12
+b. licensing of Oklahoma music; and
+12
+13
+7. 8. Three percent (3%) of the qualified production
+13
+14
+expenditure amount based on expenditures paid to Oklahoma vendors
+14
+15
+for post-production expenses with a minimum expenditure of three
+15
+16
+percent (3%) of Oklahoma production expenditures. Post-production
+16
+17
+expenditures include, but are not limited to, the following
+17
+18
+categories:
+18
+19
+a. sound recording or mixing,
+19
+20
+b. color grading,
+20
+21
+c. editorial work,
+21
+22
+d. visual effects,
+22
+23
+e. animation,
+23
+24
+f. deliverables, excluding marketing and advertising,
+24
+Req. No. 45 Page 14
+
+1
+g. editing equipment or editing facility rental,
+1
+2
+h. color grading or digital intermediate processing,
+2
+3
+i. audio post-production processes including Foley artist
+3
+4
+processes or services, and
+4
+5
+j. graphics, including, but not limited to, the GFX
+5
+6
+system.
+6
+7
+C. Notwithstanding any other provisions of this section or the
+7
+8
+provisions of the Filmed in Oklahoma Act of 2021 to the contrary, in
+8
+9
+no case shall the total incentive payments authorized by this
+9
+10
+section exceed thirty percent (30%) of the otherwise qualified
+10
+11
+production expenditure amount. The incentive payment amount
+11
+12
+prescribed by subsection A of this section may be used in any
+12
+13
+combination with the additional incentive amounts authorized by
+13
+14
+subsection B of this section, but the combination of the incentive
+14
+15
+amounts shall not exceed thirty percent (30%).
+15
+16
+SECTION 5. This act shall become effective July 1, 2027.
+16
+17
+SECTION 6. It being immediately necessary for the preservation
+17
+18
+of the public peace, health or safety, an emergency is hereby
+18
+19
+declared to exist, by reason whereof this act shall take effect and
+19
+20
+be in full force from and after its passage and approval.
+20
+21
+21
+22
+61-1-45 QD 12/31/2026 1:20:33 AM
+22
+23
+23
+24
+24
+Req. No. 45 Page 15

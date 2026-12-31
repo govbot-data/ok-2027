@@ -1,0 +1,82 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 185 By: Pugh
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to teachers; amending 70 O.S. 2021,
+6
+Section 13-110, which relates to certified teachers
+7
+of special education; increasing percentage above
+7
+certain wage to be paid special education teachers;
+8
+providing an effective date; and declaring an
+8
+emergency.
+9
+9
+10
+10
+11
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+11
+12
+SECTION 1. AMENDATORY 70 O.S. 2021, Section 13-110, is
+12
+13
+amended to read as follows:
+13
+14
+Section 13-110. Qualified and properly certified teachers of
+14
+15
+special education shall be paid a minimum of five percent (5%) ten
+15
+16
+percent (10%) above the prevailing wage paid teachers of children
+16
+17
+who are nondisabled in the same school district.
+17
+18
+SECTION 2. This act shall become effective July 1, 2027.
+18
+19
+SECTION 3. It being immediately necessary for the preservation
+19
+20
+of the public peace, health, or safety, an emergency is hereby
+20
+21
+declared to exist, by reason whereof this act shall take effect and
+21
+22
+be in full force from and after its passage and approval.
+22
+23
+23
+24
+61-1-870 EB 12/30/2026 12:45:09 PM
+24
+Req. No. 870 Page 1

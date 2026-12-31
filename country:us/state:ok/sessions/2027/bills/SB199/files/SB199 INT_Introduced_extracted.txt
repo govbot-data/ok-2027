@@ -1,0 +1,522 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 199 By: Stanley
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to health insurance; amending 63 O.S.
+6
+2021, Section 7310, which relates to health insurance
+7
+plans; modifying definitions; prohibiting health
+7
+insurance plan from requiring certain prerequisite to
+8
+coverage for certain prescription drug; prohibiting
+8
+health insurance plan from denying or delaying
+9
+coverage for certain prescription drug; requiring
+9
+health insurance plan to remain responsible for
+10
+compliance under certain circumstances; construing
+10
+provisions; updating statutory language; updating
+11
+statutory references; and providing an effective
+11
+date.
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. AMENDATORY 63 O.S. 2021, Section 7310, is
+15
+16
+amended to read as follows:
+16
+17
+Section 7310. A. As used in this section:
+17
+18
+1. “Clinical practice guidelines” means a systematically
+18
+19
+developed statement to assist decision-making by healthcare health
+19
+20
+care providers and patients about appropriate healthcare health care
+20
+21
+or specific clinical circumstances and conditions;
+21
+22
+2. “Health insurance plan” means any individual or group health
+22
+23
+insurance policy, medical service plan, contract, hospital service
+23
+24
+corporation contract, hospital and medical service corporation
+24
+Req. No. 1241 Page 1
+
+1
+contract, fraternal benefit society or health maintenance
+1
+2
+organization, municipal group-funded pool, the Oklahoma Medicaid
+2
+3
+Program and the state health care benefits plan that provides
+3
+4
+medical, surgical or hospital expense coverage. For purposes of
+4
+5
+this section, “health insurance plan” also health insurance plan
+5
+6
+includes any utilization review organization that contracts with a
+6
+7
+health insurance plan provider, and Oklahoma Medicaid Program
+7
+8
+includes services and benefits administered through fee-for-service
+8
+9
+and Medicaid managed care arrangements;
+9
+10
+3. “Medical necessity” means that, under the applicable
+10
+11
+standard of care, a health service or supply is appropriate to
+11
+12
+improve or preserve health, life or function, to slow the
+12
+13
+deterioration of health, life or function or for the early
+13
+14
+screening, prevention, evaluation, diagnosis or treatment of a
+14
+15
+disease, condition, illness or injury;
+15
+16
+4. “Pharmaceutical sample” means a unit of a prescription drug
+16
+17
+that is not intended to be sold and is intended to promote the sale
+17
+18
+of the drug;
+18
+19
+5. “Rare disease or condition” means the same as defined in 21
+19
+20
+U.S.C., Section 360bb;
+20
+21
+6. “Step therapy protocol” means a protocol or program that
+21
+22
+establishes a specific sequence in which prescription drugs for a
+22
+23
+specified medical condition that are medically appropriate for a
+23
+24
+particular patient are covered by a health insurance plan;
+24
+Req. No. 1241 Page 2
+
+1
+5. 7. “Step therapy exception” means a process by which a step
+1
+2
+therapy protocol is overridden in favor of immediate coverage of the
+2
+3
+healthcare health care provider’s selected prescription drug; and
+3
+4
+6. 8. “Utilization review organization” means an entity that
+4
+5
+conducts utilization review, not including a health insurance plan
+5
+6
+provider performing utilization review for the provider’s own health
+6
+7
+insurance plan; and
+7
+8
+7. “Pharmaceutical sample” means a unit of a prescription drug
+8
+9
+that is not intended to be sold and is intended to promote the sale
+9
+10
+of the drug.
+10
+11
+B. For any health insurance plan that is delivered, issued for
+11
+12
+delivery, amended or renewed on or after January 1, 2020, and that
+12
+13
+utilizes a step therapy protocol, a health carrier, health benefit
+13
+14
+plan or utilization review organization shall use recognized,
+14
+15
+evidence-based and peer-reviewed clinical practice guidelines when
+15
+16
+establishing any step therapy protocol, when such guidelines are
+16
+17
+available.
+17
+18
+C. 1. For any health insurance plan that is delivered, issued
+18
+19
+for delivery, amended or renewed on or after January 1, 2020, and
+19
+20
+that restricts coverage of a prescription drug for the treatment of
+20
+21
+any medical condition pursuant to a step therapy protocol, the
+21
+22
+health insurance plan provider shall provide to the prescribing
+22
+23
+healthcare health care provider and patient access to a clear,
+23
+24
+convenient and readily accessible process to request a step therapy
+24
+Req. No. 1241 Page 3
+
+1
+exception. Any health insurance plan provider that utilizes a step
+1
+2
+therapy protocol shall make such process to request a step therapy
+2
+3
+exception accessible on the health insurance plan provider’s
+3
+4
+website.
+4
+5
+2. A health insurance plan shall grant a requested step therapy
+5
+6
+exception if the submitted justification of the prescribing provider
+6
+7
+and supporting clinical documentation, if needed, is completed and
+7
+8
+supports the statement of the provider that:
+8
+9
+a. the required prescription drug is contraindicated or
+9
+10
+will likely cause an adverse reaction or physical or
+10
+11
+mental harm to the patient,
+11
+12
+b. the required prescription drug is expected to be
+12
+13
+ineffective based on the known clinical
+13
+14
+characteristics of the patient and the known
+14
+15
+characteristics of the prescription drug,
+15
+16
+c. the patient has tried the required prescription drug
+16
+17
+while under the patient’s current or a previous health
+17
+18
+insurance plan and such prescription drug was
+18
+19
+discontinued due to lack of efficacy or effectiveness,
+19
+20
+diminished effect or an adverse event,
+20
+21
+d. the required prescription drug is not in the best
+21
+22
+interest of the patient, based on medical necessity,
+22
+23
+or
+23
+24
+24
+Req. No. 1241 Page 4
+
+1
+e. the patient is stable on a prescription drug selected
+1
+2
+by the patient’s healthcare health care provider for
+2
+3
+the medical condition under consideration while on the
+3
+4
+patient’s current or a previous health insurance plan.
+4
+5
+3. A health insurance plan provider shall permit a patient to
+5
+6
+appeal any decision rendered on a request for a step therapy
+6
+7
+exception.
+7
+8
+D. A health insurance plan provider shall respond to a request
+8
+9
+for a step therapy exception, or any appeal therefor, within
+9
+10
+seventy-two (72) hours of receipt of the request or appeal. If a
+10
+11
+patient’s prescribing healthcare health care provider indicates that
+11
+12
+exigent circumstances exist, the health insurance plan provider
+12
+13
+shall respond to such a request or appeal within twenty-four (24)
+13
+14
+hours of receipt of the request or appeal. If the health insurance
+14
+15
+plan provider fails to respond within the required time, the step
+15
+16
+therapy exception or appeal shall be deemed granted. Upon granting
+16
+17
+a step therapy exception, the health insurance plan provider shall
+17
+18
+authorize coverage for and dispensation of the prescription drug
+18
+19
+prescribed by the patient’s healthcare health care provider.
+19
+20
+E. Notwithstanding any other provision of this section, a
+20
+21
+health insurance plan shall not require a patient diagnosed with a
+21
+22
+rare disease or condition to use, attempt treatment with, or
+22
+23
+demonstrate failure of a prescription drug that is not approved by
+23
+24
+the United States Food and Drug Administration (FDA) for such rare
+24
+Req. No. 1241 Page 5
+
+1
+disease or condition as a prerequisite to coverage whether imposed
+1
+2
+by step therapy protocol, preferred drug list, formulary tier, prior
+2
+3
+authorization protocol, or other utilization management requirement
+3
+4
+for a prescription drug that:
+4
+5
+1. The FDA has approved for treatment of such rare disease or
+5
+6
+condition;
+6
+7
+2. Has been designated as a drug for such rare disease or
+7
+8
+condition pursuant to 21 U.S.C., Section 360bb; and
+8
+9
+3. Has been determined by the patient’s prescribing health care
+9
+10
+provider to be medically necessary for treatment of the patient’s
+10
+11
+rare disease or condition.
+11
+12
+F. A health insurance plan shall not deny or delay coverage for
+12
+13
+a prescription drug provided for in subsection E of this section
+13
+14
+solely because the patient has not used, attempted treatment with,
+14
+15
+or demonstrated failure of a prescription drug that is not approved
+15
+16
+by the FDA for treatment of the patient’s rare disease or condition.
+16
+17
+G. A health insurance plan shall remain responsible for
+17
+18
+compliance with the provisions of subsections E and F of this
+18
+19
+section when utilization management is performed on such health
+19
+20
+insurance plan’s behalf by a pharmacy benefits manager, utilization
+20
+21
+review organization, or other contractor.
+21
+22
+H. Nothing in subsection E or F of this section shall be
+22
+23
+construed to prohibit a step therapy protocol requiring the prior
+23
+24
+use of another prescription drug approved by the FDA for treatment
+24
+Req. No. 1241 Page 6
+
+1
+of the same rare disease or condition, provided that such step
+1
+2
+therapy protocol otherwise complies with the provisions of this
+2
+3
+section.
+3
+4
+I. This section shall not be construed to prevent a healthcare
+4
+5
+health care provider from prescribing a prescription drug that is
+5
+6
+determined to be medically appropriate.
+6
+7
+F. J. Nothing in this section shall be construed to authorize
+7
+8
+the use of a pharmaceutical sample for the sole purpose of meeting
+8
+9
+the requirements for a step therapy exception.
+9
+10
+G. K. Nothing in this section shall be construed to prevent the
+10
+11
+substitution of a drug in accordance with current statutes and
+11
+12
+regulations of this state.
+12
+13
+H. L. The Oklahoma Insurance Department and the Oklahoma Health
+13
+14
+Care Authority shall adopt rules necessary to implement and
+14
+15
+administer this act prior to January 1, 2020 section.
+15
+16
+SECTION 2. This act shall become effective November 1, 2027.
+16
+17
+17
+18
+61-1-1241 CAD 12/30/2026 1:44:41 PM
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1241 Page 7

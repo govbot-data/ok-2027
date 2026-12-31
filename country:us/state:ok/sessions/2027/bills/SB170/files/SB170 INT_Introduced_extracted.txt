@@ -1,0 +1,216 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 170 By: Nice
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to criminal convictions; authorizing
+7
+the Pardon and Parole Board to establish a Conviction
+8
+Integrity Review Unit; stating purpose; requiring
+8
+certain employees for unit; authorizing death
+9
+sentence inmates to submit certain petition;
+9
+providing authority of unit; requiring the Pardon and
+10
+Parole Board to electronically submit certain
+10
+findings and recommendations; providing for
+11
+codification; and providing an effective date.
+11
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. NEW LAW A new section of law to be codified
+15
+16
+in the Oklahoma Statutes as Section 1089.8 of Title 22, unless there
+16
+17
+is created a duplication in numbering, reads as follows:
+17
+18
+A. The Pardon and Parole Board is hereby authorized to
+18
+19
+establish a Conviction Integrity Review Unit for purposes of
+19
+20
+reviewing convictions of inmates who have received death sentences.
+20
+21
+B. The Pardon and Parole Board shall employ and establish the
+21
+22
+duties and compensation of an attorney, who shall be licensed to
+22
+23
+practice law in this state and who shall have experience in criminal
+23
+24
+cases. The Pardon and Parole Board shall employ and establish the
+24
+Req. No. 1195 Page 1
+
+1
+duties and compensation of an investigator, who shall be certified
+1
+2
+by the Council on Law Enforcement Education and Training. The
+2
+3
+attorney and investigator hired by the Board shall not be a current
+3
+4
+employee of the Office of the Attorney General or the office of any
+4
+5
+district attorney in this state.
+5
+6
+C. Any inmate who has received a sentence of death in this
+6
+7
+state shall be authorized to submit a petition to the Conviction
+7
+8
+Integrity Review Unit requesting the review of his or her
+8
+9
+conviction. The Pardon and Parole Board shall determine the manner
+9
+10
+and form of the petition requesting review.
+10
+11
+D. The Conviction Integrity Review Unit may review any capital
+11
+12
+murder conviction that occurred within this state if:
+12
+13
+1. The inmate received a sentence of death;
+13
+14
+2. The inmate has presented in his or her petition for review,
+14
+15
+a plausible claim of actual innocence of the crime that is:
+15
+16
+a. supported by information or evidence not previously
+16
+17
+presented, and
+17
+18
+b. capable of being investigated and resolved; and
+18
+19
+3. The direct appeal of the inmate has become final, a mandate
+19
+20
+has been issued, and there is no pending litigation relating to the
+20
+21
+conviction.
+21
+22
+E. The Conviction Integrity Review Unit may initiate an
+22
+23
+investigation to determine whether an inmate was convicted of an
+23
+24
+offense that he or she did not commit.
+24
+Req. No. 1195 Page 2
+
+1
+F. Upon completion of an investigation by the Conviction
+1
+2
+Integrity Review Unit, the unit shall present its findings and
+2
+3
+recommendations to the Pardon and Parole Board. The Board shall
+3
+4
+electronically submit copies of its findings and recommendations to
+4
+5
+the Attorney General, the office of the district attorney that
+5
+6
+prosecuted the criminal case, the attorney who represented the
+6
+7
+inmate in the criminal case, and the inmate.
+7
+8
+SECTION 2. This act shall become effective November 1, 2027.
+8
+9
+9
+10
+61-1-1195 BLB 12/30/2026 11:18:30 AM
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1195 Page 3

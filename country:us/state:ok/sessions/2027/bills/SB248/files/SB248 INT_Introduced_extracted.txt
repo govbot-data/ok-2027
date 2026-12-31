@@ -1,0 +1,1323 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 248 By: Hines
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to veterans; creating the Oklahoma
+7
+Veterans Investment Act; providing short title;
+8
+requiring the Oklahoma Lottery Commission to
+8
+establish certain lottery game; providing for
+9
+transfer of net proceeds; requiring proceeds to
+9
+supplement certain services for veterans; creating
+10
+the Oklahoma Veterans Assistance Lottery Fund;
+10
+providing sources of fund; providing for expenditures
+11
+from fund; requiring electronic submission of certain
+11
+report utilizing centralized filing system; requiring
+12
+report be made available on the website of the
+12
+Oklahoma Department of Veterans Affairs; authorizing
+13
+the Commission and the Department to promulgate
+13
+rules; amending 3A O.S. 2021, Section 713, as last
+14
+amended by Section 1, Chapter 62, O.S.L. 2026 (3A
+14
+O.S. Supp. 2026, Section 713), which relates to the
+15
+Oklahoma Education Lottery Act; providing exception
+15
+to the use of net proceeds; updating statutory
+16
+language; updating statutory references; providing
+16
+for noncodification; providing for codification; and
+17
+providing an effective date.
+17
+18
+18
+19
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+19
+20
+SECTION 1. NEW LAW A new section of law not to be
+20
+21
+codified in the Oklahoma Statutes reads as follows:
+21
+22
+This act shall be known and may be cited as the “Oklahoma
+22
+23
+Veterans Investment Act”.
+23
+24
+24
+Req. No. 1120 Page 1
+
+1
+SECTION 2. NEW LAW A new section of law to be codified
+1
+2
+in the Oklahoma Statutes as Section 736 of Title 3A, unless there is
+2
+3
+created a duplication in numbering, reads as follows:
+3
+4
+A. No later than July 1, 2028, the Oklahoma Lottery Commission
+4
+5
+shall establish and continuously operate, to the extent practicable,
+5
+6
+at least one instant ticket lottery game designated as the “Oklahoma
+6
+7
+Veterans Victory” game, or another designation determined by the
+7
+8
+Commission.
+8
+9
+B. Twenty percent (20%) of the net proceeds from the game
+9
+10
+established in subsection A of this section shall be transferred to
+10
+11
+the Oklahoma Veterans Assistance Lottery Fund created pursuant to
+11
+12
+Section 3 of this act. The remainder of the net proceeds shall be
+12
+13
+deposited pursuant to subsection C of Section 713 of Title 3A of the
+13
+14
+Oklahoma Statutes.
+14
+15
+C. The monies transferred to the Oklahoma Veterans Assistance
+15
+16
+Lottery Fund pursuant to subsection B of this section shall be used
+16
+17
+to supplement and not supplant existing appropriations for services
+17
+18
+for veterans.
+18
+19
+SECTION 3. NEW LAW A new section of law to be codified
+19
+20
+in the Oklahoma Statutes as Section 65.2 of Title 72, unless there
+20
+21
+is created a duplication in numbering, reads as follows:
+21
+22
+A. There is hereby created in the State Treasury a revolving
+22
+23
+fund to be designated the “Oklahoma Veterans Assistance Lottery
+23
+24
+Fund”. The fund shall be a continuing fund, not subject to fiscal
+24
+Req. No. 1120 Page 2
+
+1
+year limitations, and shall consist of all monies received by the
+1
+2
+Oklahoma Department of Veterans Affairs from the transfer of net
+2
+3
+proceeds pursuant to Section 2 of this act and any state-
+3
+4
+appropriated funds, federal funds, donations, grants, contributions,
+4
+5
+and gifts from any public or private source designated for deposit
+5
+6
+in the fund.
+6
+7
+B. All monies accruing to the credit of the Oklahoma Veterans
+7
+8
+Assistance Lottery Fund are hereby appropriated and may be budgeted
+8
+9
+and expended by the Department for the following purposes:
+9
+10
+1. Emergency financial assistance for veterans and surviving
+10
+11
+spouses;
+11
+12
+2. Transitional and permanent supportive housing programs;
+12
+13
+3. Homeless veteran prevention initiatives;
+13
+14
+4. Behavioral health, mental health, and substance abuse
+14
+15
+treatment services;
+15
+16
+5. Suicide prevention programs;
+16
+17
+6. Claims assistance and benefits counseling;
+17
+18
+7. Employment and workforce training initiatives;
+18
+19
+8. Transportation assistance for medical appointments and
+19
+20
+benefit-related travel;
+20
+21
+9. Family caregiver support services;
+21
+22
+10. Rural veteran outreach programs;
+22
+23
+11. Veterans treatment courts; and
+23
+24
+24
+Req. No. 1120 Page 3
+
+1
+12. Competitive grants awarded to qualified nonprofit
+1
+2
+organizations, tribal governments, counties, municipalities, and
+2
+3
+veterans service organizations serving veterans of this state.
+3
+4
+C. On or before each January 1 following the initial deposit of
+4
+5
+monies into the Oklahoma Veterans Assistance Lottery Fund, the
+5
+6
+Department shall, utilizing the centralized filing system provided
+6
+7
+for in Section 600 of Title 75 of the Oklahoma Statutes,
+7
+8
+electronically submit to the Governor, the President Pro Tempore of
+8
+9
+the Senate, and the Speaker of the House of Representatives a report
+9
+10
+which shall include the following information:
+10
+11
+1. Total revenue generated by the lottery game created pursuant
+11
+12
+to Section 2 of this act;
+12
+13
+2. The amount transferred to the fund pursuant to Section 2 of
+13
+14
+this act;
+14
+15
+3. The purposes of expenditures made from the fund;
+15
+16
+4. Grants awarded from the fund; and
+16
+17
+5. Expenditure and grant outcomes and recommendations of the
+17
+18
+Oklahoma Veterans Commission.
+18
+19
+D. The report submitted pursuant to subsection C of this
+19
+20
+section shall be publicly available on the website of the
+20
+21
+Department.
+21
+22
+E. The Oklahoma Lottery Commission and the Oklahoma Department
+22
+23
+of Veterans Affairs may promulgate rules to effectuate the
+23
+24
+provisions of this section and Section 2 of this act.
+24
+Req. No. 1120 Page 4
+
+1
+SECTION 4. AMENDATORY 3A O.S. 2021, Section 713, as last
+1
+2
+amended by Section 1, Chapter 62, O.S.L. 2026 (3A O.S. Supp. 2026,
+2
+3
+Section 713), is amended to read as follows:
+3
+4
+Section 713. A. All gross proceeds shall be the property of
+4
+5
+the Oklahoma Lottery Commission. From its gross proceeds, the
+5
+6
+Commission shall pay the operating expenses of the Commission. At
+6
+7
+least forty-five percent (45%) of gross proceeds shall be made
+7
+8
+available as prize money. However, the provisions of this
+8
+9
+subsection shall be deemed not to create any lien, entitlement,
+9
+10
+cause of action, or other private right, and any rights of holders
+10
+11
+of tickets or shares shall be determined by the Commission in
+11
+12
+setting the terms of its lottery or lotteries.
+12
+13
+B. There is hereby created in the State Treasury a fund to be
+13
+14
+designated the “Oklahoma Education Lottery Trust Fund”.
+14
+15
+Expenditures from the fund shall be made upon warrants issued by the
+15
+16
+State Treasurer against claims filed as prescribed by law with the
+16
+17
+Director of the Office of Management and Enterprise Services for
+17
+18
+approval and payment.
+18
+19
+C. Upon Except as provided for in Section 2 of this act, upon
+19
+20
+their deposit into the State Treasury, any monies representing a
+20
+21
+deposit of net proceeds shall then become the unencumbered property
+21
+22
+of this state, and neither the Commission nor the board of trustees
+22
+23
+shall have the power to agree or undertake otherwise. The monies
+23
+24
+shall be invested by the State Treasurer in accordance with state
+24
+Req. No. 1120 Page 5
+
+1
+investment practices. All earnings attributable to such investments
+1
+2
+shall likewise be the unencumbered property of the state and shall
+2
+3
+accrue to the credit of the fund provided for in subsection B of
+3
+4
+this section.
+4
+5
+1. The first Sixty-five Million Dollars ($65,000,000.00) of
+5
+6
+monies contributed annually to the Oklahoma Education Lottery Trust
+6
+7
+Fund shall only be appropriated as follows:
+7
+8
+a. forty-five percent (45%) until the conditions of
+8
+9
+paragraph 3 of this subsection have been met, and
+9
+10
+after such conditions have been met fifty percent
+10
+11
+(50%) for the following:
+11
+12
+(1) kindergarten through twelfth grade public
+12
+13
+education, including but not limited to
+13
+14
+compensation and benefits for public school
+14
+15
+teachers and support employees, and
+15
+16
+(2) early childhood development programs, which shall
+16
+17
+include but not be limited to costs associated
+17
+18
+with prekindergarten and full-day kindergarten
+18
+19
+programs,
+19
+20
+b. forty-five percent (45%) for the following:
+20
+21
+(1) tuition grants, loans and scholarships to
+21
+22
+citizens of this state to enable such citizens to
+22
+23
+attend colleges and universities located within
+23
+24
+this state, regardless of whether such colleges
+24
+Req. No. 1120 Page 6
+
+1
+and universities are owned or operated by the
+1
+2
+Oklahoma State Regents for Higher Education, or
+2
+3
+to attend institutions operated under the
+3
+4
+authority of the Oklahoma Department of Career
+4
+5
+and Technology Education; provided, such tuition
+5
+6
+grants, loans and scholarships shall not be made
+6
+7
+to a citizen of this state to attend a college or
+7
+8
+university which is not accredited by the
+8
+9
+Oklahoma State Regents for Higher Education,
+9
+10
+(2) construction of educational facilities for
+10
+11
+elementary school districts, independent school
+11
+12
+districts, The Oklahoma State System of Higher
+12
+13
+Education, and career and technology education,
+13
+14
+(3) capital outlay projects for elementary school
+14
+15
+districts, independent school districts, The
+15
+16
+Oklahoma State System of Higher Education, and
+16
+17
+career and technology education,
+17
+18
+(4) technology for public elementary school district,
+18
+19
+independent school district, state higher
+19
+20
+education, and career and technology education
+20
+21
+facilities, which shall include but not be
+21
+22
+limited to costs of providing to teachers at
+22
+23
+accredited public institutions who teach levels
+23
+24
+kindergarten through twelfth grade, personnel at
+24
+Req. No. 1120 Page 7
+
+1
+technology centers under the authority of the
+1
+2
+Oklahoma State Department of Career and
+2
+3
+Technology Education, and professors and
+3
+4
+instructors within The Oklahoma State System of
+4
+5
+Higher Education, the necessary training in the
+5
+6
+use and application of computers and advanced
+6
+7
+electronic instructional technology to implement
+7
+8
+interactive learning environments in the
+8
+9
+classroom and to access the statewide distance
+9
+10
+learning network and costs associated with
+10
+11
+repairing and maintaining advanced electronic
+11
+12
+instructional technology,
+12
+13
+(5) endowed chairs for professors at institutions of
+13
+14
+higher education operated by The Oklahoma State
+14
+15
+System of Higher Education, and
+15
+16
+(6) programs and personnel of the Oklahoma School for
+16
+17
+the Deaf and the Oklahoma School for the Blind,
+17
+18
+c. five percent (5%) to the School Consolidation
+18
+19
+Assistance Fund. When the total amount in the School
+19
+20
+Consolidation Assistance Fund from all sources equals
+20
+21
+Five Million Dollars ($5,000,000.00), all monies
+21
+22
+appropriated pursuant to this subparagraph which would
+22
+23
+otherwise be deposited in the School Consolidation
+23
+24
+Assistance Fund in excess of Five Million Dollars
+24
+Req. No. 1120 Page 8
+
+1
+($5,000,000.00) shall be allocated by the State
+1
+2
+Department of Education to public schools based on the
+2
+3
+audited end-of-year average daily membership in grades
+3
+4
+8 eight through 12 twelve during the preceding school
+4
+5
+year for the purpose of purchasing technology
+5
+6
+equipment. If at any time the total amount in the
+6
+7
+School Consolidation Assistance Fund drops below Five
+7
+8
+Million Dollars ($5,000,000.00), the monies
+8
+9
+appropriated pursuant to this subparagraph shall be
+9
+10
+deposited in the School Consolidation Assistance Fund
+10
+11
+until the Fund fund again reaches Five Million Dollars
+11
+12
+($5,000,000.00), and
+12
+13
+d. subject to the provisions of paragraph 3 of this
+13
+14
+subsection, five percent (5%) to the Teachers’
+14
+15
+Retirement System Dedicated Revenue Revolving Fund.
+15
+16
+In no instance shall the annual maximum percentage for
+16
+17
+administrative costs, not including marketing and advertising costs,
+17
+18
+funds set aside for prizes, commissions paid to retailers, contract
+18
+19
+fees paid to gaming system vendors and instant ticket providers or
+19
+20
+emergency-related capital expenses, exceed three percent (3%) of
+20
+21
+sales.
+21
+22
+2. The remaining portion of lottery annual net proceeds
+22
+23
+deposited to the Oklahoma Education Lottery Trust Fund that exceeds
+23
+24
+Sixty-five Million Dollars ($65,000,000.00) shall be transferred by
+24
+Req. No. 1120 Page 9
+
+1
+the Office of Management and Enterprise Services to the credit of
+1
+2
+the Teacher Empowerment Revolving Fund created in Section 6-190.2 of
+2
+3
+Title 70 of the Oklahoma Statutes.
+3
+4
+3. All apportionments to the Teachers’ Retirement System
+4
+5
+Dedicated Revenue Revolving Fund pursuant to this subsection shall
+5
+6
+cease upon the earlier of June 30, 2036, or June 30 of the state
+6
+7
+fiscal year in which a determination is made by an actuary employed
+7
+8
+or contracted by the Teachers’ Retirement System of Oklahoma that
+8
+9
+the System has a funded ratio equal to or greater than one hundred
+9
+10
+percent (100%).
+10
+11
+D. The Legislature shall appropriate funds from the Oklahoma
+11
+12
+Education Lottery Trust Fund only for the purposes specified in
+12
+13
+subsection C of this section. Even when funds from the trust fund
+13
+14
+are used for these purposes, the Legislature shall not use funds
+14
+15
+from the trust fund to supplant or replace other state funds
+15
+16
+supporting common education, higher education, or career and
+16
+17
+technology education.
+17
+18
+E. In order to ensure that the funds from the trust fund are
+18
+19
+used to enhance and not supplant funding for education, the State
+19
+20
+Board of Equalization shall examine and investigate appropriations
+20
+21
+from the trust fund each year. At the meeting of the State Board of
+21
+22
+Equalization held within five (5) days after the monthly
+22
+23
+apportionment in February of each year, the State Board of
+23
+24
+Equalization shall issue a finding and report which shall state
+24
+Req. No. 1120 Page 10
+
+1
+whether appropriations from the trust fund were used to enhance or
+1
+2
+supplant education funding. If the State Board of Equalization
+2
+3
+finds that education funding was supplanted by funds from the trust
+3
+4
+fund, the Board shall specify the amount by which education funding
+4
+5
+was supplanted. In this event, the Legislature shall not make any
+5
+6
+appropriations for the ensuing fiscal year until an appropriation in
+6
+7
+that amount is made to replenish the trust fund.
+7
+8
+F. Except as otherwise provided by this subsection, no
+8
+9
+deficiency in the Oklahoma Education Lottery Trust Fund shall be
+9
+10
+replenished by reducing any nonlottery funds including, specifically
+10
+11
+but without limitation, the General Revenue Fund, the Constitutional
+11
+12
+Reserve Fund, or the Education Reform Revolving Fund of the State
+12
+13
+Department of Education. No program or project started specifically
+13
+14
+from lottery proceeds shall be continued from the General Revenue
+14
+15
+Fund, the Constitutional Reserve Fund, or the Education Reform
+15
+16
+Revolving Fund of the State Department of Education. Such programs
+16
+17
+must be adjusted or discontinued according to available lottery
+17
+18
+proceeds unless the Legislature by general law establishes
+18
+19
+eligibility requirements and appropriates specific funds therefor.
+19
+20
+No surplus in the Oklahoma Education Lottery Trust Fund shall be
+20
+21
+reduced or transferred to correct any nonlottery deficiencies in
+21
+22
+sums available for general appropriations. The provisions of this
+22
+23
+subsection shall not apply to bonds or other obligations issued
+23
+24
+pursuant to or to the repayment of bonds or other obligations issued
+24
+Req. No. 1120 Page 11
+
+1
+pursuant to the Oklahoma Higher Education Promise of Excellence Act
+1
+2
+of 2005.
+2
+3
+G. There is hereby created in the State Treasury a revolving
+3
+4
+fund to be designated the “Oklahoma Education Lottery Revolving
+4
+5
+Fund”. The fund shall be a continuing fund, not subject to fiscal
+5
+6
+year limitations, and shall consist of all monies received by the
+6
+7
+Commission. All monies accruing to the credit of the Oklahoma
+7
+8
+Education Lottery Revolving Fund are hereby appropriated and may be
+8
+9
+budgeted and expended for the payment of net proceeds, prizes,
+9
+10
+commissions to retailers, administrative expenses and all other
+10
+11
+expenses arising out of the operation of the education lottery,
+11
+12
+subject to the limitations provided in the Oklahoma Education
+12
+13
+Lottery Act. Expenditures from the fund shall be made upon warrants
+13
+14
+issued by the State Treasurer against claims filed as prescribed by
+14
+15
+law with the Director of the Office of Management and Enterprise
+15
+16
+Services for approval and payment.
+16
+17
+The monies in the fund shall be invested by the State Treasurer
+17
+18
+in accordance with state investment practices. All earnings
+18
+19
+attributable to such investments shall likewise accrue to the credit
+19
+20
+of the fund.
+20
+21
+H. When appropriations from the Oklahoma Education Lottery
+21
+22
+Trust Fund are made to common education pursuant to the provisions
+22
+23
+of subparagraph a of paragraph 1 of subsection C of this section,
+23
+24
+the appropriations shall be made available on a monthly basis. The
+24
+Req. No. 1120 Page 12
+
+1
+following process shall be used to ensure that the appropriations
+1
+2
+are made available to common education in a timely manner:
+2
+3
+1. Beginning in July of the fiscal year in which appropriations
+3
+4
+are made to common education from the Oklahoma Education Lottery
+4
+5
+Trust Fund, the Commission, on or before the ninth day of each
+5
+6
+month, shall transfer to the State Treasurer, for credit to the
+6
+7
+Oklahoma Education Lottery Trust Fund, one-twelfth (1/12) of the
+7
+8
+annual apportionment due to common education as required by
+8
+9
+subparagraph a of paragraph 1 of subsection C of this section;
+9
+10
+2. The Director of the Office of Management and Enterprise
+10
+11
+Services shall allocate the transfers provided for in paragraph 1 of
+11
+12
+this subsection to the State Department of Education on a monthly
+12
+13
+basis, not to exceed one-twelfth (1/12) of the annual apportionment
+13
+14
+for the fiscal year; and
+14
+15
+3. The total amount of transfers to the Oklahoma Education
+15
+16
+Lottery Trust Fund of net lottery proceeds made pursuant to this
+16
+17
+subsection shall not exceed the total appropriations made to common
+17
+18
+education from the Oklahoma Education Lottery Trust Fund for the
+18
+19
+specific fiscal year.
+19
+20
+I. When appropriations from the Oklahoma Education Lottery
+20
+21
+Trust Fund are made to The Oklahoma State System of Higher Education
+21
+22
+pursuant to the provisions of subparagraph b of paragraph 1 of
+22
+23
+subsection C of this section, the appropriations shall be made
+23
+24
+available to the System on a monthly basis. The following process
+24
+Req. No. 1120 Page 13
+
+1
+shall be used to ensure that the appropriations are made available
+1
+2
+to The Oklahoma State System of Higher Education in a timely manner:
+2
+3
+1. Beginning in July of the fiscal year in which appropriations
+3
+4
+are made to The Oklahoma State System of Higher Education from the
+4
+5
+Oklahoma Education Lottery Trust Fund, the Commission, on or before
+5
+6
+the ninth day of each month, shall transfer to the State Treasurer,
+6
+7
+for credit to the Oklahoma Education Lottery Trust Fund one-twelfth
+7
+8
+(1/12) of the annual apportionment due to the Oklahoma State Regents
+8
+9
+for Higher Education as required by subparagraph b of paragraph 1 of
+9
+10
+subsection C of this section;
+10
+11
+2. The Director of the Office of Management and Enterprise
+11
+12
+Services shall allocate the transfers provided for in paragraph 1 of
+12
+13
+this subsection to the Oklahoma State Regents for Higher Education
+13
+14
+on a monthly basis, not to exceed one-twelfth (1/12) of the annual
+14
+15
+apportionment for the fiscal year; and
+15
+16
+3. The total amount of transfers to the Oklahoma Education
+16
+17
+Lottery Trust Fund of net lottery proceeds made pursuant to this
+17
+18
+subsection shall not exceed the total appropriations made to The
+18
+19
+Oklahoma State System for of Higher Education from the Oklahoma
+19
+20
+Education Lottery Trust Fund for the specific fiscal year.
+20
+21
+J. When appropriations from the Oklahoma Education Lottery
+21
+22
+Trust Fund are made to the Oklahoma Department of Career and
+22
+23
+Technology Education, pursuant to the provisions of subparagraph b
+23
+24
+of paragraph 1 of subsection C of this section, the appropriations
+24
+Req. No. 1120 Page 14
+
+1
+shall be made available on an annual basis. The following process
+1
+2
+shall be used to ensure that the appropriations to the Oklahoma
+2
+3
+Education Lottery Trust Fund are available for the Oklahoma
+3
+4
+Department of Career and Technology Education in a timely manner:
+4
+5
+1. Beginning in July of the fiscal year in which appropriations
+5
+6
+are made to the Oklahoma Department of Career and Technology
+6
+7
+Education from the Oklahoma Education Lottery Trust Fund, the
+7
+8
+Commission, on or before the ninth day of each quarter, shall
+8
+9
+transfer to the State Treasurer, for credit to the Oklahoma
+9
+10
+Education Lottery Trust Fund, one-fourth (1/4) of the annual
+10
+11
+apportionment due to the Oklahoma Department of Career and
+11
+12
+Technology Education as required by subparagraph b of paragraph 1 of
+12
+13
+subsection C of this section;
+13
+14
+2. The Director of the Office of Management and Enterprise
+14
+15
+Services shall allocate the transfer provided for in paragraph 1 of
+15
+16
+this subsection to the Oklahoma Department of Career and Technology
+16
+17
+Education on a quarterly basis, not to exceed one-fourth (1/4) of
+17
+18
+the annual apportionment for the fiscal year; and
+18
+19
+3. The total amount of transfers to the Oklahoma Education
+19
+20
+Lottery Trust Fund of net lottery proceeds made pursuant to this
+20
+21
+subsection shall not exceed the total appropriations made to the
+21
+22
+Oklahoma Department of Career and Technology Education from the
+22
+23
+Oklahoma Education Lottery Trust Fund for the specific fiscal year.
+23
+24
+24
+Req. No. 1120 Page 15
+
+1
+K. When appropriations from the Oklahoma Education Lottery
+1
+2
+Trust Fund are made to the School Consolidation Assistance Fund and
+2
+3
+Teachers’ Retirement System Dedicated Revenue Revolving Fund,
+3
+4
+pursuant to the provisions of subparagraphs c and d of paragraph 1
+4
+5
+of subsection C of this section, the appropriations shall be made
+5
+6
+available on an annual basis. The following process shall be used
+6
+7
+to ensure that the appropriations to the Oklahoma Education Lottery
+7
+8
+Trust Fund are made available to the School Consolidation Assistance
+8
+9
+Fund and Teachers’ Retirement System Dedicated Revenue Revolving
+9
+10
+Fund in a timely manner:
+10
+11
+1. Beginning in July of the fiscal year in which appropriations
+11
+12
+are made to the School Consolidation Assistance Fund and the
+12
+13
+Teachers’ Retirement System Dedicated Revenue Revolving Fund from
+13
+14
+the Oklahoma Education Lottery Trust Fund, the Commission, on or
+14
+15
+before the ninth day of each quarter, shall transfer to the State
+15
+16
+Treasurer, for credit to the Oklahoma Education Lottery Trust Fund,
+16
+17
+one-fourth (1/4) of the annual apportionment due to the School
+17
+18
+Consolidation Assistance Fund and the Teachers’ Retirement System
+18
+19
+Dedicated Revenue Revolving Fund as required by subparagraphs c and
+19
+20
+d of paragraph 1 of subsection C of this section;
+20
+21
+2. The Director of the Office of Management and Enterprise
+21
+22
+Services shall allocate the transfers provided for in paragraph 1 of
+22
+23
+this subsection to the School Consolidation Assistance Fund and the
+23
+24
+Teachers’ Retirement System Dedicated Revenue Revolving Fund on a
+24
+Req. No. 1120 Page 16
+
+1
+quarterly basis, not to exceed one-fourth (1/4) of the annual
+1
+2
+apportionment for the fiscal year; and
+2
+3
+3. The total amount of transfers to the Oklahoma Education
+3
+4
+Lottery Trust Fund of net lottery proceeds made pursuant to this
+4
+5
+subsection shall not exceed the total appropriations made to the
+5
+6
+School Consolidation Assistance Fund and the Teachers’ Retirement
+6
+7
+System Dedicated Revenue Revolving Fund from the Oklahoma Education
+7
+8
+Lottery Trust Fund for the specific fiscal year.
+8
+9
+L. At the conclusion of each fiscal year, the Oklahoma Lottery
+9
+10
+Commission shall make available all remaining profits to the
+10
+11
+Oklahoma Education Lottery Trust Fund in the following manner:
+11
+12
+1. By July 9 of the proceeding fiscal year, the Oklahoma
+12
+13
+Lottery Commission shall transfer the five percent (5%) difference
+13
+14
+between the previous year’s State Board of Equalization estimate and
+14
+15
+the appropriated amount. The cash contribution shall be available
+15
+16
+for appropriation in the following legislative session pending
+16
+17
+profit exists above and beyond the prior year’s annual
+17
+18
+appropriation; and
+18
+19
+2. By September 30, the Oklahoma Lottery Commission shall
+19
+20
+transfer all remaining profit as established by an external
+20
+21
+financial audit pursuant to Section 733 of this title. This cash
+21
+22
+contribution shall be available for appropriation in the following
+22
+23
+legislative session pending profit exists above and beyond the prior
+23
+24
+year’s annual appropriation.
+24
+Req. No. 1120 Page 17
+
+1
+SECTION 5. This act shall become effective November 1, 2027.
+1
+2
+2
+3
+61-1-1120 QD 12/31/2026 3:11:09 AM
+3
+4
+4
+5
+5
+6
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1120 Page 18

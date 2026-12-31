@@ -1,0 +1,953 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 252 By: Rader
+3
+4
+4
+5
+5
+6
+6
+7
+AS INTRODUCED
+7
+8
+An Act relating to sales tax; amending 68 O.S. 2021,
+8
+Section 1359, as amended by Section 1, Chapter 380,
+9
+O.S.L. 2024 (68 O.S. Supp. 2026, Section 1359), which
+9
+relates to manufacturing exemptions; limiting
+10
+exemption on sales used in new or expanded facility
+10
+to certain period; updating statutory language;
+11
+updating statutory references; and providing an
+11
+effective date.
+12
+12
+13
+13
+14
+14
+15
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+15
+16
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 1359, as
+16
+17
+amended by Section 1, Chapter 380, O.S.L. 2024 (68 O.S. Supp. 2026,
+17
+18
+Section 1359), is amended to read as follows:
+18
+19
+Section 1359. There are hereby specifically exempted from the
+19
+20
+tax levied by Section 1350 et seq. of this title:
+20
+21
+1. Sales of goods, wares, merchandise, tangible personal
+21
+22
+property, machinery and equipment to a manufacturer for use in a
+22
+23
+manufacturing operation. Goods, wares, merchandise, tangible
+23
+24
+personal property, machinery and equipment used in a
+24
+Req. No. 199 Page 1
+
+1
+nonmanufacturing activity or process as set forth in paragraph 14 20
+1
+2
+of Section 1352 of this title shall not be eligible for the
+2
+3
+exemption provided for in this subsection paragraph by virtue of the
+3
+4
+activity or process being performed in conjunction with or
+4
+5
+integrated into a manufacturing operation.
+5
+6
+For the purposes of this paragraph, sales made to any person,
+6
+7
+firm or entity that has entered into a contractual relationship for
+7
+8
+the construction and improvement of manufacturing goods, wares,
+8
+9
+merchandise, tangible personal property, machinery and equipment for
+9
+10
+use in a manufacturing operation shall be considered sales made to a
+10
+11
+manufacturer which is defined or classified in the North American
+11
+12
+Industry Classification System (NAICS) Manual under Industry Group
+12
+13
+No. 324110. Such purchase shall be evidenced by a copy of the sales
+13
+14
+ticket or invoice to be retained by the vendor indicating that the
+14
+15
+purchases are made for and on behalf of such manufacturer and set
+15
+16
+out the name of such manufacturer as well as include a copy of the
+16
+17
+Manufacturing Exemption Permit manufacturer exemption permit of the
+17
+18
+manufacturer. Any person who wrongfully or erroneously certifies
+18
+19
+that purchases are being made on behalf of such manufacturer or who
+19
+20
+otherwise violates this paragraph shall be guilty of a misdemeanor
+20
+21
+and, upon conviction thereof, shall be fined an amount equal to
+21
+22
+double the amount of sales tax involved or incarcerated for not more
+22
+23
+than sixty (60) days or both;
+23
+24
+24
+Req. No. 199 Page 2
+
+1
+2. Ethyl alcohol when sold and used for the purpose of blending
+1
+2
+same with motor fuel on which motor fuel tax is levied by Section
+2
+3
+500.4 of this title;
+3
+4
+3. Sales of containers when sold to a person regularly engaged
+4
+5
+in the business of reselling empty or filled containers or when
+5
+6
+purchased for the purpose of packaging raw products of farm, garden,
+6
+7
+or orchard for resale to the consumer or processor. This exemption
+7
+8
+shall not apply to the sale of any containers used more than once
+8
+9
+and which are ordinarily known as returnable containers, except
+9
+10
+returnable soft drink bottles and the cartons, crates, pallets, and
+10
+11
+containers used to transport returnable soft drink bottles. Each
+11
+12
+and every transfer of title or possession of such returnable
+12
+13
+containers in this state to any person who is not regularly engaged
+13
+14
+in the business of selling, reselling or otherwise transferring
+14
+15
+empty or filled containers shall be taxable under this the Oklahoma
+15
+16
+Sales Tax Code. Additionally, this exemption shall not apply to the
+16
+17
+sale of labels or other materials delivered along with items sold
+17
+18
+but which are not necessary or absolutely essential to the sale of
+18
+19
+the sold merchandise;
+19
+20
+4. Sales of or transfers of title to or possession of any
+20
+21
+containers used or to be used more than once and which are
+21
+22
+ordinarily known as returnable containers and which do or will
+22
+23
+contain beverages or water for human consumption and the cartons,
+23
+24
+24
+Req. No. 199 Page 3
+
+1
+crates, pallets, and containers used to transport such returnable
+1
+2
+containers;
+2
+3
+5. Sale Sales of tangible personal property when sold by the
+3
+4
+manufacturer to a person who transports it to a state other than
+4
+5
+Oklahoma for immediate and exclusive use in a state other than
+5
+6
+Oklahoma. Provided, no sales at a retail outlet shall qualify for
+6
+7
+the exemption under this paragraph;
+7
+8
+6. Machinery, equipment, fuels and chemicals or other materials
+8
+9
+incorporated into and directly used or consumed in the process of
+9
+10
+treatment to substantially reduce the volume or harmful properties
+10
+11
+of hazardous waste at treatment facilities specifically permitted
+11
+12
+pursuant to the Oklahoma Hazardous Waste Management Act and operated
+12
+13
+at the place of waste generation, or facilities approved by the
+13
+14
+Department of Environmental Quality for the cleanup of a site of
+14
+15
+contamination. The term “hazardous” waste may include low-level
+15
+16
+radioactive waste for the purpose of this paragraph;
+16
+17
+7. Except as otherwise provided by subsection I of Section 3658
+17
+18
+of this title pursuant to which the exemption authorized by this
+18
+19
+paragraph may not be claimed, until June 30, 2029, sales of tangible
+19
+20
+personal property to a qualified manufacturer or distributor to be
+20
+21
+consumed or incorporated in a new manufacturing or distribution
+21
+22
+facility or to expand an existing manufacturing or distribution
+22
+23
+facility. For purposes of this paragraph, sales made to a
+23
+24
+contractor or subcontractor that has previously entered into a
+24
+Req. No. 199 Page 4
+
+1
+contractual relationship with a qualified manufacturer or
+1
+2
+distributor for construction or expansion of a manufacturing or
+2
+3
+distribution facility shall be considered sales made to a qualified
+3
+4
+manufacturer or distributor. For the purposes of this paragraph,
+4
+5
+“qualified manufacturer or distributor” means:
+5
+6
+a. any manufacturing enterprise whose total cost of
+6
+7
+construction of a new or expanded facility exceeds the
+7
+8
+sum of Five Million Dollars ($5,000,000.00) and in
+8
+9
+which at least one hundred (100) new full-time-
+9
+10
+equivalent employees, as certified by the Oklahoma
+10
+11
+Employment Security Commission, are added and
+11
+12
+maintained for a period of at least thirty-six (36)
+12
+13
+months as a direct result of the new or expanded
+13
+14
+facility,
+14
+15
+b. any manufacturing enterprise whose total cost of
+15
+16
+construction of a new or expanded facility exceeds the
+16
+17
+sum of Ten Million Dollars ($10,000,000.00) and the
+17
+18
+combined cost of construction material, machinery,
+18
+19
+equipment and other tangible personal property exempt
+19
+20
+from sales tax under the provisions of this paragraph
+20
+21
+exceeds the sum of Fifty Million Dollars
+21
+22
+($50,000,000.00) and in which at least seventy-five
+22
+23
+(75) new full-time-equivalent employees, as certified
+23
+24
+by the Oklahoma Employment Security Commission, are
+24
+Req. No. 199 Page 5
+
+1
+added and maintained for a period of at least thirty-
+1
+2
+six (36) months as a direct result of the new or
+2
+3
+expanded facility,
+3
+4
+c. any manufacturing enterprise whose total cost of
+4
+5
+construction of an expanded facility exceeds the sum
+5
+6
+of Three Hundred Million Dollars ($300,000,000.00) and
+6
+7
+in which the manufacturer has and maintains an average
+7
+8
+employment level of at least one thousand seven
+8
+9
+hundred fifty (1,750) full-time-equivalent employees,
+9
+10
+as certified by the Oklahoma Employment Security
+10
+11
+Commission, or
+11
+12
+d. any enterprise primarily engaged in the general
+12
+13
+wholesale distribution of groceries defined or
+13
+14
+classified in the North American Industry
+14
+15
+Classification System (NAICS) Manual under Industry
+15
+16
+Groups No. 4244 and 4245 and which has at least
+16
+17
+seventy-five percent (75%) of its total sales to in-
+17
+18
+state customers or buyers and whose total cost of
+18
+19
+construction of a new or expanded facility exceeds the
+19
+20
+sum of Forty Million Dollars ($40,000,000.00) with
+20
+21
+such construction commencing on or after July 1, 2005,
+21
+22
+and before December 31, 2005, and which at least fifty
+22
+23
+new full-time-equivalent employees, as certified by
+23
+24
+the Oklahoma Employment Security Commission, are added
+24
+Req. No. 199 Page 6
+
+1
+and maintained for a period of at least thirty-six
+1
+2
+(36) months as a direct result of the new or expanded
+2
+3
+facility.
+3
+4
+For purposes of this paragraph, the total cost of construction
+4
+5
+shall include building and construction material and engineering and
+5
+6
+architectural fees or charges directly associated with the
+6
+7
+construction of a new or expanded facility. The total cost of
+7
+8
+construction shall not include attorney fees. For purposes of
+8
+9
+subparagraph c of this paragraph, the total cost of construction
+9
+10
+shall also include the cost of qualified depreciable property as
+10
+11
+defined in provided by Section 2357.4 of this title and labor
+11
+12
+services performed in the construction of an expanded facility. For
+12
+13
+the purpose of subparagraph d of this paragraph, the total cost of
+13
+14
+construction shall also include the cost of all parking, security
+14
+15
+and dock structures or facilities necessary to manage, process or
+15
+16
+secure vehicles used to receive and/or or distribute groceries
+16
+17
+through such a facility. The employment requirement of this
+17
+18
+paragraph can be satisfied by the employment of a portion of the
+18
+19
+required number of new full-time-equivalent employees at a
+19
+20
+manufacturing or distribution facility that is related to or
+20
+21
+supported by the new or expanded manufacturing or distribution
+21
+22
+facility as long as both facilities are owned by one person or
+22
+23
+business entity. For purposes of this section paragraph,
+23
+24
+“manufacturing or distribution facility” shall mean building and
+24
+Req. No. 199 Page 7
+
+1
+land improvements used in manufacturing as defined in Section 1352
+1
+2
+of this title and shall also mean building and land improvements
+2
+3
+used for the purpose of packing, repackaging, labeling or assembling
+3
+4
+for distribution to market, products at least seventy percent (70%)
+4
+5
+of which are made in Oklahoma by the same company but at an off-
+5
+6
+site, in-state manufacturing or distribution facility or facilities.
+6
+7
+It shall not include a retail outlet unless the retail outlet is
+7
+8
+operated in conjunction with and on the same site or premises as the
+8
+9
+manufacturing or distribution facility. Up to ten percent (10%) of
+9
+10
+the square feet of a manufacturing or distribution facility building
+10
+11
+may be devoted to office space used to provide clerical support for
+11
+12
+the manufacturing operation. Such ten percent (10%) may be in a
+12
+13
+separate building as long as it is part of the same contiguous tract
+13
+14
+of property on which the manufacturing or distribution facility is
+14
+15
+located. Only sales of tangible personal property made after June
+15
+16
+1, 1988, shall be eligible for the exemption provided by this
+16
+17
+paragraph. The exemption authorized pursuant to subparagraph d of
+17
+18
+this paragraph shall only become effective when the governing body
+18
+19
+of the municipality in which the enterprise is located approves a
+19
+20
+resolution expressing the municipality’s support for the
+20
+21
+construction for such new or expanded facility. Upon approval by
+21
+22
+the municipality, the municipality shall forward a copy of such
+22
+23
+resolution to the Oklahoma Tax Commission;
+23
+24
+24
+Req. No. 199 Page 8
+
+1
+8. Sales of tangible personal property purchased and used by a
+1
+2
+licensed radio or television station in broadcasting. This
+2
+3
+exemption shall not apply unless such machinery and equipment is
+3
+4
+used directly in the manufacturing process, is necessary for the
+4
+5
+proper production of a broadcast signal or is such that the failure
+5
+6
+of the machinery or equipment to operate would cause broadcasting to
+6
+7
+cease. This exemption begins with the equipment used in producing
+7
+8
+live programming or the electronic equipment directly behind the
+8
+9
+satellite receiving dish or antenna, and ends with the transmission
+9
+10
+of the broadcast signal from the broadcast antenna system. For
+10
+11
+purposes of this paragraph, “proper production” shall include, but
+11
+12
+not be limited to, machinery or equipment required by Federal
+12
+13
+Communications Commission rules and regulations;
+13
+14
+9. Sales of tangible personal property purchased or used by a
+14
+15
+licensed cable television operator in cablecasting. This exemption
+15
+16
+shall not apply unless such machinery and equipment is used directly
+16
+17
+in the manufacturing process, is necessary for the proper production
+17
+18
+of a cablecast signal or is such that the failure of the machinery
+18
+19
+or equipment to operate would cause cablecasting to cease. This
+19
+20
+exemption begins with the equipment used in producing local
+20
+21
+programming or the electronic equipment behind the satellite
+21
+22
+receiving dish, microwave tower or antenna, and ends with the
+22
+23
+transmission of the signal from the cablecast head-end system. For
+23
+24
+purposes of this paragraph, “proper production” shall include, but
+24
+Req. No. 199 Page 9
+
+1
+not be limited to, machinery or equipment required by Federal
+1
+2
+Communications Commission rules and regulations;
+2
+3
+10. Sales of packaging materials for use in packing, shipping
+3
+4
+or delivering tangible personal property for sale when sold to a
+4
+5
+producer of agricultural products. This exemption shall not apply
+5
+6
+to the sale of any packaging material which is ordinarily known as a
+6
+7
+returnable container;
+7
+8
+11. Sales of any pattern used in the process of manufacturing
+8
+9
+iron, steel or other metal castings. The exemption provided by this
+9
+10
+paragraph shall be applicable irrespective of ownership of the
+10
+11
+pattern provided that such pattern is used in the commercial
+11
+12
+production of metal castings;
+12
+13
+12. Deposits or other charges made and which are subsequently
+13
+14
+refunded for returnable cartons, crates, pallets, and containers
+14
+15
+used to transport cement and cement products;
+15
+16
+13. Beginning January 1, 1998, machinery, electricity, fuels,
+16
+17
+explosives and materials, excluding chemicals, used in the mining of
+17
+18
+coal in this state;
+18
+19
+14. Deposits, rent or other charges made for returnable
+19
+20
+cartons, crates, pallets, and containers used to transport mushrooms
+20
+21
+or mushroom products from a farm for resale to the consumer or
+21
+22
+processor;
+22
+23
+15. Sales of tangible personal property and services used or
+23
+24
+consumed in all phases of the extraction and manufacturing of
+24
+Req. No. 199 Page 10
+
+1
+crushed stone and sand, including, but not limited to, site
+1
+2
+preparation, dredging, overburden removal, explosive placement and
+2
+3
+detonation, onsite on-site material hauling and/or and transfer,
+3
+4
+material washing, screening and/or and crushing, product weighing
+4
+5
+and site reclamation;
+5
+6
+16. Sale Sales, use or consumption of paper stock and other raw
+6
+7
+materials which are manufactured into commercial printed material in
+7
+8
+this state primarily for use and delivery outside this state. For
+8
+9
+the purposes of this section paragraph, “commercial printed
+9
+10
+material” shall include magazines, catalogs, retail inserts and
+10
+11
+direct mail; and
+11
+12
+17. Beginning on the effective date of this act November 1,
+12
+13
+2024, and ending on December 31, 2029, sales of machinery and
+13
+14
+equipment, including, but not limited to, servers and computers,
+14
+15
+racks, power distribution units, cabling, switchgear, transformers,
+15
+16
+substations, software, and network equipment, and electricity used
+16
+17
+for commercial mining of digital assets purposes in a colocation
+17
+18
+facility.
+18
+19
+For purposes of this paragraph:
+19
+20
+a. “blockchain technology” means shared or distributed
+20
+21
+data structures or digital ledgers governed by
+21
+22
+consensus protocols and maintained by peer-to-peer
+22
+23
+networks that:
+23
+24
+(1) Store store digital transactions, and
+24
+Req. No. 199 Page 11
+
+1
+(2) Verify verify and secure transactions
+1
+2
+cryptographically,
+2
+3
+b. “colocation facility” means a facility or facilities
+3
+4
+located in this state and utilized in the commercial
+4
+5
+mining of digital assets or in hosting persons engaged
+5
+6
+in the commercial mining of digital assets through
+6
+7
+utilization of the facility’s infrastructure,
+7
+8
+including servers and network hardware powered by
+8
+9
+Internet bandwidth, electricity, and other services
+9
+10
+generally required for such mining operations.
+10
+11
+Provided, no facility shall qualify as a “colocation
+11
+12
+facility” colocation facility unless the facility has
+12
+13
+entered into a load reduction agreement,
+13
+14
+c. “commercial mining of digital assets” means the
+14
+15
+process through which blockchain technology is used to
+15
+16
+mine digital assets at a colocation facility,
+16
+17
+d. “digital assets” means a type of virtual currency that
+17
+18
+utilizes blockchain technology and that:
+18
+19
+(1) can be digitally traded between users, or
+19
+20
+(2) can be converted or exchanged for legal tender,
+20
+21
+and
+21
+22
+e. “load reduction agreement” means an agreement between
+22
+23
+the customer and the local electric cooperative,
+23
+24
+municipality, electric utility, or market operator to
+24
+Req. No. 199 Page 12
+
+1
+temporarily reduce or curtail the customer’s use of
+1
+2
+electric power in order to respond to inclement
+2
+3
+weather or other adverse conditions, and
+3
+4
+f. “mine” or “mining” means the process through which
+4
+5
+blockchain transactions are verified and accepted by
+5
+6
+adding the transactions to a blockchain ledger, which
+6
+7
+involves solving complex and mathematical
+7
+8
+cryptographic problems associated with a block
+8
+9
+containing transaction data.
+9
+10
+SECTION 2. This act shall become effective November 1, 2027.
+10
+11
+11
+12
+61-1-199 QD 12/31/2026 3:25:23 AM
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 199 Page 13

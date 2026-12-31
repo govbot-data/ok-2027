@@ -1,0 +1,377 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+RBH No. 11118
+1 STATE OF OKLAHOMA
+2 1st Session of the 61st Legislature (2027)
+3 HOUSE BILL 1031 By: Rosecrants
+4
+5
+6 AS INTRODUCED
+7 An Act relating to retirement; amending 62 O.S. 2021,
+Section 3103, as last amended by Section 4, Chapter
+8 65, O.S.L. 2026 (62 O.S. Supp. 2026, Section 3103),
+which relates to the Oklahoma Pension Legislation
+9 Actuarial Analysis Act; modifying terms; defining
+terms; directing the Board of Trustees of the
+10 Oklahoma Teachers' Retirement System to grant
+retirement benefit increase under certain
+11 circumstances; providing condition; providing
+limitation on retirement benefit increase; directing
+12 the System to provide annual report; directing the
+Legislative Office of Fiscal Transparency to conduct
+13 review; providing for codification; providing
+effective dates; providing for contingent effective
+14 dates based on outcome of approval of the emergency
+clause; and declaring an emergency.
+15
+16
+17
+18
+19 BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+20 SECTION 1. AMENDATORY 62 O.S. 2021, Section 3103, as
+21 last amended by Section 4, Chapter 65, O.S.L. 2026 (62 O.S. Supp.
+22 2026, Section 3103), is amended to read as follows:
+23 Section 3103. As used in the Oklahoma Pension Legislation
+24 Actuarial Analysis Act:
+Req. No. 11118 Page 1
+
+RBH No. 11118
+1 1. "Amendment" means any amendment, including a substitute
+2 bill, made to a retirement bill by any committee of the House of
+3 Representatives or Senate, any conference committee of the House or
+4 Senate or by the House or Senate;
+5 2. "RB number" means that number preceded by the letters "RB"
+6 assigned to a retirement bill by the respective staffs of the Senate
+7 and the House of Representatives when the respective staff office
+8 prepares a retirement bill for a member of the Legislature;
+9 3. "Legislative Actuary" means the firm or entity that enters
+10 into a contract with the Legislative Service Bureau pursuant to
+11 Section 452.15 of Title 74 of the Oklahoma Statutes to provide the
+12 actuarial services and other duties provided for in the Oklahoma
+13 Pension Legislation Actuarial Analysis Act;
+14 4. "Nonfiscal amendment" means an amendment to a retirement
+15 bill having a fiscal impact, which amendment does not change any
+16 factor of an actuarial investigation specified in subsection A of
+17 Section 3109 of this title;
+18 5. "Nonfiscal retirement bill" means a retirement bill:
+19 a. which does not affect the cost or funding factors of a
+20 retirement system,
+21 b. which affects such factors only in a manner which does
+22 not:
+23 (1) grant a benefit increase under the retirement
+24 system affected by the bill,
+Req. No. 11118 Page 2
+
+RBH No. 11118
+1 (2) create an actuarial accrued liability for or
+2 increase the actuarial accrued liability of the
+3 retirement system affected by the bill, or
+4 (3) increase the normal cost of the retirement system
+5 affected by the bill,
+6 c. which authorizes the purchase by an active member of
+7 the retirement system, at the actuarial cost for the
+8 purchase as computed pursuant to the statute in effect
+9 on the effective date of the measure allowing such
+10 purchase, of years of service for purposes of reaching
+11 a normal retirement date in the applicable retirement
+12 system, but which cannot be used in order to compute
+13 the number of years of service for purposes of
+14 computing the retirement benefit for the member,
+15 d. which provides for the computation of a service-
+16 connected disability retirement benefit for members of
+17 the Oklahoma Law Enforcement Retirement System
+18 pursuant to Section 2-305 of Title 47 of the Oklahoma
+19 Statutes if the members were unable to complete twenty
+20 (20) years of service as a result of the disability,
+21 e. which requires membership in the defined benefit plan
+22 authorized by Section 901 et seq. of Title 74 of the
+23 Oklahoma Statutes for persons whose first elected or
+24 appointed service occurs on or after November 1, 2018,
+Req. No. 11118 Page 3
+
+RBH No. 11118
+1 if such persons had any prior service in the Oklahoma
+2 Public Employees Retirement System prior to November
+3 1, 2015,
+4 f. which provides for a one-time increase in retirement
+5 benefits if the increase in retirement benefits is not
+6 a permanent increase in the gross annual retirement
+7 benefit payable to a member or beneficiary, occurs
+8 only once pursuant to a single statutory authorization
+9 and does not exceed:
+10 (1) the lesser of two percent (2%) of the gross
+11 annual retirement benefit of the member or One
+12 Thousand Dollars ($1,000.00) and requires that
+13 the benefit may only be provided if the funded
+14 ratio of the affected retirement system would not
+15 be less than sixty percent (60%) but not greater
+16 than eighty percent (80%) after the benefit
+17 increase is paid,
+18 (2) the lesser of two percent (2%) of the gross
+19 annual retirement benefit of the member or One
+20 Thousand Two Hundred Dollars ($1,200.00) and
+21 requires that the benefit may only be provided if
+22 the funded ratio of the affected retirement
+23 system would be greater than eighty percent (80%)
+24
+Req. No. 11118 Page 4
+
+RBH No. 11118
+1 but not greater than one hundred percent (100%)
+2 after the benefit increase is paid,
+3 (3) the lesser of two percent (2%) of the gross
+4 annual retirement benefit of the member or One
+5 Thousand Four Hundred Dollars ($1,400.00) and
+6 requires that the benefit may only be provided if
+7 the funded ratio of the affected retirement
+8 system would be greater than one hundred percent
+9 (100%) after the benefit increase is paid, or
+10 (4) the greater of two percent (2%) of the gross
+11 annual retirement benefit of the volunteer
+12 firefighter or One Hundred Dollars ($100.00) for
+13 persons who retired from the Oklahoma
+14 Firefighters Pension and Retirement System as
+15 volunteer firefighters and who did not retire
+16 from the Oklahoma Firefighters Pension and
+17 Retirement System as a paid firefighter.
+18 As used in this subparagraph, "funded ratio" means the
+19 figure derived by dividing the actuarial value of
+20 assets of the applicable retirement system by the
+21 actuarial accrued liability of the applicable
+22 retirement system,
+23 g. which modifies the disability pension standard for
+24 police officers who are members of the Oklahoma Police
+Req. No. 11118 Page 5
+
+RBH No. 11118
+1 Pension and Retirement System as provided by Section
+2 50-115 of Title 11 of the Oklahoma Statutes,
+3 h. which provides a cost-of-living benefit increase
+4 pursuant to the provisions of:
+5 (1) Section 49-143.7 of Title 11 of the Oklahoma
+6 Statutes,
+7 (2) Section 3 of this act,
+8 (3) Section 50-136.9 of Title 11 of the Oklahoma
+9 Statutes,
+10 (4) Section 1104K of Title 20 of the Oklahoma
+11 Statutes,
+12 (5) Section 2-305.12 of Title 47 of the Oklahoma
+13 Statutes,
+14 (6) Section 17-116.22 of Title 70 of the Oklahoma
+15 Statutes,
+16 (7) Section 930.11 of Title 74 of the Oklahoma
+17 Statutes,
+18 i. which modifies the computation of the line-of-duty
+19 disability benefit pursuant to the provisions of this
+20 section and Sections 50-101 and 50-115 of Title 11 of
+21 the Oklahoma Statutes,
+22 j. which authorizes membership in the Oklahoma Law
+23 Enforcement Retirement System for active commissioned
+24 or CLEET-certified agents of the Office of the
+Req. No. 11118 Page 6
+
+RBH No. 11118
+1 Attorney General or the Military Department of the
+2 State of Oklahoma pursuant to Sections 3 2-309.9 and 4
+3 2-309.10 of this act Title 47 of the Oklahoma
+4 Statutes, or
+5 k. which provides for a benefits increase for volunteer
+6 firefighters pursuant to Sections 49-101 and 49-101.2
+7 of Title 11 of the Oklahoma Statutes, or
+8 l. which authorizes a retirement benefit increase
+9 pursuant to the provisions of Section 2 of this act.
+10 A nonfiscal retirement bill shall include any retirement bill that
+11 has as its sole purpose the appropriation or distribution or
+12 redistribution of monies in some manner to a retirement system for
+13 purposes of reducing the unfunded liability of such system or the
+14 earmarking of a portion of the revenue from a tax to a retirement
+15 system or increasing the percentage of the revenue earmarked from a
+16 tax to a retirement system;
+17 6. "Reduction-in-cost amendment" means an amendment to a
+18 retirement bill having a fiscal impact which reduces the cost of the
+19 bill as such cost is determined by the actuarial investigation for
+20 the bill prepared pursuant to Section 3109 of this title;
+21 7. "Retirement bill" means any bill or joint resolution
+22 introduced or any bill or joint resolution amended by a member of
+23 the Legislature which creates or amends any law directly affecting a
+24 retirement system. A retirement bill shall not mean a bill or
+Req. No. 11118 Page 7
+
+RBH No. 11118
+1 reso lution that impacts the revenue of any state tax in which a
+2 portion of the revenue generated from such tax is earmarked for the
+3 benefit of a retirement system;
+4 8. "Retirement bill having a fiscal impact" means any
+5 retirement bill creating or establishing a retirement system and any
+6 other retirement bill other than a nonfiscal retirement bill; and
+7 9. "Retirement system" means the Teachers' Retirement System of
+8 Oklahoma, the Oklahoma Public Employees Retirement System, the
+9 Uniform Retirement System for Justices and Judges, the Oklahoma
+10 Firefighters Pension and Retirement System, the Oklahoma Police
+11 Pension and Retirement System, the Oklahoma Law Enforcement
+12 Retirement System, or a retirement system established after January
+13 1, 2006.
+14 SECTION 2. NEW LAW A new section of law to be codified
+15 in the Oklahoma Statutes as Section 17-116.24 of Title 70, unless
+16 there is created a duplication in numbering, reads as follows:
+17 A. As used in this section:
+18 1. "CPI-W" means the Consumer Price Index for urban wage
+19 earners and clerical workers, as published by the Bureau of Labor
+20 Statistics, U.S. Department of Labor. This is used as a measure of
+21 price inflation for the development of the retirement benefit
+22 increase described in subsection B of this section; and
+23 2. "Funded ratio" means the figure derived by dividing the
+24 actuarial value of retirement system assets by the actuarial accrued
+Req. No. 11118 Page 8
+
+RBH No. 11118
+1 liab ility amount of the retirement system using the information
+2 reported to the retirement system by its actuary in the annual
+3 valuation and which is computed as of a day certain.
+4 B. The Board of Trustees of the Teachers' Retirement System of
+5 Oklahoma shall grant a retirement benefit increase, adjusted due to
+6 price inflation, if any, as measured by the CPI-W, effective July 1
+7 each year to the retired members of the system or their
+8 beneficiaries if the funded ratio of the retirement system will be
+9 at least eighty percent (80%) after the benefit increase is provided
+10 to the eligible retirees or beneficiaries. Provided, however, that
+11 the retirement benefit increase shall be no more than two percent
+12 (2%).
+13 C. The System shall provide an annual report that contains an
+14 actuarial certification to the Speaker of the Oklahoma House of
+15 Representatives and the Pro Tempore of the Oklahoma Senate prior to
+16 the granting of a retirement benefit increase pursuant to this
+17 section.
+18 D. The Legislative Office of Fiscal Transparency shall conduct
+19 a review of the System every five (5) years to ensure compliance
+20 with the provisions of this section.
+21 SECTION 3. If the Emergency Clause is not approved pursuant to
+22 the requirements of the Oklahoma Constitution as part of this
+23 measure, the effective date of Section 1 of this act shall be
+24 October 1, 2027.
+Req. No. 11118 Page 9
+
+RBH No. 11118
+1 SECTION 4. If the Emergency Clause is not approved pursuant to
+2 the requirements of the Oklahoma Constitution as part of this
+3 measure, the effective date of Section 2 of this act shall be
+4 November 1, 2027.
+5 SECTION 5. Except as otherwise provided by Section 3 of this
+6 act, Section 1 of this act shall become effective immediately upon
+7 signature by the Governor or as otherwise provided by Section 58 of
+8 Article V of the Oklahoma Constitution.
+9 SECTION 6. Except as otherwise provided by Section 4 of this
+10 act, Section 2 of this act shall become effective July 1, 2027.
+11 SECTION 7. It being immediately necessary for the preservation
+12 of the public peace, health or safety, an emergency is hereby
+13 declared to exist, by reason whereof this act shall take effect and
+14 be in full force from and after its passage and approval.
+15
+16 61-1-11118 CMA 12/04/26
+17
+18
+19
+20
+21
+22
+23
+24
+Req. No. 11118 Page 10
+
+Via Electronic Email
+December 28, 2026
+Representative Jacob Rosecrants
+2300 N. Lincoln Blvd
+Oklahoma City, OK 73105
+Re: RBH No. 11118
+Dear Representative Rosecrants:
+As requested, we have conducted a review of RBH No. 11118 to
+determine if it is fiscal or nonfiscal. RBH No. 11118 amends 62 O.S.
+§ 3103, which defines terms under the Oklahoma Pension Legislation
+Actuarial Analysis Act (OPLAAA), and creates new Section 17-116.24
+of Title 70, which relates to the Oklahoma Teachers’ Retirement
+System (the “System”).
+Fiscal or Nonfiscal
+We have determined that RBH No. 11118 is a nonfiscal retirement
+bill, solely by reason of new subparagraph l that Section 1 of the
+bill adds to 62 O.S. § 3103(5). Section 1 would exempt the
+retirement benefit increase authorized by Section 2 of the bill from
+the definition of a retirement bill having a fiscal impact. Without
+that amendment, RBH No. 11118 would be a retirement bill having a
+fiscal impact under 62 O.S. § 3103(8), because Section 2 would
+require the Board of Trustees to grant a recurring retirement
+benefit increase, Section 17-116.24 is not among the costof-living
+provisions listed in § 3103(5)(h), and none of the other exceptions
+currently in § 3103(5) would apply. This determination therefore
+assumes that Section 1 is enacted as introduced. If Section 1 is
+removed or changed, the bill would be a retirement bill having a
+fiscal impact. This letter is the Legislative Actuary’s written
+certification under 62 O.S. § 3105 that, subject to that condition,
+RBH No. 11118 is a nonfiscal retirement bill as defined by OPLAAA.
+This determination is based solely on the language of the bill as
+introduced.
+Basis for Fiscal or Nonfiscal
+RBH No. 11118 makes the following changes:
+• Section 1 amends 62 O.S. § 3103 by adding subparagraph l to the
+definition of “nonfiscal retirement bill”: “which authorizes a
+retirement benefit increase pursuant to the provisions of
+Section 2 of this act.”
+
+• Section 2 creates 70 O.S. § 17-116.24. The Board of Trustees of
+the Teachers’ Retirement System of Oklahoma shall grant a
+retirement benefit increase effective July 1 each year to
+retired members or their beneficiaries, adjusted for price
+inflation as measured by the CPIW, if the funded ratio of the
+System will be at least eighty percent (80%) after the increase
+is provided. The increase may not exceed two percent (2%).
+• Section 2 also requires the System to provide an annual report
+containing an actuarial certification to the Speaker of the
+House of Representatives and the Pro Tempore of the Senate
+before an increase is granted and requires the Legislative
+Office of Fiscal Transparency to review the System every five
+(5) years for compliance with the section. “Funded ratio” is
+the actuarial value of assets divided by the actuarial accrued
+liability reported in the annual valuation.
+Section 1 would become effective upon signature by the Governor, and
+Section 2 would become effective July 1, 2027. If the emergency
+clause is not approved, Section 1 would become effective October 1,
+2027 and Section 2 would become effective November 1, 2027.
+This information was prepared exclusively for the Legislative
+Service Bureau for the purpose of determining if RBH No. 11118 is
+fiscal or nonfiscal as required by OPLAAA. Other users are not
+intended users as defined in the Actuarial Standards of Practice,
+and Cheiron assumes no duty or liability to any other user.
+We hereby certify that this letter and its contents have been
+prepared in accordance with generally recognized and accepted
+actuarial principles and practices and our understanding of the Code
+of Professional Conduct and applicable Actuarial Standards of
+Practice set out by the Actuarial Standards Board as well as
+applicable laws and regulations. Furthermore, as credentialed
+actuaries, we meet the Qualification Standards of the American
+Academy of Actuaries to render the opinion contained in this letter.
+This letter does not address any contractual or legal issues. We are
+not attorneys, and our firm does not provide any legal services or
+advice.
+If you have any questions, please do not hesitate to contact us.
+Sincerely,
+Cheiron
+
+Mike Noble, FSA, EA, MAAA, FCA Heath Merlak, FSA, EA, MAAA, FCA
+Principal Consulting
+Principal Consulting Actuary
+Actuary
+cc: Ms. Regina Birchum, LSB Director
+Ms. Carolina Attaway, Staff Attorney, Oklahoma House of
+Representatives
+Ms. Grace Shelton, Director of Legal Division, Oklahoma House of
+Representatives
+Mr. John McPhetridge, Oklahoma House of Representatives
+Ms. Alexandra Ladner, Oklahoma House of Representatives

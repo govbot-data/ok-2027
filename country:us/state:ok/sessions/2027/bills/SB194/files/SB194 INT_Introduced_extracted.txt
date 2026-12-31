@@ -1,0 +1,531 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 194 By: Green
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to water supply systems; defining
+6
+terms; requiring the Department of Environmental
+7
+Quality to maintain and publish list of certain
+7
+providers; requiring providers to obtain certain rate
+8
+study; stating time frame for certain rate study;
+8
+stating criteria for rates; authorizing certain time
+9
+frame for certain rate increase; requiring use of
+9
+certain guidelines; requiring provider to deposit
+10
+certain amount of gross revenues; requiring use of
+10
+qualified entity; requiring rate study under certain
+11
+circumstances; directing certain submission and
+11
+review; requiring Department of Environmental Quality
+12
+to make certain identification and notification;
+12
+authorizing certain appeal; requiring certain
+13
+improvement plan upon certain finding; requiring
+13
+Department of Environmental Quality to make certain
+14
+determination; stating condition of eligibility for
+14
+certain financial assistance; providing for repayment
+15
+of certain financial assistance; requiring providers
+15
+to develop certain training, provide certain
+16
+compensation, and make certain promotion; requiring
+16
+provider board members to receive certain training;
+17
+stating criteria for certain noncompliance; requiring
+17
+promulgation of rules; making an appropriation;
+18
+providing for codification; and providing an
+18
+effective date.
+19
+19
+20
+20
+21
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+21
+22
+SECTION 1. NEW LAW A new section of law to be codified
+22
+23
+in the Oklahoma Statutes as Section 2-6-404 of Title 27A, unless
+23
+24
+there is created a duplication in numbering, reads as follows:
+24
+Req. No. 1059 Page 1
+
+1
+A. As used in this section:
+1
+2
+1. “Department” means the Department of Environmental Quality;
+2
+3
+2. “Provider” means any provider of water or wastewater
+3
+4
+services; and
+4
+5
+3. “Provider board” means the governing body of a provider,
+5
+6
+whether the governing body is organized as a board, commission,
+6
+7
+committee, council, or other type of entity.
+7
+8
+B. The Department shall maintain and publish on the
+8
+9
+Department’s website a list of providers in fiscal distress. For
+9
+10
+the purposes of this subsection, a provider is in fiscal distress if
+10
+11
+the provider:
+11
+12
+1. Fails to obtain a rate study as required under this section;
+12
+13
+2. Fails to implement a completed rate study required under
+13
+14
+this section; or
+14
+15
+3. Has been found by the Department to be in significant
+15
+16
+noncompliance with the Department due to inadequate funds for
+16
+17
+operation and maintenance or inadequate compliance with Department
+17
+18
+rules.
+18
+19
+C. 1. A provider shall obtain a rate study on the following
+19
+20
+schedule:
+20
+21
+a. by July 1, 2028, and every five (5) years thereafter
+21
+22
+for a provider that serves five hundred or fewer
+22
+23
+customers,
+23
+24
+24
+Req. No. 1059 Page 2
+
+1
+b. by July 1, 2029, and every five (5) years thereafter
+1
+2
+for a provider that serves five hundred one to one
+2
+3
+thousand customers, and
+3
+4
+c. by July 1, 2030, and every five (5) years thereafter
+4
+5
+for a provider that serves more than one thousand
+5
+6
+customers.
+6
+7
+2. Rates shall adequately address costs for:
+7
+8
+a. operations and maintenance,
+8
+9
+b. debt service,
+9
+10
+c. required reserves,
+10
+11
+d. depreciation,
+11
+12
+e. future capital expenses,
+12
+13
+f. annual audits or agreed-upon procedures and
+13
+14
+compilation reports, and
+14
+15
+g. other expenses as necessary.
+15
+16
+3. The rates recommended in the rate study that is obtained and
+16
+17
+chosen by the provider shall be implemented by the provider in the
+17
+18
+manner provided under the applicable law for modifying rates.
+18
+19
+4. Except as provided in paragraph 5 of this subsection, an
+19
+20
+increase in rates recommended in the rate study shall be implemented
+20
+21
+within one (1) year of the receipt of the rate study.
+21
+22
+5. If recommended rates increase the provider’s rates by fifty
+22
+23
+percent (50%) or more from the fiscal year before the rate study was
+23
+24
+24
+Req. No. 1059 Page 3
+
+1
+completed, the provider may phase in the rate increase over a two-
+1
+2
+year period.
+2
+3
+6. The requirements of the rate study shall include, but not be
+3
+4
+limited to, a review of the provider’s refurbishment and replacement
+4
+5
+account and asset management plan.
+5
+6
+7. The rate study shall use the guidelines of the American
+6
+7
+Water Works Association and the Water Environment Federation as its
+7
+8
+basis. If such guidelines are unavailable, the Department shall
+8
+9
+determine another appropriate entity to provide guidelines for the
+9
+10
+rate study.
+10
+11
+D. A provider shall deposit a minimum of ten percent (10%) per
+11
+12
+annum of gross revenues in a dedicated refurbishment and replacement
+12
+13
+account within twelve (12) months of implementation of the
+13
+14
+recommended rate, unless a different amount is determined by a rate
+14
+15
+study pursuant to subsection C of this section.
+15
+16
+E. A provider shall obtain a rate study from a qualified
+16
+17
+entity. The Department shall establish the qualifications necessary
+17
+18
+to conduct rate studies required under subsection C of this section.
+18
+19
+F. A provider that plans to undertake a major development
+19
+20
+project shall obtain a rate study or amend the provider’s existing
+20
+21
+rate study before beginning the project to include consideration of
+21
+22
+the financial impact of the project on the fiscal sustainability of
+22
+23
+the provider and an assessment of the costs attributable to
+23
+24
+developers.
+24
+Req. No. 1059 Page 4
+
+1
+G. A provider shall file its most recent rate study every five
+1
+2
+(5) years with the Department and review the rate study annually.
+2
+3
+H. 1. The Department shall, on an annual basis, identify and
+3
+4
+notify a provider if the provider is in fiscal distress as provided
+4
+5
+in subsection B of this section.
+5
+6
+2. The provider may appeal the finding of fiscal distress by
+6
+7
+requesting a hearing before the Department in accordance with the
+7
+8
+provisions of the Administrative Procedures Act.
+8
+9
+I. 1. A provider found to be in fiscal distress shall file an
+9
+10
+improvement plan with the Department including, but not limited to,
+10
+11
+action to be taken to correct any financial, technical, or
+11
+12
+managerial deficiencies within ninety (90) days of the finding of
+12
+13
+fiscal distress.
+13
+14
+2. Upon receipt of the improvement plan, the Department shall
+14
+15
+review the plan and:
+15
+16
+a. approve the improvement plan in whole or in part,
+16
+17
+b. modify the improvement plan, or
+17
+18
+c. deny the improvement plan.
+18
+19
+3. Once the Department determines that the provider is no
+19
+20
+longer in fiscal distress, the Department shall remove the fiscal
+20
+21
+distress designation and notify the provider.
+21
+22
+J. 1. A provider that applies for state financial assistance
+22
+23
+for water supply system operations shall submit a current rate study
+23
+24
+24
+Req. No. 1059 Page 5
+
+1
+that meets the requirements of this section as a condition of
+1
+2
+eligibility for such assistance.
+2
+3
+2. If a provider is found to be in fiscal distress, the
+3
+4
+provider shall not receive state financial assistance for water
+4
+5
+supply system operations until an improvement plan approved by the
+5
+6
+Department has been implemented, unless the financial assistance is
+6
+7
+immediately necessary to ensure preservation of the public peace,
+7
+8
+health, and safety, as determined by the Department.
+8
+9
+3. A provider that receives financial assistance for a rate
+9
+10
+study that fails to implement the rate study as required under this
+10
+11
+section may be required to repay the financial assistance received
+11
+12
+for such rate study, subject to the terms of the funding award.
+12
+13
+K. A provider shall:
+13
+14
+1. Work with the Oklahoma Department of Commerce, the Oklahoma
+14
+15
+Municipal League, and the Oklahoma Municipal Assurance Group to
+15
+16
+develop training for leaders of the county or municipality;
+16
+17
+2. Provide suitable compensation and incentives to encourage
+17
+18
+individuals to consider a career with the provider; and
+18
+19
+3. Promote the recruitment, education, and licensing of
+19
+20
+provider employees.
+20
+21
+L. 1. Within one (1) year of election or appointment, a
+21
+22
+majority of the provider board members shall receive a minimum of
+22
+23
+eight (8) hours of provider training as determined by the
+23
+24
+Department.
+24
+Req. No. 1059 Page 6
+
+1
+2. Provider board members that are serving upon the effective
+1
+2
+date of this act shall receive the training required under this
+2
+3
+subsection within six (6) months of the effective date of this act.
+3
+4
+3. If a majority of the provider board members do not receive
+4
+5
+the training under this subsection, the Department may find the
+5
+6
+provider noncompliant, as provided in paragraph 3 of subsection B of
+6
+7
+this section and subject to the requirements of subsection C of this
+7
+8
+section.
+8
+9
+4. Training required under this subsection may be provided by
+9
+10
+the Oklahoma Municipal League or any other organization or
+10
+11
+individual qualified and trained to provide such training as
+11
+12
+determined by the Department.
+12
+13
+M. The Department shall promulgate rules to effectuate the
+13
+14
+provisions of this section.
+14
+15
+SECTION 2. There is hereby appropriated to the Department of
+15
+16
+Environmental Quality from any monies not otherwise appropriated
+16
+17
+from the General Revenue Fund of the State Treasury for the fiscal
+17
+18
+year ending June 30, 2028, the sum of Ten Million Dollars
+18
+19
+($10,000,000.00) for the purpose provided in Section 1 of this act.
+19
+20
+SECTION 3. This act shall become effective November 1, 2027.
+20
+21
+21
+22
+61-1-1059 CK 12/30/2026 12:50:23 PM
+22
+23
+23
+24
+24
+Req. No. 1059 Page 7
