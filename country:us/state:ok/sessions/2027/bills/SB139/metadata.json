@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "SB139",
-  "title": "Sales tax exemption; authorizing exemption for certain contractors in contract with governmental entities; effective date.",
+  "title": "Sales tax exemption; authorizing exemption for certain contractors in contract with governmental entities; emergency.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -47,6 +47,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-29T13:53:58.647739Z",
-    "text_extraction_from_logs_update": ""
+    "text_extraction_from_logs_update": "",
+    "content_latest_update": "2026-12-31T13:24:54Z"
   }
 }
