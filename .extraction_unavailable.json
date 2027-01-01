@@ -1,7 +1,230 @@
 [
   {
+    "bill_id": "HB1011",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T11:18:04.997621Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/HB1011/metadata.json"
+  },
+  {
+    "bill_id": "SB100",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T12:58:36.975623Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB100/metadata.json"
+  },
+  {
+    "bill_id": "SB101",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:03:56.572043Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB101/metadata.json"
+  },
+  {
+    "bill_id": "SB102",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:49:39.714808Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB102/metadata.json"
+  },
+  {
+    "bill_id": "SB103",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:17:00.405435Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB103/metadata.json"
+  },
+  {
+    "bill_id": "SB104",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T13:37:47.920288Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB104/metadata.json"
+  },
+  {
+    "bill_id": "SB105",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T15:02:45.395673Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB105/metadata.json"
+  },
+  {
+    "bill_id": "SB106",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T12:52:06.785441Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB106/metadata.json"
+  },
+  {
+    "bill_id": "SB107",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T12:45:36.014163Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB107/metadata.json"
+  },
+  {
+    "bill_id": "SB108",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T13:24:44.750679Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB108/metadata.json"
+  },
+  {
+    "bill_id": "SB109",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:56:12.918777Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB109/metadata.json"
+  },
+  {
+    "bill_id": "SB110",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T13:31:16.206769Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB110/metadata.json"
+  },
+  {
+    "bill_id": "SB111",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T13:57:26.555787Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB111/metadata.json"
+  },
+  {
+    "bill_id": "SB112",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:43:07.308577Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB112/metadata.json"
+  },
+  {
+    "bill_id": "SB113",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T13:50:55.213283Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB113/metadata.json"
+  },
+  {
+    "bill_id": "SB114",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T13:11:39.806230Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB114/metadata.json"
+  },
+  {
+    "bill_id": "SB115",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:30:03.991588Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB115/metadata.json"
+  },
+  {
+    "bill_id": "SB116",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T13:44:21.421526Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB116/metadata.json"
+  },
+  {
+    "bill_id": "SB117",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:10:27.892714Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB117/metadata.json"
+  },
+  {
+    "bill_id": "SB118",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T13:05:08.584112Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB118/metadata.json"
+  },
+  {
     "bill_id": "SB53",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/ok-2027/ok-2027/country:us/state:ok/sessions/2027/bills/SB53/metadata.json"
+    "checked_at": "2026-12-31T19:24:29.190302Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB53/metadata.json"
+  },
+  {
+    "bill_id": "SB67",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T11:11:33.287851Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB67/metadata.json"
+  },
+  {
+    "bill_id": "SB68",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T10:58:30.048574Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB68/metadata.json"
+  },
+  {
+    "bill_id": "SB69",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T12:03:48.524271Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB69/metadata.json"
+  },
+  {
+    "bill_id": "SB70",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T11:05:02.703984Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB70/metadata.json"
+  },
+  {
+    "bill_id": "SB71",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T12:10:19.641221Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB71/metadata.json"
+  },
+  {
+    "bill_id": "SB72",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T11:44:15.189794Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB72/metadata.json"
+  },
+  {
+    "bill_id": "SB73",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T11:24:35.752740Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB73/metadata.json"
+  },
+  {
+    "bill_id": "SB74",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T12:23:22.197816Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB74/metadata.json"
+  },
+  {
+    "bill_id": "SB75",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T11:50:45.407713Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB75/metadata.json"
+  },
+  {
+    "bill_id": "SB76",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T11:31:10.556977Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB76/metadata.json"
+  },
+  {
+    "bill_id": "SB77",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T12:16:50.309736Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB77/metadata.json"
+  },
+  {
+    "bill_id": "SB78",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T11:57:15.941627Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB78/metadata.json"
+  },
+  {
+    "bill_id": "SB79",
+    "reason": "download_failed",
+    "checked_at": "2026-12-19T11:37:42.285382Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB79/metadata.json"
+  },
+  {
+    "bill_id": "SB96",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T15:09:15.087498Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB96/metadata.json"
+  },
+  {
+    "bill_id": "SB97",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:36:35.644866Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB97/metadata.json"
+  },
+  {
+    "bill_id": "SB98",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T14:23:32.315306Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB98/metadata.json"
+  },
+  {
+    "bill_id": "SB99",
+    "reason": "download_failed",
+    "checked_at": "2026-12-24T13:18:14.027388Z",
+    "metadata_file": "country:us/state:ok/sessions/2027/bills/SB99/metadata.json"
   }
 ]

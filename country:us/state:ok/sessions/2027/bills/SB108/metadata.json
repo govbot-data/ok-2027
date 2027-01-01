@@ -90,6 +90,7 @@
       "reason": "download_failed",
       "checked_at": "2026-12-24T13:24:44.750679Z",
       "from_logs_update": "2026-12-24T12:44:53Z"
-    }
+    },
+    "substance_rebuild": "ok:2027-01-01-ok-settings"
   }
 }

@@ -87,6 +87,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-17T11:52:32Z",
     "text_extraction_latest_update": "2026-12-17T11:53:09.161749Z",
-    "text_extraction_from_logs_update": "2026-12-17T11:52:32Z"
+    "text_extraction_from_logs_update": "2026-12-17T11:52:32Z",
+    "substance_rebuild": "ok:2027-01-01-ok-settings"
   }
 }

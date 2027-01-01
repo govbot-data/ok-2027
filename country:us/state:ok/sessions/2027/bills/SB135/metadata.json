@@ -89,6 +89,7 @@
     "text_extraction_from_logs_update": "2026-12-31T13:24:54Z",
     "logs_latest_update": "2026-12-31T13:24:54Z",
     "content_latest_update": "2026-12-31T13:24:54Z",
-    "text_extraction_from_content_update": "2026-12-31T13:24:54Z"
+    "text_extraction_from_content_update": "2026-12-31T13:24:54Z",
+    "substance_rebuild": "ok:2027-01-01-ok-settings"
   }
 }
