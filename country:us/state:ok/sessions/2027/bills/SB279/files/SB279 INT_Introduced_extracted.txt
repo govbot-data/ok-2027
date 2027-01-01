@@ -1,0 +1,365 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 279 By: Rader
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to insurance; defining term;
+7
+requiring insurer to provide certain coverage;
+8
+requiring insurer to cover certain replacement device
+8
+or part; allowing insurer to require confirmation of
+9
+medical necessity; requiring insurer to consider
+9
+certain coverage rehabilitative and habilitative
+10
+services or devices; allowing insurer to render
+10
+utilization review determination in nondiscriminatory
+11
+manner; prohibiting insurer from denying certain
+11
+coverage; requiring insurer to provide certain access
+12
+to care, devices, and technology; establishing
+12
+certain process for certain out-of-network provider;
+13
+requiring insurer include certain language in certain
+13
+letter; requiring insurer to submit certain report to
+14
+Insurance Commissioner; requiring transmission of
+14
+certain report by Commissioner; providing for
+15
+codification; and providing an effective date.
+15
+16
+16
+17
+17
+18
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+18
+19
+SECTION 1. NEW LAW A new section of law to be codified
+19
+20
+in the Oklahoma Statutes as Section 6060.9e of Title 36, unless
+20
+21
+there is created a duplication in numbering, reads as follows:
+21
+22
+A. As used in this section, “insurer” means any individual or
+22
+23
+group health insurance policy providing coverage for hospital,
+23
+24
+medical, or surgical expenses.
+24
+Req. No. 1292 Page 1
+
+1
+B. All insurers shall provide coverage for prosthetic and
+1
+2
+orthotic devices in all health plans that, at a minimum, equal the
+2
+3
+coverage for prosthetic and orthotic devices provided under 42
+3
+4
+U.S.C., Sections 1395l and 1395m, and 42 C.F.R., Sections 410.100,
+4
+5
+414.202, 414.210, and 414.228 as a covered benefit, shall consider
+5
+6
+such coverage rehabilitative and habilitative services or devices
+6
+7
+for purposes of any state or federal requirement for coverage of
+7
+8
+essential health benefits, and shall provide coverage as follows
+8
+9
+for:
+9
+10
+1. A prosthetic or orthotic device determined by the enrollee’s
+10
+11
+provider to be the most appropriate model that adequately meets the
+11
+12
+medical needs of the enrollee to:
+12
+13
+a. perform daily activities or job functions,
+13
+14
+b. perform physical activities, as applicable, including,
+14
+15
+but not limited to, running, biking, swimming,
+15
+16
+strength training, and to maximize the enrollee’s
+16
+17
+lower or upper limb function, and
+17
+18
+c. shower or bathe;
+18
+19
+2. All materials, components, and supplies necessary to use
+19
+20
+such prosthetic or orthotic device; and
+20
+21
+3. Instruction to the enrollee on using such prosthetic or
+21
+22
+orthotic device.
+22
+23
+C. 1. An insurer shall provide coverage if a replacement
+23
+24
+prosthetic or orthotic device or part of such device is necessary,
+24
+Req. No. 1292 Page 2
+
+1
+without regard to continuous use or useful lifetime restrictions, if
+1
+2
+a health care provider determines that the provision of such
+2
+3
+replacement is necessary due to:
+3
+4
+a. a change in the physiological condition of the
+4
+5
+enrollee,
+5
+6
+b. an irreparable change in the condition of the
+6
+7
+prosthetic or orthotic device or in a part of such
+7
+8
+device, or
+8
+9
+c. the condition of the prosthetic or orthotic device, or
+9
+10
+if part of such device requires repairs, and the cost
+10
+11
+of such repairs would be more than sixty percent (60%)
+11
+12
+of the cost of the prosthetic or orthotic device or
+12
+13
+part of such device being replaced.
+13
+14
+2. Confirmation of medical necessity from a prescribing health
+14
+15
+care provider may be required if the prosthetic or orthotic device
+15
+16
+or part of such device is less than three (3) years old.
+16
+17
+D. An insurer:
+17
+18
+1. May render utilization review determinations but shall do so
+18
+19
+in a nondiscriminatory manner;
+19
+20
+2. Shall not deny coverage for rehabilitative or habilitative
+20
+21
+services or devices, including prosthetic or orthotic devices,
+21
+22
+solely on the basis of an enrollee’s actual or perceived disability;
+22
+23
+3. Shall ensure adequate access to medically necessary clinical
+23
+24
+care, prosthetic or orthotic devices, and technology from multiple
+24
+Req. No. 1292 Page 3
+
+1
+distinct prosthetic or orthotic providers in a provider network
+1
+2
+located in this state. In the event that medically necessary
+2
+3
+covered prosthetic or orthotic devices are not available from an in-
+3
+4
+network provider, or the enrollee’s medical location or history
+4
+5
+justifies an out-of-network provider, the insurer shall provide
+5
+6
+processes to refer a member to an out-of-network provider and shall
+6
+7
+fully reimburse the out-of-network provider at no less than the
+7
+8
+payment for prosthetic or orthotic devices provided under 42 U.S.C.,
+8
+9
+Sections 1395l and 1395m, and 42 C.F.R., Sections 410.100, 414.202,
+9
+10
+414.210, and 414.228, less member cost sharing determined on an in-
+10
+11
+network basis; and
+11
+12
+4. Shall include language describing an enrollee’s rights
+12
+13
+pursuant to this subsection in its evidence of coverage and benefit
+13
+14
+denial letter.
+14
+15
+E. 1. No later than January 1, 2028, and annually thereafter,
+15
+16
+all insurers shall submit a report to the Insurance Commissioner
+16
+17
+regarding the covered benefits provided pursuant to this act. Such
+17
+18
+report shall:
+18
+19
+a. be in a form prescribed by the Commissioner, and
+19
+20
+b. include the number of claims and the total amount of
+20
+21
+claims paid in this state.
+21
+22
+2. Beginning January 1, 2029, and annually thereafter, the
+22
+23
+Commissioner shall, utilizing the centralized filing system provided
+23
+24
+for in Section 600 of Title 75 of the Oklahoma Statutes,
+24
+Req. No. 1292 Page 4
+
+1
+electronically submit a report including all information provided to
+1
+2
+the Commissioner, pursuant to paragraph 1 of this subsection, to the
+2
+3
+Governor, President Pro Tempore of the Senate, and Speaker of the
+3
+4
+House of Representatives.
+4
+5
+SECTION 2. This act shall become effective November 1, 2027.
+5
+6
+6
+7
+61-1-1292 CAD 12/31/2026 10:56:55 AM
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1292 Page 5

@@ -1,0 +1,590 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 278 By: Brooks
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to courts; creating the Domestic
+7
+Violence Intervention Court Pilot Program;
+8
+authorizing Attorney General to administer the
+8
+program; stating purpose; requiring the Attorney
+9
+General to establish application procedures;
+9
+authorizing the Attorney General to award grants and
+10
+enter into certain contracts; requiring Attorney
+10
+General to obtain certain evaluation; requiring
+11
+Attorney General to make certain filing; requiring
+11
+Attorney General to promulgate certain rules;
+12
+providing certain rule requirements; requiring
+12
+certain consultation when promulgating rules;
+13
+providing for expiration of certain rules; creating
+13
+the Domestic Violence Intervention Court Pilot
+14
+Advisory Committee; providing for Committee
+14
+membership; providing what constitutes a quorum;
+15
+providing for expiration of Committee; making an
+15
+appropriation; providing purposes for which funds may
+16
+be used; authorizing Attorney General to budget
+16
+certain appropriation in certain fiscal years;
+17
+authorizing certain budget revisions; restricting
+17
+certain encumbrances; requiring payment within
+18
+certain period; providing for transfer of unexpended
+18
+funds; providing for codification; providing for
+19
+noncodification; and declaring an emergency.
+19
+20
+20
+21
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+21
+22
+SECTION 1. NEW LAW A new section of law to be codified
+22
+23
+in the Oklahoma Statutes as Section 61.1 of Title 22, unless there
+23
+24
+is created a duplication in numbering, reads as follows:
+24
+Req. No. 947 Page 1
+
+1
+A. There is hereby created the Domestic Violence Intervention
+1
+2
+Court Pilot Program within the Office of the Attorney General. The
+2
+3
+Attorney General shall administer the program and control all
+3
+4
+program funds. The program shall operate in Oklahoma, Comanche, and
+4
+5
+Grady Counties from July 1, 2027, through June 30, 2029.
+5
+6
+B. The program shall evaluate whether intervention, judicial
+6
+7
+review, and voluntary victim services improve safety and reduce
+7
+8
+repeat domestic violence in communities with different caseloads and
+8
+9
+access to services. The program may support up to six adult and
+9
+10
+juvenile dockets in participating district courts and municipal
+10
+11
+courts of record within their existing jurisdiction.
+11
+12
+C. The Attorney General shall invite each named county and
+12
+13
+municipalities within the county to apply jointly or separately for
+13
+14
+program funds. Applications shall include a service plan, a
+14
+15
+proposed budget, and written confirmation of participation from each
+15
+16
+affected court. The Attorney General shall establish application
+16
+17
+procedures by rule pursuant to Section 2 of this act and shall
+17
+18
+allocate funds among the three counties based on caseload, service
+18
+19
+needs, and reasonable costs.
+19
+20
+D. The Attorney General may award grants and enter into
+20
+21
+contracts for assessment, age-appropriate intervention, case
+21
+22
+management, compliance monitoring, independent victim advocacy,
+22
+23
+training, and evaluation. The Attorney General shall require
+23
+24
+24
+Req. No. 947 Page 2
+
+1
+separate accounting, monitor performance, and recover unused or
+1
+2
+improperly spent funds.
+2
+3
+E. Adult defendants may enroll voluntarily after a guilty or
+3
+4
+nolo contendere plea or finding of guilt. A minor may enroll
+4
+5
+voluntarily after a delinquency adjudication or municipal finding of
+5
+6
+an ordinance violation. Victim services shall not depend on
+6
+7
+enrollment or disposition. Courts shall retain control of their
+7
+8
+dockets and individual cases. This act creates no diversion and
+8
+9
+shall not alter jurisdiction, sentencing, victim rights,
+9
+10
+confidentiality, or mandatory intervention.
+10
+11
+F. The Attorney General shall obtain an independent evaluation
+11
+12
+of costs, compliance, victim safety, and recidivism. The Attorney
+12
+13
+General shall, utilizing the central filing system provided for in
+13
+14
+Section 600 of Title 75 of the Oklahoma Statutes, electronically
+14
+15
+submit interim and final reports by January 15, 2028, and September
+15
+16
+30, 2029, respectively, with the Governor, President Pro Tempore of
+16
+17
+the Senate, and Speaker of the House of Representatives. Reports
+17
+18
+shall use aggregate data and address statewide feasibility.
+18
+19
+SECTION 2. NEW LAW A new section of law to be codified
+19
+20
+in the Oklahoma Statutes as Section 61.2 of Title 22, unless there
+20
+21
+is created a duplication in numbering, reads as follows:
+21
+22
+A. The Attorney General shall promulgate rules to establish,
+22
+23
+implement, and administer the Domestic Violence Intervention Court
+23
+24
+Pilot Program created by Section 1 of this act. The rules shall be
+24
+Req. No. 947 Page 3
+
+1
+promulgated pursuant to the Administrative Procedures Act. The
+1
+2
+Attorney General may promulgate emergency rules pursuant to Section
+2
+3
+1 of this act.
+3
+4
+B. The rules shall, at a minimum, establish:
+4
+5
+1. Application procedures, deadlines, and selection criteria
+5
+6
+for counties, municipalities, and courts applying for program funds;
+6
+7
+2. The method for allocating funds among the three counties
+7
+8
+based on caseload, service needs, and reasonable costs;
+8
+9
+3. Grant and contract terms, including separate accounting,
+9
+10
+performance measures, reporting schedules, and procedures for
+10
+11
+recovering unused or improperly spent funds;
+11
+12
+4. Minimum standards for funded assessment, age-appropriate
+12
+13
+intervention, case management, compliance monitoring, and
+13
+14
+independent victim advocacy services, consistent with any
+14
+15
+certification or program standards otherwise required by law;
+15
+16
+5. Eligibility and voluntary enrollment criteria that funded
+16
+17
+programs shall apply to adult defendants and minors, consistent with
+17
+18
+subsection E of Section 1 of this act;
+18
+19
+6. Requirements ensuring that victim services are not
+19
+20
+conditioned on a defendant’s or minor’s enrollment or on case
+20
+21
+disposition, and that victim participation in services remains
+21
+22
+voluntary;
+22
+23
+7. Confidentiality, data security, and data collection
+23
+24
+requirements, including the aggregate data needed for the
+24
+Req. No. 947 Page 4
+
+1
+independent evaluation and reports required by Section 1 of this
+1
+2
+act, protections for victim location and other identifying
+2
+3
+information, and compliance with laws governing the confidentiality
+3
+4
+of juvenile records; and
+4
+5
+8. Procedures for the expiration of the program, the closeout
+5
+6
+of grants and contracts, and the retention of records.
+6
+7
+C. In developing such rules, the Attorney General shall consult
+7
+8
+the Administrative Office of the Courts, participating courts, and
+8
+9
+the Domestic Violence Intervention Court Pilot Advisory Committee
+9
+10
+created by Section 3 of this act.
+10
+11
+D. Rules promulgated pursuant to subsection A of this section
+11
+12
+shall govern the Office of the Attorney General and the grantees,
+12
+13
+contractors, and service providers receiving program funds. Nothing
+13
+14
+in this section authorizes the Attorney General to regulate judicial
+14
+15
+procedure, court operations, or the disposition of individual cases,
+15
+16
+which remain subject to the authority of the participating courts
+16
+17
+and the Supreme Court.
+17
+18
+E. Rules promulgated pursuant to this section shall expire June
+18
+19
+30, 2029, except to the extent necessary to complete the evaluation,
+19
+20
+reports, and fiscal closeout authorized by this act.
+20
+21
+SECTION 3. NEW LAW A new section of law to be codified
+21
+22
+in the Oklahoma Statutes as Section 61.3 of Title 22, unless there
+22
+23
+is created a duplication in numbering, reads as follows:
+23
+24
+24
+Req. No. 947 Page 5
+
+1
+A. There is hereby created within the Office of the Attorney
+1
+2
+General the Domestic Violence Intervention Court Pilot Advisory
+2
+3
+Committee. The Attorney General or the Attorney General’s designee
+3
+4
+shall chair the nine-member Committee. Within thirty (30) days of
+4
+5
+the effective date of this act, the Attorney General shall appoint:
+5
+6
+1. One representative experienced in domestic violence matters
+6
+7
+from each program county;
+7
+8
+2. One prosecutor;
+8
+9
+3. One criminal defense attorney;
+9
+10
+4. One independent victim advocate;
+10
+11
+5. One intervention provider; and
+11
+12
+6. One juvenile services professional.
+12
+13
+B. The Office of the Attorney General shall staff the
+13
+14
+Committee, which shall meet quarterly to advise on program
+14
+15
+implementation and evaluation. Five members shall constitute a
+15
+16
+quorum. Members shall serve without additional compensation,
+16
+17
+disclose conflicts, and abstain from affected matters. The
+17
+18
+Committee shall comply with the Oklahoma Open Meeting Act and the
+18
+19
+Oklahoma Open Records Act. The Committee shall not review
+19
+20
+individual cases or receive identifying case data. All funding
+20
+21
+decisions shall remain with the Attorney General.
+21
+22
+C. The Committee shall expire June 30, 2029, without affecting
+22
+23
+pending cases or orders. Only evaluation, reporting, and lawful
+23
+24
+fiscal closeout may continue thereafter.
+24
+Req. No. 947 Page 6
+
+1
+SECTION 4. NEW LAW A new section of law not to be
+1
+2
+codified in the Oklahoma Statutes reads as follows:
+2
+3
+A. There is hereby appropriated to the Office of the Attorney
+3
+4
+General from any monies not otherwise appropriated from the General
+4
+5
+Revenue Fund of the State Treasury for the fiscal year ending June
+5
+6
+30, 2028, the sum of Four Million Dollars ($4,000,000.00), or so
+6
+7
+much thereof as may be necessary, solely to administer, fund, and
+7
+8
+evaluate the Domestic Violence Intervention Court Pilot Program
+8
+9
+created by Section 1 of this act. This appropriation is
+9
+10
+nonrecurring.
+10
+11
+B. Funds may be used for grants, contracts, nonjudicial staff,
+11
+12
+local program equipment, security, committee support, and services
+12
+13
+authorized by this act. No funds shall be deposited in a court fund
+13
+14
+or used for court payroll, court purchases, court technology, or
+14
+15
+services required by law to be self-funded.
+15
+16
+C. The Attorney General may budget the appropriation in parts
+16
+17
+for the fiscal years ending June 30, 2028, and June 30, 2029. No
+17
+18
+amount may be budgeted in both years simultaneously. An approved
+18
+19
+budget work program revision may move unobligated funds to the
+19
+20
+second year. Funds may be encumbered only through June 30 of the
+20
+21
+year for which budgeted. Payments shall be made by the following
+21
+22
+November 15 or thirty (30) months after passage of this act,
+22
+23
+whichever is earlier. Unexpended balances shall lapse to the
+23
+24
+24
+Req. No. 947 Page 7
+
+1
+General Revenue Fund at each payment deadline. The first lapse
+1
+2
+excludes funds budgeted for the second year.
+2
+3
+SECTION 5. It being immediately necessary for the preservation
+3
+4
+of the public peace, health or safety, an emergency is hereby
+4
+5
+declared to exist, by reason whereof this act shall take effect and
+5
+6
+be in full force from and after its passage and approval.
+6
+7
+7
+8
+61-1-947 BLB 12/31/2026 10:53:53 AM
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 947 Page 8

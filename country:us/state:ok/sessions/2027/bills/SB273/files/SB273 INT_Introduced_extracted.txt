@@ -1,0 +1,295 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 273 By: Coleman
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to income tax credit; creating the
+6
+Oklahoma Small Town Employment Credit Act; providing
+7
+short title; authorizing credit for certain jobs
+7
+created or saved; authorizing credit in subsequent
+8
+tax years; prescribing credit amount; requiring the
+8
+Oklahoma Department of Commerce to accept
+9
+applications; prescribing deadline for approval of
+9
+application; prescribing qualifications; requiring
+10
+the Department to notify the Oklahoma Tax Commission
+10
+upon approval; providing annual limitation of
+11
+authorized credit; authorizing partial approval of
+11
+application; prohibiting refundability of credit;
+12
+authorizing the carryforward of credit; requiring
+12
+promulgation of rules; providing for noncodification;
+13
+providing for codification; providing conditional
+13
+effective date; providing an effective date; and
+14
+declaring an emergency.
+14
+15
+15
+16
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+16
+17
+SECTION 1. NEW LAW A new section of law not to be
+17
+18
+codified in the Oklahoma Statutes reads as follows:
+18
+19
+This act shall be known and may be cited as the “Oklahoma Small
+19
+20
+Town Employment Credit Act”.
+20
+21
+SECTION 2. NEW LAW A new section of law to be codified
+21
+22
+in the Oklahoma Statutes as Section 2358.8C of Title 68, unless
+22
+23
+there is created a duplication in numbering, reads as follows:
+23
+24
+24
+Req. No. 846 Page 1
+
+1
+A. For tax year 2028 and subsequent tax years, there shall be
+1
+2
+allowed a credit against the tax imposed pursuant to Section 2355 of
+2
+3
+Title 68 of the Oklahoma Statutes for qualifying jobs created or
+3
+4
+saved as determined by the Oklahoma Department of Commerce pursuant
+4
+5
+to subsection C of this section. The credit shall be allowed for
+5
+6
+the first three (3) consecutive tax years, beginning in the tax year
+6
+7
+the Department makes the determination.
+7
+8
+B. The credit authorized pursuant to subsection A of this
+8
+9
+section shall be equal to twenty percent (20%) of the wages and
+9
+10
+employer-provided health insurance expenditures, not to exceed Five
+10
+11
+Thousand Dollars ($5,000.00) per job.
+11
+12
+C. The Department shall accept applications for qualifying jobs
+12
+13
+created or saved on a form prescribed by the Department.
+13
+14
+Applications shall be reviewed and a determination shall be made
+14
+15
+within two (2) months of submission. A qualifying job created or
+15
+16
+saved shall meet the following conditions:
+16
+17
+1. The primary duties of the job shall be located in a Small
+17
+18
+Town Opportunity Zone, designated pursuant to the provisions of
+18
+19
+Enrolled Senate Bill No. 244 of the 1st Session of the 61st Oklahoma
+19
+20
+Legislature;
+20
+21
+2. The job shall be either a job that did not exist in this
+21
+22
+state at least six (6) months prior to the date the application was
+22
+23
+submitted or a job for a business that the Department has determined
+23
+24
+would have otherwise closed if it had not been purchased by new
+24
+Req. No. 846 Page 2
+
+1
+ownership; provided, the purchase shall have been within six (6)
+1
+2
+months of the date the application is submitted;
+2
+3
+3. The job shall not involve duties related to conducting
+3
+4
+gaming authorized by the State-Tribal Gaming Act, Section 261 et
+4
+5
+seq. of Title 3A of the Oklahoma Statutes, or a horse racing
+5
+6
+establishment or duties within a building that conducts such gaming
+6
+7
+or horse racing; and
+7
+8
+4. The job shall not be held by an owner of the establishment
+8
+9
+or an immediate family member of an owner of the establishment.
+9
+10
+D. Upon approval of an application, the Department shall notify
+10
+11
+the Oklahoma Tax Commission, including the number of jobs and the
+11
+12
+qualifying amount of credit for each job. No more than Five Million
+12
+13
+Dollars ($5,000,000.00) in credit shall be approved by the
+13
+14
+Department in a tax year. Partial approval of applications may be
+14
+15
+made by the Department. Applications denied or partially denied
+15
+16
+pursuant to the limitation provided in this subsection may be
+16
+17
+approved in subsequent tax years.
+17
+18
+E. Credits authorized pursuant to this section shall not be
+18
+19
+used to reduce the tax liability of the taxpayer to less than zero
+19
+20
+(0).
+20
+21
+F. Any credit claimed, but not used, may be carried forward, in
+21
+22
+order, to each of the five (5) subsequent tax years.
+22
+23
+G. The Department shall promulgate rules to effectuate the
+23
+24
+provisions of this act.
+24
+Req. No. 846 Page 3
+
+1
+SECTION 3. The provisions of this act shall not become
+1
+2
+effective as law unless Enrolled Senate Bill No. 244 of the 1st
+2
+3
+Session of the 61st Oklahoma Legislature becomes effective as law.
+3
+4
+SECTION 4. This act shall become effective July 1, 2027.
+4
+5
+SECTION 5. It being immediately necessary for the preservation
+5
+6
+of the public peace, health or safety, an emergency is hereby
+6
+7
+declared to exist, by reason whereof this act shall take effect and
+7
+8
+be in full force from and after its passage and approval.
+8
+9
+9
+10
+61-1-846 QD 12/31/2026 10:30:39 AM
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 846 Page 4

@@ -1,0 +1,1178 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 270 By: Thompson
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to economic development; amending 68
+7
+O.S. 2021, Section 2352, as amended by Section 5,
+8
+Chapter 62, O.S.L. 2026 (68 O.S. Supp. 2026, Section
+8
+2352), which relates to apportionment of income tax
+9
+collections; modifying apportionment for certain
+9
+years; creating the Economic Development
+10
+Infrastructure Revolving Fund; specifying type of
+10
+fund and source of monies; providing for expenditure
+11
+of funds; specifying purpose of fund; stating
+11
+permissible uses of monies; requiring eligible
+12
+entities submit certain application to the Oklahoma
+12
+Department of Commerce; directing the Department to
+13
+promulgate rules to implement certain application
+13
+process; updating statutory language; updating
+14
+statutory references; providing for codification; and
+14
+providing an effective date.
+15
+15
+16
+16
+17
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+17
+18
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 2352, as
+18
+19
+amended by Section 5, Chapter 62, O.S.L. 2026 (68 O.S. Supp. 2026,
+19
+20
+Section 2352), is amended to read as follows:
+20
+21
+Section 2352. It is hereby declared to be the purpose of
+21
+22
+Section 2351 et seq. of this title to provide revenue for general
+22
+23
+governmental functions of state government; and, for that purpose
+23
+24
+and to that end, it is expressly declared that the revenue derived
+24
+Req. No. 758 Page 1
+
+1
+herefrom and penalties and interest thereon, subject to the
+1
+2
+apportionment requirements for the Rebuilding Oklahoma Access and
+2
+3
+Driver Safety Fund, the Oklahoma Tourism and Passenger Rail
+3
+4
+Revolving Fund, the Public Transit Revolving Fund and the Education
+4
+5
+Reform Revolving Fund to be derived from income tax revenue that
+5
+6
+would otherwise be apportioned to the General Revenue Fund as
+6
+7
+provided by Section 1521 of Title 69 of the Oklahoma Statutes,
+7
+8
+subject to the apportionment requirements for the Oklahoma Tax
+8
+9
+Commission and Office of Management and Enterprise Services Joint
+9
+10
+Computer Enhancement Fund provided by Section 265 of this title, and
+10
+11
+subject to the apportionment requirements for the Oklahoma State
+11
+12
+Capitol Building Repair and Restoration Fund provided by Section 19
+12
+13
+of Title 73 of the Oklahoma Statutes, shall be distributed as
+13
+14
+follows:
+14
+15
+1. For the fiscal year beginning July 1, 2002, the first Five
+15
+16
+Million Eight Hundred Thousand Dollars ($5,800,000.00) of revenue
+16
+17
+derived pursuant to the provisions of subsections A, B and E through
+17
+18
+D, J, and K of Section 2355 of this title shall be apportioned to
+18
+19
+the Education Reform Revolving Fund. The remainder of such revenue
+19
+20
+for the fiscal year beginning July 1, 2002, and all such revenue for
+20
+21
+each fiscal year thereafter shall be apportioned monthly as follows:
+21
+22
+a. (1) Until until the conditions of subparagraph e of
+22
+23
+this paragraph have been met, the following
+23
+24
+amounts shall be paid to the State Treasurer to
+24
+Req. No. 758 Page 2
+
+1
+be placed to the credit of the General Revenue
+1
+2
+Fund of the state for such fiscal year for the
+2
+3
+support of the state government to be paid out
+3
+4
+only pursuant to appropriation by the
+4
+5
+Legislature:
+5
+6
+Fiscal Year Amount
+6
+7
+FY 2003 and FY 2004 87.12%
+7
+8
+FY 2005 86.91%
+8
+9
+FY 2006 86.66%
+9
+10
+FY 2007 86.16%
+10
+11
+FY 2008 through FY 2022 85.66%
+11
+12
+FY 2023 through FY 2027 85.41%
+12
+13
+FY 2028 and each
+13
+14
+fiscal year thereafter 85.66%
+14
+15
+Of the funds apportioned to the General Revenue
+15
+16
+Fund pursuant to this division, until the
+16
+17
+expiration of the Filmed in Oklahoma Act of 2021
+17
+18
+as provided in Section 3641 of this title, Thirty
+18
+19
+Million Dollars ($30,000,000.00) shall be
+19
+20
+transferred to the Oklahoma Tax Commission for
+20
+21
+deposit in the Filmed in Oklahoma Program
+21
+22
+Revolving Fund, and
+22
+23
+(2) After after such conditions of subparagraph e of
+23
+24
+this paragraph have been met, the following
+24
+Req. No. 758 Page 3
+
+1
+amounts shall be paid to the State Treasurer to
+1
+2
+be placed to the credit of the General Revenue
+2
+3
+Fund of the state for such fiscal year for the
+3
+4
+support of the state government to be paid out
+4
+5
+only pursuant to appropriation by the
+5
+6
+Legislature:
+6
+7
+Fiscal Year Amount
+7
+8
+FY 2003 and FY 2004 87.12%
+8
+9
+FY 2005 86.91%
+9
+10
+FY 2006 86.66%
+10
+11
+FY 2007 86.16%
+11
+12
+FY 2008 through FY 2022 85.66%
+12
+13
+FY 2023 through FY 2027 85.41%
+13
+14
+FY 2028 and each
+14
+15
+fiscal year thereafter 90.66%
+15
+16
+Of the funds apportioned to the General Revenue
+16
+17
+Fund pursuant to this division, until the
+17
+18
+expiration of the Filmed in Oklahoma Act of 2021
+18
+19
+as provided in Section 3641 of this title, Thirty
+19
+20
+Million Dollars ($30,000,000.00) shall be
+20
+21
+transferred to the Oklahoma Tax Commission for
+21
+22
+deposit in the Filmed in Oklahoma Program
+22
+23
+Revolving Fund.,
+23
+24
+24
+Req. No. 758 Page 4
+
+1
+b. the following amounts shall be paid to the State
+1
+2
+Treasurer to be placed to the credit of the Education
+2
+3
+Reform Revolving Fund of the State Department of
+3
+4
+Education:
+4
+5
+(1) for FY 2003 through FY 2020, eight and thirty-
+5
+6
+four one-hundredths percent (8.34%),
+6
+7
+(2) for FY 2021:
+7
+8
+(a) for the month beginning July 1, 2020,
+8
+9
+through the month ending August 31, 2020,
+9
+10
+eight and thirty-four one-hundredths percent
+10
+11
+(8.34%), and
+11
+12
+(b) for the month beginning September 1, 2020,
+12
+13
+through the month ending June 30, 2021, nine
+13
+14
+and eighty-four one-hundredths percent
+14
+15
+(9.84%), and
+15
+16
+(3) for FY 2022 and each fiscal year thereafter,
+16
+17
+eight and thirty-four one-hundredths percent
+17
+18
+(8.34%) shall be paid to the State Treasurer to
+18
+19
+be placed to the credit of the Education Reform
+19
+20
+Revolving Fund,
+20
+21
+c. subject to the provisions of subparagraph e of this
+21
+22
+paragraph, the following amounts shall be paid to the
+22
+23
+State Treasurer to be placed to the credit of the
+23
+24
+24
+Req. No. 758 Page 5
+
+1
+Teachers’ Retirement System Dedicated Revenue
+1
+2
+Revolving Fund:
+2
+3
+Fiscal Year Amount
+3
+4
+FY 2003 and FY 2004 3.54%
+4
+5
+FY 2005 3.75%
+5
+6
+FY 2006 4.0%
+6
+7
+FY 2007 4.5%
+7
+8
+FY 2008 through FY 2020 5.0%
+8
+9
+FY 2021:
+9
+10
+(1) for the month beginning
+10
+11
+July 1, 2020, through
+11
+12
+the month ending August
+12
+13
+31, 2020 5.0%
+13
+14
+(2) for the month beginning
+14
+15
+September 1, 2020,
+15
+16
+through the month ending
+16
+17
+June 30, 2021 3.5%
+17
+18
+FY 2022 5.0%
+18
+19
+FY 2023 through FY 2027 5.25%
+19
+20
+FY 2028 and each fiscal
+20
+21
+year thereafter 5.0%
+21
+22
+d. for FY 2003 and each fiscal year thereafter, one
+22
+23
+percent (1%) shall be placed to the credit of the Ad
+23
+24
+Valorem Reimbursement Fund, and
+24
+Req. No. 758 Page 6
+
+1
+e. all apportionments to the Teachers’ Retirement System
+1
+2
+Dedicated Revenue Revolving Fund pursuant to this
+2
+3
+paragraph, shall cease upon the earlier of June 30,
+3
+4
+2036, or June 30 of the state fiscal year in which a
+4
+5
+determination is made by an actuary employed or
+5
+6
+contracted by the Teachers’ Retirement System of
+6
+7
+Oklahoma that the System has a funded ratio equal to
+7
+8
+or greater than one hundred percent (100%);
+8
+9
+2. Beginning July 1, 2003, for any period of time as certified
+9
+10
+by the Oklahoma Development Finance Authority and the Oklahoma
+10
+11
+Department of Commerce to be necessary for the repayment of
+11
+12
+obligations issued by the Oklahoma Development Finance Authority
+12
+13
+pursuant to Section 3654 of this title if the other sources of
+13
+14
+revenue paid to or apportioned to the Quality Jobs Program Incentive
+14
+15
+Leverage Fund are not adequate including the proceeds from payment
+15
+16
+pursuant to the guaranty required by subsection M of Section 3654 of
+16
+17
+this title, an amount certified by the Oklahoma Development Finance
+17
+18
+Authority to the Oklahoma Tax Commission shall be apportioned to the
+18
+19
+Quality Jobs Program Incentive Leverage Fund before any other
+19
+20
+apportionments are made as otherwise authorized by this paragraph.
+20
+21
+The Oklahoma Development Finance Authority shall certify to the
+21
+22
+Oklahoma Tax Commission the time as of which the revenue authorized
+22
+23
+for apportionment pursuant to this paragraph is no longer required.
+23
+24
+After the certification, the revenue derived from the income tax
+24
+Req. No. 758 Page 7
+
+1
+shall be apportioned in the manner otherwise provided by this
+1
+2
+section. Except as otherwise provided by this paragraph, for the
+2
+3
+fiscal year beginning July 1, 2002, the first Forty-one Million One
+3
+4
+Hundred Ninety Thousand Eight Hundred Dollars ($41,190,800.00) of
+4
+5
+revenue derived pursuant to the provisions of subsections D and E H
+5
+6
+and I of Section 2355 of this title shall be apportioned to the
+6
+7
+Education Reform Revolving Fund. The remainder of such revenue for
+7
+8
+the fiscal year beginning July 1, 2002, and all such revenue for
+8
+9
+each fiscal year thereafter, subject to the apportionment
+9
+10
+requirements for the Oklahoma Tax Commission and Office of
+10
+11
+Management and Enterprise Services Joint Computer Enhancement Fund
+11
+12
+provided by Section 265 of this title, shall be apportioned monthly
+12
+13
+as follows:
+13
+14
+a. (1) Until until the conditions of subparagraph e f of
+14
+15
+this paragraph have been met, the following
+15
+16
+amounts shall be paid to the State Treasurer to
+16
+17
+be placed to the credit of the General Revenue
+17
+18
+Fund of the state for such fiscal year for the
+18
+19
+support of the state government to be paid out
+19
+20
+only pursuant to appropriation by the
+20
+21
+Legislature:
+21
+22
+Fiscal Year Amount
+22
+23
+FY 2003 and FY 2004 78.96%
+23
+24
+FY 2005 78.75%
+24
+Req. No. 758 Page 8
+
+1
+FY 2006 78.50%
+1
+2
+FY 2007 78.0%
+2
+3
+(a) FY 2018 through FY 2022
+3
+4
+until the apportionment to
+4
+5
+the General Revenue Fund
+5
+6
+equals the moving five-
+6
+7
+year average amount for
+7
+8
+corporate income tax as
+8
+9
+prescribed by paragraph 3
+9
+10
+of this section 77.50%
+10
+11
+(b) FY 2023 through FY 2027
+11
+12
+until the apportionment to
+12
+13
+the General Revenue Fund
+13
+14
+equals the moving five-
+14
+15
+year average amount for
+15
+16
+corporate income tax as
+16
+17
+prescribed by paragraph 3
+17
+18
+of this section 77.25%
+18
+19
+(c) FY 2028 and each fiscal
+19
+20
+year thereafter until the
+20
+21
+apportionment to the
+21
+22
+General Revenue Fund
+22
+23
+equals the moving five-
+23
+24
+year average amount for
+24
+Req. No. 758 Page 9
+
+1
+corporate income tax as
+1
+2
+prescribed by paragraph 3
+2
+3
+of this section 77.50% 75.50%
+3
+4
+(2) after such conditions of subparagraph e f of this
+4
+5
+paragraph have been met, the following amounts
+5
+6
+shall be paid to the State Treasurer to be placed
+6
+7
+to the credit of the General Revenue Fund of the
+7
+8
+state for such fiscal year for the support of the
+8
+9
+state government to be paid out only pursuant to
+9
+10
+appropriation by the Legislature:
+10
+11
+Fiscal Year Amount
+11
+12
+FY 2003 and FY 2004 78.96%
+12
+13
+FY 2005 78.75%
+13
+14
+FY 2006 78.50%
+14
+15
+FY 2007 78.0%
+15
+16
+(a) FY 2018 through FY 2022
+16
+17
+until the apportionment to
+17
+18
+the General Revenue Fund
+18
+19
+equals the moving five-year
+19
+20
+average amount for
+20
+21
+corporate income tax as
+21
+22
+prescribed by paragraph 3
+22
+23
+of this section 77.50%
+23
+24
+24
+Req. No. 758 Page 10
+
+1
+(b) FY 2023 through FY 2027
+1
+2
+until the apportionment to
+2
+3
+the General Revenue Fund
+3
+4
+equals the moving five-
+4
+5
+year average amount for
+5
+6
+corporate income tax as
+6
+7
+prescribed by paragraph 3
+7
+8
+of this section 82.25%
+8
+9
+(c) FY 2028 and each fiscal
+9
+10
+year thereafter until the
+10
+11
+apportionment to the
+11
+12
+General Revenue Fund
+12
+13
+equals the moving five-
+13
+14
+year average amount for
+14
+15
+corporate income tax as
+15
+16
+prescribed by paragraph 3
+16
+17
+of this section 82.50% 80.50%
+17
+18
+(3) there shall be apportioned from the tax levy
+18
+19
+imposed on corporate income tax to the Revenue
+19
+20
+Stabilization Fund created by Section 34.102 of
+20
+21
+Title 62 of the Oklahoma Statutes, or to the
+21
+22
+Constitutional Reserve Fund, as provided by
+22
+23
+Section 34.102 of Title 62 of the Oklahoma
+23
+24
+Statutes, the amount of revenue, if any, which
+24
+Req. No. 758 Page 11
+
+1
+exceeds the moving five-year average amount as
+1
+2
+defined pursuant to paragraph 3 of this section,
+2
+3
+b. the following amounts shall be paid to the State
+3
+4
+Treasurer to be placed to the credit of the Education
+4
+5
+Reform Revolving Fund of the State Department of
+5
+6
+Education:
+6
+7
+(1) for FY 2003 through FY 2020, sixteen and five-
+7
+8
+tenths percent (16.5%),
+8
+9
+(2) for FY 2021:
+9
+10
+(a) for the month beginning July 1, 2020,
+10
+11
+through the month ending August 31, 2020,
+11
+12
+sixteen and five-tenths percent (16.5%), and
+12
+13
+(b) for the month beginning September 1, 2020,
+13
+14
+through the month ending June 30, 2021,
+14
+15
+eighteen percent (18%), and
+15
+16
+(3) for FY 2022, and each fiscal year thereafter,
+16
+17
+sixteen and five-tenths percent (16.5%),
+17
+18
+c. subject to the provisions of subparagraph e f of this
+18
+19
+paragraph, the following amounts shall be paid to the
+19
+20
+State Treasurer to be placed to the credit of the
+20
+21
+Teachers’ Retirement System Dedicated Revenue
+21
+22
+Revolving Fund:
+22
+23
+Fiscal Year Amount
+23
+24
+FY 2003 and FY 2004 3.54%
+24
+Req. No. 758 Page 12
+
+1
+FY 2005 3.75%
+1
+2
+FY 2006 4.0%
+2
+3
+FY 2007 4.5%
+3
+4
+FY 2008 through FY 2020 5.0%
+4
+5
+FY 2021:
+5
+6
+(1) for the month beginning
+6
+7
+July 1, 2020, through
+7
+8
+the month ending August
+8
+9
+31, 2020 5.0%
+9
+10
+(2) for the month beginning
+10
+11
+September 1, 2020,
+11
+12
+through the month ending
+12
+13
+June 30, 2021 3.5%
+13
+14
+FY 2022 5.0%
+14
+15
+FY 2023 through FY 2027 5.25%
+15
+16
+FY 2028 and each fiscal
+16
+17
+year thereafter 5.0%
+17
+18
+d. for FY 2003 and each fiscal year thereafter, one
+18
+19
+percent (1%) shall be placed to the credit of the Ad
+19
+20
+Valorem Reimbursement Fund,
+20
+21
+e. for FY 2028 and each fiscal year thereafter, two
+21
+22
+percent (2%) shall be placed to the credit of the
+22
+23
+Economic Development Infrastructure Revolving Fund
+23
+24
+created pursuant to Section 2 of this act, and
+24
+Req. No. 758 Page 13
+
+1
+f. all apportionments to the Teachers’ Retirement System
+1
+2
+Dedicated Revenue Revolving Fund, pursuant to this
+2
+3
+paragraph, shall cease upon the earlier of June 30,
+3
+4
+2036, or June 30 of the state fiscal year in which a
+4
+5
+determination is made by an actuary employed or
+5
+6
+contracted by the Teachers’ Retirement System of
+6
+7
+Oklahoma that the System has a funded ratio equal to
+7
+8
+or greater than one hundred percent (100%); and
+8
+9
+3. “Moving five-year average amount for corporate income tax”
+9
+10
+means, for purposes of the apportionments prescribed by this
+10
+11
+section, the amount of income tax on corporations, as determined by
+11
+12
+the State Board of Equalization in the manner prescribed by Section
+12
+13
+34.103 of Title 62 of the Oklahoma Statutes.
+13
+14
+SECTION 2. NEW LAW A new section of law to be codified
+14
+15
+in the Oklahoma Statutes as Section 1514 of Title 69, unless there
+15
+16
+is created a duplication in numbering, reads as follows:
+16
+17
+A. There is hereby created in the State Treasury a revolving
+17
+18
+fund for the Department of Transportation to be designated the
+18
+19
+“Economic Development Infrastructure Revolving Fund”. The fund
+19
+20
+shall be a continuing fund, not subject to fiscal year limitations,
+20
+21
+and shall consist of all monies apportioned to the fund pursuant to
+21
+22
+Section 2352 of Title 68 of the Oklahoma Statutes. All monies
+22
+23
+accruing to the credit of the fund are hereby appropriated and may
+23
+24
+be budgeted and expended by the Department for the purpose of
+24
+Req. No. 758 Page 14
+
+1
+financing transportation infrastructure necessary to serve economic
+1
+2
+development sites in this state. Expenditures from the fund shall
+2
+3
+be made upon warrants issued by the State Treasurer against claims
+3
+4
+filed as prescribed by law with the Director of the Office of
+4
+5
+Management and Enterprise Services for approval and payment.
+5
+6
+B. Projects eligible for funds from the Economic Development
+6
+7
+Infrastructure Revolving Fund may include, but not be limited to,
+7
+8
+interchanges, highway widening, turn lanes, traffic signals, rail
+8
+9
+spurs, and access roads serving such sites or projects. Eligible
+9
+10
+applicants shall be limited to public entities, including cities,
+10
+11
+counties, public trusts, industrial authorities, and port
+11
+12
+authorities.
+12
+13
+C. Eligible entities shall submit an application to the
+13
+14
+Oklahoma Department of Commerce for certification. Monies shall be
+14
+15
+expended from the fund upon certification of eligible projects by
+15
+16
+the Oklahoma Department of Commerce. The Transportation Commission
+16
+17
+shall score and select projects from among those certified, and may
+17
+18
+fund a selected project outside the priority ranking of the Eight-
+18
+19
+Year Construction Work Plan or accelerate a project within the plan
+19
+20
+upon evidence of economic development need. The Department of
+20
+21
+Transportation shall design and let selected projects, and may use
+21
+22
+design-build or expedited letting procedures. Monies in the fund
+22
+23
+may be used as state matching funds for federal discretionary
+23
+24
+grants, including the Rural Surface Transportation Grant Program.
+24
+Req. No. 758 Page 15
+
+1
+The Department of Transportation shall submit an annual report to
+1
+2
+the Legislature on awards, projects, and the jobs and investment at
+2
+3
+sites served.
+3
+4
+D. The Oklahoma Department of Commerce shall promulgate all
+4
+5
+rules necessary to implement the application process provided in
+5
+6
+subsection C of this section.
+6
+7
+SECTION 3. This act shall become effective November 1, 2027.
+7
+8
+8
+9
+61-1-758 BRC 12/31/2026 8:43:26 AM
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 758 Page 16

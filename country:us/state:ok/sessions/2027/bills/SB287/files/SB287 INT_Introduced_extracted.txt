@@ -1,0 +1,435 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 287 By: Goodwin
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to higher education; creating the
+7
+Morrill Act of 1890 Revolving Fund; specifying source
+8
+of fund; providing for expenditures; providing
+8
+purpose of fund; directing expenditures not to exceed
+9
+certain amount for certain fiscal years; prohibiting
+9
+certain funding from supplanting or reducing certain
+10
+allocations or matching funds; providing authorized
+10
+uses of funds; requiring the Legislature to provide
+11
+certain annual report; providing for contents of
+11
+report; providing for submission of report; creating
+12
+the Joint Bipartisan Land-Grant Institution Funding
+12
+Committee to acquire and review certain information
+13
+and make certain determinations; providing expiration
+13
+date; providing for membership; providing for
+14
+designation of chair; requiring appointments by
+14
+certain date; requiring organizational meeting by
+15
+certain date; providing for frequency of meetings;
+15
+specifying quorum; prohibiting compensation or travel
+16
+reimbursement for members; providing for staff
+16
+support; requiring submission of certain report by
+17
+certain date; making an appropriation; providing for
+17
+codification; and declaring an emergency.
+18
+18
+19
+19
+20
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+20
+21
+SECTION 1. NEW LAW A new section of law to be codified
+21
+22
+in the Oklahoma Statutes as Section 3915 of Title 70, unless there
+22
+23
+is created a duplication in numbering, reads as follows:
+23
+24
+24
+Req. No. 1503 Page 1
+
+1
+A. 1. There is hereby created for the Oklahoma State Regents
+1
+2
+for Higher Education a revolving fund to be designated the “Morrill
+2
+3
+Act of 1890 Revolving Fund”. The fund shall be a continuing fund,
+3
+4
+not subject to fiscal year limitations, and shall consist of all
+4
+5
+monies received by the State Regents from state appropriations
+5
+6
+provided for the purpose of providing distribution of funds to
+6
+7
+Oklahoma’s land-grant institution created pursuant to the Morrill
+7
+8
+Act of 1890. All monies accruing to the credit of the fund are
+8
+9
+hereby appropriated and shall be budgeted and expended by the
+9
+10
+Oklahoma State Regents for Higher Education for the purpose provided
+10
+11
+for in this paragraph. Expenditures from the fund shall be made
+11
+12
+upon warrants issued by the State Treasurer against claims filed as
+12
+13
+prescribed by law with the Director of the Office of Management and
+13
+14
+Enterprise Services for approval and payment.
+14
+15
+2. Expenditures from the Morrill Act of 1890 Revolving Fund
+15
+16
+shall not exceed Two Hundred Nine Million Four Hundred Ninety-three
+16
+17
+Thousand One Hundred Thirty-six Dollars ($209,493,136.00) annually
+17
+18
+for the fiscal years beginning July 1, 2027, and July 1, 2028.
+18
+19
+3. Funds appropriated to the Morrill Act of 1890 Revolving Fund
+19
+20
+shall be used exclusively to supplement and shall not supplant or
+20
+21
+reduce the baseline annual allocation, state matching funds, or
+21
+22
+capital allocations otherwise provided to the land-grant institution
+22
+23
+created pursuant to the Morrill Act of 1890.
+23
+24
+24
+Req. No. 1503 Page 2
+
+1
+4. Funds allocated from the Morrill Act of 1890 Revolving Fund
+1
+2
+may be used by the land-grant institution created pursuant to the
+2
+3
+Morrill Act of 1890 for expenses including, but not limited to,
+3
+4
+academic program expansion, faculty, infrastructure and facilities
+4
+5
+growth, deferred maintenance, agricultural research, and cooperative
+5
+6
+extension programs.
+6
+7
+5. By July 31, 2027, and by July 31 each subsequent year, the
+7
+8
+Legislature shall provide a report on prior-fiscal-year federal and
+8
+9
+state matching funds and per-pupil funding for land-grant
+9
+10
+institutions of higher education in this state to the President Pro
+10
+11
+Tempore and the Minority Leader of the Senate and the Speaker and
+11
+12
+the Minority Leader of the House of Representatives. The report
+12
+13
+shall be electronically submitted utilizing the centralized filing
+13
+14
+system provided for in Section 600 of Title 75 of the Oklahoma
+14
+15
+Statutes.
+15
+16
+B. There is hereby created until April 30, 2028, an eleven-
+16
+17
+member Joint Bipartisan Land-Grant Institution Funding Committee.
+17
+18
+The Committee shall acquire and review information including, but
+18
+19
+not limited to, federal matching funds, state appropriations, per-
+19
+20
+pupil funding data, and capital needs for the land-grant institution
+20
+21
+in this state created pursuant to the Morrill Act of 1890. The
+21
+22
+Committee shall also study and make determinations regarding
+22
+23
+additional underfunding owed to the 1890 land-grant institution in
+23
+24
+this state. The Committee shall be comprised of:
+24
+Req. No. 1503 Page 3
+
+1
+1. The President of Langston University, or his or her
+1
+2
+designee, who shall serve as chair of the Committee;
+2
+3
+2. A member of the Senate and a member of the House of
+3
+4
+Representatives whose legislative districts include Langston
+4
+5
+University, or their designees;
+5
+6
+3. A member of the Senate and a member of the House of
+6
+7
+Representatives whose legislative districts include Langston
+7
+8
+University-Tulsa, or their designees;
+8
+9
+4. A member of the Senate and a member of the House of
+9
+10
+Representatives whose legislative districts include Langston
+10
+11
+University-Oklahoma City, or their designees;
+11
+12
+5. The chairs of the committees with responsibility for
+12
+13
+appropriations in each legislative chamber, or their designees; and
+13
+14
+6. Two members who represent the alumni of Langston University
+14
+15
+to be appointed by the president of the Langston University alumni
+15
+16
+chapters in Oklahoma City and Tulsa.
+16
+17
+C. Appointments to the Committee shall be made within thirty
+17
+18
+(30) days after the effective date of this act. The Committee shall
+18
+19
+conduct an organizational meeting not later than sixty (60) days
+19
+20
+after the effective date of this act. The Committee may meet as
+20
+21
+often as may be required to perform the duties imposed upon it.
+21
+22
+D. A quorum of the Committee shall be required to approve any
+22
+23
+recommendations to the Oklahoma State Regents for Higher Education
+23
+24
+24
+Req. No. 1503 Page 4
+
+1
+or the Legislature. For the purposes of this section, six members
+1
+2
+shall constitute a quorum.
+2
+3
+E. Committee members shall receive no compensation or travel
+3
+4
+reimbursement.
+4
+5
+F. The Senate shall provide staff support for the Committee.
+5
+6
+G. The Committee shall electronically submit a report of its
+6
+7
+determinations and recommendations by April 30, 2028, to the
+7
+8
+Oklahoma State Regents for Higher Education, the Governor, the
+8
+9
+President Pro Tempore and the Minority Leader of the Senate, and the
+9
+10
+Speaker and the Minority Leader of the House of Representatives
+10
+11
+utilizing the centralized filing system provided for in Section 600
+11
+12
+of Title 75 of the Oklahoma Statutes.
+12
+13
+SECTION 2. There is hereby appropriated to the Morrill Act of
+13
+14
+1890 Revolving Fund created pursuant to Section 1 of this act from
+14
+15
+any monies not otherwise appropriated from the General Revenue Fund
+15
+16
+of the State Treasury for the fiscal year ending June 30, 2026, the
+16
+17
+sum of Four Hundred Eighteen Million Nine Hundred Eighty-six
+17
+18
+Thousand Two Hundred Seventy-two Dollars ($418,986,272.00), for the
+18
+19
+purpose of providing an equitable distribution of funds to
+19
+20
+Oklahoma’s 1890 land-grant institution, created pursuant to the
+20
+21
+Morrill Act of 1890.
+21
+22
+SECTION 3. It being immediately necessary for the preservation
+22
+23
+of the public peace, health or safety, an emergency is hereby
+23
+24
+24
+Req. No. 1503 Page 5
+
+1
+declared to exist, by reason whereof this act shall take effect and
+1
+2
+be in full force from and after its passage and approval.
+2
+3
+3
+4
+61-1-1503 EB 12/31/2026 11:39:17 AM
+4
+5
+5
+6
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1503 Page 6

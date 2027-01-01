@@ -1,0 +1,1267 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 276 By: Thompson
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to sales tax rebates; creating the
+6
+Oklahoma Growth Zones Rebate Act; providing short
+7
+title; defining terms; authorizing nominating body to
+7
+apply for tract to be certified a growth zone;
+8
+prescribing application requirements; prescribing
+8
+certification requirements; prescribing period of
+9
+growth zone certification; requiring the Oklahoma
+9
+Department of Commerce to certify or reject
+10
+application within certain period; authorizing the
+10
+boundaries of growth zone to be amended; authorizing
+11
+nomination of project and requiring submission of
+11
+application for designation; limiting nomination
+12
+amounts; prescribing application requirements;
+12
+requiring the Department to promulgate rules;
+13
+prescribing scoring system for applications;
+13
+requiring the Department to establish minimum score
+14
+and to designate nominated projects that achieve the
+14
+minimum score; authorizing qualified businesses to
+15
+receive sales and use tax rebate upon designation;
+15
+prescribing rebate amounts; limiting rebate payment
+16
+per fiscal year; prescribing period of designated
+16
+project; requiring the qualified business to submit
+17
+claim for rebate; requiring the Department to certify
+17
+claims; requiring the Oklahoma Tax Commission to make
+18
+payment upon submission of certification; limiting
+18
+rebate payment for project; authorizing the Oklahoma
+19
+Tax Commission to promulgate rules; amending 68 O.S.
+19
+2021, Section 1353, as last amended by Section 118,
+20
+Chapter 217, O.S.L. 2026 (68 O.S. Supp. 2026, Section
+20
+1353), which relates to sales tax apportionment;
+21
+authorizing apportionment to pay rebate claims;
+21
+updating statutory language; updating statutory
+22
+reference; providing for noncodification; providing
+22
+for codification; and providing an effective date.
+23
+23
+24
+24
+Req. No. 554 Page 1
+
+1
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+1
+2
+SECTION 1. NEW LAW A new section of law not to be
+2
+3
+codified in the Oklahoma Statutes reads as follows:
+3
+4
+This act shall be known and may be cited as the “Oklahoma Growth
+4
+5
+Zones Rebate Act”.
+5
+6
+SECTION 2. NEW LAW A new section of law to be codified
+6
+7
+in the Oklahoma Statutes as Section 5020 of Title 68, unless there
+7
+8
+is created a duplication in numbering, reads as follows:
+8
+9
+A. As used in this section:
+9
+10
+1. “Base year” means the four (4) calendar quarters immediately
+10
+11
+prior to the application date;
+11
+12
+2. “Designated project” means the site of a qualified business
+12
+13
+designated pursuant to subsection I of this section;
+13
+14
+3. “Distressed core” means part of a growth zone that meets the
+14
+15
+distress test criteria as developed by the Oklahoma Department of
+15
+16
+Commerce. A distressed core shall be an area within the zone that
+16
+17
+has what the Department considers excessive impoverishment,
+17
+18
+unemployment, or population loss above the requirements to be
+18
+19
+designated a growth zone;
+19
+20
+4. “Growth area” means land outside and adjoining the
+20
+21
+distressed core of a growth zone;
+21
+22
+5. “New job” means a full-time job that is above the base year
+22
+23
+employment level;
+23
+24
+24
+Req. No. 554 Page 2
+
+1
+6. “Nominating body” means the governing body of a city or
+1
+2
+county where a designated project is located, or the lead entity of
+2
+3
+a regional partnership where a designated project is located;
+3
+4
+7. “Qualified business” means an entity that commits to the
+4
+5
+investment and job requirements provided in this section;
+5
+6
+8. “Qualifying wage” means a wage that equals or exceeds the
+6
+7
+average county wage in the county where the job is located, as
+7
+8
+determined by the Oklahoma Department of Commerce;
+8
+9
+9. “Growth zone” means a zone certified pursuant to this
+9
+10
+section;
+10
+11
+10. “Regional partnership” means two or more cities or counties
+11
+12
+acting under an interlocal agreement, pursuant to Section 1001 et
+12
+13
+seq. of Title 74 of the Oklahoma Statutes, to create a growth zone;
+13
+14
+11. “Retained job” means a full-time job that existed before
+14
+15
+the designated project that would have otherwise been eliminated
+15
+16
+without the project, as determined by the Department; and
+16
+17
+12. “Targeted employee” means an employee that was the resident
+17
+18
+of a household with a household income below the poverty level in
+18
+19
+the most recent full calendar year before employment, a growth zone
+19
+20
+resident, or a veteran.
+20
+21
+B. The nominating body may apply to the Oklahoma Department of
+21
+22
+Commerce for a tract to be certified as a growth zone upon the
+22
+23
+passage of an ordinance or resolution by each governing body of a
+23
+24
+24
+Req. No. 554 Page 3
+
+1
+nominating body. The application shall include the following
+1
+2
+information:
+2
+3
+1. A map of the proposed zone, the legal parcel descriptions of
+3
+4
+the proposed zone, and the total acreage of the proposed zone;
+4
+5
+2. The qualifying economic data for the tracts within the
+5
+6
+proposed zone; and
+6
+7
+3. A zone growth plan which shall include:
+7
+8
+a. targeted industries,
+8
+9
+b. existing infrastructure determined to be amenable to
+9
+10
+the targeted industries,
+10
+11
+c. existing incentives or incentive zones within the
+11
+12
+proposed zone, including, but not limited to,
+12
+13
+increment and incentive districts formed pursuant to
+13
+14
+Section 850 et seq. of Title 62 of the Oklahoma
+14
+15
+Statutes, enterprise zones, and federal Opportunity
+15
+16
+Zones, and
+16
+17
+d. if the zone is proposed by a regional partnership, the
+17
+18
+interlocal agreement and the lead entity.
+18
+19
+C. To be certified as a growth zone by the Department, the
+19
+20
+proposed zone shall meet at least one of the following conditions:
+20
+21
+1. The tracts within the proposed zone are a low-income
+21
+22
+community, as that term is defined pursuant to 26 U.S.C., Section
+22
+23
+1400Z-1;
+23
+24
+24
+Req. No. 554 Page 4
+
+1
+2. The overall unemployment rate within the proposed zone is at
+1
+2
+least one hundred twenty-five percent (125%) of the unemployment
+2
+3
+rate each of the twenty-four (24) months prior to the application
+3
+4
+date; or
+4
+5
+3. The population of the proposed zone has decreased at least
+5
+6
+five percent (5%) over the prior decade, according to the American
+6
+7
+Community Survey of the United States Census Bureau.
+7
+8
+D. To be certified as a growth zone by the Department, the
+8
+9
+proposed zone shall be:
+9
+10
+1. Contiguous;
+10
+11
+2. No more than three thousand two hundred (3,200) acres; and
+11
+12
+3. Located in a county with no more than one existing growth
+12
+13
+zone.
+13
+14
+E. The Department shall reject or certify applications for
+14
+15
+proposed growth zones within sixty (60) days of submission. If the
+15
+16
+Department rejects an application, it shall provide the reason for
+16
+17
+rejection, and the nominating body may reapply.
+17
+18
+F. A certified growth zone shall be effective for a period of
+18
+19
+ten (10) years from the date of certification. The boundaries of a
+19
+20
+certified growth zone may be amended upon an approved application
+20
+21
+submitted by the nominating body. Any amended zone boundaries shall
+21
+22
+be in compliance with the requirements of subsections C and D of
+22
+23
+this section. A zone that falls out of compliance with subsections
+23
+24
+24
+Req. No. 554 Page 5
+
+1
+C and D of this section shall be decertified upon the expiration of
+1
+2
+all designated projects within the zone.
+2
+3
+G. At least one hundred eighty (180) days after certification
+3
+4
+as a growth zone, the nominating body, upon passage of an ordinance
+4
+5
+or resolution of all governing bodies of the nominating body, may
+5
+6
+nominate a project to be designated by the Department. Each
+6
+7
+nominating body may nominate up to nine projects within a two-year
+7
+8
+period if the growth zone or part of the growth zone resides in a
+8
+9
+county or counties with a population exceeding two hundred fifty
+9
+10
+thousand (250,000) persons according to the latest American
+10
+11
+Community Survey, and up to six projects within a two-year period if
+11
+12
+the growth zone resides in a county or counties with a population of
+12
+13
+two hundred fifty thousand (250,000) persons or less according to
+13
+14
+the latest American Community Survey.
+14
+15
+H. Upon nomination of a project pursuant to subsection G of
+15
+16
+this section, the nominating body shall submit an application to the
+16
+17
+Department to become a designated project. The application shall
+17
+18
+include the following:
+18
+19
+1. A description of the business or businesses involved, and
+19
+20
+the site address;
+20
+21
+2. The proposed capital investment of the project and the
+21
+22
+requested rebate tier, prescribed pursuant to subsection J of this
+22
+23
+section;
+23
+24
+24
+Req. No. 554 Page 6
+
+1
+3. The estimated new and retained jobs by year, with estimated
+1
+2
+wages. The nominating body shall provide sufficient evidence to the
+2
+3
+Department for a job to be designated as retained;
+3
+4
+4. The targeted hiring commitment; and
+4
+5
+5. Any other incentives sought for the project.
+5
+6
+I. The Department shall promulgate rules to prescribe
+6
+7
+procedures for application submission and scoring system. When
+7
+8
+scoring the application for a nominated project, the Department
+8
+9
+shall consider the following weighted scale:
+9
+10
+1. Forty percent (40%): the size of the distressed core
+10
+11
+relative to the overall size of the growth zone;
+11
+12
+2. Thirty-five percent (35%): project quality, including
+12
+13
+proposed wages, the amount of new and retained jobs relative to the
+13
+14
+proposed capital investment, and targeted employee hiring
+14
+15
+commitment; and
+15
+16
+3. Twenty-five percent (25%): local efforts to assist and
+16
+17
+provide for the project, with consideration given to the zone growth
+17
+18
+plan.
+18
+19
+The Department shall establish a minimum score, and any
+19
+20
+nominated project with a score above the established minimum shall
+20
+21
+receive a designation. The Department may establish an application
+21
+22
+fee to cover the costs of processing applications for a designated
+22
+23
+project.
+23
+24
+24
+Req. No. 554 Page 7
+
+1
+J. Upon designation of a project, the business entities shall
+1
+2
+be eligible to receive a rebate for state sales tax paid on taxable
+2
+3
+goods and services. The eligible rebates shall be as follows:
+3
+4
+1. For capital investment of at least Two Hundred Fifty
+4
+5
+Thousand Dollars ($250,000.00) and less than One Million Dollars
+5
+6
+($1,000,000.00), at least One Thousand Five Hundred Dollars
+6
+7
+($1,500.00) for each retained or new job, not to exceed twenty-five
+7
+8
+jobs or the amount of state sales tax paid per year, whichever is
+8
+9
+lesser. The maximum rebate for a project pursuant to this paragraph
+9
+10
+shall be Thirty-seven Thousand Five Hundred Dollars ($37,500.00) for
+10
+11
+the five-year period;
+11
+12
+2. For capital investment of at least One Million Dollars
+12
+13
+($1,000,000.00) and less than Ten Million Dollars ($10,000,000.00),
+13
+14
+at least One Thousand Five Hundred Dollars ($1,500.00) for each
+14
+15
+retained or new job, not to exceed one hundred twenty-five jobs or
+15
+16
+the amount of state sales tax paid per year, whichever is lesser.
+16
+17
+The maximum rebate for a project pursuant to this paragraph shall be
+17
+18
+One Hundred Eighty-seven Thousand Five Hundred Dollars ($187,500.00)
+18
+19
+for the five-year period;
+19
+20
+3. For capital investment of at least Ten Million Dollars
+20
+21
+($10,000,000.00) and less than Forty Million Dollars
+21
+22
+($40,000,000.00), at least One Thousand Five Hundred Dollars
+22
+23
+($1,500.00) for each retained or new job, not to exceed three
+23
+24
+hundred jobs or the amount of state sales tax paid per year,
+24
+Req. No. 554 Page 8
+
+1
+whichever is lesser. The maximum rebate for a project pursuant to
+1
+2
+this paragraph shall be Four Hundred Fifty Thousand Dollars
+2
+3
+($450,000.00) for the five-year period;
+3
+4
+4. For capital investment of at least Forty Million Dollars
+4
+5
+($40,000,000.00) and less than One Hundred Fifty Million Dollars
+5
+6
+($150,000,000.00), at least Two Thousand Five Hundred Dollars
+6
+7
+($2,500.00) for each retained or new job, not to exceed four hundred
+7
+8
+jobs or the amount of state sales tax paid per year, whichever is
+8
+9
+lesser. The maximum rebate for a project pursuant to this paragraph
+9
+10
+shall be One Million Dollars ($1,000,000.00) for the five-year
+10
+11
+period; and
+11
+12
+5. For capital investment of at least One Hundred Fifty Million
+12
+13
+Dollars ($150,000,000.00), at least Three Thousand Five Hundred
+13
+14
+Dollars ($3,500.00) for each retained or new job, not to exceed five
+14
+15
+hundred jobs or the amount of state sales tax paid per year,
+15
+16
+whichever is lesser. The maximum rebate for a project pursuant to
+16
+17
+this paragraph shall be One Million Seven Hundred Fifty Thousand
+17
+18
+Dollars ($1,750,000.00) for the five-year period.
+18
+19
+K. The designated project shall be effective for five (5) years
+19
+20
+after designation. The qualified business or businesses shall file
+20
+21
+an annual claim for rebates from state sales tax collections. The
+21
+22
+Department shall certify claims. Upon certification, the Department
+22
+23
+shall submit the claims to the Oklahoma Tax Commission. Within
+23
+24
+sixty (60) days of submission of a certified claim, the Oklahoma Tax
+24
+Req. No. 554 Page 9
+
+1
+Commission shall pay the rebate from state sales tax collections to
+1
+2
+the qualified business.
+2
+3
+L. No project shall receive more than Two Hundred Fifty
+3
+4
+Thousand Dollars ($250,000.00) in a fiscal year for projects with a
+4
+5
+capital investment of less than One Hundred Fifty Million Dollars
+5
+6
+($150,000,000.00), and Three Hundred Fifty Thousand Dollars
+6
+7
+($350,000.00) for projects with a capital investment of One Hundred
+7
+8
+Fifty Million Dollars ($150,000,000.00) or greater.
+8
+9
+M. The Department shall promulgate rules to prescribe reporting
+9
+10
+requirements to submit to the Incentive Evaluation Commission and to
+10
+11
+effectuate the provisions of this act. The Oklahoma Tax Commission
+11
+12
+may promulgate rules to effectuate the provisions of this section.
+12
+13
+SECTION 3. AMENDATORY 68 O.S. 2021, Section 1353, as
+13
+14
+last amended by Section 118, Chapter 217, O.S.L. 2026 (68 O.S. Supp.
+14
+15
+2026, Section 1353), is amended to read as follows:
+15
+16
+Section 1353. A. It is hereby declared to be the purpose of
+16
+17
+the Oklahoma Sales Tax Code to provide funds for the financing of
+17
+18
+the program provided for by the Oklahoma Social Security Act and to
+18
+19
+provide revenues for the support of the functions of the state this
+19
+20
+state’s government of Oklahoma, and for this purpose it is hereby
+20
+21
+expressly provided that, revenues derived pursuant to the provisions
+21
+22
+of the Oklahoma Sales Tax Code, subject to the apportionment
+22
+23
+requirements for the Oklahoma Tax Commission and Office of
+23
+24
+Management and Enterprise Services Joint Computer Enhancement Fund
+24
+Req. No. 554 Page 10
+
+1
+provided by Section 265 of this title, and further subject to the
+1
+2
+apportionment requirement provided in subsection D of this section
+2
+3
+and Section 2 of this act, shall be apportioned as follows:
+3
+4
+1. Except as provided in subsection subsections C, D, and E of
+4
+5
+this section, the following amounts shall be paid to the State
+5
+6
+Treasurer to be placed to the credit of the General Revenue Fund to
+6
+7
+be paid out pursuant to direct appropriation by the Legislature:
+7
+8
+Fiscal Year Amount
+8
+9
+FY 2003 and FY 2004 86.04%
+9
+10
+FY 2005 85.83%
+10
+11
+FY 2006 85.54%
+11
+12
+FY 2007 85.04%
+12
+13
+FY 2008 through FY 2022 83.61%
+13
+14
+FY 2023 through FY 2027 83.36%
+14
+15
+FY 2028 and each fiscal year thereafter 83.61%;
+15
+16
+2. The following amounts shall be paid to the State Treasurer
+16
+17
+to be placed to the credit of the Education Reform Revolving Fund of
+17
+18
+the State Department of Education:
+18
+19
+a. for FY 2003, FY 2004 and FY 2005, ten and forty-two
+19
+20
+one-hundredths percent (10.42%),
+20
+21
+b. for FY 2006 through FY 2020, ten and forty-six one-
+21
+22
+hundredths percent (10.46%),
+22
+23
+c. for FY 2021:
+23
+24
+24
+Req. No. 554 Page 11
+
+1
+(1) for the month beginning July 1, 2020, through the
+1
+2
+month ending August 31, 2020, ten and forty-six
+2
+3
+one-hundredths percent (10.46%), and
+3
+4
+(2) for the month beginning September 1, 2020,
+4
+5
+through the month ending June 30, 2021, eleven
+5
+6
+and ninety-six one-hundredths percent (11.96%),
+6
+7
+and
+7
+8
+d. for FY 2022 and each fiscal year thereafter, ten and
+8
+9
+forty-six one-hundredths percent (10.46%);
+9
+10
+3. The following amounts shall be paid to the State Treasurer
+10
+11
+to be placed to the credit of the Teachers’ Retirement System
+11
+12
+Dedicated Revenue Revolving Fund:
+12
+13
+Fiscal Year Amount
+13
+14
+FY 2003 and FY 2004 3.54%
+14
+15
+FY 2005 3.75%
+15
+16
+FY 2006 4.0%
+16
+17
+FY 2007 4.5%
+17
+18
+FY 2008 through FY 2020 5.0%
+18
+19
+FY 2021:
+19
+20
+a. for the month beginning July
+20
+21
+1, 2020, through the month
+21
+22
+ending August 31, 2020 5.0%
+22
+23
+b. for the month beginning
+23
+24
+September 1, 2020, through
+24
+Req. No. 554 Page 12
+
+1
+the month ending June 30,
+1
+2
+2021 3.5%
+2
+3
+FY 2022 5.0%
+3
+4
+FY 2023 through FY 2027 5.25%
+4
+5
+FY 2028 and each fiscal year thereafter 5.0%;
+5
+6
+4. a. except as otherwise provided in subparagraph b of this
+6
+7
+paragraph, for the fiscal year beginning July 1, 2022,
+7
+8
+and for each fiscal year thereafter, eighty-seven one-
+8
+9
+hundredths percent (0.87%) shall be paid to the State
+9
+10
+Treasurer to be further apportioned as follows:
+10
+11
+(1) twenty-four percent (24%) shall be placed to the
+11
+12
+credit of the Oklahoma Tourism Promotion
+12
+13
+Revolving Fund, but in no event shall such
+13
+14
+apportionment exceed Five Million Dollars
+14
+15
+($5,000,000.00) in any fiscal year,
+15
+16
+(2) forty-four percent (44%) shall be placed to the
+16
+17
+credit of the Oklahoma Tourism Capital
+17
+18
+Improvement Revolving Fund, but in no event shall
+18
+19
+such apportionment exceed Nine Million Dollars
+19
+20
+($9,000,000.00) in any fiscal year, and
+20
+21
+(3) thirty-two percent (32%) shall be placed to the
+21
+22
+credit of the Oklahoma Route 66 Commission
+22
+23
+Revolving Fund, but in no event shall such
+23
+24
+apportionment exceed Six Million Six Hundred
+24
+Req. No. 554 Page 13
+
+1
+Thousand Dollars ($6,600,000.00) in any fiscal
+1
+2
+year, and
+2
+3
+b. any amounts which exceed the limitations of
+3
+4
+subparagraph a of this paragraph shall be placed to
+4
+5
+the credit of the General Revenue Fund; and
+5
+6
+5. For the fiscal year beginning July 1, 2015, and for each
+6
+7
+fiscal year thereafter, six one-hundredths percent (0.06%) shall be
+7
+8
+placed to the credit of the Oklahoma Historical Society Capital
+8
+9
+Improvement and Operations Revolving Fund, but in no event shall
+9
+10
+such apportionment exceed the total amount apportioned pursuant to
+10
+11
+this paragraph for the fiscal year ending on June 30, 2015. Any
+11
+12
+amounts which exceed the limitations of this paragraph shall be
+12
+13
+placed to the credit of the General Revenue Fund.
+13
+14
+B. Provided, for the fiscal year beginning July 1, 2007, and
+14
+15
+every fiscal year thereafter, an amount of revenue shall be
+15
+16
+apportioned to each municipality or county which levies a sales tax
+16
+17
+subject to the provisions of Section 1357.10 of this title and
+17
+18
+subsection F of Section 2701 of this title equal to the amount of
+18
+19
+sales tax revenue of such municipality or county exempted by the
+19
+20
+provisions of Section 1357.10 of this title and subsection F of
+20
+21
+Section 2701 of this title. The Oklahoma Tax Commission shall
+21
+22
+promulgate and adopt rules necessary to implement the provisions of
+22
+23
+this subsection.
+23
+24
+24
+Req. No. 554 Page 14
+
+1
+C. From the monies that would otherwise be apportioned to the
+1
+2
+General Revenue Fund pursuant to subsection A of this section, there
+2
+3
+shall be apportioned the following amounts:
+3
+4
+1. For the month ending August 31, 2019:
+4
+5
+a. Nine Million Six Hundred Thousand Dollars
+5
+6
+($9,600,000.00) to the credit of the State Highway
+6
+7
+Construction and Maintenance Fund created in Section
+7
+8
+1501 of Title 69 of the Oklahoma Statutes, and
+8
+9
+b. Two Million Dollars ($2,000,000.00) to the credit of
+9
+10
+the Oklahoma Railroad Maintenance Revolving Fund
+10
+11
+created in Section 309 of Title 66 of the Oklahoma
+11
+12
+Statutes;
+12
+13
+2. For the month ending September 30, 2019:
+13
+14
+a. Twenty Million Dollars ($20,000,000.00) to the credit
+14
+15
+of the State Highway Construction and Maintenance Fund
+15
+16
+created in Section 1501 of Title 69 of the Oklahoma
+16
+17
+Statutes, and
+17
+18
+b. Two Million Dollars ($2,000,000.00) to the credit of
+18
+19
+the Oklahoma Railroad Maintenance Revolving Fund
+19
+20
+created in Section 309 of Title 66 of the Oklahoma
+20
+21
+Statutes;
+21
+22
+3. For the month ending October 31, 2019:
+22
+23
+a. Twenty Million Dollars ($20,000,000.00) to the credit
+23
+24
+of the State Highway Construction and Maintenance Fund
+24
+Req. No. 554 Page 15
+
+1
+created in Section 1501 of Title 69 of the Oklahoma
+1
+2
+Statutes, and
+2
+3
+b. Two Million Dollars ($2,000,000.00) to the credit of
+3
+4
+the Oklahoma Railroad Maintenance Revolving Fund
+4
+5
+created in Section 309 of Title 66 of the Oklahoma
+5
+6
+Statutes;
+6
+7
+4. For the month ending November 30, 2019:
+7
+8
+a. Twenty Million Dollars ($20,000,000.00) to the credit
+8
+9
+of the State Highway Construction and Maintenance Fund
+9
+10
+created in Section 1501 of Title 69 of the Oklahoma
+10
+11
+Statutes, and
+11
+12
+b. Two Million Dollars ($2,000,000.00) to the credit of
+12
+13
+the Oklahoma Railroad Maintenance Revolving Fund
+13
+14
+created in Section 309 of Title 66 of the Oklahoma
+14
+15
+Statutes; and
+15
+16
+5. For the month ending December 31, 2019:
+16
+17
+a. Twenty Million Dollars ($20,000,000.00) to the credit
+17
+18
+of the State Highway Construction and Maintenance Fund
+18
+19
+created in Section 1501 of Title 69 of the Oklahoma
+19
+20
+Statutes, and
+20
+21
+b. Two Million Dollars ($2,000,000.00) to the credit of
+21
+22
+the Oklahoma Railroad Maintenance Revolving Fund
+22
+23
+created in Section 309 of Title 66 of the Oklahoma
+23
+24
+Statutes.
+24
+Req. No. 554 Page 16
+
+1
+D. For fiscal year 2029, and each subsequent fiscal year, from
+1
+2
+the monies that would otherwise be apportioned to the General
+2
+3
+Revenue Fund pursuant to subsection A of this section, the first
+3
+4
+Fifty Million Dollars ($50,000,000.00) shall be placed to the credit
+4
+5
+of the Oklahoma Capital Assets Maintenance and Protection Fund
+5
+6
+created in Section 2 188B of this act Title 73 of the Oklahoma
+6
+7
+Statutes.
+7
+8
+E. For the fiscal year ending June 30, 2023, and for each
+8
+9
+fiscal year thereafter, after the apportionment required by
+9
+10
+subsection D of this section, but before any other apportionment to
+10
+11
+the General Revenue Fund is made, there shall be apportioned to the
+11
+12
+Municipal Road Drilling Activity Revolving Fund created pursuant to
+12
+13
+Section 37-501 of Title 11 of the Oklahoma Statutes the amount of
+13
+14
+Five Million Dollars ($5,000,000.00) for use by municipalities to
+14
+15
+repair roads as prescribed pursuant to the requirements of Section
+15
+16
+37-501 of Title 11 of the Oklahoma Statutes.
+16
+17
+SECTION 4. This act shall become effective November 1, 2027.
+17
+18
+18
+19
+61-1-554 QD 12/31/2026 10:46:47 AM
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 554 Page 17

@@ -1,0 +1,228 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+RBS No. 27
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 284 By: Goodwin
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to the Teachers’ Retirement System of
+7
+Oklahoma; amending 70 O.S. 2021, Section 17-105.2,
+8
+which relates to partial lump-sum payments; requiring
+8
+certain payment be issued within certain time limit;
+9
+updating statutory language; providing an effective
+9
+date; and declaring an emergency.
+10
+10
+11
+11
+12
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+12
+13
+SECTION 1. AMENDATORY 70 O.S. 2021, Section 17-105.2, is
+13
+14
+amended to read as follows:
+14
+15
+Section 17-105.2. A. A member who is eligible to retire with
+15
+16
+at least thirty (30) years of creditable service may elect to
+16
+17
+receive a partial lump-sum payment on the date of retirement and a
+17
+18
+reduced annuity. The partial lump-sum payment shall be an amount
+18
+19
+equal to the unreduced retirement benefit, which shall be referred
+19
+20
+to as the “Maximum Retirement Allowance” for purposes of this
+20
+21
+section, which would have been paid over a period of twelve (12),
+21
+22
+twenty-four (24), or thirty-six (36) months, had the lump-sum option
+22
+23
+not been elected. Once the payout amount is elected, a reduced
+23
+24
+Maximum Retirement Allowance is then calculated using factors
+24
+Req. No. 27 Page 1
+
+RBS No. 27
+1
+adopted by the Board of Trustees based upon the System’s actuarial
+1
+2
+expected rate of return and the member’s age at retirement and the
+2
+3
+payout option (twelve (12), twenty-four (24), or thirty-six (36)
+3
+4
+months) elected. This reduced Maximum Retirement Allowance shall
+4
+5
+also be reduced in accordance with any retirement options the member
+5
+6
+has elected pursuant to Section 17-105 of Title 70 of the Oklahoma
+6
+7
+Statutes.
+7
+8
+B. The partial lump-sum payment, pursuant to this section,
+8
+9
+shall be paid in a check separate from the regular monthly
+9
+10
+retirement benefit, to be issued not later than one (1) month after
+10
+11
+the retirement date of the member electing to receive such payment.
+11
+12
+The total amount of the partial lump-sum payment shall be deducted
+12
+13
+from the member’s account balance consisting of the employee
+13
+14
+contributions plus interest for purposes of determining unused
+14
+15
+contributions remaining in the account. The member may elect to
+15
+16
+rollover roll over the taxable portion of the partial lump-sum
+16
+17
+payment to an eligible retirement plan or individual retirement
+17
+18
+account (IRA). The nontaxable portion of the partial lump-sum
+18
+19
+payment can be rolled over to an IRA or another qualified retirement
+19
+20
+plan as allowed by the Internal Revenue Code and regulations. This
+20
+21
+partial lump-sum payment shall be subject to federal income tax in
+21
+22
+accordance with the Internal Revenue Code Section 72 and other such
+22
+23
+Internal Revenue Code sections and regulations as may be applicable.
+23
+24
+This partial lump-sum benefit is subject to the same restrictions
+24
+Req. No. 27 Page 2
+
+RBS No. 27
+1
+for assignment and attachment as all other retirement benefits. The
+1
+2
+appropriate portion of the partial lump-sum distribution will be
+2
+3
+reported to the Internal Revenue Service (IRS) as taxable income and
+3
+4
+appropriate tax withholdings will be withheld unless the member
+4
+5
+elects to make a direct rollover of the taxable portion of the
+5
+6
+funds. Should the member have after-tax contributions, a portion of
+6
+7
+such after-tax contributions will be allocated to the partial lump-
+7
+8
+sum payment and to the remaining annuity on a prorata pro rata
+8
+9
+basis.
+9
+10
+C. The partial lump-sum option under this section may be
+10
+11
+elected only once by a member and may not be elected by a retiree.
+11
+12
+D. The board of trustees Board of Trustees shall promulgate any
+12
+13
+rules necessary for the implementation of this section.
+13
+14
+SECTION 2. This act shall become effective July 1, 2027.
+14
+15
+SECTION 3. It being immediately necessary for the preservation
+15
+16
+of the public peace, health or safety, an emergency is hereby
+16
+17
+declared to exist, by reason whereof this act shall take effect and
+17
+18
+be in full force from and after its passage and approval.
+18
+19
+19
+20
+61-1-27 MSBB 12/31/2026 11:36:10 AM
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 27 Page 3

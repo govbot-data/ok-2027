@@ -1,0 +1,1617 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 274 By: Hicks
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to education; amending Sections 2,
+6
+Chapter 278, O.S.L. 2023, as last amended by Section
+7
+1, Chapter 128, O.S.L. 2026, and 3, Chapter 278,
+7
+O.S.L. 2023 (70 O.S. Supp. 2026, Sections 28-101 and
+8
+28-102), which relate to the Oklahoma Parental Choice
+8
+Tax Credit Act; requiring participating schools to
+9
+submit annual statement to the State Department of
+9
+Education; prescribing statement requirements;
+10
+requiring certain participating schools to conduct
+10
+audit; prescribing audit requirements; requiring
+11
+certain participating schools to submit documentation
+11
+for financial review by the Department; authorizing
+12
+the Department to consult with the State Auditor and
+12
+Inspector; requiring participating schools to conduct
+13
+criminal background checks; requiring participating
+13
+schools to provide the Department safety policies and
+14
+procedures and information on certain personnel;
+14
+requiring participating schools to provide certain
+15
+complaint process; requiring participating schools to
+15
+be subject to certain inspections; requiring
+16
+participating schools to administer certain
+16
+assessments to certain students and to submit
+17
+results; requiring the Department to publish certain
+17
+results; requiring the State Board of Education to
+18
+promulgate certain rules and to establish a fee
+18
+structure; requiring the Department to establish a
+19
+public dashboard; prescribing information to be made
+19
+available on dashboard; requiring the Department to
+20
+conduct certain inspections; requiring the Department
+20
+to provide a complaint and investigation process;
+21
+authorizing the Department to revoke certain status;
+21
+updating statutory language; updating statutory
+22
+references; and providing an effective date.
+22
+23
+23
+24
+24
+Req. No. 1297 Page 1
+
+1
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+1
+2
+SECTION 1. AMENDATORY Section 2, Chapter 278, O.S.L.
+2
+3
+2023, as last amended by Section 1, Chapter 128, O.S.L. 2026 (70
+3
+4
+O.S. Supp. 2026, Section 28-101), is amended to read as follows:
+4
+5
+Section 28-101. A. As used in the Oklahoma Parental Choice Tax
+5
+6
+Credit Act:
+6
+7
+1. “Accrediting association” means a recognized legal entity
+7
+8
+that meets the accreditation requirements set by the State Board of
+8
+9
+Education, another accrediting association approved by the State
+9
+10
+Board of Education, or a legal entity that accredits education
+10
+11
+organizations in multiple states, whose purpose is to verify that an
+11
+12
+education program meets or exceeds predetermined criteria, and
+12
+13
+monitor the education organization during the time it is accredited
+13
+14
+by completing regular reevaluations and on-site inspections of the
+14
+15
+education program;
+15
+16
+2. “Commission” means the Oklahoma Tax Commission;
+16
+17
+3. “Curriculum” means a complete course of study for a
+17
+18
+particular content area or grade level;
+18
+19
+4. “Department” means the State Department of Education;
+19
+20
+5. “Education service provider” means a person, business,
+20
+21
+public school district, public charter school, magnet school, or
+21
+22
+organization that provides educational goods and/or or services to
+22
+23
+eligible students in this state;
+23
+24
+24
+Req. No. 1297 Page 2
+
+1
+6. “Eligible student” means a resident of this state who is
+1
+2
+eligible to enroll in a public school in this state. Eligible
+2
+3
+student shall include a student who is enrolled in and attends or is
+3
+4
+expected to enroll in a private school in this state accredited by
+4
+5
+the State Board of Education or another accrediting association or a
+5
+6
+student who is educated pursuant to the other means of education
+6
+7
+exception provided for in subsection A of Section 10-105 of this
+7
+8
+title;
+8
+9
+7. “Qualified expense” for the purpose of claiming the credit
+9
+10
+authorized by paragraph 1 of subsection C of this section means
+10
+11
+tuition and fees at a private school in this state accredited by the
+11
+12
+State Board of Education or another accrediting association. Such
+12
+13
+private school shall comply with the provisions of subsection L of
+13
+14
+this section. Provided, the amount of tuition and fees considered a
+14
+15
+qualified expense pursuant to this paragraph shall not include
+15
+16
+tuition and fees paid with any scholarship or tuition and fees
+16
+17
+discounted or otherwise reduced by the school;
+17
+18
+8. “Qualified expense” for the purpose of claiming the credit
+18
+19
+authorized by paragraph 2 of subsection C of this section means the
+19
+20
+following expenditures:
+20
+21
+a. tuition and fees for nonpublic learning programs,
+21
+22
+online or in person,
+22
+23
+b. academic tutoring services provided by an individual
+23
+24
+or a private academic tutoring facility,
+24
+Req. No. 1297 Page 3
+
+1
+c. textbooks, curriculum, or other instructional
+1
+2
+materials including, but not limited to, supplemental
+2
+3
+materials or associated online instruction required by
+3
+4
+an education service provider, and
+4
+5
+d. fees for nationally standardized assessments
+5
+6
+including, but not limited to, assessments used to
+6
+7
+determine college admission and advanced placement
+7
+8
+examinations as well as tuition and fees for tutoring
+8
+9
+or preparatory courses for the assessments; and
+9
+10
+9. “Taxpayer” means a biological or adoptive parent,
+10
+11
+grandparent, aunt, uncle, legal guardian, custodian, or other person
+11
+12
+with legal authority to act on behalf of an eligible student.
+12
+13
+B. There is hereby created the Oklahoma Parental Choice Tax
+13
+14
+Credit Program to provide an income tax credit to a taxpayer for
+14
+15
+qualified expenses to support the education of eligible students in
+15
+16
+this state.
+16
+17
+C. For the tax year 2024 and subsequent tax years, and fiscal
+17
+18
+year 2026 and subsequent fiscal years, there shall be allowed
+18
+19
+against the tax imposed by Section 2355 of Title 68 of the Oklahoma
+19
+20
+Statutes a credit for any Oklahoma taxpayer who incurs a qualified
+20
+21
+expense on behalf of an eligible student, to be administered subject
+21
+22
+to the following amounts:
+22
+23
+1. If the eligible student attends a private school in this
+23
+24
+state accredited by the State Board of Education or another
+24
+Req. No. 1297 Page 4
+
+1
+accrediting association, the annual maximum credit amount for tax
+1
+2
+year 2024, fiscal year 2026, and each subsequent fiscal year shall
+2
+3
+be:
+3
+4
+a. Seven Thousand Five Hundred Dollars ($7,500.00) or the
+4
+5
+amount of tuition and fees for the private school,
+5
+6
+whichever is less, if the combined adjusted gross
+6
+7
+income of the parents or legal guardians of the
+7
+8
+eligible student during the second preceding tax year
+8
+9
+does not exceed Seventy-five Thousand Dollars
+9
+10
+($75,000.00),
+10
+11
+b. Seven Thousand Dollars ($7,000.00) or the amount of
+11
+12
+tuition and fees for the private school, whichever is
+12
+13
+less, if the combined adjusted gross income of the
+13
+14
+parents or legal guardians of the eligible student
+14
+15
+during the second preceding tax year is more than
+15
+16
+Seventy-five Thousand Dollars ($75,000.00) but does
+16
+17
+not exceed One Hundred Fifty Thousand Dollars
+17
+18
+($150,000.00),
+18
+19
+c. Six Thousand Five Hundred Dollars ($6,500.00) or the
+19
+20
+amount of tuition and fees for the private school,
+20
+21
+whichever is less, if the combined adjusted gross
+21
+22
+income of the parents or legal guardians of the
+22
+23
+eligible student during the second preceding tax year
+23
+24
+is more than One Hundred Fifty Thousand Dollars
+24
+Req. No. 1297 Page 5
+
+1
+($150,000.00) but does not exceed Two Hundred Twenty-
+1
+2
+five Thousand Dollars ($225,000.00),
+2
+3
+d. Six Thousand Dollars ($6,000.00) or the amount of
+3
+4
+tuition and fees for the private school, whichever is
+4
+5
+less, if the combined adjusted gross income of the
+5
+6
+parents or legal guardians of the eligible student
+6
+7
+during the second preceding tax year is more than Two
+7
+8
+Hundred Twenty-five Thousand Dollars ($225,000.00) but
+8
+9
+does not exceed Two Hundred Fifty Thousand Dollars
+9
+10
+($250,000.00), or
+10
+11
+e. Five Thousand Dollars ($5,000.00) or the amount of
+11
+12
+tuition and fees for the private school, whichever is
+12
+13
+less, if the combined adjusted gross income of the
+13
+14
+parents or legal guardians of the eligible student
+14
+15
+during the second preceding tax year is more than Two
+15
+16
+Hundred Fifty Thousand Dollars ($250,000.00);
+16
+17
+2. For tax year 2024 and subsequent tax years, the maximum
+17
+18
+credit amount shall be One Thousand Dollars ($1,000.00) in qualified
+18
+19
+expenses per eligible student in each tax year if the eligible
+19
+20
+student is educated pursuant to the other means of education
+20
+21
+exception provided for in subsection A of Section 10-105 of this
+21
+22
+title. To claim the credit, the taxpayer shall submit to the
+22
+23
+Commission receipts for qualified expenses as defined by paragraph 8
+23
+24
+of subsection A of this section;
+24
+Req. No. 1297 Page 6
+
+1
+3. If the eligible student attends a private school in this
+1
+2
+state, accredited by the State Board of Education or another
+2
+3
+accrediting association, that exclusively serves students
+3
+4
+experiencing homelessness, the credit amount shall be Seven Thousand
+4
+5
+Five Hundred Dollars ($7,500.00) or the amount of the cost to
+5
+6
+educate the eligible student at the private school, whichever is
+6
+7
+less;
+7
+8
+4. If the eligible student attends a private school in this
+8
+9
+state, accredited by the State Board of Education or another
+9
+10
+accrediting association, that primarily serves financially
+10
+11
+disadvantaged students, the credit amount shall be the maximum
+11
+12
+credit amount authorized by paragraph 1 of this subsection or the
+12
+13
+amount of the cost to educate the eligible student at the private
+13
+14
+school, whichever is less. The cost to educate the eligible student
+14
+15
+shall be equal to the average cost to educate all students attending
+15
+16
+the private school, which shall be calculated by dividing the
+16
+17
+private school’s total expenditures in the previous year by the
+17
+18
+total enrollment in the previous school year. A private school
+18
+19
+shall be deemed to be primarily serving financially disadvantaged
+19
+20
+students if ninety percent (90%) of the private school’s admissions
+20
+21
+are based on enrolling students whose gross family income is two
+21
+22
+hundred fifty percent (250%) of the federal poverty threshold or
+22
+23
+below;
+23
+24
+24
+Req. No. 1297 Page 7
+
+1
+5. The taxpayer shall retain all receipts of qualified expenses
+1
+2
+as proof of the amounts paid each tax year the credit is claimed and
+2
+3
+shall submit them to the Commission upon request;
+3
+4
+6. If the credit exceeds the tax imposed by Section 2355 of
+4
+5
+Title 68 of the Oklahoma Statutes, the excess amount shall be
+5
+6
+refunded to the taxpayer; and
+6
+7
+7. Credits claimed by a taxpayer pursuant to the provisions of
+7
+8
+this section shall not be used to offset or pay the following:
+8
+9
+a. delinquent tax liability,
+9
+10
+b. accrued penalty or interest from the failure to file a
+10
+11
+report or return,
+11
+12
+c. accrued penalty or interest from the failure to pay a
+12
+13
+state tax within the statutory period allowed for its
+13
+14
+payment,
+14
+15
+d. tax liability of the taxpayer from any prior tax year,
+15
+16
+or
+16
+17
+e. any debt, unpaid fine, final judgment, or claim filed
+17
+18
+with the Commission by a qualified entity as defined
+18
+19
+in Section 205.2 of Title 68 of the Oklahoma Statutes.
+19
+20
+D. 1. a. For tax year 2024, the total amount of credits
+20
+21
+authorized by paragraph 1 of subsection C of this
+21
+22
+section shall not exceed One Hundred Fifty Million
+22
+23
+Dollars ($150,000,000.00).
+23
+24
+24
+Req. No. 1297 Page 8
+
+1
+b. For the period of January 1, 2025, through June 30,
+1
+2
+2025, the total amount of credits authorized by
+2
+3
+paragraph 1 of subsection C of this section shall not
+3
+4
+exceed One Hundred Million Dollars ($100,000,000.00).
+4
+5
+The Commission shall not require a taxpayer who
+5
+6
+received a credit pursuant to paragraph 1 of
+6
+7
+subsection C of this section in tax year 2024 to
+7
+8
+reapply for a credit payable during the period
+8
+9
+described in this subparagraph. The Commission shall
+9
+10
+base the credit amount payable for the spring 2025 on
+10
+11
+the fall 2024 installment disbursement payment amount.
+11
+12
+c. For fiscal year 2026, the total amount of credits
+12
+13
+authorized by paragraph 1 of subsection C of this
+13
+14
+section shall not exceed Two Hundred Fifty Million
+14
+15
+Dollars ($250,000,000.00).
+15
+16
+d. For fiscal year 2027 and subsequent fiscal years, the
+16
+17
+total amount of credits authorized by paragraph 1 of
+17
+18
+subsection C of this section shall not exceed Two
+18
+19
+Hundred Seventy-five Million Dollars
+19
+20
+($275,000,000.00).
+20
+21
+2. For tax year 2026 and subsequent tax years, the total amount
+21
+22
+of credits authorized by paragraph 2 of subsection C of this section
+22
+23
+shall not exceed Five Million Dollars ($5,000,000.00). The Oklahoma
+23
+24
+Tax Commission shall annually calculate and publish a percentage by
+24
+Req. No. 1297 Page 9
+
+1
+which the credits authorized by this section shall be reduced so the
+1
+2
+total amount of credits used to offset tax does not exceed the
+2
+3
+annual limit. The formula to be used for the percentage adjustment
+3
+4
+shall be Five Million Dollars ($5,000,000.00) divided by the amount
+4
+5
+of credit claimed in the second preceding tax year. In the event
+5
+6
+the total tax credits authorized by this section exceed the annual
+6
+7
+limit in any tax year, the Tax Commission shall permit any excess
+7
+8
+but shall factor such excess into the percentage adjustment formula
+8
+9
+for subsequent tax years.
+9
+10
+3. If a taxpayer, on behalf of an eligible student in the
+10
+11
+program, chooses not to participate, is no longer eligible to
+11
+12
+participate, or chooses to forgo participation in the program for
+12
+13
+any reason, the credit authorized by paragraph 1 of subsection C of
+13
+14
+this section but not used and not reallocated pursuant to paragraph
+14
+15
+3 of subsection H of this section shall be added to the subsequent
+15
+16
+fiscal year limitation as provided in paragraph 1 of this
+16
+17
+subsection.
+17
+18
+E. The Commission shall prescribe applications for the purposes
+18
+19
+of claiming the credits authorized by the Oklahoma Parental Choice
+19
+20
+Tax Credit Act and a deadline by which applications shall be
+20
+21
+submitted. A taxpayer claiming the credit authorized by paragraph 1
+21
+22
+of subsection C of this section shall submit an application
+22
+23
+prescribed by the Commission to receive the credit based on the
+23
+24
+enrollment verification form submitted pursuant to this subsection,
+24
+Req. No. 1297 Page 10
+
+1
+but in no event shall a payment exceed the amount of the credit
+1
+2
+authorized by paragraph 1 of subsection C of this section. If an
+2
+3
+eligible taxpayer provides documentation on the application that he
+3
+4
+or she is a recipient of income-based government benefits including
+4
+5
+the Supplemental Nutrition Assistance Program (SNAP), Temporary
+5
+6
+Assistance for Needy Families (TANF), or the Oklahoma Medicaid
+6
+7
+Program commonly known as SoonerCare, the eligible taxpayer shall
+7
+8
+not be required to provide additional income verification. The
+8
+9
+Department of Human Services and the Oklahoma Health Care Authority
+9
+10
+shall, upon request by the Oklahoma Tax Commission, verify whether
+10
+11
+an applicant receives income-based government benefits. The
+11
+12
+taxpayer shall provide authorization for the Oklahoma Tax Commission
+12
+13
+to disclose application data to the Department of Human Services
+13
+14
+and/or the Oklahoma Health Care Authority, and for the Department of
+14
+15
+Human Services and/or the Oklahoma Health Care Authority to provide
+15
+16
+confirmation of benefits to the Oklahoma Tax Commission for purposes
+16
+17
+of verifying that the taxpayer is a current recipient of SNAP, TANF,
+17
+18
+or Oklahoma Medicaid Program benefits; provided, the information
+18
+19
+shall not be used for any other purpose. A taxpayer claiming the
+19
+20
+credit authorized by paragraph 1 of subsection C of this section
+20
+21
+shall submit to the Commission an enrollment verification form from
+21
+22
+the private school in which the eligible student is enrolled or is
+22
+23
+expected to enroll with the tuition and fees to be charged the
+23
+24
+taxpayer for the applicable school year. In reviewing applications
+24
+Req. No. 1297 Page 11
+
+1
+submitted by eligible taxpayers to determine whether they qualify
+1
+2
+for a credit authorized by paragraph 1 of subsection C of this
+2
+3
+section, the Commission shall give first preference in making
+3
+4
+payments to taxpayers who qualify pursuant to subparagraphs a and b
+4
+5
+of paragraph 1 of subsection C of this section. The Commission
+5
+6
+shall give second preference in making payments to taxpayers who
+6
+7
+qualify and have received the credit in the prior year. For credits
+7
+8
+issued in the 2026-2027 school year and subsequent school years, the
+8
+9
+application period shall be open March 15 through June 15 prior to
+9
+10
+the beginning of each school year. For any eligible student whose
+10
+11
+parents or legal guardians have a combined adjusted gross income
+11
+12
+that does not exceed One Hundred Fifty Thousand Dollars
+12
+13
+($150,000.00) or qualified and received credit in the prior year,
+13
+14
+applications shall be submitted to the Commission within the first
+14
+15
+sixty (60) days of the opening of the application period to receive
+15
+16
+priority consideration. For students enrolled in the full school
+16
+17
+year, the full credit amount authorized for the school year shall be
+17
+18
+paid no later than August 30.
+18
+19
+F. Taxpayers claiming the credit shall:
+19
+20
+1. Only claim the credit for qualified expenses as defined in
+20
+21
+paragraphs 7 and 8 of subsection A of this section to provide an
+21
+22
+education for an eligible student;
+22
+23
+2. Ensure no other person is claiming a credit for the eligible
+23
+24
+student;
+24
+Req. No. 1297 Page 12
+
+1
+3. Not claim the credit for an eligible student who enrolls as
+1
+2
+a full-time student in a public school district, public charter
+2
+3
+school, public virtual charter school, or magnet school;
+3
+4
+4. Comply with rules and requirements established by the
+4
+5
+Commission for administration of the Oklahoma Parental Choice Tax
+5
+6
+Credit Program; and
+6
+7
+5. Notify the Commission not later than thirty (30) days after
+7
+8
+the date on which the eligible student:
+8
+9
+a. enrolls in a public school, including an open-
+9
+10
+enrollment charter school,
+10
+11
+b. enrolls in a nonaccredited private school,
+11
+12
+c. graduates from high school, or
+12
+13
+d. is no longer utilizing credits authorized by paragraph
+13
+14
+1 of subsection C of this section for any reason.
+14
+15
+G. Eligible students may accept a scholarship from the Lindsey
+15
+16
+Nicole Henry Scholarships for Students with Disabilities Program
+16
+17
+created by Section 13-101.2 of this title while participating in the
+17
+18
+Oklahoma Parental Choice Tax Credit Program.
+18
+19
+H. 1. The Commission shall have the authority to conduct an
+19
+20
+audit or contract for the auditing of receipts for qualified
+20
+21
+expenses submitted pursuant to paragraph 2 of subsection C of this
+21
+22
+section.
+22
+23
+2. The Commission shall be authorized to recapture the credits
+23
+24
+otherwise authorized by the provisions of the Oklahoma Parental
+24
+Req. No. 1297 Page 13
+
+1
+Choice Tax Credit Act on a prorated basis if an audit conducted
+1
+2
+pursuant to this subsection shows that the credit was claimed for
+2
+3
+expenditures that were not qualified expenses or it finds that the
+3
+4
+taxpayer has claimed an eligible student who no longer attends a
+4
+5
+private school or has enrolled in a public school in the state.
+5
+6
+3. The Commission shall be authorized to reallocate credits for
+6
+7
+the current application year to the next eligible taxpayer in line
+7
+8
+when a taxpayer, on behalf of an eligible student in the program,
+8
+9
+chooses not to participate, is no longer eligible to participate, or
+9
+10
+chooses to forgo participation in the program for any reason no
+10
+11
+later than September 1 following the opening of the application
+11
+12
+period of each year.
+12
+13
+4. The Commission shall provide notification of approval status
+13
+14
+to applicants within thirty (30) days of closure of the application
+14
+15
+window. Notice to applicants with an eligible student, whose
+15
+16
+parents or legal guardians have a combined adjusted gross income of
+16
+17
+more than One Hundred Fifty Thousand Dollars ($150,000.00), shall be
+17
+18
+sent within thirty (30) days or no later than thirty (30) days after
+18
+19
+the last day of the priority consideration period.
+19
+20
+I. In the event of a failure of revenue pursuant to the
+20
+21
+Oklahoma State Finance Act, the tax credits otherwise authorized in
+21
+22
+subsection C of this section shall be reduced proportionately to the
+22
+23
+reduction in the amount of money appropriated to the State Board of
+23
+24
+24
+Req. No. 1297 Page 14
+
+1
+Education for the financial support of public schools for the fiscal
+1
+2
+year in which the failure of revenue occurs.
+2
+3
+J. The Commission shall make available on its website to be
+3
+4
+updated monthly:
+4
+5
+1. The total amount of credits claimed each year pursuant to
+5
+6
+paragraphs 1 through 4 of subsection C of this section;
+6
+7
+2. The amount of credits claimed and number of students awarded
+7
+8
+each fiscal year pursuant to paragraph 1 of subsection C of this
+8
+9
+section disaggregated by income categories;
+9
+10
+3. The total amount of credits claimed and number of students
+10
+11
+awarded who attended a public school in the semester immediately
+11
+12
+preceding the school year for which the application is made each
+12
+13
+year; and
+13
+14
+4. The total number of applications denied and total amount of
+14
+15
+credits the denied applications represent for each fiscal year.
+15
+16
+K. Credits received pursuant to the Oklahoma Parental Choice
+16
+17
+Tax Credit Act shall not constitute taxable income to a taxpayer who
+17
+18
+received the credit on behalf of an eligible student.
+18
+19
+L. No later than June 15 of each year, each participating
+19
+20
+private school shall electronically provide information to confirm
+20
+21
+student enrollment and tuition information for the fall and spring
+21
+22
+semesters of the preceding school year and any other information
+22
+23
+requested by the Oklahoma Tax Commission. Failure to provide this
+23
+24
+24
+Req. No. 1297 Page 15
+
+1
+information may result in denial of private school participation in
+1
+2
+subsequent school years.
+2
+3
+M. An eligible and participating private school as of April 15,
+3
+4
+2025, shall have until March 1, 2027, to meet the accreditation
+4
+5
+requirements of this section.
+5
+6
+N. For the 2028-2029 school year and subsequent school years,
+6
+7
+eligible and participating private schools shall:
+7
+8
+1. Provide the State Department of Education with an annual
+8
+9
+statement with the following information:
+9
+10
+a. total tuition revenue generated from the credit
+10
+11
+authorized pursuant to this section,
+11
+12
+b. the number of enrolled students receiving the credit
+12
+13
+authorized pursuant to this section,
+13
+14
+c. the tuition charged to each enrolled student,
+14
+15
+including any refunds, scholarships, and other
+15
+16
+adjustments,
+16
+17
+d. total administrative expenditures,
+17
+18
+e. disclosure of related-party transactions involving the
+18
+19
+owners of the school, school officers, and any
+19
+20
+businesses affiliated with the school,
+20
+21
+f. aggregate student attendance records,
+21
+22
+g. any student withdrawals or transfers including the
+22
+23
+date of withdrawal or transfer,
+23
+24
+24
+Req. No. 1297 Page 16
+
+1
+h. total student enrollment, including certain
+1
+2
+demographic information as required by the Department,
+2
+3
+and
+3
+4
+i. graduation rates and other academic performance data,
+4
+5
+as required by the Department;
+5
+6
+2. For private schools that receive tuition revenue from the
+6
+7
+credit authorized pursuant to this section in excess of Two Hundred
+7
+8
+Fifty Thousand Dollars ($250,000.00) in a school year, conduct an
+8
+9
+audit to be prepared by a certified public accountant. The required
+9
+10
+audit shall adhere to standards set by the State Auditor and
+10
+11
+Inspector. One copy of the school year audit shall be filed with
+11
+12
+the State Auditor and Inspector, and one copy shall be filed with
+12
+13
+the State Department of Education;
+13
+14
+3. For private schools that receive tuition revenue from the
+14
+15
+credit authorized pursuant to this section that is equal to or less
+15
+16
+than Two Hundred Fifty Thousand Dollars ($250,000.00) in a school
+16
+17
+year, submit a financial compilation to be prepared by a certified
+17
+18
+public accountant. The Department may consult with the State
+18
+19
+Auditor and Inspector to prescribe the requirements necessary to
+19
+20
+conduct the review required by this paragraph;
+20
+21
+4. Conduct criminal background checks of all current employees,
+21
+22
+any newly hired employees, and any contracted personnel present
+22
+23
+during school hours;
+23
+24
+24
+Req. No. 1297 Page 17
+
+1
+5. Submit to the Department the student safety and abuse
+1
+2
+prevention policies, the names of personnel primarily responsible
+2
+3
+for student safety, and the procedures for the timely reporting of
+3
+4
+serious institutional violations to the appropriate authorities,
+4
+5
+including law enforcement and the Department;
+5
+6
+6. Provide a formal complaint process accessible to parents and
+6
+7
+students; and
+7
+8
+7. Be subject to random inspections by the Department,
+8
+9
+including an on-site inspection of building conditions, school
+9
+10
+operations, and record keeping.
+10
+11
+O. 1. For the 2028-2029 school year and subsequent school
+11
+12
+years, each participating private school shall annually administer
+12
+13
+the assessments required by subsection E of Section 1210.508 of this
+13
+14
+title to eligible students for whom a taxpayer has successfully
+14
+15
+claimed tax credits pursuant to this section. Failure of a
+15
+16
+participating private school to comply with the provisions of this
+16
+17
+subsection shall result in denial of continued participation in the
+17
+18
+Oklahoma Parental Choice Tax Credit Program in subsequent school
+18
+19
+years.
+19
+20
+2. Participating private schools shall annually submit results
+20
+21
+for the assessments administered pursuant to paragraph 1 of this
+21
+22
+subsection to the State Department of Education. The State
+22
+23
+Department of Education shall annually publish the assessment data
+23
+24
+for each participating private school on its website. The data
+24
+Req. No. 1297 Page 18
+
+1
+shall not include any personally identifiable information about an
+1
+2
+individual student. If the number of students administered the
+2
+3
+assessments in a participating private school is less than the
+3
+4
+minimum size necessary to prevent the unlawful release of personally
+4
+5
+identifiable student data, the Department shall not publish
+5
+6
+assessment data for that participating private school.
+6
+7
+3. The State Board of Education shall establish a fee structure
+7
+8
+for participating private schools to administer the assessments
+8
+9
+required by paragraph 1 of this subsection. The participating
+9
+10
+private school shall be responsible for any fees necessary to
+10
+11
+implement the provisions of this subsection.
+11
+12
+SECTION 2. AMENDATORY Section 3, Chapter 278, O.S.L.
+12
+13
+2023 (70 O.S. Supp. 2026, Section 28-102), is amended to read as
+13
+14
+follows:
+14
+15
+Section 28-102. A. The State Department of Education shall
+15
+16
+provide parents, legal guardians, custodians, or other persons with
+16
+17
+legal authority of eligible students with disabilities notice that
+17
+18
+participation in the Oklahoma Parental Choice Tax Credit Program
+18
+19
+shall have the same effect as a parental revocation of consent
+19
+20
+pursuant to 20 U.S.C., Sections 1414(a)(1)(D) and 1414(C) of the
+20
+21
+Individuals with Disabilities Education Act (IDEA)(c) and an
+21
+22
+explanation of the rights parents, legal guardians, custodians, or
+22
+23
+other persons with legal authority of eligible students with
+23
+24
+24
+Req. No. 1297 Page 19
+
+1
+disabilities have under IDEA and any applicable state laws and
+1
+2
+regulations.
+2
+3
+B. The Department shall implement a commercially viable, cost-
+3
+4
+effective, and user-friendly system for users to publicly rate,
+4
+5
+review, and share information about education service providers.
+5
+6
+C. No later than July 1, 2029, the Department shall establish a
+6
+7
+dashboard available to the public on the website of the Department,
+7
+8
+which shall include:
+8
+9
+1. The annual statement of each participating school, submitted
+9
+10
+pursuant to paragraph 1 of subsection N of Section 28-101 of this
+10
+11
+title;
+11
+12
+2. The results of the annual assessment of each participating
+12
+13
+school, required pursuant to subsection O of Section 28-101 of this
+13
+14
+title;
+14
+15
+3. The accreditation status of each participating school;
+15
+16
+4. Charts showing the enrollment, tuition, and performance
+16
+17
+trends utilizing the information compiled pursuant to paragraphs 1
+17
+18
+through 3 of this subsection;
+18
+19
+5. Inspection dates, findings, and any corrective actions taken
+19
+20
+as a result of such inspection; and
+20
+21
+6. Any disciplinary action taken by the Department against a
+21
+22
+participating school or violations of the requirements of the
+22
+23
+Oklahoma Parental Choice Tax Credit Act.
+23
+24
+24
+Req. No. 1297 Page 20
+
+1
+D. The Department shall conduct random inspections of at least
+1
+2
+five percent (5%) of participating schools each school year and
+2
+3
+conduct a risk-based inspection of participating schools suspected
+3
+4
+of violating the provisions of the Oklahoma Parental Choice Tax
+4
+5
+Credit Act.
+5
+6
+E. The Department shall provide a process for the public to
+6
+7
+file complaints against participating schools and investigate
+7
+8
+credible allegations of any violations of the Oklahoma Parental
+8
+9
+Choice Tax Credit Act or threats to student safety.
+9
+10
+F. The Department may revoke the status as a participating
+10
+11
+school for serious or repeat violations of the Oklahoma Parental
+11
+12
+Choice Tax Credit Act or the failure of a school to maintain an
+12
+13
+adequately safe environment as determined by the Department.
+13
+14
+G. The Oklahoma Tax Commission shall coordinate with the State
+14
+15
+Department of Education to develop a process to review student
+15
+16
+enrollment information in order to verify that an eligible student
+16
+17
+who is claimed by a taxpayer receiving a tax credit is not enrolled
+17
+18
+in a public school in the state.
+18
+19
+D. H. The Commission may promulgate rules to implement the
+19
+20
+provisions of the Oklahoma Parental Choice Tax Credit Act. The
+20
+21
+State Board of Education may promulgate rules to implement the
+21
+22
+provisions of this section.
+22
+23
+23
+24
+24
+Req. No. 1297 Page 21
+
+1
+SECTION 3. This act shall become effective November 1, 2027.
+1
+2
+2
+3
+61-1-1297 QD 12/31/2026 10:39:42 AM
+3
+4
+4
+5
+5
+6
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1297 Page 22

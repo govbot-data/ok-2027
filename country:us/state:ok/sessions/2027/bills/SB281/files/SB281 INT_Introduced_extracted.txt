@@ -1,0 +1,297 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 281 By: Bullard
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to income tax; defining terms;
+7
+providing credit for certain compensation paid to
+8
+qualified employee; prescribing eligibility
+8
+requirements to claim credit; providing amount of
+9
+credit; prohibiting refundability of credit; limiting
+9
+amount of annual credit; providing credit for
+10
+qualified employee; authorizing carryforward of
+10
+credit; providing for codification; and providing an
+11
+effective date.
+11
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. NEW LAW A new section of law to be codified
+15
+16
+in the Oklahoma Statutes as Section 2357.331 of Title 68, unless
+16
+17
+there is created a duplication in numbering, reads as follows:
+17
+18
+As used in this act:
+18
+19
+1. “Health care provider” means any hospital, clinic, or
+19
+20
+doctor’s office;
+20
+21
+2. “Compensation” means payments in the form of contract labor
+21
+22
+for which the payor is required to provide a Form 1099 to the person
+22
+23
+paid, wages subject to withholding tax paid to a part-time employee
+23
+24
+or full-time employee or salary or other remuneration. Compensation
+24
+Req. No. 1338 Page 1
+
+1
+shall not include employer-provided retirement, medical or health
+1
+2
+care benefits, or reimbursement for travel, meals, lodging, or any
+2
+3
+other expense;
+3
+4
+3. “Institution” means a school of osteopathic medicine, as
+4
+5
+that term is defined in Section 621 of Title 59 of the Oklahoma
+5
+6
+Statutes, a legally chartered medical school recognized by the
+6
+7
+Oklahoma State Regents for Higher Education, a medical school
+7
+8
+accredited by the Liaison Committee on Medical Education, the
+8
+9
+Commission on Osteopathic College Accreditation, or a medical school
+9
+10
+listed in the World Directory of Medical Schools or its equivalent;
+10
+11
+4. “Qualified employer” means a sole proprietor, general
+11
+12
+partnership, limited partnership, limited liability company,
+12
+13
+corporation, other legally recognized business entity, or public
+13
+14
+entity whose principal business is as a health care provider and is
+14
+15
+located in a rural area;
+15
+16
+5. “Qualified employee” means any medical doctor or Doctor of
+16
+17
+Osteopathic Medicine licensed to practice in this state, regardless
+17
+18
+of the date of hire, employed in this state by or contracting in
+18
+19
+this state with a qualified employer on or after January 1, 2028,
+19
+20
+who was not employed by a health care provider in a rural area of
+20
+21
+this state immediately preceding employment or contracting with a
+21
+22
+qualified employer; and
+22
+23
+6. “Rural area” means any county of this state that has a
+23
+24
+population of less than one hundred thousand (100,000) or any city
+24
+Req. No. 1338 Page 2
+
+1
+or town of this state that has a population not to exceed fifty
+1
+2
+thousand (50,000) according to the latest Federal Decennial Census.
+2
+3
+SECTION 2. NEW LAW A new section of law to be codified
+3
+4
+in the Oklahoma Statutes as Section 2357.332 of Title 68, unless
+4
+5
+there is created a duplication in numbering, reads as follows:
+5
+6
+A. For tax years 2028 through 2032, a qualified employer shall
+6
+7
+be allowed a credit against the tax imposed pursuant to Section 2355
+7
+8
+of Title 68 of the Oklahoma Statutes for compensation paid to a
+8
+9
+qualified employee.
+9
+10
+B. The credit authorized by subsection A of this section shall
+10
+11
+be in the amount of:
+11
+12
+1. Ten percent (10%) of the compensation paid for the first
+12
+13
+through fifth years of employment if the qualified employee
+13
+14
+graduated from an institution located in this state; or
+14
+15
+2. Five percent (5%) of the compensation paid for the first
+15
+16
+through fifth years of employment if the qualified employee
+16
+17
+graduated from an institution located outside this state.
+17
+18
+C. The credit authorized by this section shall not exceed
+18
+19
+Twelve Thousand Five Hundred Dollars ($12,500.00) for each qualified
+19
+20
+employee annually.
+20
+21
+D. The credit authorized by this section shall not be used to
+21
+22
+reduce the tax liability of the qualified employer to less than zero
+22
+23
+(0).
+23
+24
+24
+Req. No. 1338 Page 3
+
+1
+E. No credit authorized pursuant to this section shall be
+1
+2
+claimed after the fifth year of employment.
+2
+3
+SECTION 3. NEW LAW A new section of law to be codified
+3
+4
+in the Oklahoma Statutes as Section 2357.333 of Title 68, unless
+4
+5
+there is created a duplication in numbering, reads as follows:
+5
+6
+A. For tax years 2028 through 2032, a qualified employee shall
+6
+7
+be allowed a credit against the tax imposed pursuant to Section 2355
+7
+8
+of Title 68 of the Oklahoma Statutes of up to Five Thousand Dollars
+8
+9
+($5,000.00) per tax year for a period of time not to exceed five (5)
+9
+10
+years during the lifetime of the qualified employee. This credit
+10
+11
+may be claimed in nonconsecutive tax years.
+11
+12
+B. The credit authorized by this section shall not be used to
+12
+13
+reduce the tax liability of the taxpayer to less than zero (0).
+13
+14
+C. Any credit claimed, but not used, may be carried forward, in
+14
+15
+order, to each of the five (5) subsequent tax years.
+15
+16
+SECTION 4. This act shall become effective November 1, 2027.
+16
+17
+17
+18
+61-1-1338 QD 12/31/2026 11:03:01 AM
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1338 Page 4

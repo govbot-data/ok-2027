@@ -1,0 +1,1020 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 282 By: Dossett
+3
+4
+4
+5
+AS INTRODUCED
+5
+6
+An Act relating to sales and use tax; amending 68
+6
+O.S. 2021, Sections 1353, as last amended by Section
+7
+118, Chapter 217, O.S.L. 2026, and 1403, as amended
+7
+by Section 4, Chapter 62, O.S.L. 2026 (68 O.S. Supp.
+8
+2026, Sections 1353 and 1403), which relate to
+8
+apportionments; restricting certain apportionment
+9
+limit to certain fiscal years; updating statutory
+9
+language; updating statutory reference; providing an
+10
+effective date; and declaring an emergency.
+10
+11
+11
+12
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+12
+13
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 1353, as
+13
+14
+last amended by Section 118, Chapter 217, O.S.L. 2026 (68 O.S. Supp.
+14
+15
+2026, Section 1353), is amended to read as follows:
+15
+16
+Section 1353. A. It is hereby declared to be the purpose of
+16
+17
+the Oklahoma Sales Tax Code to provide funds for the financing of
+17
+18
+the program provided for by the Oklahoma Social Security Act and to
+18
+19
+provide revenues for the support of the functions of the state this
+19
+20
+state’s government of Oklahoma, and for this purpose it is hereby
+20
+21
+expressly provided that, revenues derived pursuant to the provisions
+21
+22
+of the Oklahoma Sales Tax Code, subject to the apportionment
+22
+23
+requirements for the Oklahoma Tax Commission and Office of
+23
+24
+Management and Enterprise Services Joint Computer Enhancement Fund
+24
+Req. No. 989 Page 1
+
+1
+provided by Section 265 of this title, and further subject to the
+1
+2
+apportionment requirement provided in subsection D of this section,
+2
+3
+shall be apportioned as follows:
+3
+4
+1. Except as provided in subsection subsections C, D, and E of
+4
+5
+this section, the following amounts shall be paid to the State
+5
+6
+Treasurer to be placed to the credit of the General Revenue Fund to
+6
+7
+be paid out pursuant to direct appropriation by the Legislature:
+7
+8
+Fiscal Year Amount
+8
+9
+FY 2003 and FY 2004 86.04%
+9
+10
+FY 2005 85.83%
+10
+11
+FY 2006 85.54%
+11
+12
+FY 2007 85.04%
+12
+13
+FY 2008 through FY 2022 83.61%
+13
+14
+FY 2023 through FY 2027 83.36%
+14
+15
+FY 2028 and each fiscal year thereafter 83.61%;
+15
+16
+2. The following amounts shall be paid to the State Treasurer
+16
+17
+to be placed to the credit of the Education Reform Revolving Fund of
+17
+18
+the State Department of Education:
+18
+19
+a. for FY 2003, FY 2004 and FY 2005, ten and forty-two
+19
+20
+one-hundredths percent (10.42%),
+20
+21
+b. for FY 2006 through FY 2020, ten and forty-six one-
+21
+22
+hundredths percent (10.46%),
+22
+23
+c. for FY 2021:
+23
+24
+24
+Req. No. 989 Page 2
+
+1
+(1) for the month beginning July 1, 2020, through the
+1
+2
+month ending August 31, 2020, ten and forty-six
+2
+3
+one-hundredths percent (10.46%), and
+3
+4
+(2) for the month beginning September 1, 2020,
+4
+5
+through the month ending June 30, 2021, eleven
+5
+6
+and ninety-six one-hundredths percent (11.96%),
+6
+7
+and
+7
+8
+d. for FY 2022 and each fiscal year thereafter, ten and
+8
+9
+forty-six one-hundredths percent (10.46%);
+9
+10
+3. The following amounts shall be paid to the State Treasurer
+10
+11
+to be placed to the credit of the Teachers’ Retirement System
+11
+12
+Dedicated Revenue Revolving Fund:
+12
+13
+Fiscal Year Amount
+13
+14
+FY 2003 and FY 2004 3.54%
+14
+15
+FY 2005 3.75%
+15
+16
+FY 2006 4.0%
+16
+17
+FY 2007 4.5%
+17
+18
+FY 2008 through FY 2020 5.0%
+18
+19
+FY 2021:
+19
+20
+a. for the month beginning July
+20
+21
+1, 2020, through the month
+21
+22
+ending August 31, 2020 5.0%
+22
+23
+b. for the month beginning
+23
+24
+September 1, 2020, through
+24
+Req. No. 989 Page 3
+
+1
+the month ending June 30,
+1
+2
+2021 3.5%
+2
+3
+FY 2022 5.0%
+3
+4
+FY 2023 through FY 2027 5.25%
+4
+5
+FY 2028 and each fiscal year thereafter 5.0%;
+5
+6
+4. a. except as otherwise provided in subparagraph b of this
+6
+7
+paragraph, for the fiscal year beginning July 1, 2022,
+7
+8
+and for each fiscal year thereafter, eighty-seven one-
+8
+9
+hundredths percent (0.87%) shall be paid to the State
+9
+10
+Treasurer to be further apportioned as follows:
+10
+11
+(1) twenty-four percent (24%) shall be placed to the
+11
+12
+credit of the Oklahoma Tourism Promotion
+12
+13
+Revolving Fund, but in no event shall such
+13
+14
+apportionment exceed Five Million Dollars
+14
+15
+($5,000,000.00) in any fiscal year,
+15
+16
+(2) forty-four percent (44%) shall be placed to the
+16
+17
+credit of the Oklahoma Tourism Capital
+17
+18
+Improvement Revolving Fund, but in no event shall
+18
+19
+such apportionment exceed Nine Million Dollars
+19
+20
+($9,000,000.00) in any fiscal year, and
+20
+21
+(3) thirty-two percent (32%) shall be placed to the
+21
+22
+credit of the Oklahoma Route 66 Commission
+22
+23
+Revolving Fund, but in no event shall such
+23
+24
+apportionment exceed Six Million Six Hundred
+24
+Req. No. 989 Page 4
+
+1
+Thousand Dollars ($6,600,000.00) in any fiscal
+1
+2
+year, and
+2
+3
+b. any amounts which exceed the limitations of
+3
+4
+subparagraph a of this paragraph shall be placed to
+4
+5
+the credit of the General Revenue Fund; and
+5
+6
+5. For the fiscal year beginning July 1, 2015, and for each
+6
+7
+fiscal year thereafter, six one-hundredths percent (0.06%) shall be
+7
+8
+placed to the credit of the Oklahoma Historical Society Capital
+8
+9
+Improvement and Operations Revolving Fund, but in no event shall
+9
+10
+such apportionment the amount apportioned in fiscal years 2016
+10
+11
+through 2027 exceed the total amount apportioned pursuant to this
+11
+12
+paragraph for the fiscal year ending on June 30, 2015. Any amounts
+12
+13
+which exceed the limitations of this paragraph shall be placed to
+13
+14
+the credit of the General Revenue Fund.
+14
+15
+B. Provided, for the fiscal year beginning July 1, 2007, and
+15
+16
+every fiscal year thereafter, an amount of revenue shall be
+16
+17
+apportioned to each municipality or county which levies a sales tax
+17
+18
+subject to the provisions of Section 1357.10 of this title and
+18
+19
+subsection F of Section 2701 of this title equal to the amount of
+19
+20
+sales tax revenue of such municipality or county exempted by the
+20
+21
+provisions of Section 1357.10 of this title and subsection F of
+21
+22
+Section 2701 of this title. The Oklahoma Tax Commission shall
+22
+23
+promulgate and adopt rules necessary to implement the provisions of
+23
+24
+this subsection.
+24
+Req. No. 989 Page 5
+
+1
+C. From the monies that would otherwise be apportioned to the
+1
+2
+General Revenue Fund pursuant to subsection A of this section, there
+2
+3
+shall be apportioned the following amounts:
+3
+4
+1. For the month ending August 31, 2019:
+4
+5
+a. Nine Million Six Hundred Thousand Dollars
+5
+6
+($9,600,000.00) to the credit of the State Highway
+6
+7
+Construction and Maintenance Fund created in Section
+7
+8
+1501 of Title 69 of the Oklahoma Statutes, and
+8
+9
+b. Two Million Dollars ($2,000,000.00) to the credit of
+9
+10
+the Oklahoma Railroad Maintenance Revolving Fund
+10
+11
+created in Section 309 of Title 66 of the Oklahoma
+11
+12
+Statutes;
+12
+13
+2. For the month ending September 30, 2019:
+13
+14
+a. Twenty Million Dollars ($20,000,000.00) to the credit
+14
+15
+of the State Highway Construction and Maintenance Fund
+15
+16
+created in Section 1501 of Title 69 of the Oklahoma
+16
+17
+Statutes, and
+17
+18
+b. Two Million Dollars ($2,000,000.00) to the credit of
+18
+19
+the Oklahoma Railroad Maintenance Revolving Fund
+19
+20
+created in Section 309 of Title 66 of the Oklahoma
+20
+21
+Statutes;
+21
+22
+3. For the month ending October 31, 2019:
+22
+23
+a. Twenty Million Dollars ($20,000,000.00) to the credit
+23
+24
+of the State Highway Construction and Maintenance Fund
+24
+Req. No. 989 Page 6
+
+1
+created in Section 1501 of Title 69 of the Oklahoma
+1
+2
+Statutes, and
+2
+3
+b. Two Million Dollars ($2,000,000.00) to the credit of
+3
+4
+the Oklahoma Railroad Maintenance Revolving Fund
+4
+5
+created in Section 309 of Title 66 of the Oklahoma
+5
+6
+Statutes;
+6
+7
+4. For the month ending November 30, 2019:
+7
+8
+a. Twenty Million Dollars ($20,000,000.00) to the credit
+8
+9
+of the State Highway Construction and Maintenance Fund
+9
+10
+created in Section 1501 of Title 69 of the Oklahoma
+10
+11
+Statutes, and
+11
+12
+b. Two Million Dollars ($2,000,000.00) to the credit of
+12
+13
+the Oklahoma Railroad Maintenance Revolving Fund
+13
+14
+created in Section 309 of Title 66 of the Oklahoma
+14
+15
+Statutes; and
+15
+16
+5. For the month ending December 31, 2019:
+16
+17
+a. Twenty Million Dollars ($20,000,000.00) to the credit
+17
+18
+of the State Highway Construction and Maintenance Fund
+18
+19
+created in Section 1501 of Title 69 of the Oklahoma
+19
+20
+Statutes, and
+20
+21
+b. Two Million Dollars ($2,000,000.00) to the credit of
+21
+22
+the Oklahoma Railroad Maintenance Revolving Fund
+22
+23
+created in Section 309 of Title 66 of the Oklahoma
+23
+24
+Statutes.
+24
+Req. No. 989 Page 7
+
+1
+D. For fiscal year 2029, and each subsequent fiscal year, from
+1
+2
+the monies that would otherwise be apportioned to the General
+2
+3
+Revenue Fund pursuant to subsection A of this section, the first
+3
+4
+Fifty Million Dollars ($50,000,000.00) shall be placed to the credit
+4
+5
+of the Oklahoma Capital Assets Maintenance and Protection Fund
+5
+6
+created in Section 2 188B of this act Title 73 of the Oklahoma
+6
+7
+Statutes.
+7
+8
+E. For the fiscal year ending June 30, 2023, and for each
+8
+9
+fiscal year thereafter, after the apportionment required by
+9
+10
+subsection D of this section, but before any other apportionment to
+10
+11
+the General Revenue Fund is made, there shall be apportioned to the
+11
+12
+Municipal Road Drilling Activity Revolving Fund created pursuant to
+12
+13
+Section 37-501 of Title 11 of the Oklahoma Statutes the amount of
+13
+14
+Five Million Dollars ($5,000,000.00) for use by municipalities to
+14
+15
+repair roads as prescribed pursuant to the requirements of Section
+15
+16
+37-501 of Title 11 of the Oklahoma Statutes.
+16
+17
+SECTION 2. AMENDATORY 68 O.S. 2021, Section 1403, as
+17
+18
+amended by Section 4, Chapter 62, O.S.L. 2026 (68 O.S. Supp. 2026,
+18
+19
+Section 1403), is amended to read as follows:
+19
+20
+Section 1403. A. It is hereby declared to be the purpose of
+20
+21
+Section 1401 et seq. of this title to provide for the support of the
+21
+22
+functions of the state and local government of Oklahoma; and for
+22
+23
+this purpose and to this end, it is hereby expressly provided that
+23
+24
+the revenues derived hereunder, subject to the apportionment
+24
+Req. No. 989 Page 8
+
+1
+provided in subsection B of this section and to the apportionment
+1
+2
+requirements for the Oklahoma Tax Commission and Office of
+2
+3
+Management and Enterprise Services Joint Computer Enhancement Fund
+3
+4
+provided by Section 265 of this title, are hereby apportioned as
+4
+5
+follows:
+5
+6
+1. a. Until the conditions of subparagraph c of paragraph 3
+6
+7
+of this subsection have been met, the following
+7
+8
+amounts shall be paid by the Tax Commission to the
+8
+9
+State Treasurer and placed to the credit of the
+9
+10
+General Revenue Fund to be paid out pursuant to direct
+10
+11
+appropriation by the Legislature:
+11
+12
+Fiscal Year Amount
+12
+13
+FY 2004 85.35%
+13
+14
+FY 2005 85.14%
+14
+15
+FY 2006 85.54%
+15
+16
+FY 2007 85.04%
+16
+17
+FY 2008 through FY 2022 83.61%
+17
+18
+FY 2023 through FY 2027 83.36%
+18
+19
+FY 2028 and each fiscal year thereafter 83.61%, and
+19
+20
+b. After such conditions of subparagraph c of paragraph 3
+20
+21
+of this subsection have been met, the following
+21
+22
+amounts shall be paid by the Tax Commission to the
+22
+23
+State Treasurer and placed to the credit of the
+23
+24
+24
+Req. No. 989 Page 9
+
+1
+General Revenue Fund to be paid out pursuant to direct
+1
+2
+appropriation by the Legislature:
+2
+3
+Fiscal Year Amount
+3
+4
+FY 2004 85.35%
+4
+5
+FY 2005 85.14%
+5
+6
+FY 2006 85.54%
+6
+7
+FY 2007 85.04%
+7
+8
+FY 2008 through FY 2022 83.61%
+8
+9
+FY 2023 through FY 2027 83.36%
+9
+10
+FY 2028 and each fiscal year thereafter 88.61%;
+10
+11
+2. The following amounts shall be paid to the State Treasurer
+11
+12
+to be placed to the credit of the Education Reform Revolving Fund of
+12
+13
+the State Department of Education:
+13
+14
+a. for FY 2020, ten and forty-six one-hundredths percent
+14
+15
+(10.46%),
+15
+16
+b. for FY 2021:
+16
+17
+(1) for the month beginning July 1, 2020, through the
+17
+18
+month ending August 31, 2020, ten and forty-six
+18
+19
+one-hundredths percent (10.46%), and
+19
+20
+(2) for the month beginning September 1, 2020,
+20
+21
+through the month ending June 30, 2021, eleven
+21
+22
+and ninety-six one-hundredths percent (11.96%),
+22
+23
+and
+23
+24
+24
+Req. No. 989 Page 10
+
+1
+c. for FY 2022 and each fiscal year thereafter, ten and
+1
+2
+forty-six one-hundredths percent (10.46%);
+2
+3
+3. Subject to the provisions of subparagraph c of this
+3
+4
+paragraph, the following amounts shall be paid to the State
+4
+5
+Treasurer to be placed to the credit of the Teachers’ Retirement
+5
+6
+System Dedicated Revenue Revolving Fund:
+6
+7
+Fiscal Year Amount
+7
+8
+FY 2003 and FY 2004 3.54%
+8
+9
+FY 2005 3.75%
+9
+10
+FY 2006 4.0%
+10
+11
+FY 2007 4.5%
+11
+12
+FY 2008 through FY 2020 5.0%
+12
+13
+FY 2021:
+13
+14
+a. for the month beginning July
+14
+15
+1, 2020, through the month
+15
+16
+ending August 31, 2020 5.0%
+16
+17
+b. for the month beginning
+17
+18
+September 1, 2020, through
+18
+19
+the month ending June 30,
+19
+20
+2021 3.5%
+20
+21
+FY 2022 5.0%
+21
+22
+FY 2023 through FY 2027 5.25%
+22
+23
+FY 2028 and each fiscal year thereafter 5.0%;
+23
+24
+24
+Req. No. 989 Page 11
+
+1
+c. all apportionments to the Teachers’ Retirement System
+1
+2
+Dedicated Revenue Revolving Fund, pursuant to this
+2
+3
+subsection, shall cease upon the earlier of June 30,
+3
+4
+2036, or June 30 of the state fiscal year in which a
+4
+5
+determination is made by an actuary employed or
+5
+6
+contracted by the Teachers’ Retirement System of
+6
+7
+Oklahoma that the System has a funded ratio equal to
+7
+8
+or greater than one hundred percent (100%);
+8
+9
+4. a. except as otherwise provided in subparagraph b of this
+9
+10
+paragraph, for the fiscal year beginning July 1, 2015,
+10
+11
+and for each fiscal year thereafter, eighty-seven one-
+11
+12
+hundredths percent (0.87%) shall be paid to the State
+12
+13
+Treasurer to be further apportioned as follows:
+13
+14
+(1) thirty-six percent (36%) shall be placed to the
+14
+15
+credit of the Oklahoma Tourism Promotion
+15
+16
+Revolving Fund, but in no event shall such
+16
+17
+apportionment exceed the total amount apportioned
+17
+18
+pursuant to this division for the fiscal year
+18
+19
+ending on June 30, 2015, and
+19
+20
+(2) sixty-four percent (64%) shall be placed to the
+20
+21
+credit of the Oklahoma Tourism Capital
+21
+22
+Improvement Revolving Fund, but in no event shall
+22
+23
+such apportionment exceed the total amount
+23
+24
+24
+Req. No. 989 Page 12
+
+1
+apportioned pursuant to this division for the
+1
+2
+fiscal year ending on June 30, 2015, and
+2
+3
+b. any amounts which exceed the limitations of
+3
+4
+subparagraph a of this paragraph shall be placed to
+4
+5
+the credit of the General Revenue Fund; and
+5
+6
+5. For the fiscal year beginning July 1, 2015, and for each
+6
+7
+fiscal year thereafter, six one-hundredths percent (0.06%) shall be
+7
+8
+placed to the credit of the Oklahoma Historical Society Capital
+8
+9
+Improvement and Operations Revolving Fund, but in no event shall
+9
+10
+such apportionment the amount apportioned in fiscal years 2016
+10
+11
+through 2027 exceed the total amount apportioned pursuant to this
+11
+12
+paragraph for the fiscal year ending on June 30, 2015. Any amounts
+12
+13
+which exceed the limitations of this paragraph shall be placed to
+13
+14
+the credit of the General Revenue Fund.
+14
+15
+B. Prior to the apportionments otherwise provided in this
+15
+16
+section, there shall be apportioned to the Education Reform
+16
+17
+Revolving Fund of the State Department of Education the following
+17
+18
+amounts in the following state fiscal years:
+18
+19
+FY 2019 $19,600,000.00; and
+19
+20
+FY 2020 and each year thereafter $20,500,000.00.
+20
+21
+SECTION 3. This act shall become effective July 1, 2027.
+21
+22
+SECTION 4. It being immediately necessary for the preservation
+22
+23
+of the public peace, health or safety, an emergency is hereby
+23
+24
+24
+Req. No. 989 Page 13
+
+1
+declared to exist, by reason whereof this act shall take effect and
+1
+2
+be in full force from and after its passage and approval.
+2
+3
+3
+4
+61-1-989 QD 12/31/2026 11:07:03 AM
+4
+5
+5
+6
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 989 Page 14

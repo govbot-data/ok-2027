@@ -1,0 +1,448 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 272 By: Bergstrom
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to taxation; amending 68 O.S. 2021,
+7
+Sections 217 and 2385.13, which relate to interest
+8
+and penalties; modifying rate collected on delinquent
+8
+and underestimated tax payments; providing for
+9
+application of modified rates; providing for
+9
+noncodification; and providing an effective date.
+10
+10
+11
+11
+12
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+12
+13
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 217, is
+13
+14
+amended to read as follows:
+14
+15
+Section 217. A. If any amount of tax imposed or levied by any
+15
+16
+state tax law, or any part of such amount, is not paid before such
+16
+17
+tax becomes delinquent, there shall be collected on the total
+17
+18
+delinquent tax interest at the rate of one and one-quarter percent
+18
+19
+(1 1/4%) per month annual rate calculated using the prime rate as
+19
+20
+published in the Wall Street Journal as of January 1 of that year,
+20
+21
+plus three (3) percentage points from the date of the delinquency
+21
+22
+until paid.
+22
+23
+B. Interest upon any amount of state tax determined as a
+23
+24
+deficiency, under the provisions of Section 221 of this title, shall
+24
+Req. No. 281 Page 1
+
+1
+be assessed at the same time as the deficiency and shall be paid
+1
+2
+upon notice and demand of the Oklahoma Tax Commission at the rate of
+2
+3
+one and one-quarter percent (1 1/4%) per month annual rate
+3
+4
+calculated using the prime rate as published in the Wall Street
+4
+5
+Journal as of January 1 of that year, plus three (3) percentage
+5
+6
+points from the date prescribed in the state tax law levying such
+6
+7
+tax for the payment thereof to the date the deficiency is assessed.
+7
+8
+C. If any tax due under state sales, use, tourism, mixed
+8
+9
+beverage gross receipts, or motor fuel tax laws, or any part
+9
+10
+thereof, is not paid within fifteen (15) days after such tax becomes
+10
+11
+delinquent a penalty of ten percent (10%) on the total amount of tax
+11
+12
+due and delinquent shall be added thereto, collected and paid.
+12
+13
+However, the Tax Commission shall not collect the penalty assessed
+13
+14
+if the taxpayer remits the tax and interest within sixty (60) days
+14
+15
+of the mailing of a proposed assessment or voluntarily pays the tax
+15
+16
+upon the filing of an amended return.
+16
+17
+D. If any tax due under any state tax law other than those
+17
+18
+specified in subsection C of this section, or any part thereof, is
+18
+19
+not paid within thirty (30) days after such tax becomes delinquent a
+19
+20
+penalty of ten percent (10%) on the total amount of tax due and
+20
+21
+delinquent shall be added thereto, collected and paid. However, the
+21
+22
+Tax Commission shall not collect the penalty assessed if the
+22
+23
+taxpayer remits the tax and interest within sixty (60) days of the
+23
+24
+24
+Req. No. 281 Page 2
+
+1
+mailing of a proposed assessment or voluntarily pays the tax upon
+1
+2
+the filing of an amended return.
+2
+3
+E. If any part of any deficiency, arbitrary or jeopardy
+3
+4
+assessment made by the Tax Commission is based upon or occasioned by
+4
+5
+the taxpayer’s negligence or by the failure or refusal of any
+5
+6
+taxpayer to file with the Tax Commission any report or return, as
+6
+7
+required by this title, or by any state tax law, within ten (10)
+7
+8
+days after a written demand for such report or return has been
+8
+9
+served upon any taxpayer by the Tax Commission by letter, the Tax
+9
+10
+Commission may assess and collect, as a penalty, twenty-five percent
+10
+11
+(25%) of the amount of the assessment. For purposes of this
+11
+12
+subsection, “negligence” shall mean the consistent understatement of
+12
+13
+income, consistent understatement of receipts or a system of
+13
+14
+recordkeeping by the taxpayer that consistently results in an
+14
+15
+inaccurate reporting of tax liability.
+15
+16
+F. If any part of any deficiency is due to fraud with intent to
+16
+17
+evade tax, then fifty percent (50%) of the total amount of the
+17
+18
+deficiency, in addition to such deficiency, including interest as
+18
+19
+herein provided, shall be added, collected and paid.
+19
+20
+G. All penalties or interest imposed by this title, or any
+20
+21
+state tax law, shall be recoverable by the Tax Commission as a part
+21
+22
+of the tax with respect to which they are imposed, the penalties
+22
+23
+bearing interest as provided in this section for the tax, and all
+23
+24
+penalties and interest shall be apportioned as provided for the
+24
+Req. No. 281 Page 3
+
+1
+apportionment of the tax on which such penalties or interest are
+1
+2
+collected.
+2
+3
+H. 1. Whenever an income tax refund is not paid to the
+3
+4
+taxpayer within ninety (90) days after the return is filed or due,
+4
+5
+whichever is later, with all documents as required by the Tax
+5
+6
+Commission, entitling the taxpayer to a refund, then the Tax
+6
+7
+Commission shall pay interest on the refund, at the same rate
+7
+8
+specified for interest on delinquent tax payments. The payment of
+8
+9
+interest on refunds provided for by this section shall apply to tax
+9
+10
+year 1987 and subsequent tax years. The Tax Commission shall not be
+10
+11
+required to pay interest on an income tax refund which is applied,
+11
+12
+in whole or in part, to a prior year tax liability pursuant to
+12
+13
+Section 2385.17 of this title or upon an income tax refund applied,
+13
+14
+in whole or in part, to satisfy a debt owed to the Internal Revenue
+14
+15
+Service of the United States or to a state agency, including the
+15
+16
+Oklahoma Tax Commission, as provided by Section 205.2 of this title.
+16
+17
+2. For tax returns filed after January 1, 2004, and before
+17
+18
+January 2, 2010, whenever an income tax refund is not paid to the
+18
+19
+taxpayer within the following number of days after the income tax
+19
+20
+return is filed with all documents as required by the Tax Commission
+20
+21
+or after the income tax return is due, whichever is later, entitling
+21
+22
+the taxpayer to a refund, then the Tax Commission shall pay interest
+22
+23
+on the refund at the same rate specified for interest on delinquent
+23
+24
+tax payments:
+24
+Req. No. 281 Page 4
+
+1
+a. for returns filed electronically, thirty (30) days,
+1
+2
+and
+2
+3
+b. for all other returns, one hundred fifty (150) days.
+3
+4
+3. For tax returns filed after January 1, 2010, whenever an
+4
+5
+income tax refund is not paid to the taxpayer within the following
+5
+6
+number of days after the income tax return is filed or due,
+6
+7
+whichever is later, with all documents as required by the Tax
+7
+8
+Commission entitling the taxpayer to a refund, then the Tax
+8
+9
+Commission shall pay interest on the refund at the same rate
+9
+10
+specified for interest on delinquent tax payments:
+10
+11
+a. for returns filed electronically, forty-five (45)
+11
+12
+days, and
+12
+13
+b. for all other returns, ninety (90) days.
+13
+14
+SECTION 2. AMENDATORY 68 O.S. 2021, Section 2385.13, is
+14
+15
+amended to read as follows:
+15
+16
+Section 2385.13. A. In the case of any underpayment of the
+16
+17
+estimated tax payment required in Section 2385.9 of this title,
+17
+18
+there shall be added to the amount of the underpayment interest
+18
+19
+thereon at an annual rate of twenty percent (20%) calculated using
+19
+20
+the prime rate as published in the Wall Street Journal as of January
+20
+21
+1 of that year, plus three (3) percentage points for the period of
+21
+22
+the underpayment.
+22
+23
+B. As used in subsection A of this section, the amount of the
+23
+24
+underpayment shall be the excess of the required installment over
+24
+Req. No. 281 Page 5
+
+1
+the amount paid on or before the due date of the installment. The
+1
+2
+period of underpayment shall run from the due date of the required
+2
+3
+installment to the earlier of the fifteenth day of the fourth month,
+3
+4
+or for corporations, thirty (30) days after the due date for returns
+4
+5
+established under the Internal Revenue Code of 1986, as amended,
+5
+6
+following the close of the taxable year or the date on which the
+6
+7
+required installment is paid.
+7
+8
+C. No addition to tax shall be imposed under subsection A of
+8
+9
+this section if the tax shown on the return for the taxable year is
+9
+10
+less than One Thousand Dollars ($1,000.00) or if the taxpayer was an
+10
+11
+Oklahoma resident throughout the preceding taxable year of twelve
+11
+12
+(12) months and did not have any liability for tax for the preceding
+12
+13
+taxable year.
+13
+14
+SECTION 3. NEW LAW A new section of law not to be
+14
+15
+codified in the Oklahoma Statutes reads as follows:
+15
+16
+The amended interest rates provided in this act shall apply to
+16
+17
+all delinquencies existing or occurring on or after the effective
+17
+18
+date of this act but shall not apply retroactively to existing
+18
+19
+delinquent accounts.
+19
+20
+SECTION 4. This act shall become effective November 1, 2027.
+20
+21
+21
+22
+61-1-281 QD 12/31/2026 10:27:36 AM
+22
+23
+23
+24
+24
+Req. No. 281 Page 6

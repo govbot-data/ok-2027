@@ -1,0 +1,824 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 275 By: Thompson
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to income tax credit; amending
+7
+Section 1, Chapter 340, O.S.L. 2022, as last amended
+8
+by Section 1, Chapter 31, O.S.L. 2026 (68 O.S. Supp.
+8
+2026, Section 2357.105), which relates to qualified
+9
+economic development and infrastructure expenditures;
+9
+defining terms; authorizing biomanufacturing project
+10
+sponsor to apply for credit allocation; providing
+10
+credit allocation for qualifying biomanufacturing
+11
+project; prescribing credit amount; limiting credit
+11
+amount per project; prohibiting credit for certain
+12
+expenditures; limiting total allocation of credit per
+12
+tax year; requiring the Oklahoma Department of
+13
+Commerce to rank applications for credit; prescribing
+13
+ranking procedure; requiring eligible entities to
+14
+provide certain report; requiring the Department to
+14
+provide report to the Incentive Evaluation
+15
+Commission; requiring the recapture of certain credit
+15
+under certain circumstance; requiring the Oklahoma
+16
+Tax Commission to promulgate certain rules; limiting
+16
+recapture of credit to certain entities; requiring
+17
+the Department to promulgate certain rules; updating
+17
+statutory language; updating statutory reference; and
+18
+providing an effective date.
+18
+19
+19
+20
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+20
+21
+SECTION 1. AMENDATORY Section 1, Chapter 340, O.S.L.
+21
+22
+2022, as last amended by Section 1, Chapter 31, O.S.L. 2026 (68 O.S.
+22
+23
+Supp. 2026, Section 2357.105), is amended to read as follows:
+23
+24
+Section 2357.105. A. As used in this section:
+24
+Req. No. 1031 Page 1
+
+1
+1. “Eligible entity” means an entity incorporated and located
+1
+2
+in the state with a qualifying project or qualifying
+2
+3
+biomanufacturing project in a qualifying project location;
+3
+4
+2. “Qualifying project” means the new construction or expansion
+4
+5
+of an eligible entity or the development of qualified initial
+5
+6
+infrastructure to serve an eligible entity in a qualifying project
+6
+7
+location;
+7
+8
+3. “Qualifying project location” means a project located in an
+8
+9
+industrial park, economic development zone, or port located within a
+9
+10
+county in this state with a population of less than one hundred
+10
+11
+thousand (100,000) persons (“Qualified Area”), or a project located
+11
+12
+adjacent to a terminal, switching, or Class II or III railroad as
+12
+13
+defined by the federal Surface Transportation Board;
+13
+14
+4. “Project sponsor” means a local economic development
+14
+15
+organization or authority, port authority, qualified industrial
+15
+16
+park, or a terminal, switching, or Class II or III railroad;
+16
+17
+5. “Project application” means an application submitted by a
+17
+18
+project sponsor on behalf of a qualifying project or qualifying
+18
+19
+biomanufacturing project for an allocation of qualifying strategic
+19
+20
+industrial development enhancement (SIDE) tax credits. Project
+20
+21
+applications must include a description of the qualifying project or
+21
+22
+qualifying biomanufacturing project, project location, detailed
+22
+23
+project costs, and a summary of expected economic benefits and job
+23
+24
+creation;
+24
+Req. No. 1031 Page 2
+
+1
+6. “Qualifying biomanufacturing project” means a new facility,
+1
+2
+or an expansion of an existing facility, in this state for an
+2
+3
+eligible entity that:
+3
+4
+a. is engaged primarily in an activity classified under
+4
+5
+the North American Industry Classification System
+5
+6
+(NAICS) Manual under National Industry Nos. 325199,
+6
+7
+325411, 325412, 325413, and 325414, only for chemicals
+7
+8
+produced by fermentation or other biological
+8
+9
+processes, or in contract development and
+9
+10
+manufacturing of the products of those industries,
+10
+11
+including clinical-scale and commercial-scale
+11
+12
+production of cell and gene therapies,
+12
+13
+b. will incur at least Twenty-five Million Dollars
+13
+14
+($25,000,000.00) in qualifying biomanufacturing
+14
+15
+expenditures within three (3) years after the date of
+15
+16
+allocation, or at least Ten Million Dollars
+16
+17
+($10,000,000.00) within three (3) years after the date
+17
+18
+of allocation if the facility is in a county with a
+18
+19
+population of fewer than one hundred thousand
+19
+20
+(100,000) persons according to the most recent Federal
+20
+21
+Decennial Census,
+21
+22
+c. will create at least twenty-five new direct, full-
+22
+23
+time-equivalent jobs at the facility within three (3)
+23
+24
+years after the date of the completion certificate,
+24
+Req. No. 1031 Page 3
+
+1
+d. will pay an average annualized wage equal to at least
+1
+2
+one hundred ten percent (110%) of the average county
+2
+3
+wage, as that percentage is determined by the Oklahoma
+3
+4
+Department of Commerce based upon the most recent
+4
+5
+United States Department of Commerce data for the
+5
+6
+county in which the new jobs are located, for the jobs
+6
+7
+created pursuant to subparagraph c of this paragraph,
+7
+8
+and
+8
+9
+e. if the facility is used mainly for research and
+9
+10
+development, includes pilot-scale, clinical-scale, or
+10
+11
+commercial-scale production;
+11
+12
+7. “Qualifying biomanufacturing location” means any site in
+12
+13
+this state that the Oklahoma Department of Commerce certifies as an
+13
+14
+industrial park, research park, innovation district, economic
+14
+15
+development zone or port, or as otherwise zoned and suitable for the
+15
+16
+qualifying biomanufacturing project. The population and railroad
+16
+17
+requirements of paragraph 3 of this subsection shall not apply to a
+17
+18
+qualifying biomanufacturing project;
+18
+19
+8. “Qualifying biomanufacturing expenditures” means qualified
+19
+20
+economic development expenditures and the following costs, if
+20
+21
+incurred for and placed in service at a qualifying biomanufacturing
+21
+22
+project:
+22
+23
+23
+24
+24
+Req. No. 1031 Page 4
+
+1
+a. construction and installation of controlled-
+1
+2
+environment and clean room spaces, including modular
+2
+3
+clean room systems,
+3
+4
+b. heating, ventilation, air-conditioning, air-handling,
+4
+5
+and high-efficiency particulate air filtration systems
+5
+6
+serving production areas,
+6
+7
+c. process utility systems, including purified water,
+7
+8
+water for injection, clean steam, process gases,
+8
+9
+compressed air, and process chilled water,
+9
+10
+d. production and process equipment, including
+10
+11
+bioreactors, fermenters, cell-culture, purification,
+11
+12
+formulation, fill-finish, and packaging equipment,
+12
+13
+whether or not permanently affixed to real property,
+13
+14
+if the eligible entity owns the equipment and uses it
+14
+15
+at the facility for at least five (5) years,
+15
+16
+e. installation, operational and performance
+16
+17
+qualification and validation of the property described
+17
+18
+in subparagraphs a through d of this paragraph, and
+18
+19
+f. biological waste treatment, containment, and process
+19
+20
+wastewater pretreatment systems.
+20
+21
+Provided, qualifying biomanufacturing expenditures shall not
+21
+22
+include the cost of land, inventory, raw materials, leased
+22
+23
+equipment, research and development personnel, or ordinary
+23
+24
+maintenance and repair;
+24
+Req. No. 1031 Page 5
+
+1
+9. “Biomanufacturing project sponsor” means a project sponsor
+1
+2
+as defined in paragraph 4 of this subsection, or the eligible entity
+2
+3
+itself upon approval by the Oklahoma Department of Commerce;
+3
+4
+10. “Qualified economic development expenditures” means
+4
+5
+expenditures for land improvements, building construction, building
+5
+6
+improvements and expansion, port terminal improvements, and the
+6
+7
+purchase of certain machinery and equipment;
+7
+8
+7. 11. “Qualified initial infrastructure expenditures” means
+8
+9
+expenditures for new rail infrastructure and improvements, which
+9
+10
+includes the acquisition of right-of-way, engineering,
+10
+11
+rehabilitation of existing inactive track to reinstate operation,
+11
+12
+construction of new track such as industrial leads, switches, spurs,
+12
+13
+and sidings, loading dock improvements, and transloading structures
+13
+14
+involved with providing rail service to a qualifying project;
+14
+15
+8. 12. “Project tax credit amount” means the amount of tax
+15
+16
+credits allocated by the Oklahoma Department of Commerce to a
+16
+17
+qualifying project for qualified economic development and initial
+17
+18
+infrastructure expenditures or qualifying biomanufacturing
+18
+19
+expenditures; and
+19
+20
+9. 13. “Strategic finance partner” means any entity, regardless
+20
+21
+of legal form, that provides capital to a qualifying project or
+21
+22
+qualifying biomanufacturing project. Capital contributions may
+22
+23
+include, but are not limited to, cash, loans, guarantees, other
+23
+24
+financial instruments, or services that support the eligible entity
+24
+Req. No. 1031 Page 6
+
+1
+in the completion of a qualifying project or qualifying
+1
+2
+biomanufacturing project. A strategic finance partner shall be
+2
+3
+subject to the Oklahoma corporate or individual income tax to
+3
+4
+qualify as a qualifying project or qualifying biomanufacturing
+4
+5
+project affiliate.
+5
+6
+B. For tax years beginning after December 31, 2022, and ending
+6
+7
+not later than December 31, 2027, there shall be allowed a credit
+7
+8
+against the tax imposed pursuant to Section 2355 of this title in an
+8
+9
+amount not to exceed ten percent (10%) of an eligible entity’s
+9
+10
+qualified economic development expenditures, subject to limitations,
+10
+11
+determination, and allocation by the Oklahoma Department of
+11
+12
+Commerce.
+12
+13
+C. The total project tax credit amount may not exceed ten
+13
+14
+percent (10%) of the qualified economic development expenditures,
+14
+15
+except for qualified initial infrastructure expenditures the project
+15
+16
+tax credit amount is earned at the rate of fifty percent (50%) of
+16
+17
+qualified initial infrastructure expenditures.
+17
+18
+D. 1. The project tax credit amount for qualified economic
+18
+19
+development expenditures may not exceed Six Million Dollars
+19
+20
+($6,000,000.00) per qualifying project.
+20
+21
+2. The project tax credit amount for qualified initial
+21
+22
+infrastructure expenditures may not exceed Three Million Dollars
+22
+23
+($3,000,000.00) per qualifying project.
+23
+24
+24
+Req. No. 1031 Page 7
+
+1
+Projects are eligible to combine qualified economic development
+1
+2
+and qualified initial infrastructure expenditures, but the total
+2
+3
+project tax credit amount may not exceed Six Million Dollars
+3
+4
+($6,000,000.00) per qualifying project in aggregate.
+4
+5
+E. 1. For tax years 2028 through 2035, a biomanufacturing
+5
+6
+project sponsor may apply to the Oklahoma Department of Commerce, on
+6
+7
+behalf of a qualifying biomanufacturing project, for an allocation
+7
+8
+of credits under this subsection.
+8
+9
+2. The credit for a qualifying biomanufacturing project shall
+9
+10
+be equal to ten percent (10%) of qualifying biomanufacturing
+10
+11
+expenditures, not to exceed Ten Million Dollars ($10,000,000.00) per
+11
+12
+project. A qualifying biomanufacturing project shall not receive an
+12
+13
+allocation under subsections B and C of this section for the same
+13
+14
+expenditures.
+14
+15
+3. The total credits allocated pursuant to this subsection
+15
+16
+shall not exceed Six Million Dollars ($6,000,000.00) per tax year.
+16
+17
+4. If applications for credit exceed the annual limitation
+17
+18
+provided in paragraph 3 of this subsection, the Department shall
+18
+19
+rank them by projected capital investment, new jobs, average wages,
+19
+20
+supply chain importance, and readiness to proceed. A qualifying
+20
+21
+biomanufacturing project not awarded credit in a tax year may
+21
+22
+receive an allocation in a subsequent tax year.
+22
+23
+F. 1. An eligible entity receiving a credit pursuant to
+23
+24
+subsection E of this section shall report to the Oklahoma Department
+24
+Req. No. 1031 Page 8
+
+1
+of Commerce each year, for five (5) years after the date of the
+1
+2
+completion certificate, the capital investment of the entity, full-
+2
+3
+time-equivalent employment, and total payroll at the facility. The
+3
+4
+Department shall provide these reports to the Incentive Evaluation
+4
+5
+Commission.
+5
+6
+2. If, within five (5) years after the date of the completion
+6
+7
+certificate, the facility ceases production, the eligible entity
+7
+8
+moves the production out of this state, or employment at the
+8
+9
+facility in any reporting year falls below the amount required by
+9
+10
+subparagraph c of paragraph 6 of subsection A of this section, the
+10
+11
+eligible entity shall repay a prorated portion of the credit, as
+11
+12
+determined by rules promulgated by the Oklahoma Tax Commission.
+12
+13
+3. The recapture of credit provided by paragraph 2 of this
+13
+14
+subsection shall only be assessed against the eligible entity that
+14
+15
+received the allocation. It shall not be assessed against an entity
+15
+16
+assigned credits pursuant to subsection I of this section.
+16
+17
+G. The issuance of the project tax credit amount shall be
+17
+18
+subject to review of eligible expenditures or qualifying
+18
+19
+biomanufacturing expenditures and qualifying project or qualifying
+19
+20
+biomanufacturing project status by the Oklahoma Department of
+20
+21
+Commerce.
+21
+22
+F. H. The credits authorized pursuant to this section may not
+22
+23
+be used to reduce the tax liability of the taxpayer to less than
+23
+24
+zero (0).
+24
+Req. No. 1031 Page 9
+
+1
+G. I. The credits allowed pursuant to this section that are not
+1
+2
+used may be assigned to a qualifying project affiliate by written
+2
+3
+agreement at any time during the tax year in which the credit is
+3
+4
+earned or the five (5) years following the tax year the qualified
+4
+5
+expenditures are incurred. For purposes of this subsection, a
+5
+6
+“qualifying project affiliate” shall include a customer, vendor,
+6
+7
+project investor, or strategic finance partner of the eligible
+7
+8
+entity subject to the Oklahoma corporate or individual income tax.
+8
+9
+The eligible taxpayer and the qualifying project affiliate must
+9
+10
+jointly file a copy of the written assignment agreement with the
+10
+11
+Oklahoma Tax Commission within thirty (30) days of the assignment.
+11
+12
+The written agreement must contain the name, address, and taxpayer
+12
+13
+identification number of the parties to the assignment, the tax year
+13
+14
+the eligible taxpayer incurred the qualified expenditures, the
+14
+15
+amount of credit being assigned, and the tax year or years for which
+15
+16
+the credit may be claimed.
+16
+17
+H. J. To the extent not used, the tax credit authorized by this
+17
+18
+section may be carried over, in order, to each of the five (5)
+18
+19
+subsequent taxable years.
+19
+20
+I. K. Credits allocated by the Department pursuant to
+20
+21
+subsections B and C of this section shall not exceed Twelve Million
+21
+22
+Dollars ($12,000,000.00) in a tax year. Qualifying projects that
+22
+23
+have submitted an application and are not allocated all or part of
+23
+24
+credit for qualified economic development expenditures or qualified
+24
+Req. No. 1031 Page 10
+
+1
+initial infrastructure expenditures shall be eligible for credit in
+1
+2
+subsequent tax years.
+2
+3
+J. L. 1. The Oklahoma Tax Commission may promulgate rules,
+3
+4
+forms, and regulations as are necessary to implement and administer
+4
+5
+the provisions of this section and certify the tax credit amount
+5
+6
+generated by each qualifying project and qualifying biomanufacturing
+6
+7
+project annually.
+7
+8
+2. The Oklahoma Department of Commerce shall promulgate rules
+8
+9
+to permit verification of the eligibility of a qualifying project
+9
+10
+and qualifying biomanufacturing project for the purpose of claiming
+10
+11
+the credit. The rules shall provide for the approval of qualified
+11
+12
+economic development expenditures prior to commencement of a
+12
+13
+project, provide for the approval of a strategic finance partner,
+13
+14
+and provide a certificate of verification upon completion of a
+14
+15
+project that uses qualified economic development expenditures. The
+15
+16
+certificate of verification shall satisfy all requirements of the
+16
+17
+Oklahoma Tax Commission pertaining to the eligibility of the
+17
+18
+eligible taxpayer claiming the credit.
+18
+19
+SECTION 2. This act shall become effective November 1, 2027.
+19
+20
+20
+21
+61-1-1031 QD 12/31/2026 10:42:44 AM
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1031 Page 11

@@ -1,0 +1,4867 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 295 By: Rader
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to income tax; amending 68 O.S. 2021,
+7
+Section 2358, as last amended by Section 129, Chapter
+8
+217, O.S.L. 2026 (68 O.S. Supp. 2026, Section 2358),
+8
+which relates to adjustments to arrive at Oklahoma
+9
+taxable income and Oklahoma adjusted gross income;
+9
+limiting certain deductions for qualifying gains
+10
+receiving capital treatment; limiting amount of
+10
+deduction; updating statutory language; updating
+11
+statutory references; and providing an effective
+11
+date.
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. AMENDATORY 68 O.S. 2021, Section 2358, as
+15
+16
+last amended by Section 129, Chapter 217, O.S.L. 2026 (68 O.S. Supp.
+16
+17
+2026, Section 2358), is amended to read as follows:
+17
+18
+Section 2358. For all tax years beginning after December 31,
+18
+19
+1981, taxable income and adjusted gross income shall be adjusted to
+19
+20
+arrive at Oklahoma taxable income and Oklahoma adjusted gross income
+20
+21
+as required by this section.
+21
+22
+A. The taxable income of any taxpayer shall be adjusted to
+22
+23
+arrive at Oklahoma taxable income for corporations and Oklahoma
+23
+24
+adjusted gross income for individuals, as follows:
+24
+Req. No. 205 Page 1
+
+1
+1. There shall be added interest income on obligations of any
+1
+2
+state or political subdivision thereto which is not otherwise
+2
+3
+exempted pursuant to other laws of this state, to the extent that
+3
+4
+such interest is not included in taxable income and adjusted gross
+4
+5
+income.
+5
+6
+2. There shall be deducted amounts included in such income that
+6
+7
+the state is prohibited from taxing because of the provisions of the
+7
+8
+Federal United States Constitution, the State Oklahoma Constitution,
+8
+9
+federal laws or laws of Oklahoma.
+9
+10
+3. The amount of any federal net operating loss deduction shall
+10
+11
+be adjusted as follows:
+11
+12
+a. For carryovers and carrybacks to taxable years
+12
+13
+beginning before January 1, 1981, the amount of any
+13
+14
+net operating loss deduction allowed to a taxpayer for
+14
+15
+federal income tax purposes shall be reduced to an
+15
+16
+amount which is the same portion thereof as the loss
+16
+17
+from sources within this state, as determined pursuant
+17
+18
+to this section and Section 2362 of this title, for
+18
+19
+the taxable year in which such loss is sustained is of
+19
+20
+the total loss for such year;
+20
+21
+b. For carryovers and carrybacks to taxable years
+21
+22
+beginning after December 31, 1980, the amount of any
+22
+23
+net operating loss deduction allowed for the taxable
+23
+24
+year shall be an amount equal to the aggregate of the
+24
+Req. No. 205 Page 2
+
+1
+Oklahoma net operating loss carryovers and carrybacks
+1
+2
+to such year. Oklahoma net operating losses shall be
+2
+3
+separately determined by reference to Section 172 of
+3
+4
+the Internal Revenue Code of 1986, as amended, 26
+4
+5
+U.S.C., Section 172, as modified by the Oklahoma
+5
+6
+Income Tax Act, Section 2351 et seq. of this title,
+6
+7
+and shall be allowed without regard to the existence
+7
+8
+of a federal net operating loss. For tax years
+8
+9
+beginning after December 31, 2000, and ending before
+9
+10
+January 1, 2008, the years to which such losses may be
+10
+11
+carried shall be determined solely by reference to
+11
+12
+Section 172 of the Internal Revenue Code of 1986, as
+12
+13
+amended, 26 U.S.C., Section 172, with the exception
+13
+14
+that the terms “net operating loss” and “taxable
+14
+15
+income” shall be replaced with “Oklahoma net operating
+15
+16
+loss” and “Oklahoma taxable income”. For tax years
+16
+17
+beginning after December 31, 2007, and ending before
+17
+18
+January 1, 2009, years to which such losses may be
+18
+19
+carried back shall be limited to two (2) years. For
+19
+20
+tax years beginning after December 31, 2008, the years
+20
+21
+to which such losses may be carried back shall be
+21
+22
+determined solely by reference to Section 172 of the
+22
+23
+Internal Revenue Code of 1986, as amended, 26 U.S.C.,
+23
+24
+Section 172, with the exception that the terms “net
+24
+Req. No. 205 Page 3
+
+1
+operating loss” and “taxable income” shall be replaced
+1
+2
+with “Oklahoma net operating loss” and “Oklahoma
+2
+3
+taxable income”.
+3
+4
+4. Items of the following nature shall be allocated as
+4
+5
+indicated. Allowable deductions attributable to items separately
+5
+6
+allocable in subparagraphs a, b and c of this paragraph, whether or
+6
+7
+not such items of income were actually received, shall be allocated
+7
+8
+on the same basis as those items:
+8
+9
+a. Income from real and tangible personal property, such
+9
+10
+as rents, oil and mining production or royalties, and
+10
+11
+gains or losses from sales of such property, shall be
+11
+12
+allocated in accordance with the situs of such
+12
+13
+property;
+13
+14
+b. Income from intangible personal property, such as
+14
+15
+interest, dividends, patent or copyright royalties,
+15
+16
+and gains or losses from sales of such property, shall
+16
+17
+be allocated in accordance with the domiciliary situs
+17
+18
+of the taxpayer, except that:
+18
+19
+(1) where such property has acquired a nonunitary
+19
+20
+business or commercial situs apart from the
+20
+21
+domicile of the taxpayer such income shall be
+21
+22
+allocated in accordance with such business or
+22
+23
+commercial situs; interest income from
+23
+24
+investments held to generate working capital for
+24
+Req. No. 205 Page 4
+
+1
+a unitary business enterprise shall be included
+1
+2
+in apportionable income; a resident trust or
+2
+3
+resident estate shall be treated as having a
+3
+4
+separate commercial or business situs insofar as
+4
+5
+undistributed income is concerned, but shall not
+5
+6
+be treated as having a separate commercial or
+6
+7
+business situs insofar as distributed income is
+7
+8
+concerned,
+8
+9
+(2) for taxable years beginning after December 31,
+9
+10
+2003, capital or ordinary gains or losses from
+10
+11
+the sale of an ownership interest in a publicly
+11
+12
+traded partnership, as defined by Section 7704(b)
+12
+13
+of the Internal Revenue Code of 1986, as amended,
+13
+14
+shall be allocated to this state in the ratio of
+14
+15
+the original cost of such partnership’s tangible
+15
+16
+property in this state to the original cost of
+16
+17
+such partnership’s tangible property everywhere,
+17
+18
+as determined at the time of the sale; if more
+18
+19
+than fifty percent (50%) of the value of the
+19
+20
+partnership’s assets consists of intangible
+20
+21
+assets, capital or ordinary gains or losses from
+21
+22
+the sale of an ownership interest in the
+22
+23
+partnership shall be allocated to this state in
+23
+24
+accordance with the sales factor of the
+24
+Req. No. 205 Page 5
+
+1
+partnership for its first full tax period
+1
+2
+immediately preceding its tax period during which
+2
+3
+the ownership interest in the partnership was
+3
+4
+sold; the provisions of this division shall only
+4
+5
+apply if the capital or ordinary gains or losses
+5
+6
+from the sale of an ownership interest in a
+6
+7
+partnership do not constitute qualifying gain
+7
+8
+receiving capital treatment as defined in
+8
+9
+subparagraph a of paragraph 2 of subsection F of
+9
+10
+this section,
+10
+11
+(3) income from such property which is required to be
+11
+12
+allocated pursuant to the provisions of paragraph
+12
+13
+5 of this subsection shall be allocated as herein
+13
+14
+provided;
+14
+15
+c. Net income or loss from a business activity which is
+15
+16
+not a part of business carried on within or without
+16
+17
+the state of a unitary character shall be separately
+17
+18
+allocated to the state in which such activity is
+18
+19
+conducted;
+19
+20
+d. In the case of a manufacturing or processing
+20
+21
+enterprise the business of which in this state
+21
+22
+consists solely of marketing its products by:
+22
+23
+(1) sales having a situs without this state, shipped
+23
+24
+directly to a point from without the state to a
+24
+Req. No. 205 Page 6
+
+1
+purchaser within the state, commonly known as
+1
+2
+interstate sales,
+2
+3
+(2) sales of the product stored in public warehouses
+3
+4
+within the state pursuant to “in transit”
+4
+5
+tariffs, as prescribed and allowed by the
+5
+6
+Interstate Commerce Commission Surface
+6
+7
+Transportation Board, to a purchaser within the
+7
+8
+state,
+8
+9
+(3) sales of the product stored in public warehouses
+9
+10
+within the state where the shipment to such
+10
+11
+warehouses is not covered by “in transit”
+11
+12
+tariffs, as prescribed and allowed by the
+12
+13
+Interstate Commerce Commission Surface
+13
+14
+Transportation Board, to a purchaser within or
+14
+15
+without the state,
+15
+16
+the Oklahoma net income shall, at the option of the
+16
+17
+taxpayer, be that portion of the total net income of
+17
+18
+the taxpayer for federal income tax purposes derived
+18
+19
+from the manufacture and/or processing and sales
+19
+20
+everywhere as determined by the ratio of the sales
+20
+21
+defined in this section made to the purchaser within
+21
+22
+the state to the total sales everywhere. The term
+22
+23
+“public warehouse” as used in this subparagraph means
+23
+24
+24
+Req. No. 205 Page 7
+
+1
+a licensed public warehouse, the principal business of
+1
+2
+which is warehousing merchandise for the public;
+2
+3
+e. In the case of insurance companies, Oklahoma taxable
+3
+4
+income shall be taxable income of the taxpayer for
+4
+5
+federal tax purposes, as adjusted for the adjustments
+5
+6
+provided pursuant to the provisions of paragraphs 1
+6
+7
+and 2 of this subsection, apportioned as follows:
+7
+8
+(1) except as otherwise provided by division (2) of
+8
+9
+this subparagraph, taxable income of an insurance
+9
+10
+company for a taxable year shall be apportioned
+10
+11
+to this state by multiplying such income by a
+11
+12
+fraction, the numerator of which is the direct
+12
+13
+premiums written for insurance on property or
+13
+14
+risks in this state, and the denominator of which
+14
+15
+is the direct premiums written for insurance on
+15
+16
+property or risks everywhere. For purposes of
+16
+17
+this subsection subparagraph, the term “direct
+17
+18
+premiums written” means the total amount of
+18
+19
+direct premiums written, assessments and annuity
+19
+20
+considerations as reported for the taxable year
+20
+21
+on the annual statement filed by the company with
+21
+22
+the Insurance Commissioner in the form approved
+22
+23
+by the National Association of Insurance
+23
+24
+24
+Req. No. 205 Page 8
+
+1
+Commissioners, or such other form as may be
+1
+2
+prescribed in lieu thereof,
+2
+3
+(2) if the principal source of premiums written by an
+3
+4
+insurance company consists of premiums for
+4
+5
+reinsurance accepted by it, the taxable income of
+5
+6
+such company shall be apportioned to this state
+6
+7
+by multiplying such income by a fraction, the
+7
+8
+numerator of which is the sum of (a) direct
+8
+9
+premiums written for insurance on property or
+9
+10
+risks in this state, plus (b) premiums written
+10
+11
+for reinsurance accepted in respect of property
+11
+12
+or risks in this state, and the denominator of
+12
+13
+which is the sum of (c) direct premiums written
+13
+14
+for insurance on property or risks everywhere,
+14
+15
+plus (d) premiums written for reinsurance
+15
+16
+accepted in respect of property or risks
+16
+17
+everywhere. For purposes of this paragraph,
+17
+18
+premiums written for reinsurance accepted in
+18
+19
+respect of property or risks in this state,
+19
+20
+whether or not otherwise determinable, may at the
+20
+21
+election of the company be determined on the
+21
+22
+basis of the proportion which premiums written
+22
+23
+for insurance accepted from companies
+23
+24
+commercially domiciled in this state bears to
+24
+Req. No. 205 Page 9
+
+1
+premiums written for reinsurance accepted from
+1
+2
+all sources, or alternatively in the proportion
+2
+3
+which the sum of the direct premiums written for
+3
+4
+insurance on property or risks in this state by
+4
+5
+each ceding company from which reinsurance is
+5
+6
+accepted bears to the sum of the total direct
+6
+7
+premiums written by each such ceding company for
+7
+8
+the taxable year.
+8
+9
+5. The net income or loss remaining after the separate
+9
+10
+allocation in paragraph 4 of this subsection, being that which is
+10
+11
+derived from a unitary business enterprise, shall be apportioned to
+11
+12
+this state on the basis of the arithmetical average of three factors
+12
+13
+consisting of property, payroll and sales or gross revenue
+13
+14
+enumerated as subparagraphs a, b and c of this paragraph. Net
+14
+15
+income or loss as used in this paragraph includes that derived from
+15
+16
+patent or copyright royalties, purchase discounts, and interest on
+16
+17
+accounts receivable relating to or arising from a business activity,
+17
+18
+the income from which is apportioned pursuant to this subsection,
+18
+19
+including the sale or other disposition of such property and any
+19
+20
+other property used in the unitary enterprise. Deductions used in
+20
+21
+computing such net income or loss shall not include taxes based on
+21
+22
+or measured by income. Provided, for corporations whose property
+22
+23
+for purposes of the tax imposed by Section 2355 of this title has an
+23
+24
+initial investment cost equaling or exceeding Two Hundred Million
+24
+Req. No. 205 Page 10
+
+1
+Dollars ($200,000,000.00) and such investment is made on or after
+1
+2
+July 1, 1997, or for corporations which expand their property or
+2
+3
+facilities in this state and such expansion has an investment cost
+3
+4
+equaling or exceeding Two Hundred Million Dollars ($200,000,000.00)
+4
+5
+over a period not to exceed three (3) years, and such expansion is
+5
+6
+commenced on or after January 1, 2000, the three factors shall be
+6
+7
+apportioned with property and payroll, each comprising twenty-five
+7
+8
+percent (25%) of the apportionment factor and sales comprising fifty
+8
+9
+percent (50%) of the apportionment factor. The apportionment
+9
+10
+factors shall be computed as follows:
+10
+11
+a. The property factor is a fraction, the numerator of
+11
+12
+which is the average value of the taxpayer’s real and
+12
+13
+tangible personal property owned or rented and used in
+13
+14
+this state during the tax period and the denominator
+14
+15
+of which is the average value of all the taxpayer’s
+15
+16
+real and tangible personal property everywhere owned
+16
+17
+or rented and used during the tax period.
+17
+18
+(1) Property, the income from which is separately
+18
+19
+allocated in paragraph 4 of this subsection,
+19
+20
+shall not be included in determining this
+20
+21
+fraction. The numerator of the fraction shall
+21
+22
+include a portion of the investment in
+22
+23
+transportation and other equipment having no
+23
+24
+fixed situs, such as rolling stock, buses, trucks
+24
+Req. No. 205 Page 11
+
+1
+and trailers, including machinery and equipment
+1
+2
+carried thereon, airplanes, salespersons’
+2
+3
+automobiles and other similar equipment, in the
+3
+4
+proportion that miles traveled in this state by
+4
+5
+such equipment bears to total miles traveled,
+5
+6
+(2) Property owned by the taxpayer is valued at its
+6
+7
+original cost. Property rented by the taxpayer
+7
+8
+is valued at eight times the net annual rental
+8
+9
+rate. Net annual rental rate is the annual
+9
+10
+rental rate paid by the taxpayer, less any annual
+10
+11
+rental rate received by the taxpayer from
+11
+12
+subrentals,
+12
+13
+(3) The average value of property shall be determined
+13
+14
+by averaging the values at the beginning and
+14
+15
+ending of the tax period but the Oklahoma Tax
+15
+16
+Commission may require the averaging of monthly
+16
+17
+values during the tax period if reasonably
+17
+18
+required to reflect properly the average value of
+18
+19
+the taxpayer’s property;
+19
+20
+b. The payroll factor is a fraction, the numerator of
+20
+21
+which is the total compensation for services rendered
+21
+22
+in the state during the tax period, and the
+22
+23
+denominator of which is the total compensation for
+23
+24
+services rendered everywhere during the tax period.
+24
+Req. No. 205 Page 12
+
+1
+“Compensation”, as used in this subsection, means
+1
+2
+those paid-for services to the extent related to the
+2
+3
+unitary business but does not include officers’
+3
+4
+salaries, wages and other compensation.
+4
+5
+(1) In the case of a transportation enterprise, the
+5
+6
+numerator of the fraction shall include a portion
+6
+7
+of such expenditure in connection with employees
+7
+8
+operating equipment over a fixed route, such as
+8
+9
+railroad employees, airline pilots, or bus
+9
+10
+drivers, in this state only a part of the time,
+10
+11
+in the proportion that mileage traveled in this
+11
+12
+state bears to total mileage traveled by such
+12
+13
+employees,
+13
+14
+(2) In any case the numerator of the fraction shall
+14
+15
+include a portion of such expenditures in
+15
+16
+connection with itinerant employees, such as
+16
+17
+traveling salespersons, in this state only a part
+17
+18
+of the time, in the proportion that time spent in
+18
+19
+this state bears to total time spent in
+19
+20
+furtherance of the enterprise by such employees;
+20
+21
+c. The sales factor is a fraction, the numerator of which
+21
+22
+is the total sales or gross revenue of the taxpayer in
+22
+23
+this state during the tax period, and the denominator
+23
+24
+of which is the total sales or gross revenue of the
+24
+Req. No. 205 Page 13
+
+1
+taxpayer everywhere during the tax period. “Sales”,
+1
+2
+as used in this subsection, does not include sales or
+2
+3
+gross revenue which are separately allocated in
+3
+4
+paragraph 4 of this subsection.
+4
+5
+(1) Sales of tangible personal property have a situs
+5
+6
+in this state if the property is delivered or
+6
+7
+shipped to a purchaser other than the United
+7
+8
+States government, within this state regardless
+8
+9
+of the FOB Freight on Board (FOB) point or other
+9
+10
+conditions of the sale; or the property is
+10
+11
+shipped from an office, store, warehouse, factory
+11
+12
+or other place of storage in this state and (a)
+12
+13
+the purchaser is the United States government or
+13
+14
+(b) the taxpayer is not doing business in the
+14
+15
+state of the destination of the shipment.
+15
+16
+(2) In the case of a railroad or interurban railway
+16
+17
+enterprise, the numerator of the fraction shall
+17
+18
+not be less than the allocation of revenues to
+18
+19
+this state as shown in its annual report to the
+19
+20
+Corporation Commission.
+20
+21
+(3) In the case of an airline, truck or bus
+21
+22
+enterprise or freight car, tank car, refrigerator
+22
+23
+car or other railroad equipment enterprise, the
+23
+24
+numerator of the fraction shall include a portion
+24
+Req. No. 205 Page 14
+
+1
+of revenue from interstate transportation in the
+1
+2
+proportion that interstate mileage traveled in
+2
+3
+Oklahoma this state bears to total interstate
+3
+4
+mileage traveled.
+4
+5
+(4) In the case of an oil, gasoline or gas pipeline
+5
+6
+enterprise, the numerator of the fraction shall
+6
+7
+be either the total of traffic units of the
+7
+8
+enterprise within Oklahoma this state or the
+8
+9
+revenue allocated to Oklahoma this state based
+9
+10
+upon miles moved, at the option of the taxpayer,
+10
+11
+and the denominator of which shall be the total
+11
+12
+of traffic units of the enterprise or the revenue
+12
+13
+of the enterprise everywhere as appropriate to
+13
+14
+the numerator. A “traffic unit” is hereby
+14
+15
+defined as the transportation for a distance of
+15
+16
+one (1) mile of one (1) barrel of oil, one (1)
+16
+17
+gallon of gasoline or one thousand (1,000) cubic
+17
+18
+feet of natural or casinghead gas, as the case
+18
+19
+may be.
+19
+20
+(5) In the case of a telephone or telegraph or other
+20
+21
+communication enterprise, the numerator of the
+21
+22
+fraction shall include that portion of the
+22
+23
+interstate revenue as is allocated pursuant to
+23
+24
+the accounting procedures prescribed by the
+24
+Req. No. 205 Page 15
+
+1
+Federal Communications Commission; provided that
+1
+2
+in respect to each corporation or business entity
+2
+3
+required by the Federal Communications Commission
+3
+4
+to keep its books and records in accordance with
+4
+5
+a uniform system of accounts prescribed by such
+5
+6
+Commission, the intrastate net income shall be
+6
+7
+determined separately in the manner provided by
+7
+8
+such uniform system of accounts and only the
+8
+9
+interstate income shall be subject to allocation
+9
+10
+pursuant to the provisions of this subsection.
+10
+11
+Provided further, that the gross revenue factors
+11
+12
+shall be those as are determined pursuant to the
+12
+13
+accounting procedures prescribed by the Federal
+13
+14
+Communications Commission.
+14
+15
+In any case where the apportionment of the three factors
+15
+16
+prescribed in this paragraph attributes to this state a portion of
+16
+17
+net income of the enterprise out of all appropriate proportion to
+17
+18
+the property owned and/or business transacted within this state,
+18
+19
+because of the fact that one or more of the factors so prescribed
+19
+20
+are not employed to any appreciable extent in furtherance of the
+20
+21
+enterprise; or because one or more factors not so prescribed are
+21
+22
+employed to a considerable extent in furtherance of the enterprise;
+22
+23
+or because of other reasons, the Tax Commission is empowered to
+23
+24
+permit, after a showing by taxpayer that an excessive portion of net
+24
+Req. No. 205 Page 16
+
+1
+income has been attributed to this state, or require, when in its
+1
+2
+judgment an insufficient portion of net income has been attributed
+2
+3
+to this state, the elimination, substitution, or use of additional
+3
+4
+factors, or reduction or increase in the weight of such prescribed
+4
+5
+factors. Provided, however, that any such variance from such
+5
+6
+prescribed factors which has the effect of increasing the portion of
+6
+7
+net income attributable to this state must not be inherently
+7
+8
+arbitrary, and application of the recomputed final apportionment to
+8
+9
+the net income of the enterprise must attribute to this state only a
+9
+10
+reasonable portion thereof.
+10
+11
+6. For calendar years 1997 and 1998, the owner of a new or
+11
+12
+expanded agricultural commodity processing facility in this state
+12
+13
+may exclude from Oklahoma taxable income, or in the case of an
+13
+14
+individual, the Oklahoma adjusted gross income, fifteen percent
+14
+15
+(15%) of the investment by the owner in the new or expanded
+15
+16
+agricultural commodity processing facility. For calendar year 1999,
+16
+17
+and all subsequent years, the percentage, not to exceed fifteen
+17
+18
+percent (15%), available to the owner of a new or expanded
+18
+19
+agricultural commodity processing facility in this state claiming
+19
+20
+the exemption shall be adjusted annually so that the total estimated
+20
+21
+reduction in tax liability does not exceed One Million Dollars
+21
+22
+($1,000,000.00) annually. The Tax Commission shall promulgate rules
+22
+23
+for determining the percentage of the investment which each eligible
+23
+24
+taxpayer may exclude. The exclusion provided by this paragraph
+24
+Req. No. 205 Page 17
+
+1
+shall be taken in the taxable year when the investment is made. In
+1
+2
+the event the total reduction in tax liability authorized by this
+2
+3
+paragraph exceeds One Million Dollars ($1,000,000.00) in any
+3
+4
+calendar year, the Tax Commission shall permit any excess over One
+4
+5
+Million Dollars ($1,000,000.00) and shall factor such excess into
+5
+6
+the percentage for subsequent years. Any amount of the exemption
+6
+7
+permitted to be excluded pursuant to the provisions of this
+7
+8
+paragraph but not used in any year may be carried forward as an
+8
+9
+exemption from income pursuant to the provisions of this paragraph
+9
+10
+for a period not exceeding six (6) years following the year in which
+10
+11
+the investment was originally made.
+11
+12
+For purposes of this paragraph:
+12
+13
+a. “Agricultural commodity processing facility” means
+13
+14
+buildings, structures, fixtures and improvements used
+14
+15
+or operated primarily for the processing or production
+15
+16
+of marketable products from agricultural commodities.
+16
+17
+The term shall also mean a dairy operation that
+17
+18
+requires a depreciable investment of at least Two
+18
+19
+Hundred Fifty Thousand Dollars ($250,000.00) and which
+19
+20
+produces milk from dairy cows. The term does not
+20
+21
+include a facility that provides only, and nothing
+21
+22
+more than, storage, cleaning, drying or transportation
+22
+23
+of agricultural commodities, and
+23
+24
+24
+Req. No. 205 Page 18
+
+1
+b. “Facility” means each part of the facility which is
+1
+2
+used in a process primarily for:
+2
+3
+(1) the processing of agricultural commodities,
+3
+4
+including receiving or storing agricultural
+4
+5
+commodities, or the production of milk at a dairy
+5
+6
+operation,
+6
+7
+(2) transporting the agricultural commodities or
+7
+8
+product before, during or after the processing,
+8
+9
+or
+9
+10
+(3) packaging or otherwise preparing the product for
+10
+11
+sale or shipment.
+11
+12
+7. Despite any provision to the contrary in paragraph 3 of this
+12
+13
+subsection, for taxable years beginning after December 31, 1999, in
+13
+14
+the case of a taxpayer which has a farming loss, such farming loss
+14
+15
+shall be considered a net operating loss carryback in accordance
+15
+16
+with and to the extent of the Internal Revenue Code of 1986, as
+16
+17
+amended, 26 U.S.C., Section 172(b)(G) 172(b)(1)(B). However, the
+17
+18
+amount of the net operating loss carryback shall not exceed the
+18
+19
+lesser of:
+19
+20
+a. Sixty Thousand Dollars ($60,000.00), or
+20
+21
+b. the loss properly shown on Schedule F of the Internal
+21
+22
+Revenue Service Form 1040 reduced by one-half (1/2) of
+22
+23
+the income from all other sources other than reflected
+23
+24
+on Schedule F.
+24
+Req. No. 205 Page 19
+
+1
+8. In taxable years beginning after December 31, 1995, all
+1
+2
+qualified wages equal to the federal income tax credit set forth in
+2
+3
+26 U.S.C.A., Section 45A, shall be deducted from taxable income.
+3
+4
+The deduction allowed pursuant to this paragraph shall only be
+4
+5
+permitted for the tax years in which the federal tax credit pursuant
+5
+6
+to 26 U.S.C.A., Section 45A, is allowed. For purposes of this
+6
+7
+paragraph, “qualified wages” means those wages used to calculate the
+7
+8
+federal credit pursuant to 26 U.S.C.A., Section 45A.
+8
+9
+9. In taxable years beginning after December 31, 2005, an
+9
+10
+employer that is eligible for and utilizes the Safety Pays OSHA
+10
+11
+Consultation Service provided by the Oklahoma Department of Labor
+11
+12
+shall receive an exemption from taxable income in the amount of One
+12
+13
+Thousand Dollars ($1,000.00) for the tax year that the service is
+13
+14
+utilized.
+14
+15
+10. For taxable years beginning on or after January 1, 2010,
+15
+16
+there shall be added to Oklahoma taxable income an amount equal to
+16
+17
+the amount of deferred income not included in such taxable income
+17
+18
+pursuant to Section 108(i)(1) of the Internal Revenue Code of 1986
+18
+19
+as amended by Section 1231 of the American Recovery and Reinvestment
+19
+20
+Act of 2009 (P.L. No. 111-5). There shall be subtracted from
+20
+21
+Oklahoma taxable income an amount equal to the amount of deferred
+21
+22
+income included in such taxable income pursuant to Section 108(i)(1)
+22
+23
+of the Internal Revenue Code of 1986 as amended by Section 1231 of
+23
+24
+the American Recovery and Reinvestment Act of 2009 (P.L. No. 111-5).
+24
+Req. No. 205 Page 20
+
+1
+11. For taxable years beginning on or after January 1, 2019,
+1
+2
+there shall be subtracted from Oklahoma taxable income or adjusted
+2
+3
+gross income any item of income or gain, and there shall be added to
+3
+4
+Oklahoma taxable income or adjusted gross income any item of loss or
+4
+5
+deduction that in the absence of an election pursuant to the
+5
+6
+provisions of the Pass-Through Entity Tax Equity Act of 2019 would
+6
+7
+be allocated to a member or to an indirect member of an electing
+7
+8
+pass-through entity pursuant to Section 2351 et seq. of this title,
+8
+9
+if (i) the electing pass-through entity has accounted for such item
+9
+10
+in computing its Oklahoma net entity income or loss pursuant to the
+10
+11
+provisions of the Pass-Through Entity Tax Equity Act of 2019, and
+11
+12
+(ii) the total amount of tax attributable to any resulting Oklahoma
+12
+13
+net entity income has been paid. The Oklahoma Tax Commission shall
+13
+14
+promulgate rules for the reporting of such exclusion to direct and
+14
+15
+indirect members of the electing pass-through entity. As used in
+15
+16
+this paragraph, “electing pass-through entity”, “indirect member”,
+16
+17
+and “member” shall be defined in the same manner as prescribed by
+17
+18
+Section 2355.1P-2 of this title. Notwithstanding the application of
+18
+19
+this paragraph, the adjusted tax basis of any ownership interest in
+19
+20
+a pass-through entity for purposes of Section 2351 et seq. of this
+20
+21
+title shall be equal to its adjusted tax basis for federal income
+21
+22
+tax purposes.
+22
+23
+12. For tax year 2025 and subsequent tax years, an employer
+23
+24
+providing paid leave to an employee for the purpose of volunteering
+24
+Req. No. 205 Page 21
+
+1
+as a poll worker with a county election board in this state shall
+1
+2
+receive an exemption from taxable income in the amount of One
+2
+3
+Hundred Dollars ($100.00) for each day of leave provided in the tax
+3
+4
+year. The employer shall provide documentation from the applicable
+4
+5
+county election board showing the employee volunteered, upon request
+5
+6
+of the Oklahoma Tax Commission.
+6
+7
+B. 1. The taxable income of any corporation shall be further
+7
+8
+adjusted to arrive at Oklahoma taxable income, except those
+8
+9
+corporations electing treatment as provided in subchapter Subchapter
+9
+10
+S of the Internal Revenue Code of 1986, as amended, 26 U.S.C.,
+10
+11
+Section 1361 et seq., and Section 2365 of this title, deductions
+11
+12
+pursuant to the provisions of the Accelerated Cost Recovery System
+12
+13
+as defined provided and allowed in the Economic Recovery Tax Act of
+13
+14
+1981, Public Law 97-34, 26 U.S.C., Section 168, for depreciation of
+14
+15
+assets placed into service after December 31, 1981, shall not be
+15
+16
+allowed in calculating Oklahoma taxable income. Such corporations
+16
+17
+shall be allowed a deduction for depreciation of assets placed into
+17
+18
+service after December 31, 1981, in accordance with provisions of
+18
+19
+the Internal Revenue Code of 1986, as amended, 26 U.S.C., Section 1
+19
+20
+et seq., in effect immediately prior to the enactment of the
+20
+21
+Accelerated Cost Recovery System. The Oklahoma tax basis for all
+21
+22
+such assets placed into service after December 31, 1981, calculated
+22
+23
+in this section shall be retained and utilized for all Oklahoma
+23
+24
+income tax purposes through the final disposition of such assets.
+24
+Req. No. 205 Page 22
+
+1
+Notwithstanding any other provisions of the Oklahoma Income Tax
+1
+2
+Act, Section 2351 et seq. of this title, or of the Internal Revenue
+2
+3
+Code of 1986, as amended, to the contrary, this subsection shall
+3
+4
+control calculation of depreciation of assets placed into service
+4
+5
+after December 31, 1981, and before January 1, 1983.
+5
+6
+For assets placed in service and held by a corporation in which
+6
+7
+the Accelerated Cost Recovery System was previously disallowed, an
+7
+8
+adjustment to taxable income is required in the first taxable year
+8
+9
+beginning after December 31, 1982, to reconcile the basis of such
+9
+10
+assets to the basis allowed in the Internal Revenue Code of 1986, as
+10
+11
+amended. The purpose of this adjustment is to equalize the basis
+11
+12
+and allowance for depreciation accounts between that reported to the
+12
+13
+Internal Revenue Service and that reported to this state.
+13
+14
+2. For tax years beginning on or after January 1, 2009, and
+14
+15
+ending on or before December 31, 2009, there shall be added to
+15
+16
+Oklahoma taxable income any amount in excess of One Hundred Seventy-
+16
+17
+five Thousand Dollars ($175,000.00) which has been deducted as a
+17
+18
+small business expense under Internal Revenue Code of 1986, as
+18
+19
+amended, Section 179, as provided in the American Recovery and
+19
+20
+Reinvestment Act of 2009.
+20
+21
+C. 1. For taxable years beginning after December 31, 1987, the
+21
+22
+taxable income of any corporation shall be further adjusted to
+22
+23
+arrive at Oklahoma taxable income for transfers of technology to
+23
+24
+qualified small businesses located in this state. Such transferor
+24
+Req. No. 205 Page 23
+
+1
+corporation shall be allowed an exemption from taxable income of an
+1
+2
+amount equal to the amount of royalty payment received as a result
+2
+3
+of such transfer; provided, however, such amount shall not exceed
+3
+4
+ten percent (10%) of the amount of gross proceeds received by such
+4
+5
+transferor corporation as a result of the technology transfer. Such
+5
+6
+exemption shall be allowed for a period not to exceed ten (10) years
+6
+7
+from the date of receipt of the first royalty payment accruing from
+7
+8
+such transfer. No exemption may be claimed for transfers of
+8
+9
+technology to qualified small businesses made prior to January 1,
+9
+10
+1988.
+10
+11
+2. For purposes of this subsection:
+11
+12
+a. “Qualified small business” means an entity, whether
+12
+13
+organized as a corporation, partnership, or
+13
+14
+proprietorship, organized for profit with its
+14
+15
+principal place of business located within this state
+15
+16
+and which meets the following criteria:
+16
+17
+(1) Capitalization of not more than Two Hundred Fifty
+17
+18
+Thousand Dollars ($250,000.00),
+18
+19
+(2) Having at least fifty percent (50%) of its
+19
+20
+employees and assets located in this state at the
+20
+21
+time of the transfer, and
+21
+22
+(3) Not a subsidiary or affiliate of the transferor
+22
+23
+corporation;
+23
+24
+24
+Req. No. 205 Page 24
+
+1
+b. “Technology” means a proprietary process, formula,
+1
+2
+pattern, device or compilation of scientific or
+2
+3
+technical information which is not in the public
+3
+4
+domain;
+4
+5
+c. “Transferor corporation” means a corporation which is
+5
+6
+the exclusive and undisputed owner of the technology
+6
+7
+at the time the transfer is made; and
+7
+8
+d. “Gross proceeds” means the total amount of
+8
+9
+consideration for the transfer of technology, whether
+9
+10
+the consideration is in money or otherwise.
+10
+11
+D. 1. For taxable years beginning after December 31, 2005, the
+11
+12
+taxable income of any corporation, estate or trust, shall be further
+12
+13
+adjusted for qualifying gains receiving capital treatment. Such
+13
+14
+corporations, estates or trusts shall be allowed a deduction from
+14
+15
+Oklahoma taxable income for the amount of qualifying gains receiving
+15
+16
+capital treatment earned by the corporation, estate or trust during
+16
+17
+the taxable year and included in the federal taxable income of such
+17
+18
+corporation, estate or trust. Provided, for tax year 2028 and
+18
+19
+subsequent tax years, the deduction allowed pursuant to this
+19
+20
+subsection shall be limited to One Hundred Thousand Dollars
+20
+21
+($100,000.00) per taxpayer.
+21
+22
+2. As used in this subsection:
+22
+23
+a. “qualifying gains receiving capital treatment” means
+23
+24
+the amount of net capital gains, as defined in Section
+24
+Req. No. 205 Page 25
+
+1
+1222(11) of the Internal Revenue Code of 1986, as
+1
+2
+amended, included in the federal income tax return of
+2
+3
+the corporation, estate or trust that result from:
+3
+4
+(1) for tax years 2006 through 2027, the sale of real
+4
+5
+property or tangible personal property located
+5
+6
+within this state that has been directly or
+6
+7
+indirectly owned by the corporation, estate or
+7
+8
+trust for a holding period of at least five (5)
+8
+9
+years prior to the date of the transaction from
+9
+10
+which such net capital gains arise,
+10
+11
+(2) for tax years 2006 through 2027, the sale of
+11
+12
+stock or on the sale of an ownership interest in
+12
+13
+an Oklahoma company, limited liability company,
+13
+14
+or partnership where such stock or ownership
+14
+15
+interest has been directly or indirectly owned by
+15
+16
+the corporation, estate or trust for a holding
+16
+17
+period of at least three (3) years prior to the
+17
+18
+date of the transaction from which the net
+18
+19
+capital gains arise, or
+19
+20
+(3) for tax years 2006 through 2027, the sale of real
+20
+21
+property, tangible personal property or
+21
+22
+intangible personal property located within
+22
+23
+Oklahoma this state as part of the sale of all or
+23
+24
+substantially all of the assets of an Oklahoma
+24
+Req. No. 205 Page 26
+
+1
+company, limited liability company, or
+1
+2
+partnership where such property has been directly
+2
+3
+or indirectly owned by such entity owned by the
+3
+4
+owners of such entity, and used in or derived
+4
+5
+from such entity for a period of at least three
+5
+6
+(3) years prior to the date of the transaction
+6
+7
+from which the net capital gains arise,
+7
+8
+(4) for tax year 2028 and subsequent tax years, the
+8
+9
+sale of real property classified as agricultural
+9
+10
+land for ad valorem tax and nonresidential
+10
+11
+improvements or tangible personal property used
+11
+12
+directly in agricultural production located
+12
+13
+within this state that has been directly or
+13
+14
+indirectly owned by the corporation, estate, or
+14
+15
+trust for a holding period of at least five (5)
+15
+16
+years prior to the date of the transaction from
+16
+17
+which such net capital gains arise, or
+17
+18
+(5) for tax year 2028 and subsequent tax years, the
+18
+19
+sale of real property classified as agricultural
+19
+20
+land for ad valorem tax and nonresidential
+20
+21
+improvements or tangible personal property used
+21
+22
+directly in agricultural production located
+22
+23
+within this state as part of the sale of all or
+23
+24
+substantially all of the assets of an Oklahoma
+24
+Req. No. 205 Page 27
+
+1
+company, limited liability company, or
+1
+2
+partnership where such property has been directly
+2
+3
+or indirectly owned by such entity or owned by
+3
+4
+the owners of such entity, and used in or derived
+4
+5
+from such entity for a period of at least three
+5
+6
+(3) years prior to the date of the transaction
+6
+7
+from which the net capital gains arise,
+7
+8
+b. “holding period” means an uninterrupted period of
+8
+9
+time. The holding period shall include any additional
+9
+10
+period when the property was held by another
+10
+11
+individual or entity, if such additional period is
+11
+12
+included in the taxpayer’s holding period for the
+12
+13
+asset pursuant to the Internal Revenue Code of 1986,
+13
+14
+as amended,
+14
+15
+c. “Oklahoma company”, “limited liability company”, or
+15
+16
+“partnership” means an entity whose primary
+16
+17
+headquarters have been located in Oklahoma this state
+17
+18
+for at least three (3) uninterrupted years prior to
+18
+19
+the date of the transaction from which the net capital
+19
+20
+gains arise,
+20
+21
+d. “direct” means the taxpayer directly owns the asset,
+21
+22
+and
+22
+23
+e. “indirect” means the taxpayer owns an interest in a
+23
+24
+pass-through entity (or chain of pass-through
+24
+Req. No. 205 Page 28
+
+1
+entities) that sells the asset that gives rise to the
+1
+2
+qualifying gains receiving capital treatment.
+2
+3
+(1) With respect to sales of real property or
+3
+4
+tangible personal property located within this
+4
+5
+state, the deduction described in this subsection
+5
+6
+shall not apply unless the pass-through entity
+6
+7
+that makes the sale has held the property for not
+7
+8
+less than five (5) uninterrupted years prior to
+8
+9
+the date of the transaction that created the
+9
+10
+capital gain, and each pass-through entity
+10
+11
+included in the chain of ownership has been a
+11
+12
+member, partner, or shareholder of the pass-
+12
+13
+through entity in the tier immediately below it
+13
+14
+for an uninterrupted period of not less than five
+14
+15
+(5) years.
+15
+16
+(2) With respect to sales of stock or ownership
+16
+17
+interest in or sales of all or substantially all
+17
+18
+of the assets of an Oklahoma company, limited
+18
+19
+liability company, or partnership, the deduction
+19
+20
+described in this subsection shall not apply
+20
+21
+unless the pass-through entity that makes the
+21
+22
+sale has held the stock or ownership interest or
+22
+23
+the assets for not less than three (3)
+23
+24
+uninterrupted years prior to the date of the
+24
+Req. No. 205 Page 29
+
+1
+transaction that created the capital gain, and
+1
+2
+each pass-through entity included in the chain of
+2
+3
+ownership has been a member, partner or
+3
+4
+shareholder of the pass-through entity in the
+4
+5
+tier immediately below it for an uninterrupted
+5
+6
+period of not less than three (3) years.
+6
+7
+E. The Oklahoma adjusted gross income of any individual
+7
+8
+taxpayer shall be further adjusted as follows to arrive at Oklahoma
+8
+9
+taxable income:
+9
+10
+1. a. In the case of individuals, there shall be added or
+10
+11
+deducted, as the case may be, the difference necessary
+11
+12
+to allow personal exemptions of One Thousand Dollars
+12
+13
+($1,000.00) in lieu of the personal exemptions allowed
+13
+14
+by the Internal Revenue Code of 1986, as amended.
+14
+15
+b. There shall be allowed an additional exemption of One
+15
+16
+Thousand Dollars ($1,000.00) for each taxpayer or
+16
+17
+spouse who is blind at the close of the tax year. For
+17
+18
+purposes of this subparagraph, an individual is blind
+18
+19
+only if the central visual acuity of the individual
+19
+20
+does not exceed 20/200 in the better eye with
+20
+21
+correcting lenses, or if the visual acuity of the
+21
+22
+individual is greater than 20/200, but is accompanied
+22
+23
+by a limitation in the fields of vision such that the
+23
+24
+24
+Req. No. 205 Page 30
+
+1
+widest diameter of the visual field subtends an angle
+1
+2
+no greater than twenty (20) degrees.
+2
+3
+c. There shall be allowed an additional exemption of One
+3
+4
+Thousand Dollars ($1,000.00) for each taxpayer or
+4
+5
+spouse who is sixty-five (65) years of age or older at
+5
+6
+the close of the tax year based upon the filing status
+6
+7
+and federal adjusted gross income of the taxpayer.
+7
+8
+Taxpayers with the following filing status may claim
+8
+9
+this exemption if the federal adjusted gross income
+9
+10
+does not exceed:
+10
+11
+(1) Twenty-five Thousand Dollars ($25,000.00) if
+11
+12
+married and filing jointly,
+12
+13
+(2) Twelve Thousand Five Hundred Dollars ($12,500.00)
+13
+14
+if married and filing separately,
+14
+15
+(3) Fifteen Thousand Dollars ($15,000.00) if single,
+15
+16
+and
+16
+17
+(4) Nineteen Thousand Dollars ($19,000.00) if a
+17
+18
+qualifying head of household.
+18
+19
+Provided, for taxable years beginning after December
+19
+20
+31, 1999, amounts included in the calculation of
+20
+21
+federal adjusted gross income pursuant to the
+21
+22
+conversion of a traditional individual retirement
+22
+23
+account to a Roth individual retirement account shall
+23
+24
+be excluded from federal adjusted gross income for
+24
+Req. No. 205 Page 31
+
+1
+purposes of the income thresholds provided in this
+1
+2
+subparagraph.
+2
+3
+2. a. For taxable years beginning on or before December 31,
+3
+4
+2005, in the case of individuals who use the standard
+4
+5
+deduction in determining taxable income, there shall
+5
+6
+be added or deducted, as the case may be, the
+6
+7
+difference necessary to allow a standard deduction in
+7
+8
+lieu of the standard deduction allowed by the Internal
+8
+9
+Revenue Code of 1986, as amended, in an amount equal
+9
+10
+to the larger of fifteen percent (15%) of the Oklahoma
+10
+11
+adjusted gross income or One Thousand Dollars
+11
+12
+($1,000.00), but not to exceed Two Thousand Dollars
+12
+13
+($2,000.00), except that in the case of a married
+13
+14
+individual filing a separate return such deduction
+14
+15
+shall be the larger of fifteen percent (15%) of such
+15
+16
+Oklahoma adjusted gross income or Five Hundred Dollars
+16
+17
+($500.00), but not to exceed the maximum amount of One
+17
+18
+Thousand Dollars ($1,000.00).
+18
+19
+b. For taxable years beginning on or after January 1,
+19
+20
+2006, and before January 1, 2007, in the case of
+20
+21
+individuals who use the standard deduction in
+21
+22
+determining taxable income, there shall be added or
+22
+23
+deducted, as the case may be, the difference necessary
+23
+24
+to allow a standard deduction in lieu of the standard
+24
+Req. No. 205 Page 32
+
+1
+deduction allowed by the Internal Revenue Code of
+1
+2
+1986, as amended, in an amount equal to:
+2
+3
+(1) Three Thousand Dollars ($3,000.00), if the filing
+3
+4
+status is married filing joint, head of household
+4
+5
+or qualifying widow, or
+5
+6
+(2) Two Thousand Dollars ($2,000.00), if the filing
+6
+7
+status is single or married filing separate.
+7
+8
+c. For the taxable year beginning on January 1, 2007, and
+8
+9
+ending December 31, 2007, in the case of individuals
+9
+10
+who use the standard deduction in determining taxable
+10
+11
+income, there shall be added or deducted, as the case
+11
+12
+may be, the difference necessary to allow a standard
+12
+13
+deduction in lieu of the standard deduction allowed by
+13
+14
+the Internal Revenue Code of 1986, as amended, in an
+14
+15
+amount equal to:
+15
+16
+(1) Five Thousand Five Hundred Dollars ($5,500.00),
+16
+17
+if the filing status is married filing joint or
+17
+18
+qualifying widow, or
+18
+19
+(2) Four Thousand One Hundred Twenty-five Dollars
+19
+20
+($4,125.00) for a head of household, or
+20
+21
+(3) Two Thousand Seven Hundred Fifty Dollars
+21
+22
+($2,750.00), if the filing status is single or
+22
+23
+married filing separate.
+23
+24
+24
+Req. No. 205 Page 33
+
+1
+d. For the taxable year beginning on January 1, 2008, and
+1
+2
+ending December 31, 2008, in the case of individuals
+2
+3
+who use the standard deduction in determining taxable
+3
+4
+income, there shall be added or deducted, as the case
+4
+5
+may be, the difference necessary to allow a standard
+5
+6
+deduction in lieu of the standard deduction allowed by
+6
+7
+the Internal Revenue Code of 1986, as amended, in an
+7
+8
+amount equal to:
+8
+9
+(1) Six Thousand Five Hundred Dollars ($6,500.00), if
+9
+10
+the filing status is married filing joint or
+10
+11
+qualifying widow,
+11
+12
+(2) Four Thousand Eight Hundred Seventy-five Dollars
+12
+13
+($4,875.00) for a head of household, or
+13
+14
+(3) Three Thousand Two Hundred Fifty Dollars
+14
+15
+($3,250.00), if the filing status is single or
+15
+16
+married filing separate.
+16
+17
+e. For the taxable year beginning on January 1, 2009, and
+17
+18
+ending December 31, 2009, in the case of individuals
+18
+19
+who use the standard deduction in determining taxable
+19
+20
+income, there shall be added or deducted, as the case
+20
+21
+may be, the difference necessary to allow a standard
+21
+22
+deduction in lieu of the standard deduction allowed by
+22
+23
+the Internal Revenue Code of 1986, as amended, in an
+23
+24
+amount equal to:
+24
+Req. No. 205 Page 34
+
+1
+(1) Eight Thousand Five Hundred Dollars ($8,500.00),
+1
+2
+if the filing status is married filing joint or
+2
+3
+qualifying widow,
+3
+4
+(2) Six Thousand Three Hundred Seventy-five Dollars
+4
+5
+($6,375.00) for a head of household, or
+5
+6
+(3) Four Thousand Two Hundred Fifty Dollars
+6
+7
+($4,250.00), if the filing status is single or
+7
+8
+married filing separate.
+8
+9
+Oklahoma adjusted gross income shall be increased by
+9
+10
+any amounts paid for motor vehicle excise taxes which
+10
+11
+were deducted as allowed by the Internal Revenue Code
+11
+12
+of 1986, as amended.
+12
+13
+f. For taxable years beginning on or after January 1,
+13
+14
+2010, and ending on December 31, 2016, in the case of
+14
+15
+individuals who use the standard deduction in
+15
+16
+determining taxable income, there shall be added or
+16
+17
+deducted, as the case may be, the difference necessary
+17
+18
+to allow a standard deduction equal to the standard
+18
+19
+deduction allowed by the Internal Revenue Code of
+19
+20
+1986, as amended, based upon the amount and filing
+20
+21
+status prescribed by such Code for purposes of filing
+21
+22
+federal individual income tax returns.
+22
+23
+g. For taxable years beginning on or after January 1,
+23
+24
+2017, in the case of individuals who use the standard
+24
+Req. No. 205 Page 35
+
+1
+deduction in determining taxable income, there shall
+1
+2
+be added or deducted, as the case may be, the
+2
+3
+difference necessary to allow a standard deduction in
+3
+4
+lieu of the standard deduction allowed by the Internal
+4
+5
+Revenue Code of 1986, as amended, as follows:
+5
+6
+(1) Six Thousand Three Hundred Fifty Dollars
+6
+7
+($6,350.00) for single or married filing
+7
+8
+separately,
+8
+9
+(2) Twelve Thousand Seven Hundred Dollars
+9
+10
+($12,700.00) for married filing jointly or
+10
+11
+qualifying widower with dependent child, and
+11
+12
+(3) Nine Thousand Three Hundred Fifty Dollars
+12
+13
+($9,350.00) for head of household.
+13
+14
+3. a. In the case of resident and part-year resident
+14
+15
+individuals having adjusted gross income from sources
+15
+16
+both within and without the state, the itemized or
+16
+17
+standard deductions and personal exemptions shall be
+17
+18
+reduced to an amount which is the same portion of the
+18
+19
+total thereof as Oklahoma adjusted gross income is of
+19
+20
+adjusted gross income. To the extent itemized
+20
+21
+deductions include allowable moving expense, proration
+21
+22
+of moving expense shall not be required or permitted
+22
+23
+but allowable moving expense shall be fully deductible
+23
+24
+for those taxpayers moving within or into this state
+24
+Req. No. 205 Page 36
+
+1
+and no part of moving expense shall be deductible for
+1
+2
+those taxpayers moving without or out of this state.
+2
+3
+All other itemized or standard deductions and personal
+3
+4
+exemptions shall be subject to proration as provided
+4
+5
+by law.
+5
+6
+b. For taxable years beginning on or after January 1,
+6
+7
+2018, the net amount of itemized deductions allowable
+7
+8
+on an Oklahoma income tax return, subject to the
+8
+9
+provisions of paragraph 24 23 of this subsection,
+9
+10
+shall not exceed Seventeen Thousand Dollars
+10
+11
+($17,000.00). For purposes of this subparagraph,
+11
+12
+charitable contributions and medical expenses
+12
+13
+deductible for federal income tax purposes shall be
+13
+14
+excluded from the amount of Seventeen Thousand Dollars
+14
+15
+($17,000.00) as specified by this subparagraph.
+15
+16
+4. A resident individual with a physical disability
+16
+17
+constituting a substantial handicap to employment may deduct from
+17
+18
+Oklahoma adjusted gross income such expenditures to modify a motor
+18
+19
+vehicle, home or workplace as are necessary to compensate for his or
+19
+20
+her handicap. A veteran certified by the United States Department
+20
+21
+of Veterans Affairs of the federal government as having a service-
+21
+22
+connected disability shall be conclusively presumed to be an
+22
+23
+individual with a physical disability constituting a substantial
+23
+24
+handicap to employment. The Tax Commission shall promulgate rules
+24
+Req. No. 205 Page 37
+
+1
+containing a list of combinations of common disabilities and
+1
+2
+modifications which may be presumed to qualify for this deduction.
+2
+3
+The Tax Commission shall prescribe necessary requirements for
+3
+4
+verification.
+4
+5
+5. a. Before July 1, 2010, the first One Thousand Five
+5
+6
+Hundred Dollars ($1,500.00) received by any person
+6
+7
+from the United States as salary or compensation in
+7
+8
+any form, other than retirement benefits, as a member
+8
+9
+of any component of the Armed Forces of the United
+9
+10
+States shall be deducted from taxable income.
+10
+11
+b. On or after July 1, 2010, one hundred percent (100%)
+11
+12
+of the income received by any person from the United
+12
+13
+States as salary or compensation in any form, other
+13
+14
+than retirement benefits, as a member of any component
+14
+15
+of the Armed Forces of the United States shall be
+15
+16
+deducted from taxable income.
+16
+17
+c. Whenever the filing of a timely income tax return by a
+17
+18
+member of the Armed Forces of the United States is
+18
+19
+made impracticable or impossible of accomplishment by
+19
+20
+reason of:
+20
+21
+(1) absence from the United States, which term
+21
+22
+includes only the states and the District of
+22
+23
+Columbia,
+23
+24
+(2) absence from this state while on active duty, or
+24
+Req. No. 205 Page 38
+
+1
+(3) confinement in a hospital within the United
+1
+2
+States for treatment of wounds, injuries or
+2
+3
+disease,
+3
+4
+the time for filing a return and paying an income tax
+4
+5
+shall be and is hereby extended without incurring
+5
+6
+liability for interest or penalties, to the fifteenth
+6
+7
+day of the third month following the month in which:
+7
+8
+(a) Such individual shall return to the United
+8
+9
+States if the extension is granted pursuant
+9
+10
+to subparagraph a division (1) of this
+10
+11
+paragraph subparagraph, return to this state
+11
+12
+if the extension is granted pursuant to
+12
+13
+subparagraph b division (2) of this
+13
+14
+paragraph subparagraph or be discharged from
+14
+15
+such hospital if the extension is granted
+15
+16
+pursuant to subparagraph c division (3) of
+16
+17
+this paragraph subparagraph, or
+17
+18
+(b) An executor, administrator, or conservator
+18
+19
+of the estate of the taxpayer is appointed,
+19
+20
+whichever event occurs the earliest.
+20
+21
+Provided, that the Tax Commission may, in its discretion, grant
+21
+22
+any member of the Armed Forces of the United States an extension of
+22
+23
+time for filing of income tax returns and payment of income tax
+23
+24
+without incurring liabilities for interest or penalties. Such
+24
+Req. No. 205 Page 39
+
+1
+extension may be granted only when in the judgment of the Tax
+1
+2
+Commission a good cause exists therefor and may be for a period in
+2
+3
+excess of six (6) months. A record of every such extension granted,
+3
+4
+and the reason therefor, shall be kept.
+4
+5
+6. Before July 1, 2010, the salary or any other form of
+5
+6
+compensation, received from the United States by a member of any
+6
+7
+component of the Armed Forces of the United States, shall be
+7
+8
+deducted from taxable income during the time in which the person is
+8
+9
+detained by the enemy in a conflict, is a prisoner of war or is
+9
+10
+missing in action and not deceased; provided, after July 1, 2010,
+10
+11
+all such salary or compensation shall be subject to the deduction as
+11
+12
+provided pursuant to paragraph 5 of this subsection.
+12
+13
+7. a. An individual taxpayer, whether resident or
+13
+14
+nonresident, may deduct an amount equal to the federal
+14
+15
+income taxes paid by the taxpayer during the taxable
+15
+16
+year.
+16
+17
+b. Federal taxes as described in subparagraph a of this
+17
+18
+paragraph shall be deductible by any individual
+18
+19
+taxpayer, whether resident or nonresident, only to the
+19
+20
+extent they relate to income subject to taxation
+20
+21
+pursuant to the provisions of the Oklahoma Income Tax
+21
+22
+Act. The maximum amount allowable in the preceding
+22
+23
+paragraph 5 of this subsection shall be prorated on
+23
+24
+24
+Req. No. 205 Page 40
+
+1
+the ratio of the Oklahoma adjusted gross income to
+1
+2
+federal adjusted gross income.
+2
+3
+c. For the purpose of this paragraph, “federal income
+3
+4
+taxes paid” shall mean federal income taxes, surtaxes
+4
+5
+imposed on incomes or excess profits taxes, as though
+5
+6
+the taxpayer was on the accrual basis. In determining
+6
+7
+the amount of deduction for federal income taxes for
+7
+8
+tax year 2001, the amount of the deduction shall not
+8
+9
+be adjusted by the amount of any accelerated ten
+9
+10
+percent (10%) tax rate bracket credit or advanced
+10
+11
+refund of the credit received during the tax year
+11
+12
+provided pursuant to the federal Economic Growth and
+12
+13
+Tax Relief Reconciliation Act of 2001, P.L. No. 107-
+13
+14
+16, and the advanced refund of such credit shall not
+14
+15
+be subject to taxation.
+15
+16
+d. The provisions of this paragraph shall apply to all
+16
+17
+taxable years ending after December 31, 1978, and
+17
+18
+beginning before January 1, 2006.
+18
+19
+8. Retirement benefits not to exceed Five Thousand Five Hundred
+19
+20
+Dollars ($5,500.00) for the 2004 tax year, Seven Thousand Five
+20
+21
+Hundred Dollars ($7,500.00) for the 2005 tax year and Ten Thousand
+21
+22
+Dollars ($10,000.00) for the 2006 tax year and all subsequent tax
+22
+23
+years, which are received by an individual from the civil service of
+23
+24
+the United States, the Oklahoma Public Employees Retirement System,
+24
+Req. No. 205 Page 41
+
+1
+the Teachers’ Retirement System of Oklahoma, the Oklahoma Law
+1
+2
+Enforcement Retirement System, the Oklahoma Firefighters Pension and
+2
+3
+Retirement System, the Oklahoma Police Pension and Retirement
+3
+4
+System, the employee retirement systems created by counties pursuant
+4
+5
+to Section 951 et seq. of Title 19 of the Oklahoma Statutes, the
+5
+6
+Uniform Retirement System for Justices and Judges, the Oklahoma
+6
+7
+Wildlife Conservation Department Retirement Fund, the Oklahoma
+7
+8
+Employment Security Commission Retirement Plan, or the employee
+8
+9
+retirement systems created by municipalities pursuant to Section 48-
+9
+10
+101 et seq. of Title 11 of the Oklahoma Statutes shall be exempt
+10
+11
+from taxable income.
+11
+12
+9. In taxable years beginning after December 3l, 1984, Social
+12
+13
+Security benefits received by an individual shall be exempt from
+13
+14
+taxable income, to the extent such benefits are included in the
+14
+15
+federal adjusted gross income pursuant to the provisions of Section
+15
+16
+86 of the Internal Revenue Code of 1986, as amended, 26 U.S.C.,
+16
+17
+Section 86.
+17
+18
+10. For taxable years beginning after December 31, 1994, lump-
+18
+19
+sum distributions from employer plans of deferred compensation,
+19
+20
+which are not qualified plans within the meaning of Section 401(a)
+20
+21
+of the Internal Revenue Code of 1986, as amended, 26 U.S.C., Section
+21
+22
+401(a), and which are deposited in and accounted for within a
+22
+23
+separate bank account or brokerage account in a financial
+23
+24
+institution within this state, shall be excluded from taxable income
+24
+Req. No. 205 Page 42
+
+1
+in the same manner as a qualifying rollover contribution to an
+1
+2
+individual retirement account within the meaning of Section 408 of
+2
+3
+the Internal Revenue Code of 1986, as amended, 26 U.S.C., Section
+3
+4
+408. Amounts withdrawn from such bank or brokerage account,
+4
+5
+including any earnings thereon, shall be included in taxable income
+5
+6
+when withdrawn in the same manner as withdrawals from individual
+6
+7
+retirement accounts within the meaning of Section 408 of the
+7
+8
+Internal Revenue Code of 1986, as amended.
+8
+9
+11. In taxable years beginning after December 31, 1995,
+9
+10
+contributions made to and interest received from a medical savings
+10
+11
+account established pursuant to Sections 2621 through 2623 of Title
+11
+12
+63 of the Oklahoma Statutes shall be exempt from taxable income.
+12
+13
+12. For taxable years beginning after December 31, 1996, the
+13
+14
+Oklahoma adjusted gross income of any individual taxpayer who is a
+14
+15
+swine or poultry producer may be further adjusted for the deduction
+15
+16
+for depreciation allowed for new construction or expansion costs
+16
+17
+which may be computed using the same depreciation method elected for
+17
+18
+federal income tax purposes except that the useful life shall be
+18
+19
+seven (7) years for purposes of this paragraph. If depreciation is
+19
+20
+allowed as a deduction in determining the adjusted gross income of
+20
+21
+an individual, any depreciation calculated and claimed pursuant to
+21
+22
+this section shall in no event be a duplication of any depreciation
+22
+23
+allowed or permitted on the federal income tax return of the
+23
+24
+individual.
+24
+Req. No. 205 Page 43
+
+1
+13. a. In taxable years beginning before January 1, 2005,
+1
+2
+retirement benefits not to exceed the amounts
+2
+3
+specified in this paragraph, which are received by an
+3
+4
+individual sixty-five (65) years of age or older and
+4
+5
+whose Oklahoma adjusted gross income is Twenty-five
+5
+6
+Thousand Dollars ($25,000.00) or less if the filing
+6
+7
+status is single, head of household, or married filing
+7
+8
+separate, or Fifty Thousand Dollars ($50,000.00) or
+8
+9
+less if the filing status is married filing joint or
+9
+10
+qualifying widow, shall be exempt from taxable income.
+10
+11
+In taxable years beginning after December 31, 2004,
+11
+12
+retirement benefits not to exceed the amounts
+12
+13
+specified in this paragraph, which are received by an
+13
+14
+individual whose Oklahoma adjusted gross income is
+14
+15
+less than the qualifying amount specified in this
+15
+16
+paragraph, shall be exempt from taxable income.
+16
+17
+b. For purposes of this paragraph, the qualifying amount
+17
+18
+shall be as follows:
+18
+19
+(1) in taxable years beginning after December 31,
+19
+20
+2004, and prior to January 1, 2007, the
+20
+21
+qualifying amount shall be Thirty-seven Thousand
+21
+22
+Five Hundred Dollars ($37,500.00) or less if the
+22
+23
+filing status is single, head of household, or
+23
+24
+married filing separate, or Seventy-five Thousand
+24
+Req. No. 205 Page 44
+
+1
+Dollars ($75,000.00) or less if the filing status
+1
+2
+is married filing jointly or qualifying widow,
+2
+3
+(2) in the taxable year beginning January 1, 2007,
+3
+4
+the qualifying amount shall be Fifty Thousand
+4
+5
+Dollars ($50,000.00) or less if the filing status
+5
+6
+is single, head of household, or married filing
+6
+7
+separate, or One Hundred Thousand Dollars
+7
+8
+($100,000.00) or less if the filing status is
+8
+9
+married filing jointly or qualifying widow,
+9
+10
+(3) in the taxable year beginning January 1, 2008,
+10
+11
+the qualifying amount shall be Sixty-two Thousand
+11
+12
+Five Hundred Dollars ($62,500.00) or less if the
+12
+13
+filing status is single, head of household, or
+13
+14
+married filing separate, or One Hundred Twenty-
+14
+15
+five Thousand Dollars ($125,000.00) or less if
+15
+16
+the filing status is married filing jointly or
+16
+17
+qualifying widow,
+17
+18
+(4) in the taxable year beginning January 1, 2009,
+18
+19
+the qualifying amount shall be One Hundred
+19
+20
+Thousand Dollars ($100,000.00) or less if the
+20
+21
+filing status is single, head of household, or
+21
+22
+married filing separate, or Two Hundred Thousand
+22
+23
+Dollars ($200,000.00) or less if the filing
+23
+24
+24
+Req. No. 205 Page 45
+
+1
+status is married filing jointly or qualifying
+1
+2
+widow, and
+2
+3
+(5) in the taxable year beginning January 1, 2010,
+3
+4
+and subsequent taxable years, there shall be no
+4
+5
+limitation upon the qualifying amount.
+5
+6
+c. For purposes of this paragraph, “retirement benefits”
+6
+7
+means the total distributions or withdrawals from the
+7
+8
+following:
+8
+9
+(1) an employee pension benefit plan which satisfies
+9
+10
+the requirements of Section 401 of the Internal
+10
+11
+Revenue Code of 1986, as amended, 26 U.S.C.,
+11
+12
+Section 401,
+12
+13
+(2) an eligible deferred compensation plan that
+13
+14
+satisfies the requirements of Section 457 of the
+14
+15
+Internal Revenue Code of 1986, as amended, 26
+15
+16
+U.S.C., Section 457,
+16
+17
+(3) an individual retirement account, annuity or
+17
+18
+trust or simplified employee pension that
+18
+19
+satisfies the requirements of Section 408 of the
+19
+20
+Internal Revenue Code of 1986, as amended, 26
+20
+21
+U.S.C., Section 408,
+21
+22
+(4) an employee annuity subject to the provisions of
+22
+23
+Section 403(a) or (b) of the Internal Revenue
+23
+24
+24
+Req. No. 205 Page 46
+
+1
+Code of 1986, as amended, 26 U.S.C., Section
+1
+2
+403(a) or (b),
+2
+3
+(5) United States Retirement Bonds which satisfy the
+3
+4
+requirements of Section 86 of the Internal
+4
+5
+Revenue Code of 1986, as amended, 26 U.S.C.,
+5
+6
+Section 86, or
+6
+7
+(6) lump-sum distributions from a retirement plan
+7
+8
+which satisfies the requirements of Section
+8
+9
+402(e) of the Internal Revenue Code of 1986, as
+9
+10
+amended, 26 U.S.C., Section 402(e).
+10
+11
+d. The amount of the exemption provided by this paragraph
+11
+12
+shall be limited to Five Thousand Five Hundred Dollars
+12
+13
+($5,500.00) for the 2004 tax year, Seven Thousand Five
+13
+14
+Hundred Dollars ($7,500.00) for the 2005 tax year and
+14
+15
+Ten Thousand Dollars ($10,000.00) for the tax year
+15
+16
+2006 and for all subsequent tax years. Any individual
+16
+17
+who claims the exemption provided for in paragraph 8
+17
+18
+of this subsection shall not be permitted to claim a
+18
+19
+combined total exemption pursuant to this paragraph
+19
+20
+and paragraph 8 of this subsection in an amount
+20
+21
+exceeding Five Thousand Five Hundred Dollars
+21
+22
+($5,500.00) for the 2004 tax year, Seven Thousand Five
+22
+23
+Hundred Dollars ($7,500.00) for the 2005 tax year and
+23
+24
+24
+Req. No. 205 Page 47
+
+1
+Ten Thousand Dollars ($10,000.00) for the 2006 tax
+1
+2
+year and all subsequent tax years.
+2
+3
+14. In taxable years beginning after December 31, 1999, for an
+3
+4
+individual engaged in production agriculture who has filed a
+4
+5
+Schedule F form with the taxpayer’s federal income tax return for
+5
+6
+such taxable year, there shall be excluded from taxable income any
+6
+7
+amount which was included as federal taxable income or federal
+7
+8
+adjusted gross income and which consists of the discharge of an
+8
+9
+obligation by a creditor of the taxpayer incurred to finance the
+9
+10
+production of agricultural products.
+10
+11
+15. In taxable years beginning December 31, 2000, an amount
+11
+12
+equal to one hundred percent (100%) of the amount of any scholarship
+12
+13
+or stipend received from participation in the Oklahoma Police Corps
+13
+14
+Program, as established in Section 2-140.3 of Title 47 of the
+14
+15
+Oklahoma Statutes shall be exempt from taxable income.
+15
+16
+16. a. In taxable years beginning after December 31, 2001,
+16
+17
+and before January 1, 2005, there shall be allowed a
+17
+18
+deduction in the amount of contributions to accounts
+18
+19
+established pursuant to the Oklahoma College Savings
+19
+20
+Plan Act. The deduction shall equal the amount of
+20
+21
+contributions to accounts, but in no event shall the
+21
+22
+deduction for each contributor exceed Two Thousand
+22
+23
+Five Hundred Dollars ($2,500.00) each taxable year for
+23
+24
+each account.
+24
+Req. No. 205 Page 48
+
+1
+b. In taxable years beginning after December 31, 2004,
+1
+2
+each taxpayer shall be allowed a deduction for
+2
+3
+contributions to accounts established pursuant to the
+3
+4
+Oklahoma College Savings Plan Act. The maximum annual
+4
+5
+deduction shall equal the amount of contributions to
+5
+6
+all such accounts plus any contributions to such
+6
+7
+accounts by the taxpayer for prior taxable years after
+7
+8
+December 31, 2004, which were not deducted, but in no
+8
+9
+event shall the deduction for each tax year exceed Ten
+9
+10
+Thousand Dollars ($10,000.00) for each individual
+10
+11
+taxpayer or Twenty Thousand Dollars ($20,000.00) for
+11
+12
+taxpayers filing a joint return. Any amount of a
+12
+13
+contribution that is not deducted by the taxpayer in
+13
+14
+the year for which the contribution is made may be
+14
+15
+carried forward as a deduction from income for the
+15
+16
+succeeding five (5) years. For taxable years
+16
+17
+beginning after December 31, 2005, deductions may be
+17
+18
+taken for contributions and rollovers made during a
+18
+19
+taxable year and up to April 15 of the succeeding
+19
+20
+year, or the due date of a taxpayer’s state income tax
+20
+21
+return, excluding extensions, whichever is later.
+21
+22
+Provided, a deduction for the same contribution may
+22
+23
+not be taken for two (2) different taxable years.
+23
+24
+24
+Req. No. 205 Page 49
+
+1
+c. In taxable years beginning after December 31, 2006,
+1
+2
+deductions for contributions made pursuant to
+2
+3
+subparagraph b of this paragraph shall be limited as
+3
+4
+follows:
+4
+5
+(1) for a taxpayer who qualified for the five-year
+5
+6
+carryforward election and who takes a rollover or
+6
+7
+nonqualified withdrawal during that period, the
+7
+8
+tax deduction otherwise available pursuant to
+8
+9
+subparagraph b of this paragraph shall be reduced
+9
+10
+by the amount which is equal to the rollover or
+10
+11
+nonqualified withdrawal, and
+11
+12
+(2) for a taxpayer who elects to take a rollover or
+12
+13
+nonqualified withdrawal within the same tax year
+13
+14
+in which a contribution was made to the
+14
+15
+taxpayer’s account, the tax deduction otherwise
+15
+16
+available pursuant to subparagraph b of this
+16
+17
+paragraph shall be reduced by the amount of the
+17
+18
+contribution which is equal to the rollover or
+18
+19
+nonqualified withdrawal.
+19
+20
+d. If a taxpayer elects to take a rollover on a
+20
+21
+contribution for which a deduction has been taken
+21
+22
+pursuant to subparagraph b of this paragraph within
+22
+23
+one (1) year of the date of contribution, the amount
+23
+24
+of such rollover shall be included in the adjusted
+24
+Req. No. 205 Page 50
+
+1
+gross income of the taxpayer in the taxable year of
+1
+2
+the rollover.
+2
+3
+e. If a taxpayer makes a nonqualified withdrawal of
+3
+4
+contributions for which a deduction was taken pursuant
+4
+5
+to subparagraph b of this paragraph, such nonqualified
+5
+6
+withdrawal and any earnings thereon shall be included
+6
+7
+in the adjusted gross income of the taxpayer in the
+7
+8
+taxable year of the nonqualified withdrawal.
+8
+9
+f. As used in this paragraph:
+9
+10
+(1) “non-qualified “nonqualified withdrawal” means a
+10
+11
+withdrawal from an Oklahoma College Savings Plan
+11
+12
+account other than one of the following:
+12
+13
+(a) a qualified withdrawal,
+13
+14
+(b) a withdrawal made as a result of the death
+14
+15
+or disability of the designated beneficiary
+15
+16
+of an account,
+16
+17
+(c) a withdrawal that is made on the account of
+17
+18
+a scholarship or the allowance or payment
+18
+19
+described in Section 135(d)(1)(B) or (C) or
+19
+20
+by the Internal Revenue Code of 1986, as
+20
+21
+amended, received by the designated
+21
+22
+beneficiary to the extent the amount of the
+22
+23
+refund does not exceed the amount of the
+23
+24
+scholarship, allowance, or payment, or
+24
+Req. No. 205 Page 51
+
+1
+(d) a rollover or change of designated
+1
+2
+beneficiary as permitted by subsection F of
+2
+3
+Section 3970.7 of Title 70 of the Oklahoma
+3
+4
+Statutes, and
+4
+5
+(2) “rollover” means the transfer of funds from the
+5
+6
+Oklahoma College Savings Plan to any other plan
+6
+7
+under Section 529 of the Internal Revenue Code of
+7
+8
+1986, as amended.
+8
+9
+17. For tax years 2006 through 2021, retirement benefits
+9
+10
+received by an individual from any component of the Armed Forces of
+10
+11
+the United States in an amount not to exceed the greater of seventy-
+11
+12
+five percent (75%) of such benefits or Ten Thousand Dollars
+12
+13
+($10,000.00) shall be exempt from taxable income but in no case less
+13
+14
+than the amount of the exemption provided by paragraph 13 of this
+14
+15
+subsection. For tax year 2022 and subsequent tax years, retirement
+15
+16
+benefits received by an individual from any component of the Armed
+16
+17
+Forces of the United States shall be exempt from taxable income.
+17
+18
+18. For taxable years beginning after December 31, 2006,
+18
+19
+retirement benefits received by federal civil service retirees,
+19
+20
+including survivor annuities, paid in lieu of Social Security
+20
+21
+benefits shall be exempt from taxable income to the extent such
+21
+22
+benefits are included in the federal adjusted gross income pursuant
+22
+23
+to the provisions of Section 86 of the Internal Revenue Code of
+23
+24
+24
+Req. No. 205 Page 52
+
+1
+1986, as amended, 26 U.S.C., Section 86, according to the following
+1
+2
+schedule:
+2
+3
+a. in the taxable year beginning January 1, 2007, twenty
+3
+4
+percent (20%) of such benefits shall be exempt,
+4
+5
+b. in the taxable year beginning January 1, 2008, forty
+5
+6
+percent (40%) of such benefits shall be exempt,
+6
+7
+c. in the taxable year beginning January 1, 2009, sixty
+7
+8
+percent (60%) of such benefits shall be exempt,
+8
+9
+d. in the taxable year beginning January 1, 2010, eighty
+9
+10
+percent (80%) of such benefits shall be exempt, and
+10
+11
+e. in the taxable year beginning January 1, 2011, and
+11
+12
+subsequent taxable years, one hundred percent (100%)
+12
+13
+of such benefits shall be exempt.
+13
+14
+19. a. For taxable years beginning after December 31, 2007, a
+14
+15
+resident individual may deduct up to Ten Thousand
+15
+16
+Dollars ($10,000.00) from Oklahoma adjusted gross
+16
+17
+income if the individual, or the dependent of the
+17
+18
+individual, while living, donates one or more human
+18
+19
+organs of the individual to another human being for
+19
+20
+human organ transplantation. As used in this
+20
+21
+paragraph, “human organ” means all or part of a liver,
+21
+22
+pancreas, kidney, intestine, lung, or bone marrow. A
+22
+23
+deduction that is claimed under this paragraph may be
+23
+24
+24
+Req. No. 205 Page 53
+
+1
+claimed in the taxable year in which the human organ
+1
+2
+transplantation occurs.
+2
+3
+b. An individual may claim this deduction only once, and
+3
+4
+the deduction may be claimed only for unreimbursed
+4
+5
+expenses that are incurred by the individual and
+5
+6
+related to the organ donation of the individual.
+6
+7
+c. The Oklahoma Tax Commission shall promulgate rules to
+7
+8
+implement the provisions of this paragraph which shall
+8
+9
+contain a specific list of expenses which may be
+9
+10
+presumed to qualify for the deduction. The Tax
+10
+11
+Commission shall prescribe necessary requirements for
+11
+12
+verification.
+12
+13
+20. For taxable years beginning after December 31, 2009, there
+13
+14
+shall be exempt from taxable income any amount received by the
+14
+15
+beneficiary of the death benefit for an a licensed emergency medical
+15
+16
+technician personnel or a registered certified emergency medical
+16
+17
+responder provided by Section 1-2505.1 of Title 63 of the Oklahoma
+17
+18
+Statutes.
+18
+19
+21. For taxable years beginning after December 31, 2008,
+19
+20
+taxable income shall be increased by any unemployment compensation
+20
+21
+exempted under Section 85(c) of the Internal Revenue Code of 1986,
+21
+22
+as amended, 26 U.S.C., Section 85(c)(2009).
+22
+23
+22. For taxable years beginning after December 31, 2008, there
+23
+24
+shall be exempt from taxable income any payment in an amount less
+24
+Req. No. 205 Page 54
+
+1
+than Six Hundred Dollars ($600.00) received by a person as an award
+1
+2
+for participation in a competitive livestock show event. For
+2
+3
+purposes of this paragraph, the payment shall be treated as a
+3
+4
+scholarship amount paid by the entity sponsoring the event and the
+4
+5
+sponsoring entity shall cause the payment to be categorized as a
+5
+6
+scholarship in its books and records.
+6
+7
+23. For taxable years beginning on or after January 1, 2016,
+7
+8
+taxable income shall be increased by any amount of state and local
+8
+9
+sales or income taxes deducted under 26 U.S.C., Section 164 of the
+9
+10
+Internal Revenue Code of 1986, as amended. If the amount of state
+10
+11
+and local taxes deducted on the federal return is limited, taxable
+11
+12
+income on the state return shall be increased only by the amount
+12
+13
+actually deducted after any such limitations are applied.
+13
+14
+24. For taxable years beginning after December 31, 2020, each
+14
+15
+taxpayer shall be allowed a deduction for contributions to accounts
+15
+16
+established pursuant to the Achieving a Better Life Experience
+16
+17
+(ABLE) Program program as established in Section 4001.1 et seq. of
+17
+18
+Title 56 of the Oklahoma Statutes. For any tax year, the deduction
+18
+19
+provided for in this paragraph shall not exceed Ten Thousand Dollars
+19
+20
+($10,000.00) for an individual taxpayer or Twenty Thousand Dollars
+20
+21
+($20,000.00) for taxpayers filing a joint return. Any amount of
+21
+22
+contribution not deducted by the taxpayer in the tax year for which
+22
+23
+the contribution is made may be carried forward as a deduction from
+23
+24
+income for up to five (5) tax years. Deductions may be taken for
+24
+Req. No. 205 Page 55
+
+1
+contributions made during the tax year and through April 15 of the
+1
+2
+succeeding tax year, or through the due date of a taxpayer’s state
+2
+3
+income tax return excluding extensions, whichever is later.
+3
+4
+Provided, a deduction for the same contribution may not be taken in
+4
+5
+more than one (1) tax year.
+5
+6
+25. For tax year 2024 and subsequent tax years, tax credits
+6
+7
+received pursuant to the Oklahoma Parental Choice Tax Credit Act in
+7
+8
+Section 28-101 of Title 70 of the Oklahoma Statutes shall be exempt
+8
+9
+from taxable income.
+9
+10
+F. 1. For taxable years beginning after December 31, 2004, a
+10
+11
+deduction from the Oklahoma adjusted gross income of any individual
+11
+12
+taxpayer shall be allowed for qualifying gains receiving capital
+12
+13
+treatment that are included in the federal adjusted gross income of
+13
+14
+such individual taxpayer during the taxable year. Provided, for tax
+14
+15
+year 2028 and subsequent tax years, the deduction allowed pursuant
+15
+16
+to this subsection shall be limited to One Hundred Thousand Dollars
+16
+17
+($100,000.00) per taxpayer.
+17
+18
+2. As used in this subsection:
+18
+19
+a. “qualifying gains receiving capital treatment” means
+19
+20
+the amount of net capital gains, as defined in Section
+20
+21
+1222(11) of the Internal Revenue Code of 1986, as
+21
+22
+amended, included in an individual taxpayer’s federal
+22
+23
+income tax return that result from:
+23
+24
+24
+Req. No. 205 Page 56
+
+1
+(1) for tax years 2006 through 2027, the sale of real
+1
+2
+property or tangible personal property located
+2
+3
+within Oklahoma this state that has been directly
+3
+4
+or indirectly owned by the individual taxpayer
+4
+5
+for a holding period of at least five (5) years
+5
+6
+prior to the date of the transaction from which
+6
+7
+such net capital gains arise,
+7
+8
+(2) for tax years 2006 through 2027, the sale of
+8
+9
+stock or the sale of a direct or indirect
+9
+10
+ownership interest in an Oklahoma company,
+10
+11
+limited liability company, or partnership where
+11
+12
+such stock or ownership interest has been
+12
+13
+directly or indirectly owned by the individual
+13
+14
+taxpayer for a holding period of at least two (2)
+14
+15
+years prior to the date of the transaction from
+15
+16
+which the net capital gains arise, or
+16
+17
+(3) for tax years 2006 through 2027, the sale of real
+17
+18
+property, tangible personal property or
+18
+19
+intangible personal property located within this
+19
+20
+state as part of the sale of all or substantially
+20
+21
+all of the assets of an Oklahoma company, limited
+21
+22
+liability company, or partnership or an Oklahoma
+22
+23
+proprietorship business enterprise where such
+23
+24
+property has been directly or indirectly owned by
+24
+Req. No. 205 Page 57
+
+1
+such entity or business enterprise or owned by
+1
+2
+the owners of such entity or business enterprise
+2
+3
+for a period of at least two (2) years prior to
+3
+4
+the date of the transaction from which the net
+4
+5
+capital gains arise,
+5
+6
+(4) for tax year 2028 and subsequent tax years, the
+6
+7
+sale of real property classified as agricultural
+7
+8
+land for ad valorem tax and nonresidential
+8
+9
+improvements or tangible personal property used
+9
+10
+directly in agricultural production located
+10
+11
+within this state that has been directly or
+11
+12
+indirectly owned by the individual taxpayer for a
+12
+13
+holding period of at least five (5) years prior
+13
+14
+to the date of the transaction from which such
+14
+15
+net capital gains arise, or
+15
+16
+(5) for tax year 2028 and subsequent tax years, the
+16
+17
+sale of real property classified as agricultural
+17
+18
+land for ad valorem tax and nonresidential
+18
+19
+improvements or tangible personal property used
+19
+20
+directly in agricultural production located
+20
+21
+within this state as part of the sale of all or
+21
+22
+substantially all of the assets of an Oklahoma
+22
+23
+company, limited liability company, or
+23
+24
+partnership or an Oklahoma proprietorship
+24
+Req. No. 205 Page 58
+
+1
+business enterprise where such property has been
+1
+2
+directly or indirectly owned by such entity or
+2
+3
+business enterprise or owned by the owners of
+3
+4
+such entity or business enterprise for a period
+4
+5
+of at least two (2) years prior to the date of
+5
+6
+the transaction from which the net capital gains
+6
+7
+arise,
+7
+8
+b. “holding period” means an uninterrupted period of
+8
+9
+time. The holding period shall include any additional
+9
+10
+period when the property was held by another
+10
+11
+individual or entity, if such additional period is
+11
+12
+included in the taxpayer’s holding period for the
+12
+13
+asset pursuant to the Internal Revenue Code of 1986,
+13
+14
+as amended,
+14
+15
+c. “Oklahoma company,” “limited liability company,” or
+15
+16
+“partnership” means an entity whose primary
+16
+17
+headquarters have been located in this state for at
+17
+18
+least three (3) uninterrupted years prior to the date
+18
+19
+of the transaction from which the net capital gains
+19
+20
+arise,
+20
+21
+d. “direct” means the individual taxpayer directly owns
+21
+22
+the asset,
+22
+23
+e. “indirect” means the individual taxpayer owns an
+23
+24
+interest in a pass-through entity (or chain of pass-
+24
+Req. No. 205 Page 59
+
+1
+through entities) that sells the asset that gives rise
+1
+2
+to the qualifying gains receiving capital treatment.
+2
+3
+(1) With respect to sales of real property or
+3
+4
+tangible personal property located within this
+4
+5
+state, the deduction described in this subsection
+5
+6
+shall not apply unless the pass-through entity
+6
+7
+that makes the sale has held the property for not
+7
+8
+less than five (5) uninterrupted years prior to
+8
+9
+the date of the transaction that created the
+9
+10
+capital gain, and each pass-through entity
+10
+11
+included in the chain of ownership has been a
+11
+12
+member, partner, or shareholder of the pass-
+12
+13
+through entity in the tier immediately below it
+13
+14
+for an uninterrupted period of not less than five
+14
+15
+(5) years.
+15
+16
+(2) With respect to sales of stock or ownership
+16
+17
+interest in or sales of all or substantially all
+17
+18
+of the assets of an Oklahoma company, limited
+18
+19
+liability company, partnership or Oklahoma
+19
+20
+proprietorship business enterprise, the deduction
+20
+21
+described in this subsection shall not apply
+21
+22
+unless the pass-through entity that makes the
+22
+23
+sale has held the stock or ownership interest for
+23
+24
+not less than two (2) uninterrupted years prior
+24
+Req. No. 205 Page 60
+
+1
+to the date of the transaction that created the
+1
+2
+capital gain, and each pass-through entity
+2
+3
+included in the chain of ownership has been a
+3
+4
+member, partner or shareholder of the pass-
+4
+5
+through entity in the tier immediately below it
+5
+6
+for an uninterrupted period of not less than two
+6
+7
+(2) years. For purposes of this division,
+7
+8
+uninterrupted ownership prior to July 1, 2007,
+8
+9
+shall be included in the determination of the
+9
+10
+required holding period prescribed by this
+10
+11
+division, and
+11
+12
+f. “Oklahoma proprietorship business enterprise” means a
+12
+13
+business enterprise whose income and expenses have
+13
+14
+been reported on Schedule C or F of an individual
+14
+15
+taxpayer’s federal income tax return, or any similar
+15
+16
+successor schedule published by the Internal Revenue
+16
+17
+Service and whose primary headquarters have been
+17
+18
+located in this state for at least three (3)
+18
+19
+uninterrupted years prior to the date of the
+19
+20
+transaction from which the net capital gains arise.
+20
+21
+G. 1. For purposes of computing its Oklahoma taxable income
+21
+22
+under this section, the dividends-paid deduction otherwise allowed
+22
+23
+by federal law in computing net income of a real estate investment
+23
+24
+trust that is subject to federal income tax shall be added back in
+24
+Req. No. 205 Page 61
+
+1
+computing the tax imposed by this state under this title if the real
+1
+2
+estate investment trust is a captive real estate investment trust.
+2
+3
+2. For purposes of computing its Oklahoma taxable income under
+3
+4
+this section, a taxpayer shall add back otherwise deductible rents
+4
+5
+and interest expenses paid to a captive real estate investment trust
+5
+6
+that is not subject to the provisions of paragraph 1 of this
+6
+7
+subsection. As used in this subsection:
+7
+8
+a. the term “real estate investment trust” or “REIT”
+8
+9
+means the meaning ascribed to such term in Section 856
+9
+10
+of the Internal Revenue Code of 1986, as amended,
+10
+11
+b. the term “captive real estate investment trust” means
+11
+12
+a real estate investment trust, the shares or
+12
+13
+beneficial interests of which are not regularly traded
+13
+14
+on an established securities market and more than
+14
+15
+fifty percent (50%) of the voting power or value of
+15
+16
+the beneficial interests or shares of which are owned
+16
+17
+or controlled, directly or indirectly, or
+17
+18
+constructively, by a single entity that is:
+18
+19
+(1) treated as an association taxable as a
+19
+20
+corporation under the Internal Revenue Code of
+20
+21
+1986, as amended, and
+21
+22
+(2) not exempt from federal income tax pursuant to
+22
+23
+the provisions of Section 501(a) of the Internal
+23
+24
+Revenue Code of 1986, as amended.
+24
+Req. No. 205 Page 62
+
+1
+The term shall not include a real estate investment
+1
+2
+trust that is intended to be regularly traded on an
+2
+3
+established securities market, and that satisfies the
+3
+4
+requirements of Section 856(a)(5) and (6) of the U.S.
+4
+5
+Internal Revenue Code of 1986, as amended, by reason
+5
+6
+of Section 856(h)(2) of the Internal Revenue Code of
+6
+7
+1986, as amended,
+7
+8
+c. the term “association taxable as a corporation” shall
+8
+9
+not include the following entities:
+9
+10
+(1) any real estate investment trust as defined in
+10
+11
+paragraph subparagraph a of this subsection other
+11
+12
+than a captive real estate investment trust,
+12
+13
+(2) any qualified real estate investment trust
+13
+14
+subsidiary under Section 856(i) of the Internal
+14
+15
+Revenue Code of 1986, as amended, other than a
+15
+16
+qualified REIT subsidiary of a captive real
+16
+17
+estate investment trust,
+17
+18
+(3) any listed Australian property trust (meaning an
+18
+19
+Australian unit trust registered as a “managed
+19
+20
+investment scheme” under the Australian
+20
+21
+Corporations Act 2001 in which the principal
+21
+22
+class of units is listed on a recognized stock
+22
+23
+exchange in Australia and is regularly traded on
+23
+24
+an established securities market), or an entity
+24
+Req. No. 205 Page 63
+
+1
+organized as a trust, provided that a listed
+1
+2
+Australian property trust owns or controls,
+2
+3
+directly or indirectly, seventy-five percent
+3
+4
+(75%) or more of the voting power or value of the
+4
+5
+beneficial interests or shares of such trust, or
+5
+6
+(4) any qualified foreign entity, meaning a
+6
+7
+corporation, trust, association or partnership
+7
+8
+organized outside the laws of the United States
+8
+9
+and which satisfies the following criteria:
+9
+10
+(a) at least seventy-five percent (75%) of the
+10
+11
+entity’s total asset value at the close of
+11
+12
+its taxable year is represented by real
+12
+13
+estate assets, as defined in Section
+13
+14
+856(c)(5)(B) of the Internal Revenue Code of
+14
+15
+1986, as amended, thereby including shares
+15
+16
+or certificates of beneficial interest in
+16
+17
+any real estate investment trust, cash and
+17
+18
+cash equivalents, and U.S. Government
+18
+19
+securities,
+19
+20
+(b) the entity receives a dividend-paid
+20
+21
+deduction comparable to Section 561 of the
+21
+22
+Internal Revenue Code of 1986, as amended,
+22
+23
+or is exempt from entity level tax,
+23
+24
+24
+Req. No. 205 Page 64
+
+1
+(c) the entity is required to distribute at
+1
+2
+least eighty-five percent (85%) of its
+2
+3
+taxable income, as computed in the
+3
+4
+jurisdiction in which it is organized, to
+4
+5
+the holders of its shares or certificates of
+5
+6
+beneficial interest on an annual basis,
+6
+7
+(d) not more than ten percent (10%) of the
+7
+8
+voting power or value in such entity is held
+8
+9
+directly or indirectly or constructively by
+9
+10
+a single entity or individual, or the shares
+10
+11
+or beneficial interests of such entity are
+11
+12
+regularly traded on an established
+12
+13
+securities market, and
+13
+14
+(e) the entity is organized in a country which
+14
+15
+has a tax treaty with the United States.
+15
+16
+3. For purposes of this subsection, the constructive ownership
+16
+17
+rules of Section 318(a) of the Internal Revenue Code, as modified by
+17
+18
+Section 856(d)(5) of the Internal Revenue Code of 1986, as amended,
+18
+19
+shall apply in determining the ownership of stock, assets, or net
+19
+20
+profits of any person.
+20
+21
+4. A real estate investment trust that does not become
+21
+22
+regularly traded on an established securities market within one (1)
+22
+23
+year of the date on which it first becomes a real estate investment
+23
+24
+trust shall be deemed not to have been regularly traded on an
+24
+Req. No. 205 Page 65
+
+1
+established securities market, retroactive to the date it first
+1
+2
+became a real estate investment trust, and shall file an amended
+2
+3
+return reflecting such retroactive designation for any tax year or
+3
+4
+part year occurring during its initial year of status as a real
+4
+5
+estate investment trust. For purposes of this subsection, a real
+5
+6
+estate investment trust becomes a real estate investment trust on
+6
+7
+the first day it has both met the requirements of Section 856 of the
+7
+8
+Internal Revenue Code of 1986, as amended, and has elected to be
+8
+9
+treated as a real estate investment trust pursuant to Section
+9
+10
+856(c)(1) of the Internal Revenue Code of 1986, as amended.
+10
+11
+SECTION 2. This act shall become effective November 1, 2027.
+11
+12
+12
+13
+61-1-205 QD 12/31/2026 12:35:33 PM
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 205 Page 66

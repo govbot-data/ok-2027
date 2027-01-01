@@ -1,0 +1,287 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 286 By: Goodwin
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to school district boards of
+7
+education; amending 70 O.S. 2021, Section 5-118, as
+8
+amended by Section 1, Chapter 4, O.S.L. 2025 (70 O.S.
+8
+Supp. 2026, Section 5-118), which relates to board of
+9
+education meetings; removing language allowing
+9
+certain stipend only for boards of education of
+10
+certain size school districts; allowing certain range
+10
+of stipend to be paid certain board of education
+11
+members; updating statutory language; updating
+11
+statutory reference; and providing an effective date.
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. AMENDATORY 70 O.S. 2021, Section 5-118, as
+15
+16
+amended by Section 1, Chapter 4, O.S.L. 2025 (70 O.S. Supp. 2026,
+16
+17
+Section 5-118), is amended to read as follows:
+17
+18
+Section 5-118. A. Regular meetings of the board of education
+18
+19
+of each school district shall be held upon the first Monday of each
+19
+20
+month, or upon such day as may be fixed by the board. Special
+20
+21
+meetings may be held from time to time as circumstances may demand.
+21
+22
+B. All meetings of the boards of education shall be public
+22
+23
+meetings, and in all such meetings the vote of each member must
+23
+24
+shall be publicly cast and recorded. Executive sessions will shall
+24
+Req. No. 1502 Page 1
+
+1
+be permitted only for the purpose of discussing the employment,
+1
+2
+hiring, appointment, promotion, demotion, disciplining, or
+2
+3
+resignations of any or all of the employees or volunteers of the
+3
+4
+school district, and for the purpose of discussing negotiations
+4
+5
+concerning employees and representatives of employee groups, and for
+5
+6
+the purpose of hearing evidence and discussing the expulsion or
+6
+7
+suspension of a student or students only when requested by the
+7
+8
+student involved or his or her parent, attorney, or legal guardian;
+8
+9
+provided, however, that any vote or action thereon must shall be
+9
+10
+taken in a public meeting with the vote of each member publicly cast
+10
+11
+and recorded. It is required that the The board of education shall
+11
+12
+provide notice to the student, his or her parent, attorney, or legal
+12
+13
+guardian that said the student is entitled to an executive session
+13
+14
+regarding the discussion of his or her expulsion or suspension of
+14
+15
+said student.
+15
+16
+C. Any action taken in violation of the provisions of this act
+16
+17
+Section 5-101 et seq. of this title shall be invalid.
+17
+18
+D. Each member of the board of education of a school district
+18
+19
+with an average daily attendance exceeding fifteen thousand (15,000)
+19
+20
+or a school district where boundaries encompass a total population
+20
+21
+exceeding one hundred thousand (100,000) persons according to the
+21
+22
+last preceding Federal Decennial Census may be paid from the
+22
+23
+district’s general fund a stipend of from Twenty-five Dollars
+23
+24
+($25.00) up to Two Hundred Ten Dollars ($210.00) for each regular,
+24
+Req. No. 1502 Page 2
+
+1
+special, or adjourned meeting of the board of education that he or
+1
+2
+she attends, but not for more than four meetings in any calendar
+2
+3
+month.
+3
+4
+E. 1. Unless otherwise provided by law, a board of education
+4
+5
+may submit an Affidavit of Board Action to the State Department of
+5
+6
+Education in lieu of approved board minutes to provide proof of an
+6
+7
+action approved or taken at a board meeting. Such affidavit shall
+7
+8
+be signed and sworn by the applicable personnel as provided in
+8
+9
+paragraph 2 of this subsection. The State Department of Education
+9
+10
+shall accept a signed Affidavit of Board Action as certification
+10
+11
+that the district board of education has approved or taken a
+11
+12
+specific action at a board meeting. Nothing in this subsection
+12
+13
+shall exempt a board of education from keeping minutes of a meeting
+13
+14
+in accordance with Section 312 of Title 25 of the Oklahoma Statutes.
+14
+15
+2. The Affidavit of Board Action described in paragraph 1 of
+15
+16
+this subsection shall include:
+16
+17
+a. the county or district code,
+17
+18
+b. the name of the school district,
+18
+19
+c. the date of the board meeting,
+19
+20
+d. the agenda item number approved,
+20
+21
+e. a summary of the action approved,
+21
+22
+f. an affirming signature representing the district from
+22
+23
+the district superintendent or the assistant
+23
+24
+superintendent, and
+24
+Req. No. 1502 Page 3
+
+1
+g. an affirming signature representing the district board
+1
+2
+of education from the board president or chair, or
+2
+3
+from a board officer.
+3
+4
+SECTION 2. This act shall become effective November 1, 2027.
+4
+5
+5
+6
+61-1-1502 EB 12/31/2026 11:38:14 AM
+6
+7
+7
+8
+8
+9
+9
+10
+10
+11
+11
+12
+12
+13
+13
+14
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 1502 Page 4
