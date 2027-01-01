@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "SB247",
-  "title": "Sales tax; clarifying certain dues for certain wine club is considered off-premises sale; effective date.",
+  "title": "Sales tax; clarifying certain dues for certain wine club membership is considered off-premises sale; effective date.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -14,8 +14,47 @@
       "identifier": "ocd-bill-ok-2027-sb247"
     }
   ],
-  "actions": [],
-  "sponsorships": [],
+  "actions": [
+    {
+      "description": "First Reading",
+      "date": "2027-02-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T13:54:55Z"
+      }
+    },
+    {
+      "description": "Authored by Senator Rader",
+      "date": "2027-02-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Rader",
+          "entity_type": "person",
+          "person_id": "~{\"name\": \"Rader\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2027-01-01T13:54:55Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rader",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rader\"}",
+      "organization_id": null
+    }
+  ],
   "related_bills": [],
   "versions": [
     {
@@ -48,6 +87,8 @@
   "_processing": {
     "text_extraction_latest_update": "2026-12-31T13:27:57.969991Z",
     "text_extraction_from_logs_update": "",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "logs_latest_update": "2027-01-01T13:54:55Z",
+    "content_latest_update": "2027-01-01T13:54:55Z"
   }
 }

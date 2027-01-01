@@ -14,8 +14,47 @@
       "identifier": "ocd-bill-ok-2027-sb246"
     }
   ],
-  "actions": [],
-  "sponsorships": [],
+  "actions": [
+    {
+      "description": "First Reading",
+      "date": "2027-02-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T13:54:55Z"
+      }
+    },
+    {
+      "description": "Authored by Senator Murdock",
+      "date": "2027-02-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Murdock",
+          "entity_type": "person",
+          "person_id": "~{\"name\": \"Murdock\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2027-01-01T13:54:55Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Murdock",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Murdock\"}",
+      "organization_id": null
+    }
+  ],
   "related_bills": [],
   "versions": [
     {
@@ -48,6 +87,7 @@
   "_processing": {
     "text_extraction_latest_update": "2026-12-31T13:26:39.438564Z",
     "text_extraction_from_logs_update": "",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "logs_latest_update": "2027-01-01T13:54:55Z"
   }
 }
